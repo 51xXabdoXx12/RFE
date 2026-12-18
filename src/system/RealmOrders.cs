@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/RealmOrders.cs  v3 (14/12/2026 05:30) — Ahmed 05:05: the lord may REFUSE the order; then (or when he lets it run
 //  out) the penalty is OWED: he pays it (fine / relation / influence) from the menu, or refuses to pay — then the king
 //  decides the bigger penalty: out of the kingdom, or out of the kingdom AND war on his clan. The giver can set that
@@ -49,7 +49,7 @@ namespace Aurelion.Core
             public int Fine, Rel, Inf; public bool Ai, Accepted;
             public string State = "on", Big = ""; public DateTime StateUntil; }
         static readonly List<Ord> orders = new List<Ord>();
-        static bool loaded, dirty; static DateTime nextCheck = DateTime.MinValue; static long seq;
+        static bool loaded, dirty; static DateTime nextCheck = DateTime.MinValue, nextSaveAttempt = DateTime.MinValue; static long seq;
         static string FilePath { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "Aurelion", "Admin", "state", "realm-player-orders.json"); } }
         static readonly string[] Kinds = { "rally", "defend", "siege", "patrol" };
 
@@ -289,7 +289,11 @@ namespace Aurelion.Core
                     }
                     catch (Exception e) { Log.W("RealmOrders: " + (e.InnerException ?? e).Message); }
                 }
-            if (dirty) { dirty = false; Save(); }
+            if (dirty && DateTime.UtcNow >= nextSaveAttempt)
+            {
+                nextSaveAttempt = DateTime.UtcNow.AddSeconds(30);
+                if (Save()) { dirty = false; nextSaveAttempt = DateTime.MinValue; }
+            }
         }
         // a penalty owed / a refusal waiting for the king
         static void TickOwed(Ord o, Hero h, Kingdom k, Dictionary<string, object> r, DateTime now)
@@ -349,7 +353,7 @@ namespace Aurelion.Core
         }
 
         // ------------------------------------------------------------ save / load
-        static void Save()
+        static bool Save()
         {
             try
             {
@@ -358,9 +362,12 @@ namespace Aurelion.Core
                     { "fine", o.Fine }, { "rel", o.Rel }, { "inf", o.Inf }, { "big", o.Big }, { "ai", o.Ai }, { "acc", o.Accepted },
                     { "state", o.State }, { "stateUntil", o.StateUntil.ToString("o", IC) } }).ToList();
                 Directory.CreateDirectory(Path.GetDirectoryName(FilePath));
-                File.WriteAllText(FilePath, Jw.Write(l));
+                var tmp = FilePath + ".tmp";
+                File.WriteAllText(tmp, Jw.Write(l), new System.Text.UTF8Encoding(false));
+                if (File.Exists(FilePath)) File.Replace(tmp, FilePath, null); else File.Move(tmp, FilePath);
+                return true;
             }
-            catch (Exception e) { Log.W("RealmOrders save: " + e.Message); }
+            catch (Exception e) { Log.W("RealmOrders save: " + e.Message); return false; }
         }
         static void Load()
         {

@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/RealmUi.cs  v1 (13/12/2026) — the Aurelion menu inside the game's kingdom and clan screens (players' games only).
 //
 //  Ahmed 13/12: the game's own screens stay exactly as the game draws them. We only ADD:
@@ -25,12 +25,13 @@ namespace Aurelion.Core
     public static class RealmUi
     {
         public const string Version = "1";
-        static RealmLayer gl; static RealmVM vm; static string screen = ""; static int errors;
+        static RealmLayer gl; static RealmVM vm; static string screen = "";
+        static DateTime retryAfter = DateTime.MinValue;
 
         // every frame on players' games (AdminHost -> AdminClient.Tick -> here)
         public static void Tick()
         {
-            if (Battle.ServerMode || errors > 5) return;
+            if (Battle.ServerMode || DateTime.UtcNow < retryAfter) return;
             try
             {
                 var top = ScreenManager.TopScreen;
@@ -38,10 +39,16 @@ namespace Aurelion.Core
                 string want = n == "GauntletKingdomScreen" ? "kingdom" : n == "GauntletClanScreen" ? "clan" : "";
                 var r = GameRules.Active("realmCommands");
                 if (r == null || !Mj.B(r, "menu", true)) want = "";
-                if (want != screen) { Close(); screen = want; if (want.Length > 0) Open(top, want); }
+                if (want != screen) { Close(); screen = ""; if (want.Length > 0) Open(top, want); screen = want; }
                 if (gl != null && vm != null) vm.Tick(top);
             }
-            catch (Exception e) { errors++; Log.W("RealmUi: " + (e.InnerException ?? e).Message); try { Close(); } catch { } }
+            catch (Exception e)
+            {
+                retryAfter = DateTime.UtcNow.AddSeconds(10);
+                Log.W("RealmUi: " + (e.InnerException ?? e).Message + " (retry in 10 seconds)");
+                try { Close(); } catch { }
+                screen = "";
+            }
         }
 
         static void Open(object top, string which)
@@ -271,6 +278,7 @@ namespace Aurelion.Core
 
         // ---------------------------------------------------------------- tick
         object lastTop;
+        DateTime nextBuildAttempt = DateTime.MinValue;
         public void Tick(object top)
         {
             lastTop = top;
@@ -281,7 +289,11 @@ namespace Aurelion.Core
             }
             var st = RealmCommands.Client.ViewStamp;
             if (st != stamp) { stamp = st; dirty = true; var rt = RealmCommands.Client.LastResultText ?? ""; if (rt.Length > 0 && rt != result) { resultOk = RealmCommands.Client.LastResultOk; ResultText = rt; } }
-            if (dirty && open) { dirty = false; try { Build(); } catch (Exception e) { Log.W("RealmUi build " + page + ": " + (e.InnerException ?? e).Message); } }
+            if (dirty && open && DateTime.UtcNow >= nextBuildAttempt)
+            {
+                try { Build(); dirty = false; nextBuildAttempt = DateTime.MinValue; }
+                catch (Exception e) { nextBuildAttempt = DateTime.UtcNow.AddSeconds(10); Log.W("RealmUi build " + page + ": " + (e.InnerException ?? e).Message); }
+            }
         }
         static string GameTabs(object top)
         {
