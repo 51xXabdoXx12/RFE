@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0s52GQJt" text="مستوى المشهد" />
+    <string id="AiNXIt5N" text="ثغرتان" />
+    <string id="AmfIfeIc" text="اختر آلات حصار المهاجم" />
+    <string id="bKg8Mmwb" text="نوع اللاعب" />
+    <string id="dsMeB3vi" text="سليم" />
+    <string id="EcKMGoFv" text="هجوم مضاد" />
+    <string id="Kvxo2jzJ" text="ثغرة واحدة" />
+    <string id="MVOWsP48" text="اختر آلة التحام" />
+    <string id="RZyk1LZy" text="معركة مخصصة برية" />
+    <string id="SLZzfNPr" text="اختر آلة رمي" />
+    <string id="UoiSWe87" text="اختر آلات حصار المدافع" />
+  </strings>
+</base>

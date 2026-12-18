@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0BPeUfA9" text="دانغلانيس" />
+    <string id="0gGlpoDG" text="عين بليق" />
+    <string id="0gkY50ld" text="أليسيون" />
+    <string id="0MbpibwT" text="وادي نيورفال (سهل)" />
+    <string id="0p1Xuz4D" text="جبل درياتيك الأدنى (سهل)" />
+    <string id="1hIKR8Sa" text="قاعة أوكس" />
+    <string id="1nWa3qgb" text="قوس بوغ بيث (سهل)" />
+    <string id="1rG1qcKN" text="ساحل ميديني (صحراء)" />
+    <string id="2hIl3Pld" text="كار بانسيث" />
+    <string id="2JJHMZa8" text="نهر أوزو (سهوب)" />
+    <string id="2ritKG4l" text="مجرى نهر تياغيس (سهوب)" />
+    <string id="324mqAvm" text="أرغورون" />
+    <string id="3cBdEWg4" text="قلعة هاككون" />
+    <string id="3hffTbxP" text="غيونات نال" />
+    <string id="3kni3h4a" text="ديوباليس" />
+    <string id="3oKJwsxm" text="جدول تيميا (سهل)" />
+    <string id="3pAMEPX3" text="غابة تيميا (سهل)" />
+    <string id="3ujFSm58" text="تيبيس" />
+    <string id="3Uvpavg7" text="فلاديف" />
+    <string id="45k7HhNO" text="سهول أوف (سهوب)" />
+    <string id="4TNHQfwj" text="سفح إريثريس (سهل)" />
+    <string id="68hY2ikn" text="سيبير" />
+    <string id="6eH3F48v" text="إسمي" />
+    <string id="6Ra8Qamo" text="سهول سكورين (سهل)" />
+    <string id="6ZFSqsNv" text="أحراج موريهيغ (سهل)" />
+    <string id="73f3hn4j" text="قلعة سيميرا" />
+    <string id="7b44joze" text="هاليسفوست" />
+    <string id="7hw1LcEO" text="ممر جبل إبيريك (سهل)" />
+    <string id="7P8SuEYM" text="غلينليثريغ" />
+    <string id="7RZaNy5N" text="حقة" />
+    <string id="7t4rSHJF" text="أعالي نهر ثراند (سهل)" />
+    <string id="7vn2VRP0" text="ماريفين" />
+    <string id="843GVedi" text="كورسياس" />
+    <string id="8nAcLLnQ" text="ساحل فينيلا (سهل)" />
+    <string id="8txiTiHl" text="فريجيان" />
+    <string id="8vI0Twwn" text="أومور" />
+    <string id="990Fhxcw" text="بين كانوك" />
+    <string id="9on9e5m7" text="قلعة ثراكتوراي" />
+    <string id="9v0dObmN" text="طاشبة" />
+    <string id="AC37qQMF" text="هونغارد" />
+    <string id="AD2SK3nm" text="أوسيك" />
+    <string id="Ad995J9D" text="قفار غالشا (سهل)" />
+    <string id="aIPzzKgq" text="ثوريوس" />
+    <string id="ajuEIe2m" text="أحراج سيثيس (سهل)" />
+    <string id="aRPxOOCW" text="قصيرة" />
+    <string id="ArtPdp9q" text="أمبريلا" />
+    <string id="aTEsacqP" text="فيكاون" />
+    <string id="AtIlQijG" text="ثراكتوراي" />
+    <string id="awebxthZ" text="نهر أوريتان (مستنقع)" />
+    <string id="b33aHvbC" text="جاكولان" />
+    <string id="B6EMyA1v" text="مارونات" />
+    <string id="b9maTDoe" text="حوض فيالوس (سهل)" />
+    <string id="bFXvvRDp" text="ممر بئر سيف الصحراوي (صحراء)" />
+    <string id="bGvPtKc3" text="زيستيا" />
+    <string id="bQVkbPpU" text="جيراكوس" />
+    <string id="bskXLff6" text="دياثما" />
+    <string id="buD5S2YV" text="غابة كانوروس (سهل)" />
+    <string id="bw647Ns0" text="مروج دياثما (سهل)" />
+    <string id="BWii0r6E" text="سيرونيا" />
+    <string id="c8A1uisA" text="قلعة فيريكساند" />
+    <string id="CD2aFnTf" text="أيوريا" />
+    <string id="cNiWekai" text="لوخانا" />
+    <string id="cprzAUO2" text="سهول جبل درياتيك (سهل)" />
+    <string id="czzagO4q" text="يانغوتوم" />
+    <string id="dah9IZxv" text="رودوباس" />
+    <string id="dAqn04iR" text="أفاليبس" />
+    <string id="dBlbWtZR" text="بئر سيف" />
+    <string id="DDzuJuFC" text="ساحل بحر اليشم (صحراء)" />
+    <string id="Dga5nleS" text="وادي ساماثا (سهل)" />
+    <string id="diY4gxkG" text="فيريكساند" />
+    <string id="eEqUBFb3" text="إبيكروتيا" />
+    <string id="eeSLHoF6" text="قلعة لانوك هين" />
+    <string id="EF64kAD9" text="فينون ترين" />
+    <string id="F4SBmZ83" text="إتيرفورد" />
+    <string id="FhgEIFWb" text="ماكب" />
+    <string id="fHiAAOmo" text="ممر جبل شيرتيغ (سهل)" />
+    <string id="fmjfc45Z" text="درابان" />
+    <string id="fphSzBHI" text="أحراج بيسكان (سهل)" />
+    <string id="FQ0sIVLT" text="بريميسوس" />
+    <string id="fQhG6WJA" text="جبال حافة إركارا (سهل)" />
+    <string id="FtAQwVpt" text="وادي زيستيا (سهل)" />
+    <string id="fXaZ3CG4" text="قفار بارس داغ (سهوب)" />
+    <string id="Fy68tN4M" text="أسميط" />
+    <string id="FY9WBGWk" text="مازهادان" />
+    <string id="gdPguBbF" text="منخفضات جرجرة (صحراء)" />
+    <string id="gKHzk2U0" text="آث كافال" />
+    <string id="glewzQmU" text="مورينيا" />
+    <string id="GnaHLFY1" text="مستنقع إلتان (سهل)" />
+    <string id="gPiWhghv" text="ممر جبل درياتيك (سهل)" />
+    <string id="GZYmOqZK" text="أوريكسكالا" />
+    <string id="HcX4VAOW" text="بوبسيا" />
+    <string id="HfHfODCq" text="إبينوسا" />
+    <string id="hndY2L5P" text="وادار" />
+    <string id="ho6w9wbi" text="غرب بحر اليشم (صحراء)" />
+    <string id="HOSVm9Av" text="حوض نهر ميرون (سهل)" />
+    <string id="HSanKfUO" text="غاوس" />
+    <string id="I7QRokP0" text="كريوس" />
+    <string id="ihlDZZ9a" text="فيالوس" />
+    <string id="ijKTVdiS" text="نهر غافيس (سهل)" />
+    <string id="IjRalhdI" text="غابة أوشاليون (سهل)" />
+    <string id="IMqEmnPb" text="أحراج ميرون (سهل)" />
+    <string id="IPbMskbi" text="قلعة أوستوكول" />
+    <string id="iRJx70Q7" text="القفار الجنوبية (صحراء)" />
+    <string id="IvJd7Nbr" text="بوغ بيث" />
+    <string id="IyuoDcuP" text="ريمتويل" />
+    <string id="IZ1b77Ma" text="أميتاتيس" />
+    <string id="j04TBG56" text="أكالات" />
+    <string id="j3M2FUDQ" text="ممر جرجرة الصحراوي (صحراء)" />
+    <string id="J5ofaQnM" text="كاراهان" />
+    <string id="JbFXhMJB" text="غابة أوفثيس (سهل)" />
+    <string id="jFy1l9iu" text="أوستيكان" />
+    <string id="JGEWHtGL" text="أساليغ" />
+    <string id="jHEGCQ8y" text="شاراس" />
+    <string id="JnraGGd4" text="أحراج ميزياد (سهل)" />
+    <string id="JNz2l5Xt" text="هيرتوغيا" />
+    <string id="jpqT9axa" text="سيراتوس" />
+    <string id="JrgJjJtU" text="أدغال هيرتوغيا (سهل)" />
+    <string id="JRuVr22Q" text="غابة تور لياد (سهل)" />
+    <string id="JwMfPrlm" text="روفالت" />
+    <string id="Jwo98TB7" text="فورين" />
+    <string id="jZyyJMqF" text="موت" />
+    <string id="K0JCdjQd" text="بوروس" />
+    <string id="K2NeKiuO" text="أورتيسيا" />
+    <string id="K5RYhaN1" text="ميليون" />
+    <string id="ka2XFasQ" text="بوكيتس" />
+    <string id="KfHLVdry" text="إياكيس" />
+    <string id="KirQzyQV" text="قلعة كاليوس" />
+    <string id="Ku2aoyjk" text="برين غلاس" />
+    <string id="kx9W7aUN" text="هضبة أورنيون (سهل)" />
+    <string id="kygtIpwm" text="براري بندرايك (سهل)" />
+    <string id="Lac7Lb0P" text="عقبة" />
+    <string id="LACC0MNV" text="جسور أمينيس (سهل)" />
+    <string id="lfGlDXu2" text="غوليرين" />
+    <string id="lmaUNOay" text="صحراء جبل أصحاب (صحراء)" />
+    <string id="Luj9oWEl" text="لاغيتا" />
+    <string id="LZPV5OV6" text="نهر دامار (سهوب)" />
+    <string id="mJV8DyC1" text="نوغرينت" />
+    <string id="MQQy8Ufb" text="أحراج خليج تيربي (سهل)" />
+    <string id="mVnh3kqF" text="هضبة ديفسيغ (سهوب)" />
+    <string id="MysnepcM" text="غابة إركارا (سهل)" />
+    <string id="n1pZuP9U" text="وادي تريبوتاميا (سهل)" />
+    <string id="N7tngupZ" text="سهول سوينرين (سهل)" />
+    <string id="NlrfibI9" text="رمينتال" />
+    <string id="NQKWCA6m" text="قفار كالسيان (سهل)" />
+    <string id="NWDzoBvg" text="ساحل تاشيبا (سهوب)" />
+    <string id="nx8dPxlY" text="تشايكاند" />
+    <string id="NzQVLsOH" text="نهر كالسا (سهل)" />
+    <string id="O3GrNfIR" text="ساحل فيسين (سهل)" />
+    <string id="O6hUb0PH" text="شطآن لاكونيس (سهل)" />
+    <string id="OcQDxfnH" text="ريفيل" />
+    <string id="oifHnpLh" text="غابة غمردان (سهل)" />
+    <string id="OLrhkKUo" text="قلعة عين باليق" />
+    <string id="OSv0n6Eq" text="ريسوس" />
+    <string id="ov9jrNqP" text="أورمانفارد" />
+    <string id="oxSVeo6J" text="شونون" />
+    <string id="p0tSofNV" text="وادي باليسونت (سهل)" />
+    <string id="P6TPNvWz" text="غاليند" />
+    <string id="p7X1aLIP" text="ساماثا" />
+    <string id="PF1ohppa" text="قلعة مازهادان" />
+    <string id="PMf8vgt1" text="عسكر" />
+    <string id="PYggrg9m" text="باليسونت" />
+    <string id="q0JVAZjz" text="روتاي" />
+    <string id="Q1FSLwaw" text="فارغورنيس" />
+    <string id="q8eVTV1M" text="منخفضات آريس (سهل)" />
+    <string id="qaoM6HL6" text="تيال" />
+    <string id="QRioHPAs" text="بيرغوم" />
+    <string id="Qtskr0Fg" text="شابيشته" />
+    <string id="QuLrXJoP" text="قلعة جوغوريس" />
+    <string id="qumw7GQb" text="دينار" />
+    <string id="qxtk8aub" text="غابة إملاغ (سهل)" />
+    <string id="r2cvi5pi" text="قلعة هونغارد" />
+    <string id="RdMsvNec" text="تور ميلينا" />
+    <string id="RdWjsx6Y" text="أحراج إسميلكورغ (سهل)" />
+    <string id="RgO750Ca" text="قلعة أوسانك" />
+    <string id="rk7xneq9" text="رازح" />
+    <string id="RKLVUpGR" text="أحراج كفول (سهل)" />
+    <string id="RQ37o2Yu" text="بالتاخاند" />
+    <string id="rtiVr8Nm" text="قلعة سيستاديم" />
+    <string id="RY3L0QLA" text="قفار تيسميل (سهوب)" />
+    <string id="S9xlDnPL" text="ساحل دالمينغوس (سهل)" />
+    <string id="SdKNB1JO" text="سارغوت" />
+    <string id="SDoABuDm" text="قلعة آب كومر" />
+    <string id="ShP2XUV7" text="فارتشيغ" />
+    <string id="Sk1x6LZK" text="قلعة بريحال" />
+    <string id="Sm9T9Qwi" text="ميزيا" />
+    <string id="snbaIFOU" text="قلعة فيرون" />
+    <string id="sVurp04I" text="أحراج بوتاميس (سهل)" />
+    <string id="SxGXPdms" text="تيفيا" />
+    <string id="SZ3fWeNn" text="غاماردان" />
+    <string id="t3t5XL2b" text="تشورنوباس" />
+    <string id="TapuitFC" text="أونيرا" />
+    <string id="tBZ507q1" text="غابة فلاديف (سهل)" />
+    <string id="tFkhbulg" text="ممر تل أكان (سهوب)" />
+    <string id="TGPsNCI5" text="فارنوفابول" />
+    <string id="TiUvsxPP" text="حوض عبا (صحراء)" />
+    <string id="tJtC25tG" text="حصن فلق" />
+    <string id="tLLrL2po" text="كفول" />
+    <string id="tPS2xGZN" text="كورولوك" />
+    <string id="TufwCXsb" text="دونغلانيس الشرقية (سهل)" />
+    <string id="TWmYlcCZ" text="قياز" />
+    <string id="txX7q3OL" text="قلعة تاليفيل" />
+    <string id="uADa8Bmy" text="ليكارون" />
+    <string id="UBbTKSsa" text="زيونيكا" />
+    <string id="UcwyFba8" text="كيراز" />
+    <string id="udfsSBuj" text="وادي كاتشيار (سهل)" />
+    <string id="UL5Ebxfq" text="حوض غوليرين (سهل)" />
+    <string id="umUUXGom" text="صحراء جبل تامر (صحراء)" />
+    <string id="ur24SWTb" text="أودوخ" />
+    <string id="UYl1t6jl" text="صحراء وادار (صحراء)" />
+    <string id="v8anZHEq" text="إرزنور" />
+    <string id="VA7hpaye" text="موسوم" />
+    <string id="varCZlso" text="بالغارد" />
+    <string id="VARi169Z" text="وادي نهر ثراند (سهل)" />
+    <string id="vITP9z1Z" text="أورتونغارد" />
+    <string id="vK8aRweu" text="قلعة جماية" />
+    <string id="vN32HHek" text="هبيار" />
+    <string id="vXqCDtR6" text="فاثيا" />
+    <string id="VZJF1eXu" text="قلعة تاكور" />
+    <string id="w7ImuzEs" text="برافيند" />
+    <string id="wj01G6Mw" text="فيسين" />
+    <string id="wKYM4OQY" text="هضبة نهر الكلس (سهوب)" />
+    <string id="wL4VPMJY" text="جسر دامار (صحراء)" />
+    <string id="wwITudGq" text="أغالمون" />
+    <string id="WxSfaOM1" text="قلعة مديني" />
+    <string id="x4tYsDgI" text="نوتيوك" />
+    <string id="xDOAD5f6" text="صحراء لواص (صحراء)" />
+    <string id="xdYXz0PY" text="جوغوريس" />
+    <string id="XI0Tct5W" text="تيسميل" />
+    <string id="XJAEaQHv" text="قفار سولون داغ (سهوب)" />
+    <string id="XOj46kua" text="جروف درابند (سهل)" />
+    <string id="XOThK6JN" text="خليج فلانديا الغربية (سهل)" />
+    <string id="XyYl7ito" text="أعالي نهر سيثيس (سهل)" />
+    <string id="y0QUAVsw" text="غيرسيغوس" />
+    <string id="Y3Ava3iD" text="سانيوبا" />
+    <string id="y4pFeCFr" text="موريهيغ" />
+    <string id="YbKvMKr3" text="ليبلينيون" />
+    <string id="YeWZBSx8" text="جالماريس" />
+    <string id="YgQ7rtND" text="دير هوى" />
+    <string id="YJpAgpco" text="وادي نيفيس (سهوب)" />
+    <string id="yKvr7MEB" text="لين تيوال الغربية (سهل)" />
+    <string id="ylK7UJp9" text="كارفينيون" />
+    <string id="YqnN2sbr" text="مستنقعات كالسيان (سهل)" />
+    <string id="zRbhAwyr" text="فوستروم" />
+    <string id="zuYafrkj" text="فيسيبروت" />
+    <string id="ZY5hwSyO" text="جبال تاكور (سهوب)" />
+  </strings>
+</base>
