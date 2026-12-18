@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1QAEyN2V" text="غش: {CHEAT}" />
+    <string id="2zD7LFSj" text="السفن المملوكة" />
+    <string id="5zeL8sa9" text="كسبت {A0} من النفوذ." />
+    <string id="7AI8jA0b" text="يجب إدخال نص." />
+    <string id="7WdWK2Dt" text="حفظ اللعبة" />
+    <string id="AdgAJbAP" text="العودة إلى الخريطة" />
+    <string id="aG6XMhA1" text="يوجد ملف لعبة محفوظة بهذا الاسم." />
+    <string id="Ahy035gM" text="كلفة البناء" />
+    <string id="ANoYN1yZ" text="فتحت تمثال المقدمة {A0}." />
+    <string id="azJulvrp" text="{?IS_BETTING}ستخسر {BET_AMOUNT}{GOLD_ICON} إن انسحبت.{newline}{?}{\?}أتريد حقا الانسحاب؟" />
+    <string id="B3W6fcQX" text="لا يجوز أن يتجاوز النص المدخل {MAX_LENGTH} حرفا." />
+    <string id="cp2XDjeq" text="جار الحفظ…" />
+    <string id="deleteaction" text="Delete" />
+    <string id="DeXfSjgY" text="تعذر إنشاء حفظ جديد. بلغت حد الحفظ." />
+    <string id="eiWQoW9j" text="كسبت {A0} من الشهرة." />
+    <string id="eL8nhkhQ" text="إنشاء خانة حفظ جديدة" />
+    <string id="FFiPLPbs" text="تحديث الحفظ" />
+    <string id="Fm0rjkH7" text="الرجل الحديدي" />
+    <string id="GaOE4bdd" text="تخطي كل الجولات" />
+    <string id="gDKhs4lD" text="لقي {A0} حتفه في ساحة القتال." />
+    <string id="GmjiZk9P" text="استدعاء الجنود" />
+    <string id="gZIOG0wl" text="نفوذ رماة الخيل" />
+    <string id="GZWPHmAw" text="اليوم: {DAY}" />
+    <string id="HH2mZq8J" text="أمتأكد أنك تريد حذف هذه اللعبة المحفوظة؟" />
+    <string id="hiCxFj4E" text="الحملات المحفوظة" />
+    <string id="hYL3CFHX" text="أتريد الحفظ فوق هذه اللعبة المحفوظة؟" />
+    <string id="hZrwUIaq" text="الصحة" />
+    <string id="IwhpeT8C" text="المستوى: {PLAYER_LEVEL}" />
+    <string id="KdT0PM8Y" text="حارس" />
+    <string id="KgTFCWG8" text="أنت موضع ريبة" />
+    <string id="kXRdeawC" text="لا يجوز أن يتضمن النص المدخل رموزا خاصة." />
+    <string id="kXy4R7ca" text="توشك أن تفقد أثر الهدف." />
+    <string id="L9GnQvsq" text="الرهان: {BETTED_DENARS}" />
+    <string id="lPMYSSAa" text="الأدوات المطلوبة" />
+    <string id="M1AEHJ76" text="انتبه إلى أن هذا الحفظ أنشئ لجلسة مفعل فيها نمط الرجل الحديدي، ولا يوجد ملف حفظ آخر لتلك الجلسة. أمتأكد أنك تريد حذف هذه اللعبة المحفوظة؟" />
+    <string id="M4WMKyE1" text="النص المدخل يتضمن نصا محجوزا." />
+    <string id="nvemmBZz" text="نلت {AMOUNT}% من الغنائم والأسرى" />
+    <string id="nVGqjtaa" text="الحملة {ID}" />
+    <string id="o9PIe7am" text="تالف" />
+    <string id="OYtysXzk" text="الغش" />
+    <string id="PY00wRz4" text="فشل حذف ملف الحفظ." />
+    <string id="pY8lnL11" text="فشل المهمة خلال: {SEC}" />
+    <string id="Q1HIlJxe" text="استبدال" />
+    <string id="QHV8aeEg" text="حذف الحفظ" />
+    <string id="qIeDZoSx" text="شراء{ITEMS}" />
+    <string id="R3Zn7x07" text="عليك أن تختار خيارا" />
+    <string id="RoYPofhK" text="حفظ تالف" />
+    <string id="Rtakaivj" text="يجب أن يتضمن النص المدخل حرفا واحدا على الأقل غير المسافة." />
+    <string id="SRjrhb0A" text="عدد الإقطاعيات" />
+    <string id="str_save_text_ps4" text="جار الحفظ. لا تطفئ منصتك من فضلك." />
+    <string id="str_save_text_ps5" text="جار الحفظ. لا تطفئ منصتك من فضلك." />
+    <string id="TFJTOYea" text="حل مشكلة" />
+    <string id="uncategorized_save" text="غير مصنف" />
+    <string id="vjhkoUFS" text="جار الحفظ. لا تطفئ منصتك من فضلك." />
+    <string id="WAKz9xX8" text="كسبت {A0} من المعنويات." />
+    <string id="WcSky2KB" text="منطقة التخفي" />
+    <string id="WDlVhNuq" text="سم ملف حفظك" />
+    <string id="X8i3jZn8" text="نفوذ الفرسان" />
+    <string id="xlEZ02Qw" text="مظهر الشخصية معطل أثناء «الحفظ باسم» على خريطة الحملة." />
+    <string id="xu5NA6AW" text="نلت {A0}% من الغنائم." />
+    <string id="xzzSaN4b" text="المتوقع: {OVERALL_EXPECTED_DENARS}" />
+    <string id="yF5fpwNE" text="المجموع: {TOTAL}" />
+    <string id="YgyHVu8S" text="بيع{ITEMS}" />
+    <string id="ZDPIq4hi" text="حمل اللعبة المحفوظة المختارة، واحفظها فوقها بالإصدار الحالي من اللعبة، ثم عد إلى هذه الشاشة." />
+  </strings>
+</base>

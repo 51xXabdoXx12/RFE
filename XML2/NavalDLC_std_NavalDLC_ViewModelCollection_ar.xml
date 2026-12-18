@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="11c9lb6E" text="الثقافة المطلوبة" />
+    <string id="1Yaq0qy1" text="بيع {SHIP_NAME}" />
+    <string id="25fleLuY" text="الجنود الاحتياط" />
+    <string id="2H95Y2vK" text="أتبيع السفينة؟" />
+    <string id="3XlyBbSE" text="لا يمكنك نقل الأبطال ما لم تكن القائد العام." />
+    <string id="4d7XLElL" text="لا يمكنك تطوير السفن خارج الميناء." />
+    <string id="4RUs8Cfu" text="غير مفتوح" />
+    <string id="4vkUyYui" text="حوض السفن{newline}المستوى {LEVEL}" />
+    <string id="4ZbgDw60" text="نقاط صحة تروس الطاقم" />
+    <string id="5CXQsbqV" text="لا يمكنك تطوير السفن وأسطولك غائب" />
+    <string id="5qSIhAfx" text="نقل الجنود والقيادة" />
+    <string id="6ELEOERd" text="ستتلقى {GOLD}{GOLD_ICON}" />
+    <string id="6o2JKNbt" text="تعيين سفينة" />
+    <string id="7ccDIA8H" text="لا يمكنك إصلاح السفن وأسطولك بعيد" />
+    <string id="8KEmXkaT" text="لا يمكنك تطوير سفن تحتاج إلى إصلاح" />
+    <string id="9AIOcUuH" text="شراء {SHIP_NAME}" />
+    <string id="9y7LtTLf" text="البطل الرئيسي يعين دائما في التشكيل الأول." />
+    <string id="a2oyqIOU" text="لا يمكنك شراء السفن وأسطولك بعيد" />
+    <string id="a6vEx1tM" text="راسية في {SETTLEMENT}" />
+    <string id="AOpCa0ZB" text="السرعة القصوى" />
+    <string id="aw2fR5fK" text="لا يمكن أن يكون اسم السفينة فارغا" />
+    <string id="b3eIbvr0" text="لا يمكنك تطوير السفن في هذه المرحلة" />
+    <string id="b6dbh1uN" text="فعالية الدفة" />
+    <string id="baQh2cwb" text="بيع هذه السفينة سيلغي التعديلات التي أجريتها عليها. أمتأكد من ذلك؟" />
+    <string id="bbAzBnhC" text="حزم أسلحة الرمي" />
+    <string id="bID6axoH" text="لا تملك ما يكفي من السفن لهذا التشكيل." />
+    <string id="bQzObjHj" text="السفينة الملحقة" />
+    <string id="bX4OPIPP" text="لا يجوز أن يحتوي اسم السفينة على مسافات متتالية" />
+    <string id="cIpPMkry" text="لا يمكنك تغيير سفينة تشكيلك إلا حين لا تكون القائد العام." />
+    <string id="cItrQpwh" text="التخلي عن {SHIP_NAME}" />
+    <string id="cN03zpII" text="صلاحية الإبحار" />
+    <string id="cSLiAJUw" text="يجب أن يتراوح طول اسم السفينة بين {MIN} و{MAX} حرفا" />
+    <string id="djdlcniG" text="قوة الدفة" />
+    <string id="DovqkMg1" text="غير متاح في المستوطنة" />
+    <string id="DSoB9VCu" text="لا يمكنك إرسال سفينتك الوحيدة إلى عشيرتك" />
+    <string id="e9nO59x4" text="تفضيل المشاة والرماة بالتساوي" />
+    <string id="EAnQtOuG" text="متانة الأشرعة" />
+    <string id="EqJiCbQL" text="الكنانات" />
+    <string id="Fidoxgd1" text="تغيير اسم {SHIP_NAME} إلى {NEW_SHIP_NAME}" />
+    <string id="gGWVrUPh" text="مستوى الميناء المطلوب" />
+    <string id="gOM8Eibs" text="قوة المجاديف" />
+    <string id="hlBSanaL" text="لا يمكنك تطوير سفن لا تملكها" />
+    <string id="HQK9kUD9" text="إصلاح {SHIP_NAME}" />
+    <string id="HqraYjwT" text="لا يمكنك إصلاح السفن في هذه المرحلة" />
+    <string id="i6BBEAXI" text="لا يمكنك تغيير أسماء السفن في هذه المرحلة" />
+    <string id="I9X4VvhG" text="تفضيل الرماة" />
+    <string id="idjVMLKe" text="سرعة تدوير الشراع" />
+    <string id="ikRW0ELi" text="اختيرت أنسب سفنك تلقائيا" />
+    <string id="IxI1HecC" text="تفضيل المشاة" />
+    <string id="JEwakKND" text="طاقم السفينة ناقص!" />
+    <string id="jM8XqvAD" text="ستدفع {GOLD}{GOLD_ICON}" />
+    <string id="jwgUwyKO" text="إضافة {PIECE_NAME} إلى {SHIP_NAME}" />
+    <string id="L1x30kUJ" text="إرسال {SHIP_NAME} إلى العشيرة" />
+    <string id="lfEJZZfG" text="متانة السفينة" />
+    <string id="LfOIa8eh" text="الجنود على السطح" />
+    <string id="LPUWr7J1" text="تجاوزت حد الجنود، وستتأثر سرعة الإبحار سلبا!" />
+    <string id="LZsY5SyD" text="منح {SHIP_NAME}" />
+    <string id="Ma26nyeo" text="أصلحت بالفعل" />
+    <string id="n0R6yfth" text="الثقافات المطلوبة" />
+    <string id="NfhYN9yt" text="مستوى حوض السفن" />
+    <string id="NmWkD50x" text="لا يمكنك تغيير أسماء سفن لا تملكها" />
+    <string id="nx9Pk1ca" text="{AMOUNT} {?AMOUNT==1}سفينة{?}سفن{\?}" />
+    <string id="O4n4SAqo" text="التشكيل محجوز للفرق الحليفة." />
+    <string id="ol9uYvPl" text="لا يجوز أن يبدأ اسم السفينة أو ينتهي بمسافة" />
+    <string id="OSoAVlqc" text="مجهز" />
+    <string id="oTM78wf6" text="حالة الأسطول" />
+    <string id="pJgyBSz7" text="إفراغ الخانة" />
+    <string id="pJz8SBGB" text="مكافأة الذخيرة الإضافية" />
+    <string id="Pm6JbaXa" text="لا يمكنك إصلاح السفن خارج الميناء." />
+    <string id="PniFsE6M" text="إزالة {PIECE_NAME} من {SHIP_NAME}" />
+    <string id="pWd0AQm8" text="لا يمكنك شراء هذه السفينة" />
+    <string id="qSRbt9qc" text="تجاوزت حد الحمولة، وستتأثر سرعة الإبحار سلبا!" />
+    <string id="rO84r0W1" text="تغيير اسم السفينة" />
+    <string id="ruAdMru6" text="قوة الشراع" />
+    <string id="s96ObCLT" text="لا تطويرات متاحة لهذه الخانة" />
+    <string id="saS6Sub2" text="سعة الطاقم الاحتياطي" />
+    <string id="t9bmsau2" text="لا يجوز أن يحتوي اسم السفينة على رموز خاصة" />
+    <string id="TrbfOCyF" text="سعة طاقم السطح الرئيسي" />
+    <string id="TsQzdjvd" text="أخذ {SHIP_NAME}" />
+    <string id="UeUkbDVz" text="ميناء {SETTLEMENT}" />
+    <string id="UL3x9GoP" text="هناك سفينة بلا جنود!" />
+    <string id="Ve1E1wXz" text="مفتوح" />
+    <string id="vfXHD89T" text="لا سفن متاحة" />
+    <string id="vGqCgA6v" text="ضرر الطاقم في القتال القريب" />
+    <string id="VLugPMkM" text="سرعة المجاديف" />
+    <string id="Vs5NavCd" text="لا تملك ما يكفي من المهارات أو الميزات لهذا التشكيل." />
+    <string id="xmmYDcyd" text="لا يمكنك تغيير أسماء السفن وأسطولك بعيد" />
+    <string id="YCwajsdL" text="لا يمكنك بيع السفن وأسطولك بعيد" />
+  </strings>
+</base>

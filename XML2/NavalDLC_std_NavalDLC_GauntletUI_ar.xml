@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0bSBXtCi" text="إلغاء الاقتحام" />
+    <string id="0JjVa9p9" text="لديه ما لا يقل عن ثماني سفن مربوطة معا، تحمل أربعة مجانيق ثقيلة، ضخمة حقا. معظم السفن كانت ستنقلب من ارتدادها لولا أنها مقيدة بالسلاسل بعضها إلى بعض." />
+    <string id="4Bhb39KH" text="أحدهم على السفينة المستديرة، وهي بمثابة البرج الحصين لتلك القلعة العائمة." />
+    <string id="75VaP7bL" text="انشروا الأشرعة!" />
+    <string id="a7CzRLXb" text="جدفوا بنصف القوة!" />
+    <string id="afb9bd35" text="وواصل الحركة. ضربة أو ضربتان قد تحطمان أخشابنا أو تضرمان فينا النار فتقضيان علينا." />
+    <string id="aTEkCItM" text="التحكم بالبالستا" />
+    <string id="CbaYmAuR" text="ضربة كبش متوسطة!" />
+    <string id="cn28TEkM" text="الهدف" />
+    <string id="DKukCkai" text="ضربة كبش ممتازة!" />
+    <string id="GaCMFRjH" text="ضربة كبش جيدة!" />
+    <string id="HSALr4nl" text="اقتحموا {SHIP_NAME}!" />
+    <string id="kGtL9Kea" text="اطووا الأشرعة المربعة!" />
+    <string id="kWfyfiVA" text="اطووا الأشرعة!" />
+    <string id="MTJMs4A7" text="وثلاثة آخرون على سفن كوغ، أحدها إلى الشمال الغربي." />
+    <string id="mVa3D9xf" text="عليك أن توجه «الدبور» لتدمير تلك المجانيق. تحتاج إلى إصابات مباشرة، لكن لا تقترب كثيرا، فأسطحها تعج بالرماة." />
+    <string id="NIlRAHPb" text="نحن خلفك مباشرة يا أخي. لنسقط هذا التاجر الضفدع الحقير!" />
+    <string id="ObjIiR2M" text="والبقية إلى الشمال الشرقي والجنوب الشرقي." />
+    <string id="P49bHPbv" text="ضربة كبش عديمة الأثر!" />
+    <string id="PFqAEWSt" text="{SHIP_NAME} المعادية" />
+    <string id="RKthVuaC" text="جدفوا بكامل القوة!" />
+    <string id="RtRNkfMA" text="كفوا عن التجديف!" />
+    <string id="SdAhadD3" text="ضربة كبش ضعيفة!" />
+    <string id="siE18G0C" text="اقطعوا الحبال!" />
+    <string id="U6Z4GFPW" text="أوقفوا الاقتحام!" />
+    <string id="VUWTon9z" text="تمعن جيدا في قلعة كروساس العائمة قبل أن نهاجم. إنها منيعة، لكنها لن تبرح مكانها." />
+  </strings>
+</base>

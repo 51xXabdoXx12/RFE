@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1OZBZZCi" text="{FIRSTNAME} الخنزير" />
+    <string id="28tWEFNi" text="{FIRSTNAME} الجوال" />
+    <string id="2U2Hy2Su" text="{FIRSTNAME} الأشقر" />
+    <string id="3wzexaA7" text="{FIRSTNAME} الذئبة" />
+    <string id="4GIoPUen" text="{FIRSTNAME} المبارز" />
+    <string id="6CAbkgS4" text="{FIRSTNAME} صانع العربات" />
+    <string id="7apnGFz7" text="{FIRSTNAME} الأسود" />
+    <string id="7hrmlfxh" text="من الفيلق" />
+    <string id="7lg12a57" text="{FIRSTNAME} الشجاع" />
+    <string id="8o5SDCCJ" text="{FIRSTNAME} القرش" />
+    <string id="ACqta1a5" text="{FIRSTNAME} المهندس" />
+    <string id="aE8abvsQ" text="{FIRSTNAME} المحظوظ" />
+    <string id="agS5lIg7" text="{FIRSTNAME} اليتيم" />
+    <string id="akALDUs0" text="{FIRSTNAME} طويل السكين" />
+    <string id="azCSz9QH" text="من اليد" />
+    <string id="bPHbb7pc" text="الناسك" />
+    <string id="bpw8fOs5" text="من الكاراخوزايت" />
+    <string id="bvjFhiDr" text="{FIRSTNAME} العالم" />
+    <string id="cP1o8eUs" text="من الجوال" />
+    <string id="CQOlMayc" text="{FIRSTNAME} الرث" />
+    <string id="cud22JY1" text="{FIRSTNAME} الجراح" />
+    <string id="e84pvBYI" text="{FIRSTNAME} المسلوب" />
+    <string id="eobXmmLg" text="من السرية" />
+    <string id="FceN76tW" text="من فئران البحيرة" />
+    <string id="femalethug" text="بلطجي" />
+    <string id="fJmGKlaO" text="{FIRSTNAME} سارق الخيل" />
+    <string id="G8mawcBV" text="{FIRSTNAME} المداوي" />
+    <string id="gED0ZMhi" text="إيلاي" />
+    <string id="H7eELtL6" text="جندي معار" />
+    <string id="hrMatilh" text="{FIRSTNAME} الحداد" />
+    <string id="IgOTjF4i" text="من الغلمان" />
+    <string id="IVnvHF8S" text="من الإليفثيروي" />
+    <string id="Ivx4uJVp" text="{FIRSTNAME} الصامت" />
+    <string id="j2nVPqIX" text="{FIRSTNAME} الباز" />
+    <string id="jepZ0btT" text="منافس واثق" />
+    <string id="jG3duO7A" text="من المصطفين" />
+    <string id="jKAhAoVb" text="من أهل الغابات" />
+    <string id="JL8RBEu3" text="من بني ظلال" />
+    <string id="KkStFl12" text="من جلود الذئاب" />
+    <string id="KnTl4ESh" text="{FIRSTNAME} سارق البقر" />
+    <string id="KphYbafC" text="منافس جسور" />
+    <string id="KY2zbWkj" text="{FIRSTNAME} السريع" />
+    <string id="LmlL8fVu" text="{FIRSTNAME} دامي الفأس" />
+    <string id="mcbREzPt" text="من الحراس" />
+    <string id="mtBA7sfk" text="منافس جلد" />
+    <string id="muC2SGlM" text="{FIRSTNAME} ابن القفار" />
+    <string id="N4taBJyx" text="{FIRSTNAME} قصاص الأثر" />
+    <string id="nDtjEazo" text="{FIRSTNAME} نفخة الكير" />
+    <string id="nqE62lQW" text="{FIRSTNAME} أسود السن" />
+    <string id="NSaetzNJ" text="{FIRSTNAME} عاض الجمر" />
+    <string id="ntkipfCV" text="{FIRSTNAME} الصاخب" />
+    <string id="NWuGUi4p" text="{FIRSTNAME} الفهدة" />
+    <string id="OArAImbM" text="{FIRSTNAME} ابن التلال" />
+    <string id="OFWvD0xe" text="{FIRSTNAME} الضبع" />
+    <string id="OIXub6bS" text="{FIRSTNAME} الوحيد" />
+    <string id="oJJPZOKf" text="فيكروم" />
+    <string id="OzjuQYGH" text="من السكولدربرودا" />
+    <string id="PQkMcfAW" text="{FIRSTNAME} المنفي" />
+    <string id="PSwlXa0z" text="الوسيط" />
+    <string id="pTuZB1Hj" text="{FIRSTNAME} حديدي البطن" />
+    <string id="pZSAdyC0" text="{FIRSTNAME} الجزار" />
+    <string id="q5QjQyde" text="{FIRSTNAME} المجنون" />
+    <string id="QGcgQDqK" text="من الأخوية" />
+    <string id="Qm5cstq3" text="أوليك" />
+    <string id="qslA0bVb" text="{FIRSTNAME} الأحمر" />
+    <string id="QWbgE4bw" text="{FIRSTNAME} حديدي العين" />
+    <string id="QyQPJJ9B" text="{FIRSTNAME} الملعون" />
+    <string id="R0NM6lfm" text="رايكل" />
+    <string id="rgdi5Sxa" text="{FIRSTNAME} الأمير" />
+    <string id="rtsnnL2J" text="{FIRSTNAME} عذراء الدرع" />
+    <string id="S9skielR" text="رئيس قافلة متوتر" />
+    <string id="S9z09NaN" text="جندي معار مخضرم" />
+    <string id="sdzaip5J" text="{FIRSTNAME} العارفة" />
+    <string id="seS9ZZUW" text="{FIRSTNAME} الصقر الرمادي" />
+    <string id="sk64gxdw" text="منافس مهيب" />
+    <string id="t9e34kgH" text="{FIRSTNAME} السالب" />
+    <string id="TyxXbqVw" text="{FIRSTNAME} الصقر" />
+    <string id="vmwCdada" text="جيهان" />
+    <string id="vtXRptVa" text="{FIRSTNAME} الذهبي" />
+    <string id="W7aa22Yl" text="{FIRSTNAME} كاسر الجماجم" />
+    <string id="w9u2RUgm" text="{FIRSTNAME} المنحوس" />
+    <string id="WU5GnkvR" text="{FIRSTNAME} السمكة" />
+    <string id="WvwWX4me" text="{FIRSTNAME} عريض الصدر" />
+    <string id="X2TtXlAq" text="بيريكليا" />
+    <string id="XBJtv4mD" text="{FIRSTNAME} بائع التوابل" />
+    <string id="xTQPfmS9" text="{FIRSTNAME} الثور" />
+    <string id="XuxARPTM" text="{FIRSTNAME} الجرعة المرة" />
+    <string id="ykTARD4b" text="{FIRSTNAME} المنبوذ" />
+    <string id="yr5pa0hs" text="{FIRSTNAME} لحاء الصفصاف" />
+    <string id="ZCc3VFat" text="{FIRSTNAME} الأشيب" />
+    <string id="zoaTZMm7" text="{FIRSTNAME} الصيادة" />
+    <string id="zXjdb1zT" text="{FIRSTNAME} صقيعي اللحية" />
+  </strings>
+</base>

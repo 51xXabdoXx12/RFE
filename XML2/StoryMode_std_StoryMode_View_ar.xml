@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="75nwCTEn" text="شاشة العشيرة معطلة أثناء الدرس التعليمي." />
+    <string id="sf_menu_storymode_new_game" text="حملة جديدة" />
+    <string id="WFNLizqL" text="ناصرت مملكة ضمن القصة الرئيسية. ومغادرة هذه المملكة ستفشل مهمتك.{newline}{newline}هل أنت متأكد؟" />
+  </strings>
+</base>

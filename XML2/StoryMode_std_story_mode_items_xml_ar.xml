@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="A1QabTDA" text="راية التنين" />
+    <string id="IzT8jY82" text="القطعة الأولى من راية التنين" />
+    <string id="LVXy2C8y" text="القطعة الثانية من راية التنين" />
+    <string id="PRsvWzGW" text="القطعة الثالثة من راية التنين" />
+  </strings>
+</base>

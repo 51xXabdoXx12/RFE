@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0Ikzzm71" text="زعيم غزاة البحر" />
+    <string id="0qDNS83n" text="قاطع طريق رحال" />
+    <string id="9laVlEH9" text="جبلي" />
+    <string id="Bg63YFnh" text="زعيم قطاع طرق السهوب" />
+    <string id="C1Fkzdvu" text="كبير غزاة البحر" />
+    <string id="C8DE6L73" text="فار من الجندية" />
+    <string id="C8hwcOdF" text="سلاب راكب" />
+    <string id="cdbSCr6G" text="حرامي" />
+    <string id="dc2qxanZ" text="زعيم قطاع طرق الغابات" />
+    <string id="dq2cP8h0" text="غازي البحر" />
+    <string id="freebootertroop" text="قرصان" />
+    <string id="HadsURl8" text="المتربص" />
+    <string id="J6Yksji5" text="ناهب راكب" />
+    <string id="Nr8NkHXU" text="محارب من غزاة البحر" />
+    <string id="P6Md9DpR" text="لص الطرق" />
+    <string id="Q2V4uQrr" text="زعيم قطاع طرق الصحراء" />
+    <string id="sFgODQ1q" text="قاطع طريق من الغابات" />
+    <string id="uOAnHN47" text="بدوي رحال" />
+    <string id="ZA4bgJ5V" text="قاطع طريق من السهوب" />
+    <string id="ziOBJSzR" text="زعيم قطاع طرق الجبال" />
+    <string id="ZKdiaaFo" text="قاطع طريق" />
+  </strings>
+</base>

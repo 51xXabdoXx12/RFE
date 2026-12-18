@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0s6iBQlt" text="خوذة فينديل نحاسية" />
+    <string id="0XaVL52l" text="ترس مستدير مكسو بالفرو" />
+    <string id="1sowgke0" text="عباءة صوفية طويلة" />
+    <string id="1vXF13ka" text="ترس فولاذي مزخرف" />
+    <string id="2l0Vqtdm" text="خوذة نوردية بواقي العينين" />
+    <string id="2ubbCL20" text="رداء نوردي مكسو بالفرو" />
+    <string id="3bB9jfSX" text="درع الزرد السماوي" />
+    <string id="3FKW6OLa" text="عمامة قرصان بحجر كريم" />
+    <string id="3x5dzOFX" text="واقيات ساعد مشرحة" />
+    <string id="3xujua9x" text="ترس نوردي مزين" />
+    <string id="3z2G3Db5" text="خوذة القرصان" />
+    <string id="4RGsWCZp" text="خوذة جلد الأفعى بريشة" />
+    <string id="4TsyBEUX" text="كتفيات رقائقية مقواة" />
+    <string id="5eUfSvDL" text="جزمة قصيرة بلسان" />
+    <string id="5sjm7Ufs" text="خوذة نوردية بواقي العينين فوق قماش مبطن" />
+    <string id="7bOfcEzK" text="سترة نوردية فاخرة" />
+    <string id="7FJ3axqD" text="رداء كتاني طويل بالفرو" />
+    <string id="7zexUGUb" text="خوذة نوردية بواقي أنف" />
+    <string id="8d8xLbBH" text="جزمة الغازي الشمالي" />
+    <string id="96SmfRN8" text="واقيات معصم غزاة الشمال" />
+    <string id="9jhbWP5f" text="حشوات كتف نوردية مدرعة" />
+    <string id="9uJYaxe3" text="قفازات الغازي البرونزية" />
+    <string id="aJsihC9U" text="ترس نوردي مزخرف" />
+    <string id="ar8zJlCr" text="درع شمالي متقن الصنع" />
+    <string id="aVqWDZFA" text="كتفية جلد الأفعى بالريش" />
+    <string id="beShQCIS" text="ثياب الغازي" />
+    <string id="BvOMXDhA" text="جزمة عالية بأحزمة" />
+    <string id="C9GW6OSF" text="ترس مستدير جلدي" />
+    <string id="cahNTPOW" text="واقيات ذراع مرصعة" />
+    <string id="CHhdu8A3" text="قفازات مهيبة" />
+    <string id="coP0JrWQ" text="سهام مشتعلة" />
+    <string id="DsV34PTX" text="رداء زرد نوردي مكسو بالفرو" />
+    <string id="ecc2QSuK" text="ثياب الغازي الحديدية" />
+    <string id="eeQ4v41t" text="واقيات ساعد جلدية" />
+    <string id="eigRPme7" text="كتفية الغازي المذهبة" />
+    <string id="er4Ewoeo" text="سترة نوردية صوفية" />
+    <string id="F8ZJza3k" text="ترس مشدود بالحبال" />
+    <string id="g2ZSzfD0" text="خوذة فينديل مزخرفة" />
+    <string id="GAJbg0Jx" text="ترس نوردي مستدير صغير مزين" />
+    <string id="GL5XuZUs" text="جزمة الغازي البرونزية" />
+    <string id="HabHagNK" text="واقية كتف الغازي المقواة" />
+    <string id="hJbTKM2u" text="ترس نوردي مستدير صغير" />
+    <string id="ic68RdeQ" text="ذخيرة عنقودية نارية" />
+    <string id="IK9aaUNt" text="رأس الذئب المقوى" />
+    <string id="iPI533Ht" text="درع رفيق الترس المذهب" />
+    <string id="IRm2CnvT" text="درع الحرس الخاص المقوى" />
+    <string id="iVGuFOec" text="درع الغازي الشمالي" />
+    <string id="ja1tbR4y" text="ثوب نوردي" />
+    <string id="jp0DLU4y" text="غامبيسون الملاح الثقيل" />
+    <string id="jw8fKXRu" text="قبعة نوردية مدنية بحافة من الفرو" />
+    <string id="jYNggNHl" text="درع الغازي المذهب" />
+    <string id="KCYVy9fn" text="سترة شمالية بزخارف معقودة" />
+    <string id="KzwOR85I" text="عباءة الهائج" />
+    <string id="lCaC2QVC" text="واقيات ساعد مذهبة للمغير" />
+    <string id="lDV710IL" text="خوذة قرصان مريشة" />
+    <string id="LQ9X2e1A" text="عمامة قرصان" />
+    <string id="LUZRUXQg" text="ترس فولاذي بصليب" />
+    <string id="LYjawjAg" text="خوذة قاطع طريق بعرف من الريش" />
+    <string id="mMEBkvP9" text="حذاء جلدي بال" />
+    <string id="MNVp3MUF" text="واقية كتف فروية للمغير" />
+    <string id="Mof8L5Oa" text="الظل الهامس" />
+    <string id="mWbA1P4z" text="ثياب برونزية للمغير" />
+    <string id="MX73rUwD" text="تاج شمالي مهيب" />
+    <string id="na3nZMbV" text="درع قماشي للقرصان" />
+    <string id="NeCHVy6I" text="قفازات زرد شمالية مقواة" />
+    <string id="nnEMKAcy" text="خوذة قرصان بعمامة" />
+    <string id="nRjmVzmb" text="غامبيسون الملاح" />
+    <string id="nrKlORwM" text="عباءة فرو شمالية" />
+    <string id="oiTOCwhg" text="كومة عنقودية حارقة" />
+    <string id="peTfjzWZ" text="السهام الهامسة" />
+    <string id="pGd7BOln" text="درع شمالي ثقيل من صنع أستاذ" />
+    <string id="PrUts5OS" text="واقية كتف شمالية مهيبة" />
+    <string id="Q1NegWRJ" text="خوذة نبيل فيندلي" />
+    <string id="qAWN552z" text="قفازات زرد مقواة بالجلد" />
+    <string id="RkBmuucV" text="سترة كتانية قديمة" />
+    <string id="S7jzipVJ" text="واقية كتف مذهبة للنبيل" />
+    <string id="SbVmtrUw" text="خوذة مريشة" />
+    <string id="sRNDwJ85" text="درع قماشي للقرصان" />
+    <string id="stt6kTpR" text="خوذة الهائج" />
+    <string id="tiYr7rPf" text="خوذة حديدية نوردية" />
+    <string id="TJgEpiqz" text="خوذة نوردية بواقي الأنف فوق زرد" />
+    <string id="uovbbXnc" text="مسامير ملتهبة" />
+    <string id="US2w3NXN" text="حذاء مذهب للمغير" />
+    <string id="UTXYzNim" text="صدرية جلدية طويلة" />
+    <string id="V0KZG43g" text="خوذة الهائج المقواة" />
+    <string id="V32cLwdx" text="خوذة حديدية نوردية فوق زرد" />
+    <string id="viDpmCPa" text="كتفيات رقائقية شمالية" />
+    <string id="vkz9JMS4" text="خوذة فروية مقواة للمغير" />
+    <string id="Vo9rZoJC" text="درع زرد نوردي طويل ثقيل" />
+    <string id="VPICWkKq" text="خوذة الحرس القديم" />
+    <string id="WCM38v9X" text="درع زرد نوردي" />
+    <string id="wkgxuGvo" text="عباءة فرو ثقيلة لمغيري الشمال" />
+    <string id="WTum1FXz" text="ثوب مربعات نوردي" />
+    <string id="wwlSmzZ6" text="درع جلدي للقرصان" />
+    <string id="Y3RErkMr" text="خوذة فروية للمغير" />
+    <string id="YHmObN5p" text="حذاء حديدي مهيب" />
+    <string id="ZAeQ7GpQ" text="درع زرد نوردي ثقيل" />
+    <string id="ZqQFHHvy" text="قبعة مدنية نوردية" />
+    <string id="ZTLwYnQH" text="معطف زرد مقوى" />
+    <string id="zwiRWTW9" text="واقيات كتف من الزرد" />
+  </strings>
+</base>

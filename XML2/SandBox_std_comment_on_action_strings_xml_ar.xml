@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="00fZGqbJ" text="كان الاستيلاء على {ENEMY_SETTLEMENT} عملا شاقا، لكنه استحق العناء." />
+    <string id="2AsFNABs" text="كلما طاردنا عصابة أخرى من أولئك اللصوص أقول في نفسي: كان يمكن أن أكون واحدا منهم لو جرت الأقدار على نحو مختلف قليلا." />
+    <string id="2R19RV70" text="سمعت أنك أخذت {SETTLEMENT_NAME}." />
+    <string id="2zjTq6N8" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة. لن أتظاهر بأنني حزنت كثيرا حين سمعت ذلك." />
+    <string id="3CKuk4Nj" text="بلغني أنك نقضت ولاءك ل{TT_LIEGE.NAME}. لندع الله ألا تلتقي سيوفنا." />
+    <string id="3Ksb1Hlu" text="حسنا... الاستيلاء على {ENEMY_SETTLEMENT}... لم يكن بالسوء الذي خشيته." />
+    <string id="3vO2C8hO" text="يا صديقي، لن أنسى ما حييت كيف روينا ساحة معركتنا الأخيرة بدماء رجال {DEFEATED_PARTY_LEADER}. أرجو أن تكون لديك شهية لمزيد." />
+    <string id="53MDeyby" text="حسنا... أولئك اللصوص هناك لم يكلفونا عناء كبيرا." />
+    <string id="5OKXtEW6" text="كان من الكرم والنبل البالغين أن تفتديني وتعيد إلي حريتي." />
+    <string id="6KMf8lNE" text="أذكر نصرنا على {DEFEATED_PARTY_LEADER}. لن أنسى شجاعتك في تلك المعركة." />
+    <string id="7vcCSGEN" text="بلغني أنك هزمت {DEFEATED_PARTY_LEADER} رغم أنه كان يفوقك عددا. أمر مبهر حقا." />
+    <string id="8qkWFWTa" text="حين التقينا آخر مرة يا {PLAYER.LINK} كانت لك الغلبة علي. وإن التقينا في معركة مرة أخرى، فلعل الأمور تجري على غير ذلك." />
+    <string id="952DmRsV" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. حسنا، لا أقول إنني كنت سأثق بك، لكن لعلك تستحق أن نحسن بك الظن." />
+    <string id="9aS4em4L" text="بلغني أنك قبضت مؤخرا على بعض اللصوص في هذه الأنحاء. أقول لك: أحسنت، وأظن أن بقية التجار هنا يوافقونني. طهر الطرق من تلك الهوام لتجري التجارة." />
+    <string id="9DDmAvXD" text="يبدو أن عائلتي ترى أننا قد نكون زوجين متلائمين." />
+    <string id="9HvWdW77" text="بلغني أنك تحاول نسبة نصرنا على {DEFEATED_PARTY_LEADER} إلى نفسك. لعلك تذكر أنني كنت في ساحة المعركة أيضا." />
+    <string id="9VBbSF33" text="أذكر معركتنا الأخيرة. كان الأحرى بك ألا تعترض طريقي مرة أخرى." />
+    <string id="A7iiTdng" text="بلغني أن {ENEMY_TERM} هزمك، لكنك قاتلت قتالا مستميتا." />
+    <string id="A7nmHKBr" text="بلغني أنك استوليت على {SETTLEMENT_NAME}. أرجو ألا يكون الثمن من الأرواح فادحا.." />
+    <string id="ADCkcVUn" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. {?PLAYER.GENDER}أحسنت أيتها المرأة{?}أحسنت أيها الرجل{\?}! {?TT_LIEGE.GENDER}فسيدتنا ذات روح نبيلة، تجزي{?}فسيدنا ذو روح نبيلة، يجزي{\?} الولاء والبسالة باللطف والكرم." />
+    <string id="AiamDgVH" text="رأيت قومك يتسلقون أسوارنا... أظن أن علي أن أكون ممتنا لأنهم أبقوا على حياتي." />
+    <string id="al0vHv5D" text="أهنت {SIDE2TROOP}." />
+    <string id="ALIAwlgz" text="بلغني أنك قاتلت {DEFEATED_PARTY_LEADER} وهزمته. هنيئا لك نصرك يا صديقي!" />
+    <string id="alO2F63A" text="بلغني أنك قاتلت ببسالة ضد {VICTORIOUS_PARTY_LEADER} وجعلت {ENEMY_TERM} يدفعون ثمنا باهظا لنصرهم. أحيي شجاعتك وتضحية رجالك." />
+    <string id="AtbVSdJi" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. لا ريب أنك ستغدر به قريبا، وسأحظى بمتعة رؤيتك تموت ميتة الخونة." />
+    <string id="b55tdDVs" text="إذن انضممت لتقاتل إلى جانبنا. يسرني أنك في صفنا." />
+    <string id="B8Kb89jk" text="تلك المعركة ضد {ENEMY_TERM}... أخفقت فيها، ودفعنا كلانا الثمن." />
+    <string id="bb8AxGwc" text="بلغني أنك قاتلت {DEFEATED_PARTY_LEADER} وهزمته. ضربة محكمة!" />
+    <string id="BCNRS2ml" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة. حسنا، لطالما علمت أنك ستكون عدوا خطرا." />
+    <string id="bI2XZrAk" text="بلغني أنك اشتبكت مع {VICTORIOUS_PARTY_LEADER}، فأذاقك الضرب الذي تستحقه." />
+    <string id="bOKqn4dN" text="دع قوافلي وشأنها في المرة القادمة، واستجمع شجاعتك لتهاجمني أنا مباشرة." />
+    <string id="BYZXoAly" text="أذكر نصرنا على {DEFEATED_PARTY_LEADER}، وأنا ممتن للعون. لكن إن ظننت أن بوسعك أن تطالبني برد ذلك المعروف فأنت واهم." />
+    <string id="C6iJs2Ih" text="إذن... تزوجت {FIRST_NAME}. لا ريب أنكما ستنعمان بسعادة غامرة." />
+    <string id="CfYJZXok" text="لقد تمردت على {TT_LIEGE.NAME}. اسمع، أنا أعرفك جيدا، وأنا واثق أن لك أسبابك. لكن ما كان ينبغي لك أن تفعل ذلك." />
+    <string id="cQbIMImo" text="لن أنسى نصرنا على {DEFEATED_PARTY_LEADER}." />
+    <string id="cVgKHCqa" text="أذكر حين واجهتك أنا وحلفائي آخر مرة. كان قتالا جيدا." />
+    <string id="CwJonOjV" text="أنت متمرد وخائن يا {PLAYER.LINK}، ومع ذلك لا أجد في نفسي ما يحملني على كرهك." />
+    <string id="cWRudt73" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. قاتل أعداءنا ببسالة، ولكن بشرف ورحمة أيضا. فالسمعة الطيبة في شؤون الحرب لا تقل قيمة عن السيف الماضي والجواد السريع." />
+    <string id="CXbZjUzR" text="كنت هنا حين استولى قومك على مدينتنا... لم يكن الأمر بالسوء الذي خشيناه. إن كنت أنت من أمرهم بالإبقاء علينا، فأظن أن علي أن أشكرك على تلك الرحمة." />
+    <string id="DcRDdH6d" text="بلغني أن {VICTORIOUS_PARTY_LEADER} طاردك حتى أدركك وأذاقك الضرب الذي تستحقه." />
+    <string id="ddUxQwOX" text="بلغني أنك هزمت {DEFEATED_PARTY_LEADER} رغم أنه كان يفوقك عددا. أحييك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}!" />
+    <string id="dJMfIABx" text="بلغني أنك هزمت عدونا {DEFEATED_PARTY_LEADER} في المعركة." />
+    <string id="dkuhmSPi" text="يا له من عرس! أتطلع إلى حياة زوجية سعيدة معك." />
+    <string id="dlfG8Bdx" text="تشاجر {SIDE1TROOP} و{SIDE2TROOP} على حبهما ل{SUBJECT}." />
+    <string id="dNNcebar" text="فلعلك نادم الآن على نقض ولائك ل{TT_LIEGE.NAME}؟" />
+    <string id="dpaagbUb" text="إذن جاءك {DEFEATED_PARTY_LEADER} بجحفل عظيم، ومع ذلك جلدته. ها! أحسنت." />
+    <string id="dtaIcOa0" text="انتصرت في قتالنا الأخير. أتطلع إلى فرصة لتسوية الحساب." />
+    <string id="DzpcTVWI" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. أتطلع إلى القتال إلى جانبك ضد أعدائنا." />
+    <string id="e0WSVhxu" text="بلغني أنك ستنضم إلينا في خدمة {TT_LIEGE.NAME}. حسنا... أسد إلى نفسك معروفا وابق بعيدا عن طريقي." />
+    <string id="e5viS3jv" text="أهانني {SIDE1TROOP}." />
+    <string id="e8Lec4g2" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. لن أتظاهر بالرضا عن قراره، لكن لعل وجودك داخل خيمتنا تبول خارجها خير من وجودك خارجها تبول داخلها." />
+    <string id="f0TZ7BRb" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة." />
+    <string id="FaQ02Yet" text="لن أنسى {ENEMY_SETTLEMENT}... قتال شاق، لكنه مجيد." />
+    <string id="fjthM3fE" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. ممتاز... أنا واثق أننا سنصبح صديقين حميمين. لكن تذكر: إن غدرت بنا فستكون تلك أفدح غلطة في حياتك." />
+    <string id="FxTlch69" text="لا بد أنك تحسبني ثريا حقا لتغير على قوافلي وتظن أنني لن ألحظ ذلك. سأعد أفعالك إطراء، وأفترض أنك ستجد سبلا أخرى للكسب." />
+    <string id="g3a9dmzu" text="أولئك اللصوص لا يكلفوننا عناء يذكر، لكنهم تمرين جيد على ما أظن." />
+    <string id="gaHeS3qu" text="لن أنسى نصرنا على {DEFEATED_PARTY_LEADER}. لنحمد السماء مرة أخرى، وندعو ألا يتملكنا الغرور." />
+    <string id="gQcyHNVT" text="بلغني أنك استوليت على حصن {SETTLEMENT_NAME}. لا ريب أنك وجدت خائنا يفتح لك البوابات." />
+    <string id="GXR9KGBn" text="مطاردة قطاع الطرق على هذا النحو... أظن أنه أمر لا بد منه." />
+    <string id="H1t6YIMv" text="سأظل أعتز بذكرى معركتنا ضد {DEFEATED_PARTY_LEADER}. عسى أن تكون كل معاركنا بالمجد نفسه." />
+    <string id="hjcjbEYn" text="بلغني أنك استوليت على {SETTLEMENT_NAME}. أرجو أنك أنزفتهم ثمن ما فعلوه بنا." />
+    <string id="hl1AFy3m" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP}. ها! كان سيسليني أن {?GENDER}أراها{?}أراه{\?} ترتعد أمامك." />
+    <string id="iEaXFpUF" text="لا أدري بأي غدر هزمت {DEFEATED_LEADER_RELATIONSHIP}، لكنه لن ينفع معي." />
+    <string id="ifNalTNK" text="حسنا، تلك عصابة أخرى من اللصوص لن تفترس المسافرين بعد اليوم. لكن ستأتي غيرها، فهي تأتي دائما." />
+    <string id="iNYL0cJ5" text="بلغني أنك استوليت على {SETTLEMENT_NAME}. أحسنت." />
+    <string id="Iz9jimvM" text="لن أنسى الاستيلاء على {ENEMY_SETTLEMENT}... كل الحصارات فظيعة، حتى ما انتهى منها بالنصر." />
+    <string id="j9CHWmr5" text="شكرا لك على دفع فديتي." />
+    <string id="JCzju3in" text="بلغني أن {ENEMY_TERM} هزموك، لكن ذلك كلفهم كثيرا من الرجال. حسن." />
+    <string id="jH77WXL2" text="يكثر الحديث عنك، وكيف هزمت {DEFEATED_PARTY_LEADER} رغم أنه كان يفوقك عددا. أحقا جرى ذلك؟ يخالجني الشك." />
+    <string id="jhnPucu3" text="إذن... كلانا يتودد إلى الحسناء {FIRST_NAME}." />
+    <string id="JNub3xzU" text="كان القتال شاقا هناك ضد {ENEMY_TERM}. يسرني أننا خرجنا جميعا أحياء." />
+    <string id="jqOmOSQZ" text="في خضم الحرب والموت، لا يجمع شمل هذه الأرض العظيمة سوى التجارة. فإن أصررت على الإغارة على قوافلي ومواصلة تقويض رخاء هذا العالم، فلا بد لي من أن أهزمك." />
+    <string id="k4MKDRJH" text="استوليت على {SETTLEMENT_NAME}. ليكن. كنت سأفعل مثلك لو كنت مكانك. لكنني سأستردها." />
+    <string id="keJgUALH" text="حسنا... أستطيع أن أغفر أمورا كثيرة، لكن الخيانة يصعب غفرانها." />
+    <string id="Kf45xPSd" text="لعلك انتصرت في لقائنا الأخير، لكن ذلك لن يتكرر." />
+    <string id="Kn0sd9dR" text="كنت هنا حين تسلق قومك أسوارنا. لا أدري لم أبقوا علي، وكثيرون غيري لم يحالفهم الحظ." />
+    <string id="kWGF47Mc" text="انتصرت في معركتنا الأخيرة. ذلك لن يتكرر." />
+    <string id="LaBhR4Vm" text="بلغني أن {VICTORIOUS_PARTY_LEADER} هزمك. لا تخش شيئا، سنرد لهم الصاع صاعين." />
+    <string id="LaPJJMCD" text="بلغني أنك قاتلت {DEFEATED_PARTY_LEADER} وهزمته. لكل كلب يوم، كما يقال." />
+    <string id="lMFCQOJL" text="تمردت ونقضت يمين ولائك لي يا {PLAYER.LINK}. لا تنتظر رحمة." />
+    <string id="lsgsuRva" text="بلغني أنك نقضت ولاءك ل{TT_LIEGE.NAME}. حسنا، نحن في حال أفضل من دونك." />
+    <string id="LXMcIObA" text="يخبرني فلاحي أن رجلا بأوصافك نهب بضائعهم ومالهم. أظن أن علي أن أكون ممتنا لأنك لم تحرق بيوتهم حتى تسويها بالأرض." />
+    <string id="LZlTOKIH" text="بلغني أنك قبضت مؤخرا على بعض اللصوص في هذه الأنحاء. حسنا، بصفتي تاجرا، أقدر أن ذلك سيجعل الطرق أكثر أمانا. عسى أن يرتدع غيرهم من اليائسين عن سلوك سبيل الجريمة والإجرام." />
+    <string id="lzQYayR0" text="أذكر معركتنا الأخيرة. كان قتالا جيدا. أجئت تطلب غيره؟" />
+    <string id="M43kLIaa" text="لعلنا قاتلنا معا ضد {DEFEATED_PARTY_LEADER}، لكن حتى ذلك لا يكفر عن كل ما فعلته غيره." />
+    <string id="mabEK2R8" text="بلغني أنك قبضت مؤخرا على بعض اللصوص. وبصفتي تاجرا، فنحن نقدر كل جهد يجعل الطرق أكثر أمانا." />
+    <string id="mwF92doJ" text="أذكر معركتنا الأخيرة. كان قتالا جيدا." />
+    <string id="n0SpScdp" text="يبدو إذن أنك لقمة يصعب ابتلاعها. بلغني أن {VICTORIOUS_PARTY_LEADER} دفع ثمنا باهظا من الدماء ليهزمك." />
+    <string id="ndagvVPz" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة. لكن لا تظن أنني سأقع في حيلك بهذه السهولة." />
+    <string id="ndQo81VN" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. هذا حسن. كلما كثر المقاتلون المهرة في صفنا في هذه الأيام العصيبة كان خيرا. سأراقب تقدمك." />
+    <string id="Nnqgix3X" text="يسرني أنك تحسن رعاية رجالك." />
+    <string id="O0acjJR9" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. وا أسفاه، مما أعرفه عنك أخشى أن تجلب علينا العار، لكنني سأسعد إن أثبت أنني مخطئ." />
+    <string id="obydBl7I" text="بلغني أنك هزمت {DEFEATED_PARTY_LEADER}... هذا حسن." />
+    <string id="Pf44U15I" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. أرجوك لا تجلب علينا العار بجبنك." />
+    <string id="pJtkSopk" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة. جئت لأسوي الحساب." />
+    <string id="pmw8vTs8" text="لنر إن كنت تستحق ما ندفعه لك." />
+    <string id="pT6QqtTB" text="بلغني أنك حاصرت {SETTLEMENT_NAME} واستوليت عليها." />
+    <string id="pWQwULg1" text="كم اضطررت إلى دفعه لتحريري؟ لن يقتطع من نصيبي من الغنيمة، أليس كذلك؟" />
+    <string id="PzBfkDIF" text="نهبت قافلة تحت حمايتي. اسمع، إنها الحرب، وكلنا نفعل ما نفعل... لكن هل كانت هناك حاجة حقا إلى ذلك؟" />
+    <string id="Q5eT72ba" text="تمردك على {TT_LIEGE.NAME} يجعلنا عدوين. لكن بصراحة، أفضل الأمر على هذا النحو. أن تبقى الأفعى خارج خيمتك خير من أن تكون داخلها، أليس كذلك؟" />
+    <string id="q5SZRgUR" text="بلغني أنك اشتبكت مع {VICTORIOUS_PARTY_LEADER}، فطردت من الميدان." />
+    <string id="QbXjHb7y" text="انتصرت في لقائنا الأخير. أرجو أنك استمتعت بنصرك الصغير، فلن تحظى بآخر. حيلك لن تنجح مرتين." />
+    <string id="QD7wWIdW" text="أتذكر حين تركنا الحقول حمراء بدماء رجالك؟ أنا أذكر." />
+    <string id="qdMJ3HN3" text="إذن استأجرناك مرتزقا. لست واثقا أنني سآتمنك." />
+    <string id="qEZR7adT" text="لا يمكنني أن أقف مكتوف اليدين وأنت تعطل طرق تجارتي وتغير على قوافلي. لا بد أن تنال جزاءك." />
+    <string id="QXrxVZHJ" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP}. حسنا، لن أعلق على {?GENDER}براعتها{?}براعته{\?} في قيادة الجيوش، لكن ذلك لا يمكن أن يكون عسيرا." />
+    <string id="r7yWwaY3" text="بلغني أنك قاتلت ببسالة ضد {VICTORIOUS_PARTY_LEADER} حتى غلبتك كثرة العدد في النهاية." />
+    <string id="RGNIuSCM" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP} في المعركة. إنني أقدر الخصم الجدير." />
+    <string id="rINfrA70" text="تمردت على {TT_LIEGE.NAME}. فانتظر الآن العقاب الذي يستحقه الخونة." />
+    <string id="rlLqbDCQ" text="كلفتني مالا طائلا حين أغرت على قافلتي. ترى، هل أستطيع استرداده ببيع أعضائك؟" />
+    <string id="rUda85FW" text="انتزعت {SETTLEMENT_NAME} منا. لن ننسى هذا." />
+    <string id="S28aK0oF" text="أسألك، صونا لشرفك، ألا تغير على مزيد من قوافلي." />
+    <string id="SCvFN6Ap" text="كان تمردك على {TT_LIEGE.NAME} خيانة عظمى." />
+    <string id="SM16wIcc" text="إذن تقارعت بالسيوف مع ذلك الوغد الذي يدعونه {DEFEATED_PARTY_LEADER}، وخرجت منتصرا. أحسنت." />
+    <string id="SoCaUHhH" text="ثمة أمر لا أستطيع السكوت عنه... لقد نكثت وعدك ل{COMMENT_REFERENCE_HERO}. وهذا يصعب علي تقبله." />
+    <string id="Sxga9UOp" text="من الجيد أن تقاتل إلى جانبنا." />
+    <string id="tciR9VSr" text="بلغني أنك قاتلت {DEFEATED_LEADER} وانتصرت. لقد كلفنا {?GENDER}خطؤها{?}خطؤه{\?} أرواح كثير من الرجال الشجعان." />
+    <string id="tMET9a0Q" text="أرى أنك استوليت على إحدى قوافلي... لست رحيما باللصوص. لعلي آخذ يديك وعينيك تعويضا." />
+    <string id="TN5hbc7f" text="ما أطيب الخلاص من الأسر." />
+    <string id="tUc0CIs4" text="لن أنسى ما حييت كيف اعتلينا شرفات أسوار {ENEMY_SETTLEMENT} وأعملنا السيف في مدافعيها." />
+    <string id="ucKrwFCj" text="بلغني أنك نقضت ولاءك ل{TT_LIEGE.NAME}. حسنا، ذلك قرارك." />
+    <string id="udMxMICB" text="بلغني أنك نهبت قافلة تحت حمايتي. سأفترض أن ذلك كان سوء فهم." />
+    <string id="UKTXefOD" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. قاتل أعداءنا بضراوة، واحترم من هم فوقك، ولا تعترض طريقي، وسنتفاهم جيدا." />
+    <string id="VcXpFIrT" text="أتذكر كيف جلدنا {DEFEATED_PARTY_LEADER} وجعلنا رجاله وليمة للغربان؟ يا لها من ذكرى عذبة." />
+    <string id="VSyOVMge" text="بدلا من أن أصمك بالخيانة، سأفترض أنك كنت أحط وأحمق من أن تدرك أن القافلة التي هاجمتها قافلتي أنا لا قافلة عدو." />
+    <string id="vxkoCCuc" text="بلغني أنك ستنضم إلينا في خدمة {TT_LIEGE.NAME}." />
+    <string id="W3F2HgTN" text="بلغني أنك استوليت على حصن {SETTLEMENT_NAME}. ضربة محكمة!" />
+    <string id="WobMdST8" text="أذكر لقاءنا الأخير. لقد أبلى جانبك بلاء حسنا." />
+    <string id="WROObSl4" text="أهان {SIDE1TROOP} {SIDE2TROOP}." />
+    <string id="WZ2K83Z4" text="تمردت ونقضت يمين ولائك لي يا {PLAYER.LINK}، والآن ساقتك السماء إلي." />
+    <string id="WzMjUSGv" text="بلغني أنك هزمت {DEFEATED_LEADER_RELATIONSHIP}. أنت عدو ماكر، لكنني طاردتك حتى حاصرتك، والآن سأجهز عليك." />
+    <string id="x8WJb01D" text="لا أحسدك على نصرك في لقائنا الأخير. يسرني أننا لم نعد مضطرين إلى القتال." />
+    <string id="XLqklKR5" text="بلغني أن {VICTORIOUS_PARTY_LEADER} طاردك حتى أدركك. يتحدث بعضهم عن الصمود البطولي حتى الرمق الأخير، أما أنا فأقول إن الهزيمة هزيمة." />
+    <string id="Xt1V4D6X" text="خرجت منتصرا من نزالنا الأخير. أهنئك، وأتطلع إلى فرصة لتسوية الحساب." />
+    <string id="YEoEaMRJ" text="ابتعد عن {FIRST_NAME}." />
+    <string id="yjDRCuQx" text="يسرني أننا وفينا بعهدنا مع {COMMENT_REFERENCE_HERO}." />
+    <string id="YsUq0lPJ" text="مهما يأت بعد، لن أنسى كيف قاتلنا معا يوما ضد {DEFEATED_PARTY_LEADER}." />
+    <string id="yzxJBMJd" text="بلغني أنك نهبت قافلة تحت حمايتي. لست راضيا." />
+    <string id="yZZx1WVQ" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. قاتل بشجاعة تنل جزاء حسنا. واغدر بنا، وسنجعلك عبرة لا تنسى عما قريب." />
+    <string id="Z6XSaq8b" text="حين التقينا آخر مرة كانت لك الغلبة علي. لكنني أؤكد لك أن ذلك لن يتكرر!" />
+    <string id="z76zznAS" text="تهانينا لك ول{FIRST_NAME} على زواجكما." />
+    <string id="zFfRLbxK" text="لا تظن أنني نسيت معركتنا الصغيرة. لقد عرفت حيلك الآن. وإن عدنا إلى الحرب يوما، فستجري الأمور على غير ذلك." />
+    <string id="zTNNxMzz" text="بلغني أنك أقسمت يمين الولاء {?TT_LIEGE.GENDER}للسيدة{?}للورد{\?} {TT_LIEGE.NAME}. لو كنت مكانه لما ائتمنتك حتى على تنظيف المطابخ." />
+  </strings>
+</base>

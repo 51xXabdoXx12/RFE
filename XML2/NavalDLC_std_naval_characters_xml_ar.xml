@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0l0Uz1X7" text="قارصو البحر" />
+    <string id="1UX4qqzu" text="رئيس قافلة بحرية نوردي" />
+    <string id="2F7ogNWD" text="{FIRSTNAME} خاوي الجيوب" />
+    <string id="2RnBNzlX" text="سكيالدبريستير نوردي" />
+    <string id="33X9M3dY" text="حارس قوافل بحرية فلاندي مخضرم" />
+    <string id="4o1howUZ" text="نوتي إمبراطوري" />
+    <string id="5LvI1bsQ" text="رامي نوردي ماهر" />
+    <string id="5pg6xOMt" text="{FIRSTNAME} الصياد" />
+    <string id="5PIe3Zia" text="سليل نوردي" />
+    <string id="6eRjuDu6" text="غازي أنهار باتاني" />
+    <string id="6UW6cpk4" text="تاجر قوافل بحرية خوزايتي مسلح" />
+    <string id="7T3mspgx" text="أولفهيدين نوردي" />
+    <string id="7v15a6aH" text="تاجر نوردي مسلح" />
+    <string id="838d1Yy8" text="رامي ميليشيا نوردي مخضرم" />
+    <string id="a2uZixDC" text="حارس قوافل بحرية فلاندي" />
+    <string id="aG90vdQd" text="مستنفر بينلاندي" />
+    <string id="aP3GSsUn" text="تاجر فلاندي" />
+    <string id="aPnDzZNR" text="حارس قوافل بحرية إمبراطوري مخضرم" />
+    <string id="aztogWWW" text="نوردي محنك في الحروب" />
+    <string id="bJTGiuDm" text="حارس قوافل بحرية نوردي" />
+    <string id="bjUztSDg" text="نوتي فلاندي" />
+    <string id="BPTb1L6Z" text="تاجر قوافل بحرية فلاندي مسلح" />
+    <string id="bqy8Pvbx" text="حارس قوافل نوردي مخضرم" />
+    <string id="BylR8JFS" text="فتى نوردي" />
+    <string id="d7XgM4EZ" text="هائج نوردي" />
+    <string id="Dl0BM7l2" text="حارس قوافل بحرية ستورجي مخضرم" />
+    <string id="eba8yK7l" text="بحار أسراي مخضرم" />
+    <string id="egl6AesM" text="{FIRSTNAME} كاسر الأمواج" />
+    <string id="ElJ7WhOY" text="رئيس قافلة بحرية ستورجي" />
+    <string id="f47a3p7B" text="الأميرة فهدة" />
+    <string id="fKl3b9hT" text="رجل طاقم ستورجي" />
+    <string id="fszcRbiL" text="مجند من كلاب البحر" />
+    <string id="fTZFE1Pv" text="بوريغ" />
+    <string id="G0WiDbiD" text="محارب قرصان" />
+    <string id="gDePG2fa" text="تاجر قوافل بحرية باتاني مسلح" />
+    <string id="GriAus4K" text="محارب رماح نوردي" />
+    <string id="H7LC8HdR" text="حارس قوافل بحرية أسراي" />
+    <string id="HfjfbkIE" text="رام ماهر من كلاب البحر" />
+    <string id="hTvbIUt4" text="رماح ميليشيا نوردي مخضرم" />
+    <string id="HwqImUEH" text="تاجر بحري فلاندي" />
+    <string id="ID0mBGaU" text="رئيس قافلة نوردي" />
+    <string id="iln3nSsq" text="حارس قوافل نوردي" />
+    <string id="iOaO8NGB" text="حارس دار نوردي" />
+    <string id="ipjY3wg5" text="بيولغور" />
+    <string id="iSuRFg6w" text="رئيس قافلة بحرية فلاندي" />
+    <string id="JnwNuZb7" text="هوسكارل نوردي" />
+    <string id="jwMs5e0O" text="بحار منقذ" />
+    <string id="k02auqV3" text="رئيس قافلة بحرية إمبراطوري" />
+    <string id="KQ99Kfbz" text="حارس قوافل بحرية خوزايتي" />
+    <string id="lLPgEh9p" text="سلاب نوردي" />
+    <string id="MfnZpdYk" text="{FIRSTNAME} النهر" />
+    <string id="mI7igoBF" text="نوردي من صفوة آلهة السماء" />
+    <string id="MjcLowad" text="حارس قوافل بحرية خوزايتي مخضرم" />
+    <string id="NbCTQX3H" text="تاجر قوافل بحرية إمبراطوري مسلح" />
+    <string id="njhWpcwv" text="لاهار" />
+    <string id="njJIKDuP" text="تاجر قوافل بحرية نوردي مسلح" />
+    <string id="NuEuEucc" text="محارب فؤوس نوردي" />
+    <string id="oobPBaES" text="قرصان" />
+    <string id="Oq4geynb" text="سالاوتاس كروساس" />
+    <string id="otySLQx8" text="رامي ميليشيا نوردي" />
+    <string id="ovmbmg29" text="قروي نوردي" />
+    <string id="Ow9dH1pP" text="بحار ستورجي مخضرم" />
+    <string id="P0vCR0Yz" text="حارس قوافل بحرية باتاني" />
+    <string id="P5TNVLqn" text="حارس قوافل بحرية نوردي مخضرم" />
+    <string id="paBUvYQt" text="ربان فلاندي" />
+    <string id="piiipqcU" text="حارس قوافل بحرية ستورجي" />
+    <string id="PNGnocuL" text="تاجر قوافل بحرية أسراي مسلح" />
+    <string id="PvUgOdjT" text="رفيق سفينة إمبراطوري" />
+    <string id="QaAsyLju" text="عاضو الدروع النورديون" />
+    <string id="qjaolhmS" text="عامل في حوض السفن" />
+    <string id="qRBIm5RZ" text="حارس قوافل بحرية باتاني مخضرم" />
+    <string id="QyUn1TZi" text="زعيم القراصنة" />
+    <string id="R7X6b1X9" text="{FIRSTNAME} المشرقي" />
+    <string id="R9V2D2M9" text="رئيس قافلة بحرية خوزايتي" />
+    <string id="riJbUCl9" text="رامي نوردي حر" />
+    <string id="RRbpc6fr" text="رفيق درع نوردي" />
+    <string id="RYNeA8Wb" text="فلاح نوردي" />
+    <string id="sOYrkdtV" text="{FIRSTNAME} الملاح" />
+    <string id="sXNNaJ7Q" text="محارب نوردي" />
+    <string id="tbiyNgAh" text="صانع السفن" />
+    <string id="tBsXD1DV" text="شقي من كلاب البحر" />
+    <string id="TDjXoPkn" text="بحار فلاندي متمرس" />
+    <string id="TwjhbnlW" text="خفير ساحل إمبراطوري" />
+    <string id="TwPt4boh" text="كاتب عدل ريفي" />
+    <string id="uMAsIxKK" text="{FIRSTNAME} غازي البحر" />
+    <string id="UyZmcSR6" text="حارس قوافل بحرية إمبراطوري" />
+    <string id="uZAOKLKI" text="{FIRSTNAME} رئيس البحارة" />
+    <string id="VpTQ5SyS" text="ناب الحرب النوردي" />
+    <string id="vWSJeIco" text="قناص نوردي" />
+    <string id="Wk1GiqG2" text="حارس قوافل بحرية أسراي مخضرم" />
+    <string id="wZePzBYm" text="سكيباري باتاني" />
+    <string id="WzQVBWxL" text="ناهب ستورجي" />
+    <string id="xBgAZXVY" text="تاجر قوافل بحرية ستورجي مسلح" />
+    <string id="xEkSwZML" text="{FIRSTNAME} الذي لا يهدأ" />
+    <string id="xKyiJbiN" text="واعظ كاتب عدل" />
+    <string id="XmYv2A6W" text="رئيس قافلة بحرية باتاني" />
+    <string id="Y9NpqqQu" text="{FIRSTNAME} ابنة الغول" />
+    <string id="ycN83dG1" text="بلطجي من كلاب البحر" />
+    <string id="YDaO8MAc" text="{FIRSTNAME} صانع السفن" />
+    <string id="YnupavdJ" text="رئيس قافلة بحرية أسراي" />
+    <string id="yzeYF7CB" text="رامي بينلاندي" />
+    <string id="zdzs2ulH" text="رماح ميليشيا نوردي" />
+    <string id="ZkBvgzhD" text="بحري أسراي" />
+  </strings>
+</base>

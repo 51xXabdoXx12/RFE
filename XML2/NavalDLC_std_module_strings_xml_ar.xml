@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0b9pMp2k" text="وفي الحالتين، علينا أن نحذر من تعريض حياتهم للخطر، وقد يكون الأفضل أن نشتريهم فحسب. لكن ذلك يقتضي أن تكون أكياسنا ملأى." />
+    <string id="0KPigNoS" text="أنقذت إخوتك، وقررت إعدام {RADAGOS.LINK} لأنه تسبب في موت والديك." />
+    <string id="2LQFKLEV" text="لا يمكنك أخذ كل السفن والفرقة في البحر." />
+    <string id="3w3vETtk" text="لا يمكنك القيام بهذا الإجراء، فهذه السفينة مستخدمة في مهمة." />
+    <string id="4rADpxvb" text="مدى ثقل السفينة.{newline}{newline}السفن الأخف أسهل في المناورة والتسارع، لكنها تعاني أكثر في البحار الهائجة.{newline}{newline}السفن الأثقل أصعب في التسارع، لكنها تصمد أمام البحار الهائجة أفضل وتسدد ضربات كبش أشد فتكا." />
+    <string id="5vOaweNZ" text="عدد الجنود الذين تستطيع السفينة حملهم إلى المعركة." />
+    <string id="5XN4QIDx" text="بعد ساعات قليلة من مغادرتك ساحة التدريب، تصادف رجلا جريحا ملقى تحت شجرة. يخبرك أن قطاع الطرق هاجموه هو أيضا. تقاسمه ماءك وتحاول تضميد جراحه قدر استطاعتك. يخبرك أنه طبيب جوال. وشكرا لك على عونك، يناولك قطعة أثرية برونزية صغيرة يقول إن محاربا أعطاه إياها أجرا ذات يوم، ولم يقل عنها إلا أنها تتصل ب«حماقة نيريتزيس». ويظن أنها قد تكون عظيمة القيمة. فتعقد العزم على معرفة المزيد. ويمدك الطبيب بمعلومة أخرى: فقد سمع قطاع الطرق يتحدثون عن أسرى أخذوهم في غاراتهم. كانوا ينوون أن يفترقوا، فتأخذ جماعة أسراها إلى الجنوب، وتتجه الأخرى شمالا غربا لتبيعهم للقراصنة في ميناء أوستيكان. ولعلك تستطيع عون أخيك بالبحث هناك عن إخوتك." />
+    <string id="70AZW4tt" text="أدنى عدد من الجنود تستطيع السفينة حمله دون عقوبات على سرعة السفر." />
+    <string id="7iGN7BXX" text="حين تريد الإبطاء، يمكنك طي أشرعتك بالضغط على {TOGGLE_SAIL_KEY} مرة أخرى.{newline}{newline}ويمكنك أيضا الاستعانة بمجدفيك عبر {CONSOLE_MOVEMENT_KEY}." />
+    <string id="7O8IwMgU" text="آه، ستحتاج إلى عوني حتما إن أردت استعادتهم، أحياء أعني. فرجالي لديهم أوامر محددة تماما بما يفعلونه إن جرت محاولة لإنقاذهم..." />
+    <string id="8NoOrjMz" text="لإصدار الأوامر لجنودك، افتح قائمة اختيار التشكيل بالضغط مطولا على {HOLD_OPEN_ORDER_KEY} واختر الأمر الذي تريده.{newline}{newline}اضغط {FIRST_ORDER_CATEGORY_KEY} ثم {THIRD_ORDER_CATEGORY_KEY} لتجرب أمر «الانقضاض» الآن!" />
+    <string id="A0ASKWFE" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يتقدمون نحو العدو بانتظام." />
+    <string id="a0xcMTa3" text="تغيير الكاميرا" />
+    <string id="aBAPCS3y" text="مساعد الربان" />
+    <string id="aGSAZygD" text="لعلك استرددت حياتك بإنقاذ أخي. حسنا، انصرف الآن." />
+    <string id="ai3ceSPM" text="عدد التعزيزات التي تستطيع السفينة حملها إلى المعركة." />
+    <string id="AT9yEJYQ" text="فئة وزن السفينة." />
+    <string id="azyxGtAj" text="السفر على خريطة الحملة بسفينة بحرية." />
+    <string id="baSRWuZC" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يلازمون سفن الحلفاء المجاورة." />
+    <string id="bp3OL3bX" text="تقدم نحو العدو دون الإخلال بالصف." />
+    <string id="bpONHy6z" text="إعادة التسمية" />
+    <string id="CjACwTk4" text="قافلة {OWNER.NAME} البحرية" />
+    <string id="cQH3uUVp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يدخلون مدى الرمي ويناوشون." />
+    <string id="DhG95b1Y" text="غاطس السفينة.{newline}{newline}السفن ضحلة الغاطس أسرع في الأنهار والبحار الساحلية، وأبطأ في المياه المفتوحة.{newline}{newline}السفن عميقة الغاطس أبطأ في الأنهار والبحار الساحلية، وأسرع في المياه المفتوحة." />
+    <string id="dmvzpQB6" text="للتحكم في سفينة، عليك أن تذهب إلى نقطة قيادتها وتتفاعل معها بالضغط على {INTERACTION_KEY}.{newline}{newline}سيتيح لك ذلك توجيه السفينة باستخدام {FORWARD_KEY} و{LEFT_KEY} و{BACKWARDS_KEY} و{RIGHT_KEY}." />
+    <string id="E3Bx2Reo" text="يا للسماء، سأحتاج إلى وصف أدق من هذا. رجالي حصدوا عشرات الأطفال الصغار في هذه الناحية. مراعي صيد ممتازة! بعنا بعضهم لقراصنة من أوستيكان، وأرسلنا البقية جنوبا إلى سوق عبيد أعرفه.[ib:hip][if:convo_snide_voice]" />
+    <string id="eDDEC3nL" text="قبل أن تقتحم سفينة معادية، عليك أن تكون قريبا منها.{newline}{newline}اقترب من سفينة العدو بالتحكم المباشر." />
+    <string id="eXecCKCE" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يتخذون وضعية دفاعية." />
+    <string id="f8Flja9u" text="تبديل المجدفين" />
+    <string id="fbldfil8" text="تبديل الشراع" />
+    <string id="FfbSbX70" text="الزم سفن الحلفاء المجاورة." />
+    <string id="g8xs7OL8" text="اشتبك مع سفينة العدو التي أمامك مباشرة" />
+    <string id="gAX7S1Dv" text="لدي فكرة أفضل. ستكون فرصتنا أكبر إن افترقنا الآن. سآخذ {RADAGOS.NAME} وأذهب للبحث عن سوق النخاسين. وقد ترغب أنت في التحري في أوستيكان. إنها مدينة ميناء، فلعلهم أبحروا منها إلى مكان آخر." />
+    <string id="gdh15fc7" text="ابق مع السفن الصديقة وأعن من يتعرض منها للهجوم." />
+    <string id="GjshORYB" text="لتستغل الريح على أكمل وجه، راقب لوحة السفينة في أسفل يمين شاشتك. يبين مؤشر الريح اتجاهها؛ حاول أن تبقيه ضمن المناطق الخضراء لتولد أكبر قوة دفع إلى الأمام.{newline}{newline}اضغط {TOGGLE_SAIL_KEY} لتنشر شراع سفينتك." />
+    <string id="GtS8E8DL" text="نعم، كلنا بخير. {LITTLE_BROTHER.NAME} خائف لكنه بخير... علينا أن نسرع ونفر من هذا المكان اللعين.[if:convo_calm_friendly][ib:confident]" />
+    <string id="h1jMYCJ2" text="نيالدار" />
+    <string id="ha5Ioa1Y" text="أنت تخلف سفنا وراءك! أمتأكد أنت؟" />
+    <string id="hbd7QGaa" text="لا يمكنك التخلي عن كل سفنك وأنت في البحر." />
+    <string id="heavyship" text="ثقيلة" />
+    <string id="hv9tTTI2" text="خطتنا أن نحافظ على صفنا ونواجه العدو وجها لوجه." />
+    <string id="i0QxFBr3" text="نوع بدن السفينة." />
+    <string id="IdrIK6o1" text="سرعة سفر السفينة." />
+    <string id="ijeNqtCq" text="إعادة الشراء" />
+    <string id="Ilg5a8Ne" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ينفصلون عن السفينة الملتحمة بهم." />
+    <string id="ix0HE67P" text="اصمد في وجه العواصف واخرج حيا من المعارك البحرية. أصلح السفن. ألحق الضرر بسفن العدو." />
+    <string id="JtPs7Yb4" text="الاسترداد" />
+    <string id="KbX6F14E" text="لتغيير عدد المجدفين العاملين، اضغط {TOGGLE_OARSMEN_KEY}.{newline}{newline}والآن كلف طاقمك كله بالمجاديف. يمكنك متابعة حالة المجدفين في اللوحة المجاورة لشريط صحتك." />
+    <string id="KeKD5ZQh" text="للتحكم في سفينة، عليك أن تذهب إلى نقطة قيادتها وتتفاعل معها بالضغط على {INTERACTION_KEY}.{newline}{newline}سيتيح لك ذلك توجيه السفينة باستخدام {CONSOLE_MOVEMENT_KEY}." />
+    <string id="khb3aCsi" text="لسفينتك عدة زوايا مختلفة للكاميرا.{newline}{newline}جرب التنقل بينها بالضغط على {TOGGLE_CAMERA_KEY}." />
+    <string id="kKHU0bBT" text="قيادة السفن الصديقة" />
+    <string id="l2vpLTUA" text="قاتل على سطح السفينة في المواجهات البحرية وانتصر في المعارك البحرية المحاكاة. ألحق الضرر بطاقم العدو." />
+    <string id="lightship" text="خفيفة" />
+    <string id="lkGuh20s" text="دخل القوافل والقوافل البحرية والفرق" />
+    <string id="M0Tf0abB" text="نوع شراع السفينة.{newline}{newline}الأشرعة المربعة تمنح تسارعا أعلى، مع سرعة قصوى معتدلة وتغطية محدودة للريح.{newline}{newline}الأشرعة اللاتينية تمنح تسارعا منخفضا، مع سرعة قصوى أعلى وتغطية أوسع للريح.{newline}{newline}السفن التي تجمع النوعين تتمتع بتسارع جيد وتغطية واسعة للريح وسرعة قصوى عالية." />
+    <string id="m5LOcban" text="حوض السفن" />
+    <string id="mediumship" text="متوسط" />
+    <string id="meRKiTQP" text="لإصدار الأوامر لجنودك، اختر تشكيلك بالضغط على {FIRST_GROUP_HEAR_KEY} واختر الأمر الذي تريده.{newline}{newline}اضغط {THIRD_ORDER_CATEGORY_KEY} لتجرب أمر «الانقضاض» الآن!" />
+    <string id="moJ2b09r" text="سآخذه إلى أقرب حصن فورا. سيكون في مأمن هناك." />
+    <string id="MxSalCZz" text="الملاح" />
+    <string id="NYoPZwbW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يشتبكون مع السفينة التي أمامهم." />
+    <string id="O7yjbJsK" text="اصدم سفينة العدو التي أمامك مباشرة بالكبش." />
+    <string id="oUrlLgkB" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يحاولون صدم سفينة العدو التي أمامهم مباشرة بالكبش." />
+    <string id="ovw8S9WI" text="تطوير" />
+    <string id="p5SOGCIa" text="إصلاح" />
+    <string id="PaAMTkrT" text="أنت لا تملك هذه السفينة" />
+    <string id="pE1BvDHr" text="هو من قادنا إلى هنا. أين إخوتي؟" />
+    <string id="pjMiIIjh" text="الاقتحام" />
+    <string id="PjzGizrb" text="{PLAYER_LITTLE_SISTER.NAME} هي الأخت الصغرى ل{PLAYER.NAME}. اختطفها قطاع الطرق وباعوها لحلف من القراصنة وتجار الرقيق يعرف بكلاب البحر." />
+    <string id="QePRM5rH" text="أوامر الجنود" />
+    <string id="QKPrNUuX" text="وسأصارحك أيضا، فستعرف عما قريب على أي حال. إن لم تخني الذاكرة، فقد بعنا أختك لأولئك القراصنة في أوستيكان. فأنا أحفظ الوجوه جيدا، وكان في واحدة منها شبه منك. إذن... هذا ما أستطيع فعله لك: بشيء من الحظ، أستطيع أن أعينك على استعادة أخيك. أما أختك... فلا علم لي بالسفن والبحر، فلا أستطيع أن أخبرك أين ربما أخذوها. يؤسفني ذلك، لكني لن أعدك بما لا أقدر على الوفاء به." />
+    <string id="qtnnXffY" text="أقصى عدد من الجنود تستطيع السفينة حمله دون عقوبات على سرعة السفر." />
+    <string id="qwH3n6lM" text="سعة المخزون التي توفرها السفينة.{newline}{newline}تجاوز هذا الحد يفرض عقوبات على سرعة السفر." />
+    <string id="r1SuB9ch" text="فيرغر" />
+    <string id="RESO8GsK" text="أنقذت إخوتك، وقررت أن تطلق سراح {RADAGOS.LINK}..." />
+    <string id="strShipSlotFore" text="المقدمة" />
+    <string id="strShipSlotTypeAft" text="المؤخرة" />
+    <string id="strShipSlotTypeBow" text="قوس" />
+    <string id="strShipSlotTypeDeck" text="السطح" />
+    <string id="strShipSlotTypeHull" text="البدن" />
+    <string id="strShipSlotTypeOars" text="المجاديف" />
+    <string id="strShipSlotTypeRoof" text="السقف" />
+    <string id="strShipSlotTypeSail" text="إبحار" />
+    <string id="strShipSlotTypeSide" text="الجانب" />
+    <string id="T5fl2Sj8" text="إصلاح الكل" />
+    <string id="townCoastalPatrol" text="الدورية الساحلية" />
+    <string id="TvSGfggj" text="انطلق الآن، وإن سنحت لك الفرصة فابدأ التحري في أوستيكان عن {LITTLE_SISTER.NAME}. وحالما أجد {LITTLE_BROTHER.NAME}، سآتي للبحث عنك.[ib:normal][if:convo_calm_friendly]" />
+    <string id="UiUANDNL" text="حسنا... يبدو أننا أعدنا إليك أخاك، فقد وفيت بنصيبي من اتفاقنا. سأتوارى عن الأنظار الآن.[ib:hip][if:convo_uncomfortable_voice]" />
+    <string id="UNi8a5Cg" text="يمكنك قيادة السفن الصديقة ما دامت لك السلطة اللازمة.{newline}{newline}لتأمر سفينة بمهاجمة سفينة معادية، اضغط {SHIP_COMMANDING_TUTORIAL_GROUP_KEY} ثم اضغط {FOURTH_ORDER_CATEGORY_KEY} لإصدار أمر الاشتباك." />
+    <string id="UQcwDvaM" text="قافلة بحرية ({A0})" />
+    <string id="UQLf09tz" text="زيادة معدل زيارات القوافل والقوافل البحرية التجارية" />
+    <string id="UuOgw12q" text="يمكنك قيادة السفن الصديقة ما دامت لك السلطة اللازمة.{newline}{newline}لتأمر سفينة بمهاجمة سفينة معادية، اضغط مطولا على {HOLD_OPEN_ORDER_KEY}، واستخدم {SELECT_LEFT_FORMATION_KEY}/{SELECT_RIGHT_FORMATION_KEY} و{APPLY_SELECTION_KEY} لاختيار سفينة حليفة. استخدم {FIRST_ORDER_CATEGORY_KEY} لاختيار أوامر الحركة واضغط {FOURTH_ORDER_CATEGORY_KEY} لإصدار أمر الاشتباك." />
+    <string id="UvmSrnyO" text="نقاط صحة السفينة." />
+    <string id="uYwseV6u" text="إرسال إلى العشيرة" />
+    <string id="VFIwDLed" text="وجدنا أخاك الصغير. لكن شريكي السابق {HIDEOUT_BOSS.LINK} غدر بي. دخلنا معسكره لنفاوض على إطلاق سراح الفتى، فقبض علينا في الحال.[if:convo_angry_voice]" />
+    <string id="VKfUIX0v" text="إعادة البيع" />
+    <string id="w4OjKGij" text="حين تريد الإبطاء، يمكنك طي أشرعتك بالضغط على {TOGGLE_SAIL_KEY} مرة أخرى.{newline}{newline}ويمكنك أيضا الاستعانة بمجدفيك بالضغط على {BACKWARDS_KEY}." />
+    <string id="wgTYB66x" text="صمود السفينة في وجه عوامل الطبيعة.{newline}{newline}السفن عالية الصلاحية للإبحار تتعرض لاستنزاف أقل في البحر المفتوح، بل تستطيع مواجهة العواصف الخفيفة." />
+    <string id="xkhsX2sV" text="ادخل مدى الرمي من سفينة معادية وأمطرها بالمقذوفات." />
+    <string id="y6c2UB2N" text="تفويض القيادة" />
+    <string id="YG8K0ejL" text="قافلة {OWNER.NAME} البحرية المسلحة" />
+    <string id="YnX6iQcw" text="حين تكون سفينتك ملتحمة بسفن أخرى، يمكنك إصدار أمر قطع الحبال بالضغط على {CUT_LOOSE_KEY} وأنت في وضع التحكم المباشر." />
+    <string id="YTZ3mcUe" text="اقطع حبال سفينتك عن السفن الملتحمة بها." />
+    <string id="YVB6vr3f" text="أنواع السفن" />
+    <string id="YwDbCqPG" text="لمحاولة الاقتحام، وجه الكاميرا نحو سفينة معادية قريبة من سفينتك، واضغط {ATTEMPT_BOARDING_KEY}." />
+    <string id="zd4Lv3oD" text="إعادة" />
+  </strings>
+</base>

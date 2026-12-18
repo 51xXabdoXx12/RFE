@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0gi5Fp8c" text="أخت سيف مخضرمة" />
+    <string id="0GkJB08d" text="حارس قوافل ستورجي مخضرم" />
+    <string id="1gAasy1t" text="جرذ بحيرة مخضرم" />
+    <string id="1PsLlMaQ" text="إكويت إمبراطوري" />
+    <string id="1WfDVpya" text="رامي ستورجي" />
+    <string id="1zObCG2o" text="بطل الفيان الباتاني" />
+    <string id="2gUjKT5H" text="فارس باتاني" />
+    <string id="2HDPaohZ" text="حراج خبير" />
+    <string id="5b6KjY5b" text="صاحب منجل فلاندي" />
+    <string id="5JFkQn5U" text="رامي ميليشيا خوزايتي مخضرم" />
+    <string id="5VBPoGYO" text="رامي أسراي خفيف" />
+    <string id="6C3OMP1X" text="كشاف باتاني" />
+    <string id="6hhspFvz" text="حارس قوافل خوزايتي مخضرم" />
+    <string id="6j9iJMRr" text="مجند جرذان البحيرة" />
+    <string id="6oc7CXbI" text="فارس أسراي مخضرم" />
+    <string id="6UFEfIJV" text="رماح خوزايتي من المشاة" />
+    <string id="7aRhhGAs" text="بلطجي خبير" />
+    <string id="7EUhAv8b" text="غلام" />
+    <string id="7WV17e5Q" text="رماح نخبة مأجور" />
+    <string id="7WWUxI6y" text="نبال ستورجي مخضرم" />
+    <string id="8bA4PvdG" text="رامي إمبراطوري مخضرم" />
+    <string id="8Gh8q1PX" text="حرس بني زلال الملكي" />
+    <string id="8PLgCsiR" text="طليعي فلاندي" />
+    <string id="8TdbKFa9" text="تاجر أسراي مسلح" />
+    <string id="96pj2wxH" text="محارب ستورجي" />
+    <string id="9Bw85Elg" text="خنزير بري مبتدئ" />
+    <string id="9Ylw5Spz" text="خنزير بري مخضرم" />
+    <string id="9zXXes9i" text="جندي من بني زلال" />
+    <string id="abFIj4ZW" text="مناوش باتاني راكب" />
+    <string id="ac8MZYne" text="بطل باتاني" />
+    <string id="acubGB3g" text="نشاب فلاندي محنك" />
+    <string id="Ah4XG5Fp" text="نشاب ميليشيا فلاندي" />
+    <string id="AlmaRAib" text="كاتب عدل ريفي" />
+    <string id="AloMryIU" text="فارس فلاندي خفيف" />
+    <string id="AoFZUbun" text="فارس أسراي طليعي" />
+    <string id="arb5nRri" text="رجل قبيلة أسراي" />
+    <string id="aseraipeasantwoman" text="فلاحة أسراي" />
+    <string id="aUHtqC9o" text="رماح ميليشيا فلاندي" />
+    <string id="B4ls6R2b" text="رامي أسراي بارع" />
+    <string id="b4QPaEnA" text="رامي ميليشيا باتاني" />
+    <string id="B7oI7AZG" text="حرس الخان الخوزايتي" />
+    <string id="battaniapeasantwoman" text="فلاحة باتانية" />
+    <string id="BBJKgKj2" text="مجند ستورجي" />
+    <string id="BblMuWZx" text="جندي مستتر" />
+    <string id="BC5YGna3" text="مخرب جرذان البحيرة" />
+    <string id="bKBvFcVf" text="مملوك أسراي بفأس" />
+    <string id="bLMGbLF8" text="واعظ كاتب عدل" />
+    <string id="bLq2HXMo" text="حارس قوافل إمبراطوري مخضرم" />
+    <string id="BlZK3wDN" text="اللهب" />
+    <string id="bNZXcw3q" text="محلوف باتاني" />
+    <string id="brlJJW5I" text="جندي ستورجي" />
+    <string id="bTApMxWr" text="فارس رايات فلاندي" />
+    <string id="Btb7p3mD" text="فيان باتاني" />
+    <string id="byPNCb5e" text="رماح ستورجي ثقيل" />
+    <string id="c5rVdg75" text="رماح ميليشيا إمبراطوري مخضرم" />
+    <string id="cDgsaaRB" text="بدوي من القراخيرغيت" />
+    <string id="CDUvlu4d" text="حارس بلاطي إمبراطوري" />
+    <string id="cEKbOxRA" text="إلفثيروي مخضرم" />
+    <string id="CfO7eDsv" text="رماح ستورجي" />
+    <string id="CJxF6fky" text="كاسر صفوف ستورجي بطل" />
+    <string id="CKoq1wQa" text="رامي ميليشيا خوزايتي" />
+    <string id="cOt1onbR" text="ترياري" />
+    <string id="cP1bu5GK" text="رماح خوزايتي ثقيل" />
+    <string id="CPcJ2gRF" text="رامي ميليشيا أسراي" />
+    <string id="cPQx1RXt" text="تاجر ستورجي مسلح" />
+    <string id="CRzrHomf" text="دروجينيك ستورجي" />
+    <string id="cSdSSXsO" text="بطل الخنازير البرية" />
+    <string id="cZms8Ivb" text="فتى باتاني نبيل المولد" />
+    <string id="dfv7E49q" text="فارس قبلي أسراي" />
+    <string id="DIt9SuMb" text="البرعم" />
+    <string id="DlIU2vJB" text="قناص خوزايتي" />
+    <string id="DNsbKR7B" text="عداء الغابات الباتاني" />
+    <string id="DxtSIxyZ" text="نشاب مأجور من النخبة" />
+    <string id="e8qbF7Ey" text="مينافلياتون إمبراطوري" />
+    <string id="ehACDRBk" text="بيدق مستتر" />
+    <string id="eHVgfyPH" text="رامي خيل خوزايتي" />
+    <string id="empirepeasantwoman" text="فلاحة إمبراطورية" />
+    <string id="eYIMQafj" text="فارس إمبراطوري ثقيل" />
+    <string id="f2a1fPca" text="رماح ميليشيا خوزايتي مخضرم" />
+    <string id="fdaZ3tri" text="حطاب ستورجي" />
+    <string id="fHQ8ifKM" text="رامي إمبراطوري مدرب" />
+    <string id="FrTTT0G1" text="بطل الدروجينيك الستورجي" />
+    <string id="g1zvdEE3" text="مشاة أسراي مخضرم" />
+    <string id="G9ByT85b" text="هاستاتي" />
+    <string id="Gd0y7SxJ" text="رماح فلاندي" />
+    <string id="GEnwDYp1" text="مجند فلاندي" />
+    <string id="ghilmanUnit" text="غلمان" />
+    <string id="GUQ3zfg2" text="متطوع باتاني" />
+    <string id="Gvy2b4fa" text="فتى أسراي" />
+    <string id="Gwba5yPA" text="صاحب فأس ستورجي ثقيل" />
+    <string id="gyvXsXs8" text="متوحش باتاني" />
+    <string id="gZ4JeEw4" text="رامي ميليشيا ستورجي مخضرم" />
+    <string id="H5HJUejD" text="مجند أسراي" />
+    <string id="h7nGFImt" text="حراج مجند" />
+    <string id="HMHzTNqJ" text="محارب باتاني مدرب" />
+    <string id="HsboF2mR" text="رامي ميليشيا إمبراطوري مخضرم" />
+    <string id="HYx5NZSk" text="أوتروك ستورجي" />
+    <string id="i5DfUz6D" text="رامي ميليشيا باتاني مخضرم" />
+    <string id="IfjWyWjc" text="جندي مشاة إمبراطوري" />
+    <string id="ifL3F7E2" text="أخت سيف مقدامة" />
+    <string id="IHczn7ti" text="محارب باتاني نبيل المولد" />
+    <string id="IKvwsCaJ" text="غاز باتاني" />
+    <string id="IxcCmtxz" text="رماح ميليشيا باتاني مخضرم" />
+    <string id="iXjMfCyp" text="فارس خوزايتي" />
+    <string id="IZ8OmByJ" text="جندي مشاة إمبراطوري مدرب" />
+    <string id="J4k9mg65" text="رماح مأجور" />
+    <string id="jaK1A7CI" text="فارس أسراي" />
+    <string id="JGsUtBT3" text="جندي فيلق إمبراطوري" />
+    <string id="jRFfRZv2" text="رامي ميليشيا ستورجي" />
+    <string id="juBPAThy" text="حارس قوافل باتاني مخضرم" />
+    <string id="KAJKOooN" text="رامي خيل خوزايتي ثقيل" />
+    <string id="KbyRj9b3" text="شيخ من القراخيرغيت" />
+    <string id="khuzaitpeasantwoman" text="فلاحة خوزايتية" />
+    <string id="kih9DwL4" text="نشاب فلاندي" />
+    <string id="KnhpjA7Y" text="كولمان" />
+    <string id="kPCcelVX" text="تاجر" />
+    <string id="kppseK3N" text="محارب قبلي خوزايتي" />
+    <string id="kyt087eN" text="طليعي مخضرم" />
+    <string id="L0cGAnWw" text="رماح ميليشيا باتاني" />
+    <string id="l6NFOl8c" text="تاجر خوزايتي مسلح" />
+    <string id="LbjxH9yp" text="رامي إمبراطوري" />
+    <string id="LEJukldW" text="تاجر إمبراطوري مسلح" />
+    <string id="LKb8DXby" text="رئيس قافلة باتاني" />
+    <string id="lkrV8jZa" text="رامي خوزايتي" />
+    <string id="Loc1XOIk" text="صياد خوزايتي" />
+    <string id="LsHFY6p5" text="مملوك أسراي نظامي" />
+    <string id="lumFaIud" text="رماح خوزايتي" />
+    <string id="LVEU4se3" text="رماح ميليشيا ستورجي مخضرم" />
+    <string id="lxU4pWsS" text="مناوش باتاني مخضرم" />
+    <string id="LXybWXde" text="محارب من سكولدر برودا" />
+    <string id="Mcbjdntz" text="هجان من الجوال" />
+    <string id="MDIuyBHP" text="رماح ميليشيا خوزايتي" />
+    <string id="mrBbsiPN" text="ذئب يافع" />
+    <string id="MYwUFMsz" text="كاتافراكت إمبراطوري نخبوي" />
+    <string id="n41jlEa3" text="مجند فيغلا إمبراطوري" />
+    <string id="n89z19Dv" text="رماح مأجور" />
+    <string id="nDoENDqD" text="رئيس قافلة أسراي" />
+    <string id="nPyqHxmf" text="رقيب فلاندي" />
+    <string id="NRvuCvMN" text="مرتزق" />
+    <string id="o1jvmi9P" text="غاز خوزايتي" />
+    <string id="OQPDvtpk" text="فارس فلاندي مقدام" />
+    <string id="oseSwa56" text="فارس فلاندي نبيل" />
+    <string id="P4lcbA0b" text="مملوك أسراي من الفرسان الثقيلة" />
+    <string id="P8EATvn8" text="رامي ميليشيا إمبراطوري" />
+    <string id="Pd9qAiOu" text="رماح ميليشيا أسراي مخضرم" />
+    <string id="PJNW1UWK" text="صاحب متجر" />
+    <string id="pooybAKI" text="سياف فلاندي" />
+    <string id="pRbbJHkU" text="بوكيلاري إمبراطوري" />
+    <string id="PU2zIMu0" text="محرك الدمى" />
+    <string id="pzmgMODE" text="حارس قوافل ستورجي" />
+    <string id="q7b4pQc9" text="ذئب متمرس" />
+    <string id="q7VeZazL" text="مناوش باتاني" />
+    <string id="qAsnj7vU" text="مينافلياتون إمبراطوري نخبوي" />
+    <string id="qAvxmnav" text="بدوي من الجوال" />
+    <string id="QbSjMefR" text="رئيس قافلة فلاندي" />
+    <string id="qBVNIhme" text="إليوثيروي الخبير" />
+    <string id="qfaTMEBw" text="حارس قافلة باتاني" />
+    <string id="QfVe3IVw" text="نشاب مأجور" />
+    <string id="QGPAEtj7" text="فارياغ مخضرم" />
+    <string id="QgQfYcSw" text="فرسان فلانديا" />
+    <string id="QhNpvW0Y" text="تورغود خوزايتي" />
+    <string id="QlVeZvbv" text="حارس قوافل أسراي مخضرم" />
+    <string id="qMYpZKWo" text="برينكيبيس" />
+    <string id="QvSmhaAV" text="ذئب مصطفى" />
+    <string id="r8npO8hG" text="تابعة الأخوية" />
+    <string id="rIqwYlSK" text="بدوي خوزايتي" />
+    <string id="riT39wKu" text="غرسة" />
+    <string id="RJNNsaSP" text="لص ستورجي" />
+    <string id="rQ0t0Wws" text="حارس قافلة فلاندي" />
+    <string id="s3IJIFUw" text="مجند إمبراطوري" />
+    <string id="S6BosJUq" text="مجند من الإلفثيروي" />
+    <string id="SAILNYbu" text="مشاة فلانديا" />
+    <string id="Sc1d2lsH" text="كاسر صفوف ستورجي" />
+    <string id="SDRIahK8" text="رجل مجنون" />
+    <string id="Si5ZCb1O" text="رماح فلاندي" />
+    <string id="sNXtQchk" text="جندي مملوك أسراي" />
+    <string id="strAI" text="الذكاء الاصطناعي" />
+    <string id="sturgianhuntertroop" text="صياد ستورجي" />
+    <string id="sturgiapeasantwoman" text="فلاحة ستورجية" />
+    <string id="SvAADOwm" text="نشاب فلاندي من المجندين" />
+    <string id="TbBnWiao" text="حارس قوافل إمبراطوري" />
+    <string id="TCuNAyPG" text="مملوك أسراي من الفرسان" />
+    <string id="THOfB9DZ" text="حارس قوافل خوزايتي" />
+    <string id="THyv3q9f" text="رقيب نشاب إمبراطوري" />
+    <string id="tIDOJvId" text="حارس مملوك أسراي" />
+    <string id="tke6VCV6" text="مشاة أسراي" />
+    <string id="tL6aGah4" text="رامي ميليشيا أسراي مخضرم" />
+    <string id="TpECDErA" text="رئيس قافلة إمبراطوري" />
+    <string id="tSc0mHy7" text="محارب باتاني منتخب" />
+    <string id="u0UNwnw2" text="كاتافراكت إمبراطوري" />
+    <string id="u3K1SozQ" text="ابن الغاب" />
+    <string id="UBHngTIf" text="مرتزق بدبوس" />
+    <string id="uca778lM" text="مجند بني زلال" />
+    <string id="uDseaKcb" text="رئيس قافلة ستورجي" />
+    <string id="UdTc1PGo" text="نشاب إمبراطوري" />
+    <string id="ueasbGtd" text="حارس غابة مخضرم" />
+    <string id="ULaNn3pp" text="رماح ميليشيا أسراي" />
+    <string id="uPypJHlm" text="مرتزق نخبة حامل مقمعة" />
+    <string id="UrSjhs4x" text="فولجي فلاندي" />
+    <string id="UsvCnAS7" text="الشعلة" />
+    <string id="uViDMxLC" text="مجند سكولدر" />
+    <string id="UvK3XaZ6" text="فارس من القراخيرغيت" />
+    <string id="UYPaQP2j" text="قانقلي خوزايتي" />
+    <string id="uzwfybTH" text="راجل خوزايتي" />
+    <string id="V1hoeBch" text="بلطجي متمرس" />
+    <string id="v8hRrmY2" text="تاجر باتاني مسلح" />
+    <string id="VbWtdAWn" text="لص ستورجي محنك" />
+    <string id="vGFdbjFC" text="رماح ميليشيا فلاندي مخضرم" />
+    <string id="vlandiapeasantwoman" text="فلاحة فلاندية" />
+    <string id="VqrQ096u" text="كشيغ خوزايتي" />
+    <string id="VtlvxEs7" text="محارب عشيرة باتاني" />
+    <string id="vxlAJIiU" text="مجند جوال" />
+    <string id="w6YwFaG7" text="رماح خوزايتي" />
+    <string id="WEHDGbEE" text="رئيس قافلة خوزايتي" />
+    <string id="wrYJBc4g" text="مملوك أسراي من حرس القصر" />
+    <string id="wtmCSMrC" text="راجل أسراي" />
+    <string id="X12lazIs" text="تاجر فلاندي مسلح" />
+    <string id="X4GvzDdW" text="صاحب منجل باتاني" />
+    <string id="X6CQ9CMZ" text="رامي فلاندي ماهر" />
+    <string id="xJ4koSsx" text="شرارة" />
+    <string id="xl6QstMW" text="طليعي" />
+    <string id="xnzpQbwQ" text="فارس غارات ستورجي" />
+    <string id="XzDObEiH" text="حامل درع فلاندي" />
+    <string id="YE4RGuzU" text="حارس قوافل فلاندي مخضرم" />
+    <string id="yG42k5GC" text="حارس قافلة أسراي" />
+    <string id="YGexslSX" text="مخضرم من سكولدر برودا" />
+    <string id="yhBagy1Y" text="رام أسراي" />
+    <string id="yMqWnBfT" text="حامل منجل باتاني مخضرم" />
+    <string id="yPF32fbh" text="راجل فلاندي" />
+    <string id="yrGYZsQ7" text="جندي مشاة إمبراطوري مخضرم" />
+    <string id="ZhKoCVby" text="رماح ميليشيا إمبراطوري" />
+    <string id="ZK0GXYCx" text="أخت السيف" />
+    <string id="ZKuabzhK" text="ابن نبيل خوزايتي" />
+    <string id="Zmajp2o1" text="رماح ميليشيا ستورجي" />
+    <string id="zqaGJBYZ" text="نشاب ميليشيا فلاندي مخضرم" />
+    <string id="ZSU7sMYX" text="دارخان خوزايتي" />
+  </strings>
+</base>

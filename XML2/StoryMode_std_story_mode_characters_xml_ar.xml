@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="4bIP3dka" text="رامي قوس طويل متآمر" />
+    <string id="6c5L2D91" text="داعية حرب من المؤامرة" />
+    <string id="6IetyqbY" text="مقاتل خيال من المؤامرة" />
+    <string id="8AHT9pt5" text="كبير المدربين" />
+    <string id="a2rhPaGB" text="بالدرون" />
+    <string id="adR3pIDp" text="خيال نبيل من المؤامرة" />
+    <string id="agvI8ymJ" text="متوحش من المؤامرة" />
+    <string id="BAgYPdXW" text="مقاتل من المؤامرة" />
+    <string id="C658axDH" text="رامي خيل بارع من المؤامرة" />
+    <string id="CPONpX33" text="قائد من المؤامرة" />
+    <string id="CsHLuOEl" text="سيد رماح من المؤامرة" />
+    <string id="daOtjNZp" text="أرزاغوس" />
+    <string id="dXfXpOX8" text="شيطان من المؤامرة" />
+    <string id="GfHGXdpx" text="مغير من المؤامرة" />
+    <string id="i8GS9pn9" text="مقاتل مخضرم من المؤامرة" />
+    <string id="IMwAoSax" text="مغير راداغوس" />
+    <string id="ixCSdUlD" text="راجل خفيف متآمر" />
+    <string id="j5Me8RDp" text="رامي قوس ونشاب مدرب من المؤامرة" />
+    <string id="JbDdyuJ1" text="رئيس قافلة المؤامرة" />
+    <string id="JchFJ884" text="سيد الدواب من المؤامرة" />
+    <string id="kfhY01a7" text="جندي الشيخ" />
+    <string id="KtqB640w" text="فلاحة إمبراطورية" />
+    <string id="LKPF1mjo" text="رامي قوس ونشاب محنك من المؤامرة" />
+    <string id="loRgnHVa" text="صياد مدرب من المؤامرة" />
+    <string id="mau9JLzO" text="قائد صيد من المؤامرة" />
+    <string id="mBa3kDNF" text="فارس معارك من المؤامرة" />
+    <string id="MrpOJn2h" text="لاجئ" />
+    <string id="NdfXwR79" text="فارس متدرب من المؤامرة" />
+    <string id="No2HgX5E" text="راداغوس" />
+    <string id="O8QblvbQ" text="تاكتيوس" />
+    <string id="osbMBjVt" text="صياد خيال من المؤامرة" />
+    <string id="SLxnu4XO" text="غالتر" />
+    <string id="uCmEaWOI" text="إستيانا" />
+    <string id="USA8hlVX" text="حارس حام من المؤامرة" />
+    <string id="V44d9fIP" text="تيرا" />
+    <string id="VmFyP2Lp" text="حارس من المؤامرة" />
+    <string id="XbsySjkl" text="رماح مدرب من المؤامرة" />
+    <string id="XmUZ2QU2" text="فارس من المؤامرة" />
+    <string id="Xp88aUTU" text="رامي قوس مدرب من المؤامرة" />
+    <string id="Zdqhbpzx" text="رامي خيل من المؤامرة" />
+    <string id="ZzIjKqFG" text="هائج من المؤامرة" />
+  </strings>
+</base>

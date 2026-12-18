@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="08Q8DXX4" text="واقية رمح مجنح نوردية" />
+    <string id="0DwEWqkm" text="قبيعة ماسية" />
+    <string id="0qeiJLeM" text="نصل جنبية" />
+    <string id="0vJOQKHO" text="قبضة جنبية داكنة" />
+    <string id="0vUOqTq5" text="رأس بلطة رمي نوردية" />
+    <string id="0W27FQgb" text="واقية مذهبة الحواف" />
+    <string id="0zNCV7Cu" text="واقية سادة مقلمة" />
+    <string id="185bknjx" text="قبيعة مزخرفة بالذهب" />
+    <string id="1m9ljbTV" text="واقية أيول" />
+    <string id="1PcXjacJ" text="قبضة حمراء بحلقات فولاذية" />
+    <string id="2SCQQwEB" text="قبيعة نوردية مخروطية" />
+    <string id="32KxCCHI" text="مقبض فأس حرب" />
+    <string id="3vv0XMGE" text="عصا رمح خشنة قصيرة" />
+    <string id="40z0FY2G" text="قبيعة رمح على شكل قبعة مستديرة" />
+    <string id="4kvC4aC9" text="قبيعة ذهبية على شكل قبعة" />
+    <string id="4yaDGzO0" text="قبيعة الختم" />
+    <string id="5c9Saf2T" text="قبيعة نوردية مزخرفة" />
+    <string id="5dCoPCdD" text="واقية مسطحة مرقطة" />
+    <string id="5KcTbQc0" text="مقبض منجل قطاع الطرق" />
+    <string id="5oMzabtt" text="قبيعة كاسكارا نبيلة" />
+    <string id="67PLvXL5" text="رأس فأس نوردية مجوفة مزخرفة بيدين" />
+    <string id="6k4nyHPW" text="نصل جنبية داكن" />
+    <string id="7bedgajA" text="قبضة خشبية حمراء" />
+    <string id="7DgCFugF" text="نصل كاسكارا نبيل" />
+    <string id="7vVOPvZd" text="قبيعة حديدية على شكل قبعة" />
+    <string id="9N0vTQnf" text="رأس فأس نوردية مجوفة كليلة بيدين" />
+    <string id="A3CmmAT9" text="قبيعة فأس البارغاست" />
+    <string id="a9Bn9JTY" text="رأس فأس الشماليين" />
+    <string id="abKdnRNz" text="قبيعة ذات ذيل مسنن" />
+    <string id="AGHRra9l" text="نصل إبري" />
+    <string id="alXGHhNH" text="مقبض فأس حرب مقسى بنقوش محفورة" />
+    <string id="AWqFhbgI" text="قبضة كاسكارا نبيلة" />
+    <string id="aYTtdE1c" text="رأس رمح الهيردمان" />
+    <string id="B3ZFzXzU" text="رأس فأس الدرينغر" />
+    <string id="bb2gJ7dm" text="مقبض فأس بيدين مكسو بالجلد" />
+    <string id="beL2oSea" text="قبيعة جنبية داكنة" />
+    <string id="beriobIg" text="مقبض فأس حرب مكسو بالجلد" />
+    <string id="BGF2I0u1" text="واقية كاسكارا نبيلة" />
+    <string id="bKmaQvWD" text="نصل محزز مطرز كليل" />
+    <string id="C6EJ8Xtq" text="واقية رمح ذات عقد" />
+    <string id="Cb406ptd" text="نصل عريض منحوت" />
+    <string id="CfaJyPU2" text="ساطور قطاع الطرق" />
+    <string id="CGuEK1Hk" text="قبيعة بعلامة متقاطعة" />
+    <string id="Cn8OFyGZ" text="رأس فأس حرب نوردية عريضة محفورة" />
+    <string id="csDsLYcZ" text="رأس رمح كليل مزخرف بالذهب" />
+    <string id="czT4WJp8" text="نصل محزز موشى بالرموز الرونية" />
+    <string id="De7strfo" text="مقبض طويل معقد مكسو بالجلد" />
+    <string id="DLGDKvtq" text="رأس رمح الوارغ العريض" />
+    <string id="DMYgWy75" text="قبيعة على شكل ساعة رملية" />
+    <string id="dnOb7o37" text="رأس فأس رمي قتالية نوردية" />
+    <string id="e3ep9E0Y" text="واقية مقعرة ذهبية" />
+    <string id="eansSAbN" text="قبيعة سيف عريض قصير" />
+    <string id="enUe9xpC" text="قبضة جلدية مزخرفة بالذهب" />
+    <string id="F9kNL44V" text="قبيعة الشمس المتوهجة" />
+    <string id="fEsH0AYt" text="نصل قصير منقوش بالرونات" />
+    <string id="FL9QagP3" text="نصل مخدد مطرز" />
+    <string id="fMatUQZ8" text="قبيعة الموجة" />
+    <string id="FtNa0dZi" text="واقية ذات فرعين" />
+    <string id="ftqk5Ogn" text="قبيعة أيول" />
+    <string id="fWvddvx0" text="مقبض مقوى ملفوف بالجلد" />
+    <string id="G0HMjFEO" text="مقبض ساطور قطاع الطرق" />
+    <string id="GzdCCET4" text="واقية جنبية عاجية" />
+    <string id="H8RwQB3u" text="رأس رمح طويل" />
+    <string id="hE9vlEJR" text="قبضة جلدية مشدودة بالذهب" />
+    <string id="hk3UEtaa" text="مقبض معقد خفيف" />
+    <string id="hkzD5lfa" text="رأس فأس نوردية مجوفة بيدين" />
+    <string id="IZqhY4Vs" text="رأس فأس معركة نوردية محفورة" />
+    <string id="J5wylxDE" text="رأس رمح مزخرف على شكل ورقة" />
+    <string id="jn4rCGMK" text="قبيعة مخططة" />
+    <string id="JOyMcqZu" text="رأس فأس معركة نوردية عريضة محفورة بزخارف معقودة" />
+    <string id="k9blsYJW" text="مقبض منجل القراصنة" />
+    <string id="KaHjmOlu" text="مقبض قصير مقوى ملفوف بالجلد" />
+    <string id="Kjd9E3pB" text="رأس قصير مثقوب على شكل ورقة" />
+    <string id="kjma6Nmi" text="قبضة جلدية ملفوفة" />
+    <string id="klX40yOo" text="واقية مزخرفة" />
+    <string id="Ky1zbM3b" text="واقية رمح الحرس الخاص" />
+    <string id="L1mU3Sl4" text="قبيعة معقودة على شكل صليب مائل" />
+    <string id="L99NU0aG" text="نصل مخدد مزخرف" />
+    <string id="lcbBLXAK" text="نصل منقوش بالرونات" />
+    <string id="LN2YRQnX" text="مقبض معقد طويل" />
+    <string id="lQdYSu7w" text="مقبض قصير معقد ملفوف بالجلد" />
+    <string id="MFCrnMGq" text="واقية ذات جناحين معقوفين" />
+    <string id="mjckrGb0" text="مقبض فأس رمي محفور" />
+    <string id="mK55mQDs" text="قناة رمح طويلة خشنة" />
+    <string id="MV29Zl34" text="واقية رمح الثين" />
+    <string id="n4G7lPZs" text="واقية مطرزة عالية" />
+    <string id="ncqXLbIU" text="قبضة جنبية عاجية" />
+    <string id="ndlfsaz2" text="نصل فأس البارغاست" />
+    <string id="NJsa9Kbl" text="قبيعة جنبية عاجية" />
+    <string id="nMedC0tz" text="نصل سيف نوردي أحادي الحد" />
+    <string id="NYvRbkz2" text="رأس بلطة نوردية" />
+    <string id="O6WvpNuc" text="قبيعة مسننة متعددة الأضلاع" />
+    <string id="o8GAy6OW" text="قبيعة مزخرفة مستدقة" />
+    <string id="o9DAZvcX" text="قبيعة حلزونية" />
+    <string id="oHaLQgLb" text="مقبض فأس مقسى ملفوف بالجلد" />
+    <string id="Or6Bghr1" text="واقية الحصان" />
+    <string id="OsI7ezgm" text="جلد ملفوف معكوسا" />
+    <string id="PhDBPZiJ" text="رأس رمح مغطى" />
+    <string id="pPwzfncO" text="قبضة حمراء بحلقات حديدية" />
+    <string id="Q1qLQzah" text="قبيعة منقوشة بالرونات" />
+    <string id="qDGTBpcu" text="نصل مخدد مزخرف" />
+    <string id="qfr5mXzY" text="واقية ذات جناحين قصيرين" />
+    <string id="QrOt7B1k" text="قبيعة على شكل قلنسوة" />
+    <string id="rEmeXd0p" text="مقبض فأس البارغاست" />
+    <string id="TbXnhpzO" text="نصل نوردي عريض" />
+    <string id="TnKWL9LG" text="رأس رمح الحرس الخاص المزخرف" />
+    <string id="TriXQK01" text="نصل طويل مخدد منقوش بالرونات" />
+    <string id="TuHixCin" text="مقبض فأس رمي قصير" />
+    <string id="TuzO0Irm" text="رأس فأس معركة نوردية محفورة بزخارف معقودة" />
+    <string id="u5JubAYN" text="رأس رمح كليل مزخرف" />
+    <string id="uigCyRXb" text="واقية جنبية داكنة" />
+    <string id="uLtCPJNV" text="نصل عريض المجرى" />
+    <string id="uqdH87R7" text="مقبض فأس بيدين أقصر" />
+    <string id="uUbmNuHS" text="واقية قرنية نوردية" />
+    <string id="UupDebkq" text="رأس رمح طويل عريض" />
+    <string id="UxQQkFWb" text="مقبض فأس مقسى بيدين" />
+    <string id="UYv5rwjs" text="رأس رمح رمي نوردي مزخرف" />
+    <string id="VBVzLoav" text="واقية مقعرة ذات عقد" />
+    <string id="vMLif4jE" text="مقبض خفيف ملفوف بالجلد" />
+    <string id="VqSqC63z" text="نصل عريض طويل المجرى" />
+    <string id="VRjBxWn7" text="رأس فأس رمي كليل مزخرف" />
+    <string id="vW0H5fEQ" text="نصل عريض قصير" />
+    <string id="W0JwCkUo" text="رأس صولجان قطاع الطرق" />
+    <string id="W55gdLwu" text="رأس فأس رمي نوردية مزخرفة" />
+    <string id="wCMEwB0k" text="واقية نوردية قصيرة" />
+    <string id="wf0A2FJ7" text="رأس أتغير كليل" />
+    <string id="whxt5bTa" text="رأس فأس مزخرفة بيد واحدة" />
+    <string id="wk0uDFv7" text="نصل نوردي عريض الحد" />
+    <string id="WRrPvWQM" text="رأس فأس رمي نوردية" />
+    <string id="WXpFz7b2" text="رأس رمح الثين" />
+    <string id="wy0Qz6cC" text="رأس فأس مجوفة مزخرفة" />
+    <string id="wyZZubdO" text="قبضة مطرزة مشدودة" />
+    <string id="X5GLRGDE" text="واقية حديدية متدلية" />
+    <string id="xizb5Qyk" text="رأس فأس معركة نوردية كليلة محفورة" />
+    <string id="XJhUOn1p" text="رأس أتغير نوردي" />
+    <string id="xnbC1CuV" text="مقبض فأس نوردية" />
+    <string id="yUq0E46B" text="قبيعة منقطة" />
+    <string id="yVqYzbrb" text="قبضة جلدية معقودة" />
+    <string id="YxSoltPt" text="قبيعة ثقيلة بشفرات" />
+    <string id="yz4AZdHr" text="قبيعة محفورة على شكل ساعة رملية" />
+    <string id="z6SHs9JU" text="قبضة خشبية نوردية" />
+    <string id="z9UlwqbJ" text="رأس فأس نوردية بيدين" />
+    <string id="ZajBL3fg" text="واقية ذهبية ذات عقد" />
+    <string id="ZI9OXDEf" text="قبيعة الشمس المتوهجة الداكنة" />
+    <string id="ZiKyZMMa" text="رأس رمح مزخرف بالذهب" />
+    <string id="ZJYaskIQ" text="قبيعة مستدقة مزخرفة على شكل ورقة" />
+    <string id="zk6V1L31" text="رأس رمح قصير ذو عقد" />
+    <string id="ZzGk0Szl" text="قبيعة منحوتة على شكل بيضة" />
+  </strings>
+</base>

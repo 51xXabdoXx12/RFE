@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1CCSLaXG" text="شريف" />
+    <string id="2LhoHBb4" text="متعال بعيد" />
+    <string id="2oLzxPGu" text="عدواني يطلب من الناس الكثير" />
+    <string id="3ojhI49j" text="جليدي" />
+    <string id="4Kb43rdf" text="وفي" />
+    <string id="52I465OW" text="طموح مخادع" />
+    <string id="5L4ox55u" text="دائما أول من يضع عنق{?NOTABLE.GENDER}ها{?}ه{\?} على المحك في سبيل القضية" />
+    <string id="5ogR7oUW" text="نبيل كريم" />
+    <string id="6okDQlyn" text="حذر" />
+    <string id="6tOrCXWu" text="يرعى من أحسنوا خدمت{?NOTABLE.GENDER}ها{?}ه{\?}" />
+    <string id="85SsQ1xA" text="لا يؤتمن" />
+    <string id="8aAbnMIo" text="متعال" />
+    <string id="8D5Lx2LY" text="رقيق القلب" />
+    <string id="9bUlUrVI" text="ضار قاس" />
+    <string id="A27HuUiz" text="جسور" />
+    <string id="aDkmS7iN" text="من الصنف الذي يتصرف دون تفكير" />
+    <string id="AgE2Wffg" text="صديق وفي لكنه عدو خطير" />
+    <string id="aLO7V5ZZ" text="{?NOTABLE.GENDER}إنها صادقة، لا سبيل إلى إنكار ذلك، لكن قلبها{?}إنه صادق، لا سبيل إلى إنكار ذلك، لكن قلبه{\?} من حجر" />
+    <string id="bSQF8nac" text="طموح" />
+    <string id="bYa051Bs" text="ماكر عدواني طموح" />
+    <string id="CaSahkj4" text="عديم الشرف من كل وجه" />
+    <string id="CUR5ZZtd" text="عادل لكنه لا يرحم" />
+    <string id="Dkmja15D" text="لا يؤتمن جانبه." />
+    <string id="Dz3kGpkM" text="مجنون شرير، ومعرفته خطر" />
+    <string id="dZ7OtsDv" text="حذر لكنه أهل للثقة" />
+    <string id="etdkWOLn" text="ماكر" />
+    <string id="euinlzab" text="هياب" />
+    <string id="fgkQSbUE" text="شيء من الوغد، لكن بقلب من ذهب" />
+    <string id="FNzGHbvb" text="عرضة لنوبات غضب خطيرة" />
+    <string id="GMMg8AwD" text="لا يرحم" />
+    <string id="gZMm5J4u" text="لا يتعجل أبدا... ولديه دائما خطة" />
+    <string id="hFtm7jZT" text="تقليدي إلى أبعد حد" />
+    <string id="HNoD0Xcw" text="شجاع، لكنه سريع الغضب لا يغفر" />
+    <string id="HTBQ3E3Q" text="كريم مع أصدقائه" />
+    <string id="isnEHNXl" text="يدافع عما {?NOTABLE.GENDER}تؤمن{?}يؤمن{\?} به" />
+    <string id="jFLPNGdH" text="شجاع شريف" />
+    <string id="jqiKsw34" text="ماكر لكنه رقيق القلب" />
+    <string id="JWTKNySw" text="شحيح" />
+    <string id="KFvms0sR" text="رجل يستمتع بالمخاطر المحسوبة" />
+    <string id="kKFLfWbJ" text="متزمت" />
+    <string id="KxjSILpL" text="من الصنف الذي يغتنم كل فرصة" />
+    <string id="L3b9ZsLs" text="مبذر" />
+    <string id="LCs7NMyz" text="لن تجد هذا يندفع إلى الخطر" />
+    <string id="LfmWyPEk" text="تقليدي" />
+    <string id="LtBwSe0J" text="طيب مراع لغيره، وإن قال بعضهم إنه رقيق القلب" />
+    <string id="mH8FHX9r" text="حذر لكنه خطير" />
+    <string id="MoQbaOOk" text="قاس ماكر" />
+    <string id="MVnA7tkN" text="شريف، غضوب قاس، لا يقدر على نقض يمين ولا على غفران إهانة" />
+    <string id="mWkCWB6j" text="طيب لكنه حذر" />
+    <string id="nnDG8Ryc" text="شجاع لكنه عنيد" />
+    <string id="NOEYSbeR" text="شريف، لكنه عنيد قاس" />
+    <string id="nYHM3bmc" text="شجاع لكنه رحيم" />
+    <string id="OuXZbyeS" text="منتبه، حريص على مكافأة أتباعه الأوفياء" />
+    <string id="OwOdbwc5" text="يندفع أحيانا دون تفكير" />
+    <string id="peI78GmJ" text="لست أدري ما أظن بذاك..." />
+    <string id="ppTLY8tm" text="عادل صادق، لكنه جحود" />
+    <string id="PW3Ya1AQ" text="سيئ الطبع" />
+    <string id="Q3TaYO39" text="من الصنف الذي يجتهد ليكون عادلا منصفا" />
+    <string id="QtcN7aEk" text="جسور طموح" />
+    <string id="qXwYcJHa" text="كريم الخلق طيب" />
+    <string id="QzNHs8Ch" text="متقد شجاع، وإن كان أحيانا لا يحسب لعواقب الأمور حسابا" />
+    <string id="RaecCLdK" text="شجاع كريم، نعم الصديق" />
+    <string id="Raq3TcUa" text="مراع لغيره" />
+    <string id="raQIsPly" text="يرأف بأعدائه لكنه يغفل عن أصدقائه" />
+    <string id="rarG5Bqa" text="معين" />
+    <string id="S6XcP7Wz" text="لا صديق خير منه، ولا عدو شر منه" />
+    <string id="tc1PuNa8" text="وفي لأصدقائه، لكنه أيضا قاس مخادع" />
+    <string id="TGQD4r5Z" text="شهم" />
+    <string id="UoYPTOPV" text="غدار، لكنه على الأقل ليس قاسيا" />
+    <string id="URWSOAfG" text="سادي" />
+    <string id="Vis2eo0Y" text="فيه نزعة قسوة، لا سبيل إلى إنكارها" />
+    <string id="VnaT2Ipq" text="طيب" />
+    <string id="VujjcI1C" text="ذلك قلبه طيب، لا سبيل إلى إنكاره" />
+    <string id="WAzdB4DL" text="ذكي ماكر" />
+    <string id="WbyybDP6" text="لا يذكر دائما من أسدوا إلي{?NOTABLE.GENDER}ها{?}ه{\?} خدمة طيبة" />
+    <string id="wVfZh5eN" text="ذو طبع حاد خطير" />
+    <string id="XPU5mqSi" text="داهية" />
+    <string id="xSbcea2l" text="غير موثوق" />
+    <string id="Y8WpovVO" text="كريم الخلق لكنه حذر" />
+    <string id="YeK2rAWJ" text="قاس" />
+    <string id="yl2q8dL8" text="عديم الرحمة" />
+    <string id="Yyw81AGG" text="ودود لكنه مخادع" />
+    <string id="znOeRtlb" text="متآمر" />
+  </strings>
+</base>

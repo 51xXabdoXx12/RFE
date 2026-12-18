@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0Adm7TeO" text="غافنير" />
+    <string id="1Alpz1mR" text="كاوتاس" />
+    <string id="2mlYNDoT" text="فيسترون" />
+    <string id="2yt38osY" text="أورفي" />
+    <string id="33bHPbav" text="غودرينيا" />
+    <string id="3XCiPBLk" text="هفانا" />
+    <string id="5JO7SHD5" text="غريكا" />
+    <string id="6Kc65gnH" text="سفورني" />
+    <string id="7bGRPCZi" text="أورثوغار" />
+    <string id="8vMGPtuR" text="نياسنير" />
+    <string id="abfuHxOs" text="غونيادريد" />
+    <string id="b9pW9P9W" text="ميالريك" />
+    <string id="BA605r19" text="فولبيورن الجائع" />
+    <string id="bcbvVlaM" text="فيثارسورا" />
+    <string id="bCgNK0RF" text="هرالسا" />
+    <string id="boFlTtyJ" text="مورين" />
+    <string id="bu3FcTZv" text="توفيريك" />
+    <string id="c1iJYS9E" text="توفسيا" />
+    <string id="Cz1gS50V" text="ستوهريث" />
+    <string id="eyqaT2Sn" text="ألسا" />
+    <string id="GLDbrLoH" text="إلريكا" />
+    <string id="h7O4j2gF" text="أوتفار" />
+    <string id="h8IIiZMW" text="أغرينيا" />
+    <string id="iSkRKcJl" text="أونيورت" />
+    <string id="IvNVLWem" text="كيارفون" />
+    <string id="IwDY5a1I" text="أولفيرينيا" />
+    <string id="J5KgNrto" text="غورنلاوتير" />
+    <string id="j5MT4gUM" text="هورغار" />
+    <string id="jrf0UWHv" text="إيفينيا" />
+    <string id="JSCaSzyL" text="سفالسا" />
+    <string id="K6slCnTc" text="تريفن" />
+    <string id="kiFHfVpB" text="دريفانا" />
+    <string id="Klyk4sd5" text="هايمكير" />
+    <string id="kojLBSum" text="ليليان" />
+    <string id="KQ3Jl82E" text="أولفيرا" />
+    <string id="lvqxpSFS" text="فولثير" />
+    <string id="mFuRer2G" text="بيورغير" />
+    <string id="mwFbN6H6" text="فالموا" />
+    <string id="mXtXNspg" text="هالثدار" />
+    <string id="ndmUHHxN" text="أنله" />
+    <string id="oAh569DX" text="سكاثيا" />
+    <string id="Pkm5gsX0" text="داغفي" />
+    <string id="sday8nvl" text="غولسيف" />
+    <string id="sfrs2VST" text="يارمينيا" />
+    <string id="soGMWeHU" text="سيدونريك" />
+    <string id="SyAcaoYh" text="إنغفار" />
+    <string id="tKIM6Ad1" text="مورغونيا" />
+    <string id="ua3O1sqi" text="بيولابلوم" />
+    <string id="vNDpJ2kw" text="ألريكا" />
+    <string id="w7GJ8i1D" text="إيريدرون" />
+    <string id="wvcuOHCa" text="كارليك" />
+    <string id="XNNngM7Z" text="إيلفيا" />
+    <string id="z0YNlEJl" text="غاوتغار" />
+  </strings>
+</base>

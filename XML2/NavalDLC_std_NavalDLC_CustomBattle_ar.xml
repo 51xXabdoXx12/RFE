@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="3oDQHZrf" text="غارة بحرية" />
+    <string id="bbwr1vdO" text="قوة الريح" />
+    <string id="CFUowjPd" text="اتجاه الريح" />
+    <string id="d3WMrFKo" text="غير متاح في نمط اللعب المحدد" />
+    <string id="EQLbYxec" text="عدد الطاقم" />
+    <string id="fNyb979i" text="يجب أن تكون هناك سفينة واحدة على الأقل" />
+    <string id="JaFgzRhS" text="{AMOUNT} من الجنود في الاحتياط" />
+    <string id="M0Fiya6u" text="نحو المهاجم" />
+    <string id="MC7KdXJm" text="أنواع السفن التالية غير مؤهلة لنمط اللعب المحدد: {INELIGIBLE_SHIPS}" />
+    <string id="nkIeNadI" text="قد تكون السفن ناقصة الطاقم!" />
+    <string id="OjOsvTkT" text="نحو الجانب" />
+    <string id="On45SbIp" text="إخلاء السفينة" />
+    <string id="VpQVzOiV" text="محدود في نمط اللعب المحدد" />
+    <string id="vz4kmcdI" text="نحو المدافع" />
+    <string id="windstrengthmild" text="معتدلة" />
+    <string id="windstrengthstormy" text="عاصفة" />
+    <string id="windstrengthstrong" text="قوي" />
+    <string id="windstrengthweak" text="ضعيفة" />
+    <string id="zbkzFaWE" text="تغيير درجة التحسين" />
+  </strings>
+</base>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="6WbkldyD" text="محتطب" />
+    <string id="7dW5m6Xa" text="مزرعة ماشية" />
+    <string id="dIBuwAhe" text="مزرعة توابل" />
+    <string id="EBO1FIC9" text="مزرعة أغنام" />
+    <string id="hopZmzBi" text="إسطبل السهوب" />
+    <string id="hPq4vD4Z" text="إيقاف المشروع" />
+    <string id="NWUTYDQ0" text="معبد" />
+    <string id="OSron4OZ" text="مصيد أسماك" />
+    <string id="pYY1UNgS" text="حفرة طين" />
+    <string id="vPt1OF30" text="إسطبل الصحراء" />
+    <string id="Xj8gsFrW" text="مزرعة حرير" />
+    <string id="zzQdNpXw" text="إسطبل" />
+  </strings>
+</base>

@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="04gFKwY1" text="حسنا، إن رأيت أحدا كهذا فأعلمني." />
+    <string id="07qBenIW" text="إبريق من الجعة" />
+    <string id="07QlFlXK" text="طبق من الرنجة" />
+    <string id="09PJ02x6" text="مرحبا. لا بد أنك من أولئك اللوردات الذين يجوبون هذه الأرض على خيولهم، يتهافتون على الثروة والسلطة. ترى ما الذي ترجو نيله من هذه الأشياء..." />
+    <string id="0aGYre5B" text="وصل {LEADER.LINK} إلى {ARMY_NAME}." />
+    <string id="0dlDkkJV" text="أخفقت في العثور على الجاسوس، وقد خاب أمل {QUEST_GIVER.LINK}." />
+    <string id="0enbhess" text="شكرا لك. أنا واثق أن رجالك يستحقون ما يتقاضون." />
+    <string id="0fp67gxl" text="طاب يومك." />
+    <string id="0hXofVLx" text="لا تقلق، سأحضرها." />
+    <string id="0NxiTi8b" text="لم ترغب في اقتسام الغنيمة، فغدرت بالتاجر وزعيم العصابة كليهما." />
+    <string id="0qc11kmz" text="طبق من فطائر لحم الضأن" />
+    <string id="0RCdPKj2" text="نعم، {?QUEST_GIVER.GENDER}ستحزن{?}سيحزن{\?} على الأرجح، لكن ليس للسبب الذي تظنه. اسمع، ثمة وعد من {QUEST_GIVER.LINK} بتزويجي لأحد أبناء {?QUEST_GIVER.GENDER}حلفائها{?}حلفائه{\?}، وهذا سيقضي على {?QUEST_GIVER.GENDER}خططها{?}خططه{\?}. هذا صحيح." />
+    <string id="0RTwaPBJ" text="أتحدث إلى كثير من الناس. وبالطبع، لأنني أدين بالولاء إلى {QUEST_GIVER.NAME}، فإنني أترصد الجواسيس دائما. لكنني لم أر أحدا كهذا." />
+    <string id="0sPTRh6L" text="الفوز بالقتال" />
+    <string id="0UUCTaEj" text="نسمع شكاوى كثيرة عنك مؤخرا. خير لك أن تحسن سلوكك وإلا نلت جلدا مبرحا." />
+    <string id="0Wg00sfN" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. سننطلق فورا." />
+    <string id="0YJGvJ7o" text="عليك أن تغادر الآن." />
+    <string id="108Dchvt" text="توقفوا! لا حاجة لمزيد من القتال. لا خلاف بيننا وبينك، فقد أخذت العدالة مجراها." />
+    <string id="15UCTrNA" text="لا خيار لي، أليس كذلك؟ حسنا، لص شريف خير من خائن! لنطرح{?PLAYER.GENDER}ها{?}ه{\?} أرضا." />
+    <string id="1auLEn9y" text="اسمع يا {?PLAYER.GENDER}امرأة{?}رجل{\?}، لا شك أن الأوقات عصيبة، لكنني أريدك أن تمضي في سبيلك. ستنفر زبائني." />
+    <string id="1bzdDYoO" text="كل بيادق الذكاء الاصطناعي محاصرة. ستزال إحدى بيادق اللاعب لإتاحة حركة" />
+    <string id="1esi62Zb" text="حسنا، نحب أن تكون البطولات لا تنسى. لذا يجمع الرعاة أموالهم ويشترون جائزة يظل الناس يتحدثون عنها في الأسواق أسابيع. نصل مرصع بالجواهر مثلا، أو حصان حرب أصيل. شيء يفخر البطل باقتنائه." />
+    <string id="1FbydhBb" text="بل يروقني الثراء والسلطة." />
+    <string id="1ieLd5qq" text="أخبرك أهل المدينة أن الجاسوس لا يحمل ندوبا مميزة ولا علامات أخرى في وجهه." />
+    <string id="1jExD58d" text="علمت من {QUEST_GIVER.LINK}، أحد تجار {SETTLEMENT_NAME}، أن {?QUEST_GIVER.GENDER}ابنتها{?}ابنته{\?} {TARGET_HERO.NAME} إما اختطفت أو فرت مع وغد من أهل البلدة. وقد وافقت على البحث عنها وإعادتها إلى {SETTLEMENT_NAME}. إن لم تجد أثرهما عند خروجك من المستوطنة، فعليك زيارة القرى القريبة من {SETTLEMENT_NAME} بحثا عن أدلة وآثار للخاطف." />
+    <string id="1MaECke2" text="كثيرون يقنعون أنفسهم بأنهم لا يريدون السلطة إلا لفعل الخير، ومع ذلك يطلبونها لذاتها. والسبيل الوحيد لتتيقن أنك لا تشتهي السلطة هو أن تتخلى عنها." />
+    <string id="1NSRPYZt" text="أنا عابر سبيل فحسب. ما الذي يجري هنا؟" />
+    <string id="1Pc0SXXL" text="ملء طاقة الصناعة" />
+    <string id="1rCk6xRa" text="حسنا إذن... ما دمت تسأل،" />
+    <string id="1yEyUHJe" text="أرجو حقا أن يستعيد رجالك صك ملكيتي. أقسم باسم أبي ألا أقامر بعد اليوم أبدا." />
+    <string id="1YGgXOB7" text="همم... أتظن أن حكم شوارع مدينة أمر سهل؟ أنت تستخف بنا. والآن، بشأن المال." />
+    <string id="22nahm29" text="خسرت المعركة ضد قافلة التاجر وأخفقت في مساعدة {QUEST_GIVER.LINK}." />
+    <string id="28lLrXOe" text="اطلعت من {ISSUE_GIVER.LINK} على خطة لسرقة {TARGET_MERCHANT.LINK}. ووافقت على إرسال رفيقك مع {TROOP_COUNT} رجلا ليقود الكمين. سيعودون بعد {RETURN_DAYS} أيام." />
+    <string id="2AGIxoUN" text="علمت {MOTHER}، من أفراد عشيرتك، للتو أنها حبلى." />
+    <string id="2aXYYNBG" text="أجئت لتقص شعرك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}؟ مظهر جديد ليوم جديد؟" />
+    <string id="2dL6j8Hp" text="أتريدين الزواج من جثة؟ لأنني سأقتل حبيبك إن لم تصغي إلي." />
+    <string id="2eydhtcz" text="{PRISONER_NAMES} {?IS_PLURAL}مسجونون{?}مسجون{\?} هنا حاليا." />
+    <string id="2fbLBXtT" text="«على درب الحيتان مضت مسرعة{newline}يقودها الموتى{newline}والغيوم السود تتبع أثرها»" />
+    <string id="2Fxva3RY" text="لا أتلقى الأوامر من أمثالك." />
+    <string id="2g03vuC7" text="تحديد المعسكر الرئيسي" />
+    <string id="2haJj9mp" text="نعم، لكن علي أن أعالج بعض المشكلات الأخرى قبل أن أقود القافلة." />
+    <string id="2ihQeId5" text="دعت {CALLING_KINGDOM} مملكتك إلى الحرب على {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="2iVytG2y" text="لم أقتنع. سأحمي المتهم إلى أن تعود إلى رشدك." />
+    <string id="2lgkL9db" text="بالطبع، فقد استخدمت الجواسيس بنفسي. لكن إن كان مشارك في البطولة يسأل عن حال الحامية والأسوار، وهي أمور لا تعني أي مسافر شريف، فبهذا وبالمعلومات الخاصة التي بلغتني أظننا سنظفر برجلنا. لا بد أن الجاسوس مختبئ في {SELECTED_SETTLEMENT}. حين تصل إلى هناك ابدأ باستجواب أهل المدينة." />
+    <string id="2Lj0WkSF" text="أصبح {COMPANION.NAME} {?COMPANION.GENDER}نبيلة{?}لوردا{\?} في {KINGDOM}." />
+    <string id="2luygc8o" text="همم، أظن ذلك. ينسيني كل هذه المشكلات التي علي التعامل معها." />
+    <string id="2LW2jWuG" text="يفترض أن لديك الآن من الأدلة ما يكفي لكشف الجاسوس. قد تجد المشاركين في البطولة يتسكعون في الأزقة مع البلطجية المحليين. اعثر عليهم وتحدث إليهم." />
+    <string id="2nFBTmao" text="أثمة سبيل آخر لحل هذا غير السؤال هنا وهناك؟" />
+    <string id="2OmrHVjp" text="خرجت {QUEST_SETTLEMENT} من ملكية {QUEST_GIVER.LINK}. وألغي عقدك معه{?QUEST_GIVER.GENDER}ا{?}{\?}." />
+    <string id="2P3UJ8be" text="تسأل في أرجاء القرية إن كان أحد قد رأى {TARGET_HERO.NAME} أو أشخاصا مريبين برفقة شابة.{newline}{newline}يقول القرويون إنهم رأوا شابا وشابة يدخلان على الخيل في الصباح الباكر. اشتريا بعض المؤن ثم مضيا خببا نحو {TARGET_VILLAGE}." />
+    <string id="2PEKd3Sz" text="في الحقيقة، غيرت رأيي. ألغ الطلب..." />
+    <string id="2VRTPyZY" text="{SETTLEMENT} لك." />
+    <string id="2WI066bI" text="نمر نمر قد قتلوه، مات في قفص بني قلد.{newline}كل النساء ينحن عليه، وكل الأزواج تنفسوا الصعداء." />
+    <string id="2WnruiBw" text="أعرف واحدة تبدأ في {CLOSEST_TOURNAMENT}. ستلحق بها إن أسرعت بما يكفي." />
+    <string id="2ynnnR4c" text="أفضل أن تبقى الصعوبة على حالها." />
+    <string id="31oG5njl" text="أنت حاد الذهن. ستحسن مملكتنا صنعا إن استمعت إلى آرائك في الأمور المهمة." />
+    <string id="349mwgWC" text="بالتأكيد. اللعبة الجيدة تبقي العقل يقظا ونشيطا." />
+    <string id="35w6g8gM" text="أخبرني المزيد. ما خطب الرجل؟" />
+    <string id="3buSOoHl" text="اغرب عني!" />
+    <string id="3BvfOe1y" text="حسنا إذن. إن قبضت على المزيد وأردت أن تتخلص منهم عندي، فأنت تعرف أين تجدني..." />
+    <string id="3E1XVyGM" text="ستفقد ملكية الزقاق." />
+    <string id="3FvGk8k6" text="مستوطنتك {SETTLEMENT} تحت حصار {PARTY} من {FACTION}!" />
+    <string id="3FzBTb3w" text="شكرا على هذه المعلومات. كانت {COMPANION_INQUIRY_COST}{GOLD_ICON} أنفقت في محلها." />
+    <string id="3hv4P5OO" text="أتود تمضية الوقت بجولة من {GAME_NAME}؟" />
+    <string id="3kHmtbVZ" text="ما فعله زوجي كان خطأ، لا ينكر ذلك. لكنهم شنقوه، فماذا أفعل الآن؟ أيحمل أولاده وزره؟" />
+    <string id="3n1KRLpZ" text="«حبيبي بعيد{newline}لا أدري أين{newline}لعل الرياح تخبرني»" />
+    <string id="3oaVUNdr" text="أرجو ألا تندم على قرارك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="3sfjBnaJ" text="الهدوء يعم. هدوء أكثر من اللازم. لا يدوم الهدوء هنا طويلا أبدا." />
+    <string id="3tmXBpRH" text="أنت محق. لا أستطيع فعل هذا. سأعود إلى عائلتي." />
+    <string id="3UX334MB" text="همم... حسنا. آسف على المقاطعة." />
+    <string id="3wb2dCfz" text="سيكون جاهزا حالا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="3wzCrzEq" text="ارتفع مستوى {HERO.NAME}." />
+    <string id="3XimdHOn" text="كيف أعرف أنه لا يجبرك على قول ذلك؟" />
+    <string id="3zZ8ZIca" text="تبا للصيف. لا أستطيع النوم ليلا من شدة الحر. والآن يقولون إن البئر توشك أن تجف..." />
+    <string id="45llLiYG" text="كيف ستساعدني؟ أستحميني؟" />
+    <string id="46Q5MQHK" text="كان الحصاد شحيحا. سيكون الشتاء عجافا والربيع قاسيا. احفظ كلامي." />
+    <string id="4aiabOd4" text="كنت أعلم أنك {?PLAYER.GENDER}امرأة عاقلة{?}رجل عاقل{\?}." />
+    <string id="4CFOH0kB" text="ما زلت غير متيقن من كل هذا، لكن أظنك محقا في أنه لا خيار كثيرا أمامي. هيا ننهي هذا الأمر." />
+    <string id="4hDu8rDF" text="أفكر في شخص آخر." />
+    <string id="4HokUcma" text="ستندم على حشر أنفك في أمور لا تعنيك!" />
+    <string id="4IHRAmnA" text="حسنا. أنا بانتظار رسولك." />
+    <string id="4KvAwfEZ" text="إعطاء 10 خيول حرب" />
+    <string id="4mwSvCgG" text="نعم سأفعل. هيا، سآخذك معي إلى {TARGET_NOTABLE.NAME} لنحل هذه المشكلة سلما." />
+    <string id="4QfQBi2k" text="الفوز بقتال الزقاق" />
+    <string id="4QNycK7T" text="العودة" />
+    <string id="4Slck7UB" text="إذن، سمعت من {RANDOM_RELATIVE} أنه حمل بعض {._}{PLURAL(ITEM_NAME)} إلى {TOWN_NAME} وربح {PRICE_DIFF}{GOLD_ICON}." />
+    <string id="4tY23HWb" text="بالطبع. أنا مرحب بي في كل بلاط في كالراديا، وقليلون من يقدرون على قول ذلك! لذا احرص دائما على أن تخبئ جرة من الدنانير مدفونة في مكان ما، وخادما وفيا يستطيع العثور عليها على عجل." />
+    <string id="4upBpsnb" text="حسنا. أنا معكم." />
+    <string id="4vAbAIqi" text="حسنا. أظنني فهمت." />
+    <string id="4xtBNkjN" text="للأسف لا أسمح بالمراهنة إلا حين ألعب بكامل مهارتي. عليك أن ترفع مستوى الصعوبة." />
+    <string id="4zdyeTGn" text="غادر {COMPANION.NAME} عشيرتك." />
+    <string id="4zf1lg6L" text="يمكنني الذهاب بنفسي، أو إرسال رفيق." />
+    <string id="56ynu2bW" text="نعم يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="5a6KlSXt" text="لدي مشكلة. قريبي الشاب {PRODIGAL_SON.LINK} ذهب إلى المدينة ليلهو بالشراب والنساء والقمار. كثير من الشبان يفعلون ذلك، لكن يبدو أنه كان متهورا بعض الشيء. والآن يبعث خبرا أن عليه دينا كبيرا لصالح {TARGET_HERO.LINK}، أحد زعماء العصابات في مدينة {SETTLEMENT_LINK}. وهؤلاء الأوغاد يحتجزونه «ضيفا» في دارهم حتى يسدد أحد دينه." />
+    <string id="5aDlmdmb" text="لا... لا. هذا لا يعقل." />
+    <string id="5bIpeW9X" text="زقاقك في {SETTLEMENT} يتعرض لهجوم من العصابات المجاورة. ما لم تهب لنجدته فستخسر الزقاق خلال {RESPONSE_TIME} أيام." />
+    <string id="5bRQ0gt7" text="كم رجلا تحتاج لذلك؟ أريد عن كل رجل 100{GOLD_ICON}." />
+    <string id="5EXL1MiE" text="أحيانا أشعر برغبة في الفرار للالتحاق بأولئك النساك على جبل إريثريس وطرح همومي ورائي. والأفضل من ذلك أن يذهب إليه بعض هؤلاء اللوردات العظام، فيعتزلوا ويقضوا بقية أيامهم في الشمس، لا يخشون قطع رؤوسهم ولا الغدر بهم، ولن يحتاجوا إلى فرض الضرائب علينا. سيكون ذلك خيرا للجميع." />
+    <string id="5hbSkbQg" text="ملف الحفظ هذا من إصدار للعبة أقدم من e1.7.0. يرجى تحويل إصدار اللعبة إلى e1.7.0 وتحميل ملف الحفظ ثم حفظ اللعبة، ليعمل بعدها على الإصدارات الأحدث من e1.7.0." />
+    <string id="5jW4FVDc" text="مرحبا بك في صفوفنا إذن. لنقتل هؤلاء الأوغاد!" />
+    <string id="5NljlbLA" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?} الكريم، شكرا لك." />
+    <string id="5om6Wv1n" text="بعد استجواب بعض الناس في المدينة، علمت أن الجاسوس ملتح." />
+    <string id="5puy0Jle" text="يطلب {ISSUE_OWNER.NAME} من اللاعب مساعدة فرد شاب من العشيرة. يقال إن عليه ديون قمار ضخمة، فاحتجزه زعماء العصابة رهينة. والمطلوب منك استعادته بأي وسيلة ممكنة." />
+    <string id="5R0TauYV" text="لقد انكشف أمرك." />
+    <string id="5RDF3aZN" text="{SALUTATION}... لقد جئت من أجلي!" />
+    <string id="5uXs8pS9" text="إتمام كل مشاريع البناء في {SETTLEMENT_NAME}" />
+    <string id="5W7Kxfq9" text="أفهم. إن كان الأمر كذلك فسأدعك تذهب." />
+    <string id="5ZbsASDx" text="الإمبراطور أرينيكوس كان بخير، نام وفي يده كأس الخمير.{newline}وفي الصباح وجدوه ميتا، وزوجته الآن تحكم مكانه تسلطا!" />
+    <string id="63jJ3GGY" text="إضافة 10 من كل مواد الصناعة" />
+    <string id="64p9ULVu" text="سمعت أن قطاع طرق يتربصون خلف أبعد الحقول. فأين تذهب الضرائب التي ندفعها، أسألك؟ لماذا لا يؤدي رجال {?OWNER.GENDER}السيدة{?}اللورد{\?} {OWNER.LINK} عملهم؟" />
+    <string id="6dDXb4iI" text="أمتأكد أنت؟ إن كنت كذلك، فبوسعنا أن نحزم أمتعتنا وننضم إليك." />
+    <string id="6eHPy57Z" text="انتهى النداء الذي وجهته {CALLING_KINGDOM} إلى مملكتك لخوض الحرب على {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="6f9Hs5zp" text="أنهت عشيرة {CLAN_NAME} عقد ارتزاقها وصارت تابعة ل{NEW_FACTION_NAME}" />
+    <string id="6g8qvD2M" text="لا أستطيع البقاء معلقا هنا إلى الأبد. أسرع." />
+    <string id="6JL4GyKC" text="لا أستطيع الحديث الآن. علي أن أبقي عيني على ما يجري هنا." />
+    <string id="6nIC6i2V" text="لي مريدون يقصدونني بين حين وآخر، ويمكنني أن أبعث أحدهم برسالة إلى ذويك. لعلك تود أن تسمي وريثا؟" />
+    <string id="6OmbzoBs" text="أخبرك {ISSUE_GIVER.LINK}، وهو تاجر من {ISSUE_GIVER_SETTLEMENT}، أن {?ISSUE_GIVER.GENDER}ابنتها{?}ابنته{\?} قد اختفت. فاخترت {COMPANION.LINK} و{REQUIRED_TROOP_AMOUNT} رجلا للبحث عنها وإعادتها، وتتوقع أن ينجزوا هذه المهمة ويعودوا خلال {ALTERNATIVE_SOLUTION_DAYS} يوما." />
+    <string id="6Q4cPOSG" text="أجل، سنفعل." />
+    <string id="6SppoTum" text="نعم؟ ماذا تريد؟" />
+    <string id="6TgRwB2Q" text="إضافة 100 نفوذ" />
+    <string id="6zcG8eng" text="حاولت الدفاع عن {CULPRIT.LINK} لكنك غلبت، فأخذ {NOTABLE.LINK} {?NOTABLE.GENDER}ثأرها{?}ثأره{\?}. لقد أخفقت في حماية {CULPRIT.LINK} كما وعدت {QUEST_GIVER.LINK}، {?QUEST_GIVER.GENDER}وهي{?}وهو{\?} في غضب شديد." />
+    <string id="6zxo4AU9" text="يا له من شرف يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أتسمح لي بدقيقة؟ لعلي أستطيع أن أسدي إليك خدمة." />
+    <string id="79XElnsg" text="ذكر {ISSUE_GIVER_1.LINK} شيئا عن حاجته إلى من يؤدي له عملا. وأظن أن {ISSUE_GIVER_2.LINK} كان يبحث عن أحد." />
+    <string id="7AiP4BwY" text="وعم نتحدث؟ هذا الوغد قتل واحدا من ذوي قرباي، ومن حقنا أن نثأر منه!" />
+    <string id="7B7BhVhV" text="لنر ما الذي ستأتي به..." />
+    <string id="7hlGVkbq" text="{PLAYER.NAME}... لا أدري لماذا ترتدي هذا، ولا أظنني أريد أن أدري. لكنك إن تلفت حولك، فستجد على ما أظن من يستطيع عونك." />
+    <string id="7IxFrati" text="تحياتي يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، كيف أخدمك؟" />
+    <string id="7k03GxZ1" text="ما أطيب التعامل معك. سآمر رجالي بإطلاق سراحه فورا." />
+    <string id="7kn4Jmdl" text="آه، نعم! كانت لدينا أهازيج كهذه حين كنت صغيرا." />
+    <string id="7pH9MzS1" text="إذن تدفع لنا لنقاتل؟ وما الذي تجنيه أنت من ذلك؟" />
+    <string id="7qPda0SA" text="نعم... لدينا مشكلة بالفعل. أحد أقاربي غلبه طيشه في شجار فقتل رجلا من {TARGET_VILLAGE}. عرضنا دفع الدية، لكن أهل القتيل رفضوها بعناد. وتبين أن القتيل من ذوي قربى {TARGET_NOTABLE}، أحد شيوخ هذه الناحية، والآن أقسم رجال {TARGET_VILLAGE} على قتل قريبي." />
+    <string id="7RyXSkEE" text="لا أود أن أكون ذلك الأحمق المسكين المتيم الذي فر مع ابنة {QUEST_GIVER.NAME}." />
+    <string id="7tuyySmq" text="سأبدأ أنا." />
+    <string id="7uFFaSHv" text="يقول بعض الناس الآن إن في طبع {?OWNER.GENDER}سيدتنا{?}سيدنا{\?} {OWNER.LINK} شراسة قط مسلوق. لكني أقول إن أكثر الناس أشرار، ومن الخير أن يشعروا بشيء من الخوف. على أي حال، صار على موائدنا لحم هذه الأيام، ومن ذا الذي يجادل في ذلك؟" />
+    <string id="7v2dMsW5" text="علمت زوجتك {MOTHER} للتو أنها حامل." />
+    <string id="7vqW1CsE" text="اقض على زعيم قطاع الطرق وجنوده." />
+    <string id="7wkHMnNM" text="لعل {AMOUNT}{GOLD_ICON} تعينك على تذكري." />
+    <string id="7WlQ0Twr" text="أصاب {WEAPON} {SETTLEMENT} بعض جنود {BESIEGER}!" />
+    <string id="88Fk9keT" text="أنا واثق أنني أستطيع إنجاز المزيد بمؤن أقل لو كان لدي أمين تموين جيد." />
+    <string id="89b5ao7P" text="لا أملك حاليا 1000 دينار أنفقها على القمار. قد أعود إليك متى جمعت المبلغ المطلوب." />
+    <string id="8bfzW0np" text="لا يزال الأسرى يؤخذون بكثرة، وأهلوهم يدفعون لاستعادتهم. ورجال مثلي يجوبون الإمبراطورية والممالك المحيطة طولا وعرضا، يقتنون الأسرى ويراسلون ذويهم طلبا لفدية مناسبة." />
+    <string id="8bnlS0IV" text="الحرث والبذر... أمامنا أسابيع كثيرة من ذلك بعد." />
+    <string id="8CW2y0p3" text="انضم جنود إلى فرقتك" />
+    <string id="8EaCJ2uw" text="ماذا يسعني غير ذلك؟" />
+    <string id="8gmne3b9" text="ليس لي يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، لا. لكني سمعت أحدهم يحدث تاجرا آخر في أمور كهذه. أذكره لأنه كان يحمل إلى جنبه سيفا كريه المنظر." />
+    <string id="8hNYr2VX" text="كنت مارا فحسب." />
+    <string id="8LghFfQO" text="ساعد {ISSUE_GIVER.NAME} على سلب {TARGET_MERCHANT.NAME} بأن تتظاهر بحراسته." />
+    <string id="8N3cs42a" text="إذن... يقال إن {NOTABLE.LINK} يسعى إلى خفض النفقات في {?NOTABLE.GENDER}متجرها{?}متجره{\?} {.%}{SHOP_TYPE}{.%}. ويقولون إن{?NOTABLE.GENDER}ها تقتطع{?}ه يقتطع{\?} من أجور الرجال يمينا وشمالا." />
+    <string id="8NDuezga" text="كنت أتحدث إلى {RANDOM_RELATIVE}، فأخبرني أنه اشترى بعض {._}{PLURAL(ITEM_NAME)} من هنا بثمن بخس وحملها إلى {TOWN_NAME}، وقال إنه ربح {PRICE_DIFF}{GOLD_ICON} في كل واحدة." />
+    <string id="8SK2BZum" text="لقد طهرت زقاقا كان لزعيم عصابة. والآن، إما أن تستولي عليه لمنفعتك، أو تتركه خاليا عونا للمدينة. ولتملك زقاقا، عليك أن تعين فردا مناسبا من عشيرتك وبعض الجنود لحراسته. سيدر ذلك الدنانير على عشيرتك، لكنه سيرفع سجلك الإجرامي أيضا." />
+    <string id="8Wy1OCsr" text="أصاب {WEAPON} {BESIEGER} سور {SETTLEMENT}!" />
+    <string id="8XM8CHIm" text="شقيق الزوج" />
+    <string id="91x5mjXa" text="أنت! أظننت أنك تستطيع خداعنا بارتداء هذه السخافات؟ إلى الزنازين، حتى نقرر ما نصنع بك!" />
+    <string id="92sbq1YY" text="لست طفلا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}! استل سلاحك! أتحداك إلى المبارزة!" />
+    <string id="94WRYoQp" text="أخبرك {?QUEST_GIVER.GENDER}السيدة{?}اللورد{\?} {QUEST_GIVER.LINK} من {QUEST_SETTLEMENT} بشائعات عن جاسوس متنكر بين حضور البطولة، فوافقت على تولي الأمر بنفسك. ويعتقد {QUEST_GIVER.LINK} أن الجاسوس ينتحل صفة أحد حضور البطولة في مدينة {QUEST_SETTLEMENT}." />
+    <string id="99OsuHGa" text="سأجد من تبحث عنه." />
+    <string id="9ACSEvzD" text="لنمض إذن." />
+    <string id="9b2BETct" text="لقد حسمت أمري، فلا تنتظر أن أغير رأيي." />
+    <string id="9Box0Yj7" text="{?NOTABLE.GENDER}السيدة{?}اللورد{\?} {NOTABLE.LINK}... إنها لبركة علينا." />
+    <string id="9DDWjL9Y" text="همم... ربما، لكني لا أذكر من. لم أجد في الأمر ما يريب." />
+    <string id="9FMvBKrV" text="إعطاء 5 جنود" />
+    <string id="9Kr9pjGs" text="جهز {QUEST_GIVER.LINK} {?QUEST_GIVER.GENDER}رجالها وهي بانتظارك{?}رجاله وهو بانتظارك{\?}." />
+    <string id="9O8a1Yz8" text="سمعت في السوق أن {NOTABLE.LINK} يستأجر عمالا في {?NOTABLE.GENDER}متجرها{?}متجره{\?} {.%}{SHOP_TYPE}{.%}. ويقولون إن{?NOTABLE.GENDER}ها تحسن معاملة عمالها{?}ه يحسن معاملة عماله{\?}." />
+    <string id="9PBA2OJz" text="{?HERO.GENDER}ها هي{?}ها هو{\?}." />
+    <string id="9pg3qc6N" text="قتال تدريبي" />
+    <string id="9pTkQ5o2" text="من مصلحتك أن تطلق سراح هذا النبيل الشاب..." />
+    <string id="9PUvbZzD" text="{GAME_NAME} لعبة تقليدية لدى {CULTURE_NAME}، وهي لعبة استراتيجية هادئة. تبدأ بوضع قطعك على الرقعة، فتنصب فخا يقع فيه عدوك. ثم تتقاتلان عبر الرقعة، فتأسر قطع خصمك وتقضي عليها." />
+    <string id="9svpUWeo" text="نسخة الحفظ ({SAVE_VERSION}) أحدث من النسخة الحالية ({CURRENT_VERSION})." />
+    <string id="9t1LGNz6" text="الوقت المتبقي: {RESPONSE_TIME} {?RESPONSE_TIME&gt;1}أيام{?}يوم{\?}." />
+    <string id="9VR0VeNT" text="نعم، إلى أي حد أسهل لك الأمور؟" />
+    <string id="9w6zmKQ1" text="لا يمكنك التسلل خارجا والناس يرتابون!" />
+    <string id="9XijWk1o" text="سأقول لكل من يسأل: {NOTABLE.LINK} {?NOTABLE.GENDER}امرأة صالحة{?}رجل صالح{\?}، والسماء تنطق على {?NOTABLE.GENDER}لسانها{?}لسانه{\?}. وعلى لوردات هذه الأرض أن {?NOTABLE.GENDER}يصغوا إليها{?}يصغوا إليه{\?}، وإلا حلت بنا المصائب." />
+    <string id="9z0Yz8za" text="أحتاج إلى نائب يكون يدي اليمنى ويعينني على توجيه جنودي في المعركة." />
+    <string id="9ZngZ6W7" text="سأكلف أحد رفاقي و{REQUIRED_TROOP_AMOUNT} من رجالي بحماية قريبك مدة {RETURN_DAYS} يوما. " />
+    <string id="a1FeLSbH" text="أيمكنك أن تأخذني إلي{?HERO.GENDER}ها{?}ه{\?}؟" />
+    <string id="a2AO5T1Q" text="أنهت {CLAN_NAME} و{KINGDOM_NAME} عقد الارتزاق بينهما." />
+    <string id="A2oos2Uo" text="اسمعني. أنا في مهمة من {QUEST_GIVER.NAME}. هل جاء غرباء إلى هنا يطرحون أسئلة غريبة عن الحامية؟" />
+    <string id="a3AFjfsU" text="سنرى." />
+    <string id="A3GfCPUb" text="لست واثقا من استخدام سلطتي على هذا النحو. أثمة سبيل آخر لحل هذا؟" />
+    <string id="A61ppTa6" text="أتعرف أحدا قد تكون لديه مهمة لشخص مثلي؟" />
+    <string id="a6hwSEAK" text="تحول جوادك إلى {MODIFIED_NAME} بعد أن أصيب إصابة بالغة." />
+    <string id="A9uSikTY" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="aB1EZssb" text="رائع، لنبدأ!" />
+    <string id="abpzOR0D" text="اختر سجينا لتهربه" />
+    <string id="abux36nq" text="انضم {HERO.NAME} إلى فرقتك." />
+    <string id="aC0Fq6IE" text="لا تضيع الوقت يا {PLAYER.NAME}. الجاسوس على الأرجح لن يتلكأ أكثر مما يجب. أو الجاسوسة." />
+    <string id="aD1BoB3c" text="نعم. لنلعب جولة أخرى." />
+    <string id="AdbiUqtT" text="أنا مشغول، لكني سأترك رفيقا وبعض الرجال." />
+    <string id="adbQR9j0" text="نلت ذهبي، ونلت فتاك. والآن دعني وشأني..." />
+    <string id="advPT3WY" text="من الأفضل أن تسرع!" />
+    <string id="AeJqCMJc" text="نعم، سترى. طاب يومك. " />
+    <string id="aEL2S1PZ" text="لتحمنا السماوات من {?NOTABLE.GENDER}السيدة{?}اللورد{\?} {NOTABLE.LINK}..." />
+    <string id="agL4RTbB" text="أنا ورجلي لم نتزوج قط زواجا شرعيا. فجنى شيئا من المال في الحروب وأراد الزواج بابنة رجل ثري. فقالت له: «اطردها»، وهذا ما فعله." />
+    <string id="AGnd7nDb" text="لا تقلق. الخارجون على القانون في هذه الأنحاء يعرفون اسمي جيدا، ويخشونه." />
+    <string id="ah3WKIc8" text="أحتاج إلى مزيد من الجنود في فرقتي. هل وجدت أي متطوعين؟" />
+    <string id="AHg5k9q2" text="مرحبا بك في {SETTLEMENT_NAME}. أظنك ستجد أهلها في الغالب قوما صالحين يحترمون القانون." />
+    <string id="aHGbTpLp" text="أخبرني كيف تجري البطولات." />
+    <string id="ahydRFKe" text="كان هنا شخص {?INQUIRY_COMPANION.GENDER}تسمي نفسها{?}يسمي نفسه{\?} {INQUIRY_COMPANION.LINK}. يبدو من النوع الذي قد يهمك، أليس كذلك؟ {?INQUIRY_COMPANION.GENDER}كانت متجهة{?}كان متجها{\?} إلى {COMPANION_SETTLEMENT}." />
+    <string id="aj4DZYyX" text="تسأل في أرجاء القرية إن كان أحد قد رأى {TARGET_HERO.NAME} أو أشخاصا مريبين برفقة شابة. يقول القرويون إن شابا وشابة وصلا إلى هنا منهكين، فسمح لهما القرويون بالبقاء مدة. عليك أن تفتش القرية لتجدها." />
+    <string id="AjBYneFr" text="{CLAN_MEMBER.NAME} مسؤول عن الزقاق. {?CLAN_MEMBER.GENDER}وهي في طريقها إليه حاليا وستصل{?}وهو في طريقه إليه حاليا وسيصل{\?} بعد {HOURS} {?HOURS &gt; 1}ساعات{?}ساعة{\?}." />
+    <string id="ajSm2FEU" text="أعلم أن الجواسيس يصعب الإمساك بهم، لكني أوكلت إليك هذه المهمة لسبب. لا تخذلني يا {PLAYER.NAME}." />
+    <string id="ak2EMWWR" text="أخفقت في إعادة الابنة إلى {?QUEST_GIVER.GENDER}أمها{?}أبيها{\?} كما وعدت {QUEST_GIVER.LINK}. {QUEST_GIVER.LINK} يستشيط غضبا" />
+    <string id="aka03VdU" text="قابل{?QUEST_GIVER.GENDER}ها{?}ه{\?} الآن" />
+    <string id="aKbyJsho" text="سأحرر قريبك بنفسي." />
+    <string id="akqJbZpH" text="رائع! تبدو في هيئة بهية يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، إن سمحت لي بالقول. بهية جدا." />
+    <string id="aLAyJPrI" text="غاريوس غاريوس شجاع قوي... على حق دوما ولا يخطئ في شيء...{newline}يأتمنه الرجال على أرواحهم... لكن لا على بناتهم ولا على زوجاتهم." />
+    <string id="aLrK7Si7" text="نعم. لدي {TROOPS_TO_RECRUIT} مستعدون للانضمام إليك." />
+    <string id="alruamIW" text="همم... لعلك محق. الأمر لا يستحق. سأطلق سراح الفتى فورا." />
+    <string id="AMlaYbJv" text="لا تملك 1000 دينار." />
+    <string id="aNZKqAAS" text="إذن، ما الذي يجري هنا؟" />
+    <string id="aoJHP3Ud" text="أنا مستعد للعودة إليك. أنا مدين لك." />
+    <string id="AozaGCru" text="وقعت عشيرة {CLAN_NAME} و{KINGDOM_NAME} عقد ارتزاق." />
+    <string id="ap5pYDR7" text="لنخرج من هنا!" />
+    <string id="ApG1xg7O" text="غادر {PARTY_NAME} {ARMY_NAME}." />
+    <string id="AQi1arUp" text="على أي حال، إن كان لديك أسرى، فسيسرني أن أشتريهم منك." />
+    <string id="aRDcoLX0" text="ليس هذا وقتا مناسبا يا {PLAYER.NAME}." />
+    <string id="arena_master_24" text="إذن، ماذا تود أن تفعل؟" />
+    <string id="arena_master_25" text="سجل اسمي في البطولة." />
+    <string id="arena_master_26" text="أود المشاركة في مباراة تدريب..." />
+    <string id="arena_master_27" text="هل تقام أي بطولات في المدن المجاورة؟" />
+    <string id="arena_master_30" text="علي أن أرحل الآن. وداعا." />
+    <string id="arena_master_32" text="لن تقام أي بطولات قريبا." />
+    <string id="arena_master_33" text="انطلق! وخذ سلاح تدريب وأنت نازل." />
+    <string id="arena_master_34" text="حسنا جدا، سندرج اسمك في القرعة، وحين يحين دورك، كن مستعدا لتخرج إلى هناك وتبدأ بالضرب!" />
+    <string id="arena_master_35" text="سأفعل ذلك." />
+    <string id="arena_master_36" text="بعد التفكير، سأتريث." />
+    <string id="arena_master_37" text="سأستعد." />
+    <string id="arena_master_38" text="في الحقيقة، لا عليك." />
+    <string id="aRPLW15x" text="شكرا لك. كنت أعلم أنك {?PLAYER.GENDER}امرأة عاقلة{?}رجل عاقل{\?}." />
+    <string id="ArseaKsm" text="حسنا جدا. شكرا على وقتك." />
+    <string id="ASOW1MuQ" text="مستوطنتك {SETTLEMENT} تتعرض لهجوم {PARTY} من {FACTION}!" />
+    <string id="asVE53ac" text="تعود الابنة إلى {QUEST_GIVER.LINK}. {?QUEST_GIVER.GENDER}إنها مسرورة، وتبعث{?}إنه مسرور، ويبعث{\?} إليك بتحيات{?QUEST_GIVER.GENDER}ها{?}ه{\?} مع صرة كبيرة فيها {BASE_REWARD}{GOLD_ICON}." />
+    <string id="ASVkuYHG" text="أعرف بعضهم. أي نوع من الأشخاص تبحث عنه؟" />
+    <string id="aSZvZRYC" text="قريب ل{QUEST_GIVER.NAME} يقتل قريبا ل{TARGET_NOTABLE.NAME}. يعرض {QUEST_GIVER.NAME} دفع الدية عن الجريمة، لكن {TARGET_NOTABLE.NAME} يريد الثأر." />
+    <string id="AULqrp7D" text="كأس من النبيذ الكالرادي" />
+    <string id="av0bRae8" text="من المسجون هنا؟" />
+    <string id="avk9kNn1" text="من الغريب أن أحجار الحدود في أرض {NOTABLE.FIRSTNAME} تبدو أقرب قليلا في كل مرة تنظر إليها." />
+    <string id="avVno3H8" text="حسنا، يمكنك أن تكلف أحد رفاقك ممن لهم باع في هذا النوع من الألعاب، مع ما يكفي من السواعد لتسانده. وبحسب ما سمعت، ينبغي أن تكفي جماعة من {NEEDED_MEN_COUNT}." />
+    <string id="awYMellZ" text="يعرف عن الجاسوس أنه يحمل سيفا." />
+    <string id="AwZhx2tT" text="سأعود." />
+    <string id="axLR9bQo" text="هزمت الأوغاد الذين كانوا يحتجزون {PRODIGAL_SON.LINK} كما طلب منك {QUEST_GIVER.LINK}. وسرعان ما {?QUEST_GIVER.GENDER}تبعث السيدة{?}يبعث اللورد{\?} {QUEST_GIVER.LINK} بأطيب تحيات{?QUEST_GIVER.GENDER}ها{?}ه{\?} ومبلغ {REWARD}{GOLD_ICON} مكافأة لك." />
+    <string id="aXMg9M7t" text="لم تستجب للرسول الذي أرسله إليك {QUEST_GIVER.LINK}. {?QUEST_GIVER.GENDER}ستخسر{?}سيخسر{\?} حتما أمام العصابة المنافسة من دون عونك." />
+    <string id="aYMW8bWi" text="كلمها" />
+    <string id="aZaujaHb" text="يقبل الحارس عرضك. إنه مستعد لمساعدتك على تهريب {PRISONER.NAME}، إن كنت مستعدا للدفع." />
+    <string id="azVhRGik" text="أنتظر اللحظة المناسبة." />
+    <string id="B0eBWPoO" text=" تقاسمت طعامك مع جنود جيشك الجائعين، فكسبت {INFLUENCE}{INFLUENCE_ICON}." />
+    <string id="B2Donbwz" text="أحتاج وقتا أطول." />
+    <string id="b2h3r1kL" text="أريد زيارة قاعة اللورد." />
+    <string id="b3KFoJJ8" text="حسنا إذن. سألقي نظرة على السجن." />
+    <string id="b3MBZKuQ" text="جئنا إلى هنا بحثا عن عمل، إذ لم يكن في القرية عمل. لكن المعلمين لا يريدون إلا الأيدي الماهرة. ببضع قطع نقدية أستطيع العودة إلى الديار." />
+    <string id="b5LdBYpF" text="{SETTLEMENT} تحت الحصار. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="B8bHpJRP" text="أنت محق يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. ينبغي أن أنطلق فورا." />
+    <string id="Ba9nsfHc" text="أطلعك {QUEST_GIVER.LINK} على خطته لسلب {TARGET_MERCHANT.LINK}، فوافقت على التحدث إلى {TARGET_MERCHANT.LINK} لإقناع{?TARGET_MERCHANT.GENDER}ها{?}ه{\?} بأن يحرس {?TARGET_MERCHANT.GENDER}قافلتها{?}قافلته{\?} وتقود القافلة إلى كمين قرب {TARGET_SETTLEMENT}." />
+    <string id="bAy9PdrF" text="لنبدأ إذن." />
+    <string id="bb6e8DoM" text="فتش القرية" />
+    <string id="bblwaDi1" text="نجحت في سلب قافلة {TARGET_MERCHANT.LINK} مع {QUEST_GIVER.LINK}." />
+    <string id="bbroVUrD" text="بالطبع يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="bBVLVT7L" text="بالتأكيد! يبدو أن بعض فتياننا يتحمون الآن استعدادا للبطولة. يمكنك أن تذهب وتنضم إليهم إن شئت، أو أن تعود لاحقا إن كنت تريد التدريب فحسب." />
+    <string id="bbwNIIKI" text="تسأل في أرجاء القرية إن كان أحد قد رأى {TARGET_HERO.NAME} أو أشخاصا مريبين برفقة شابة.{newline}{newline}يقول القرويون إن شابا وشابة وصلا إلى هنا منهكين، فسمح لهما القرويون بالبقاء مدة.{newline}يمكنك أن تتفقد المنطقة لترى إن كانا ما زالا مختبئين هنا." />
+    <string id="BdpW8gUM" text="يبدو هذا جيدا، لنلعب!" />
+    <string id="bEipgE5E" text="آه، نعم، هذه أمتع أنواع الألعاب، أليس كذلك؟ لن أحرم نفسي هذه المتعة، لكن من الواضح أن هذا الصك يساوي عنده أكثر من مجرد قيمة الأرض. سأراهن بالصك، لكن عليك أن تضع 1000 دينار." />
+    <string id="bFjtk0Op" text="حسنا... أحيانا حين تتعلم مهارة، تكتسب طريقة بعينها في أدائها قد تنفعك في بعض الظروف وتضرك في غيرها. فإن أردت أن تعيد تدريب نفسك أو رفاقك أو أفراد عشيرتك على أداء الأمور بطريقة مختلفة، فلعلك تجرب سيد البطولات في الساحة. سيساعدونك، مقابل ثمن طبعا." />
+    <string id="bhkC3kcQ" text="تكلم عن كبارك باحترام، أيها الصعلوك القذر!" />
+    <string id="bHRZhYzd" text="لا! لن أقترب منهم أبدا! سيقتلونني!" />
+    <string id="biqYiCnr" text="رفيقي قادر على تولي الأمر. لا تقلق." />
+    <string id="bjNuUqTx" text="بكل سرور يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. سيكلفك ذلك {COST}{GOLD_ICON}." />
+    <string id="bl2aRW8f" text="{KEY} اجلس" />
+    <string id="bLigh8Sd" text="حسنا، لنقل إن هناك فكرة ما زلت أقلبها في رأسي. قد تستطيع المساعدة. هل لقيت {TARGET_MERCHANT.NAME}؟ {?TARGET_MERCHANT.GENDER}إنها تاجرة{?}إنه تاجر{\?} ثري جدا. ثري حقا. لكن ليس نزيها كثيرا... ليس من العدل أن يملك عديم الأخلاق كل هذه الثروة، أليس كذلك؟ لدي خطة لإعادة توزيعها قليلا." />
+    <string id="blqTMwQT" text="اتبعني." />
+    <string id="BnoSOi3r" text="في الحقيقة..." />
+    <string id="bNRfxIy7" text="جيد جدا. أظن أنك ستستطيع العودة إلى شؤونك آمنا عما قريب. كلما قل الوقت الذي نقضيه في الحديث معا كان أفضل، لذا قد لا تراني مجددا." />
+    <string id="BNz4ZA6S" text="حسنا جدا. اجعلهم ينضمون إلي الآن." />
+    <string id="boAcQxVV" text="أنت تخالف القانون." />
+    <string id="bPqwLopK" text="همم. أأنت تاجر رقيق؟" />
+    <string id="bqg2gS7i" text="آه، صديق لصديق. كيف أخدمك؟" />
+    <string id="bQnVtegC" text="جيد، بل أفضل. ستجد البيت بسهولة حين تذهب إلى {SETTLEMENT} وتتجول في ساحة المدينة. أو يمكنك أن تكلم زعيم العصابة هذا، {TARGET_HERO.LINK}، وتفهم{?TARGET_HERO.GENDER}ها{?}ه{\?} الأمر وتطلق سراح فتاي. حظا موفقا. أنتظر الأخبار السارة." />
+    <string id="bRMLn0jj" text="حسنا، إن شرد إلى مدينة أخرى، أو ذبح من الوريد إلى الوريد، أو أضاع الصك، فستكون تلك هي اللحظة الخطأ، أليس كذلك؟" />
+    <string id="bs8ayCGX" text="«قد تكون محاربا شجاعا لا ريب {newline} بنصلك وخوذتك وجوادك الناري المهيب {newline} لكني أنذرك نذيرا فخذ به يا لبيب {newline} لا تعبث مع بائعات السمك في {RANDOM_TOWN}»" />
+    <string id="bSDIHQzO" text="أرجوك افعل ذلك. أكره أن يتسرب الخبر." />
+    <string id="BSeplVwe" text="هذا كثير. سأعود لاحقا." />
+    <string id="btA10FML" text="ماذا أنال مقابل سجين؟" />
+    <string id="btJkBTSF" text="أنا واثق من أنك تستطيع حلها." />
+    <string id="bTnmpqU4" text="أخشى أنه لا وقت لدي لمباراة أخرى." />
+    <string id="btynhBAn" text="وصل الحاكم الجديد ل{SETTLEMENT}، {HERO.NAME}، وتسلم مقاليد منصبه." />
+    <string id="bUmacxw7" text="حسنا، حتى مباريات التدريب تجتذب من يحبون المراهنة على النتيجة. أما البطولات! فتلك تستقطب الحشود من أميال حولنا. التجار يعشقون البطولات، ولهذا يدفعون الفضة التي نحتاجها لنعطي الأجر لأهل الخير من أمثالك ممن يكيلون الضربات القاسية ويتلقونها." />
+    <string id="BusYGTrN" text="ممتاز! طاب يومك إذن يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="bUweVtkk" text="لماذا لا يحرك {OWNER.LINK} ساكنا تجاه اللصوص الذين يمارسون صنعتهم في الشوارع؟ أيعقل أن{?OWNER.GENDER}ها تنال{?}ه ينال{\?} حصة من غنيمتهم؟" />
+    <string id="bvhWLb4C" text="هزمت صاحب المقامرة واستعدت الصك. {QUEST_GIVER.LINK}.{newline}«شكرا لك على حل هذه المسألة بهذه البراعة. أرجو أن تقبل هذه الدنانير، {GOLD}{GOLD_ICON}، مع امتناننا.»" />
+    <string id="BYpoxUEB" text="لم أسمع منذ مدة بأحد يملك مهارات كهذه يبحث عن عمل." />
+    <string id="bZbFrIUr" text="كوب من الكفاس" />
+    <string id="c452Kevh" text="حسنا، أنا قلق، لكني الآن بين يديك. أثق بأنك ستحميني يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="C6EOT3yY" text="لا، معذرة. لم أر شيئا كهذا." />
+    <string id="c6GbRQlg" text="توقف. لا داعي لأن نواصل القتال. لقد أوضحت مرادك. سنقبل الدية." />
+    <string id="C6rbcpbi" text="يريد {QUEST_GIVER.LINK} منك أن تعثر على جاسوس قبل أن يلحق أي أذى..." />
+    <string id="C9feTaca" text="سمعت أن {QUEST_GIVER.LINK} سيحسم أمره مع {RIVAL_GANG_LEADER.LINK} مرة وإلى الأبد." />
+    <string id="cAVxYAdw" text="إذن من الأفضل أن تحضر صرتك. لدي أسرى للبيع." />
+    <string id="cc4EEDMg" text="رائع. اذهب وكلم {TARGET_MERCHANT.LINK}. إن استطعت إقناع{?TARGET_MERCHANT.GENDER}ها{?}ه{\?} بأن تقود القافلة، فسنكمن لهم على طريقهم." />
+    <string id="CdRtnwwX" text="الأحوال طيبة، ويقول {NOTABLE.LINK} إن الفضل في ذلك لحكمة {?OWNER.GENDER}السيدة{?}اللورد{\?} {OWNER.LINK}." />
+    <string id="cDYz49kZ" text="يمكنك أن تبقي قريبي في حمايتك مدة من الزمن حتى تهدأ صيحات الثأر. ربما تترك أحد رفاقك المحاربين و{ALTERNATIVE_TROOP_COUNT} رجلا معه لحمايته." />
+    <string id="cGSXFJ3N" text="بسبب محاولة فرار حديثة في هذه المستوطنة، فهي في حالة استنفار قصوى. ولن يجرؤ الحارس حتى على أن يرى وهو يكلمك." />
+    <string id="ciXBiMMa" text="شكرا لك يا {PLAYER.NAME}، آمل أن يكتب لرجالك النجاح." />
+    <string id="Ckou6bfg" text="ذلك البخيل العجوز {NOTABLE.FIRSTNAME} ابن عم أبي، ولن {?NOTABLE.GENDER}تعطيني{?}يعطيني{\?} فلسا واحدا في الشدائد." />
+    <string id="ClyaDhGU" text="تغيير قائد الزقاق" />
+    <string id="CM8Tr3lL" text="«نشلت جيبي يد خفية {newline} وقميصي غارق بالقيء {newline} ورأسي يكاد ينفجر من الوجع»" />
+    <string id="CMu4B9fZ" text="فشلت المهمة" />
+    <string id="cPmV8S4e" text="نترك الساحة مفتوحة لكل من يريد التدريب. لا قواعد ولا فرق. الجميع يضربون بعضهم بعضا حتى لا يبقى واقفا إلا مقاتل واحد. يبدو ممتعا، أليس كذلك؟" />
+    <string id="cpTMttNb" text="أهكذا إذن؟ أنت يا قائد القافلة، أيا كان اسمك... ما دمنا جميعا نبدل صفوفنا هنا، فما رأيك أن أنضم إليك لنهزم هذا الوغد الذي خاننا كلينا للتو؟ وأينا خرج من هذا وأكثر رجاله واقفون، احتفظ ببضائعك." />
+    <string id="cqe8FU8M" text="{?QUEST_GIVER.GENDER}إنها لا تبالي{?}إنه لا يبالي{\?} بي البتة! لا يعني{?QUEST_GIVER.GENDER}ها إلا سمعتها{?}ه إلا سمعته{\?} في حينا." />
+    <string id="cqlV1YLO" text="عمن تبحث؟" />
+    <string id="CQMkh88h" text="ليس لدي أسرى أبيعهم، لكن من الجيد معرفة ذلك." />
+    <string id="CqnAGehj" text="لنفترض أن أحدا أراد شراء بعض البضائع ولم يرد دفع ضريبة المكوس. قد نستطيع أن نعين ذلك الشخص." />
+    <string id="CSqHz4EG" text="اقترب موسم الحصاد." />
+    <string id="CWbAoGRu" text="نعم، لا يهمني كيف تحلها. حلها بأي طريقة تشاء. أحسب أن {NEEDED_MEN_COUNT} رجلا يقودهم من يعرف كيف يتعامل مع البلطجية قادرون على حلها في نحو {ALTERNATIVE_SOLUTION_DURATION} يوما. كنت سأرسل رجالي، لكن زحفنا بألوان عشيرتنا في أرض لورد آخر قد يجر علينا تعقيدات." />
+    <string id="cwqR0pp1" text="تحية لك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. يسرني أن أراك هنا. كيف أخدمك؟" />
+    <string id="CXw9a1i5" text="طلب منك {QUEST_GIVER.LINK}، {?QUEST_GIVER.GENDER}السيدة{?}اللورد{\?} من عشيرة {QUEST_GIVER_CLAN}، أن تذهب إلى {SETTLEMENT} لتحرر {?QUEST_GIVER.GENDER}قريبها{?}قريبه{\?}. والشاب محتجز حاليا لدى {TARGET_HERO.LINK}، زعيم عصابة محلية، بسبب ديونه. وقد اقترح {QUEST_GIVER.LINK} أن تجعل من العصابة عبرة حتى لا يجرؤ أحد على احتجاز نبيل مرة أخرى. {?QUEST_GIVER.GENDER}وقالت{?}وقال{\?} إنك ستجد بسهولة في ساحة المدينة البيت الذي يحتجز فيه النبيل الشاب." />
+    <string id="d18Ul2Zl" text="طبق من السردين" />
+    <string id="D25oY3j1" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، على لطفك وتفهمك. لن ننسى هذا." />
+    <string id="d5a8xQos" text="أخفقت في هزيمة الأوغاد الذين يحتجزون قريب {QUEST_GIVER.LINK}. وبعد هجومك علمت أنهم نقلوا الفتى إلى مكان أشد تحصينا، فصار العثور عليه مستحيلا. سيضطر {QUEST_GIVER.LINK} الآن إلى التعامل مع {TARGET_HERO.LINK} بنفسه. {?QUEST_GIVER.GENDER}لن تسر{?}لن يسر{\?} بسماع هذا." />
+    <string id="dav5rmDd" text="أخبرك {QUEST_GIVER.LINK}، زعيم عصابة في {SETTLEMENT}، عن غريم يحاول أن يجد موطئ قدم في مدينت{?QUEST_GIVER.GENDER}ها{?}ه{\?}. {?QUEST_GIVER.GENDER}وطلبت{?}وطلب{\?} منك أن تنتظر {DAY_COUNT} أيام حتى تتراخى العصابة الأخرى في حذرها." />
+    <string id="dC6YhgPP" text="آه. مباراة جيدة تلك." />
+    <string id="ddYWbO8b" text="المعتاد؟" />
+    <string id="DeoalRXY" text="أحد كلاب صيد {NOTABLE.FIRSTNAME} افترس شاة ابن عمي، لكن {NOTABLE.FIRSTNAME} دفع ضعف ثمنها تعويضا. هذا إنصاف، أقول لك، إنصاف حقا." />
+    <string id="DFkzQHRQ" text="«ولو بكل حرير الباديشاه {newline} ولو بكل ذهب الإمبراطور {newline} ولو بكل توابل الشرق البعيد...»" />
+    <string id="dgNCuuUL" text="مرحبا يا {PLAYER.NAME}. يسرني أن أراك مجددا." />
+    <string id="DgxVa0OP" text="{?NOTABLE.GENDER}السيدة{?}اللورد{\?} {NOTABLE.LINK}..." />
+    <string id="DK3QwC68" text="رآك رجالك على المنحدرات في الأسفل وأنت تسقط، فهرعوا إلى نجدتك، وضمدوا جراحك قدر ما استطاعوا، وستنجو. وهم الآن ينتظرون قرارك التالي." />
+    <string id="DLesz9jI" text="أغير على قرية {QUEST_GIVER.LINK}، {?QUEST_GIVER.GENDER}ففرت{?}ففر{\?} إلى الأرياف، وألغي اتفاقك {?QUEST_GIVER.GENDER}معها{?}معه{\?}." />
+    <string id="dlOCK6Ro" text="بعد ذلك الشتاء، صارت البقرة أنحل من أن تجر المحراث. ولا أدري من أين آتي بالمال لأستأجر واحدة." />
+    <string id="dmaCQda0" text="أجل. بخصوص {NOTABLE.LINK} ذاك. يقولون إن العمل لدى {?NOTABLE.GENDER}تلك المرأة{?}ذلك المعلم{\?} شاق. خطأ واحد وتجد نفسك في الشارع." />
+    <string id="dmijPqWn" text="أخفقت في انتزاع قريب {QUEST_GIVER.LINK} الأسير في الوقت المناسب. لقد نقلوا الفتى إلى مكان أشد تحصينا، وصار العثور عليه الآن مستحيلا. سيضطر {QUEST_GIVER.LINK} الآن إلى التعامل مع {TARGET_HERO.LINK} بنفسه. {?QUEST_GIVER.GENDER}لن تسر{?}لن يسر{\?} بسماع هذا." />
+    <string id="DMUsPekF" text="أحتاج إلى من يعرف شيئا عن الوجه المظلم للعالم، من يستطيع التعامل مع الأشرار واللصوص." />
+    <string id="dNjepcKu" text="لننه هذا!" />
+    <string id="dOdp1aKA" text="لم تعثر على الجاسوس، وبارزت المحارب الخطأ. {QUEST_GIVER.LINK} خائب الأمل." />
+    <string id="dPE4A7fO" text="دخلت {ENEMY_PARTY_NAME} المدينة من الميناء ومعها {MAN_COUNT} رجلا." />
+    <string id="dpTHWqwv" text="أأنت {?PLAYER.GENDER}المرأة التي تظن{?}الرجل الذي يظن{\?} أن دماءنا رخيصة، وأننا سنقبل الفضة ثمنا لحياة واحد منا؟" />
+    <string id="DqZtRBXR" text="أنت جريح ومتنكر." />
+    <string id="DRpcqEMI" text="قال قائد القافلة إن قراراتك تضيع وقتهم، وقرر أن يمضي في طريقه. لقد أخفقت في أداء دورك في الخطة." />
+    <string id="dt00CQCM" text="الإنجازات معطلة بسبب الرجوع إلى إصدار أقدم." />
+    <string id="Du31GKSb" text="بصفتي قاضي هذه الناحية، آمر بقبول الدية. هذه جريمة هوى لا جريمة حقد. أخبر {TARGET_NOTABLE.LINK} أن يأخذ الفضة أو يواجه غضبي!" />
+    <string id="du3dpMaV" text="عجزت عن هزيمة عصابة {RIVAL_GANG_LEADER.LINK}، فأخفقت في الوفاء بالتزامك تجاه {QUEST_GIVER.LINK}." />
+    <string id="DUKbtlNb" text="أرسل {QUEST_GIVER.LINK} أخيرا رسولا يخبرك أن الوقت قد حان {?QUEST_GIVER.GENDER}للقائها{?}للقائه{\?} والانضمام إلى القتال." />
+    <string id="dUSfRYYH" text="لحظة واحدة..." />
+    <string id="DUVqJifX" text="أجل. رأيت واحدا كهذا قرب الحلبة، يطرح شتى الأسئلة الغريبة. في منتصف العمر، شعره عادي، وهذا كل ما أذكره حقا." />
+    <string id="dWf6ztYu" text="أنت في زقاقك بجوار {ALLEY_TYPE}، {FURTHER_INFO}" />
+    <string id="dwNquUNr" text="أبي؟ آه، الحمد لله! رأيت أهوالا. أخذوا حبيبي، وذبحوا كثيرا من الأبرياء بلا تردد." />
+    <string id="dY3Vazug" text="وجدت صرة فيها {AMOUNT}{GOLD_ICON} على بعد خطوات. أحسبها لك." />
+    <string id="dyhZUHao" text="حسنا، ظننتك جئت لتجز صوفك، لكن يبدو أن الخروف يعض. حسنا جدا، أحسنت اللعب، ها هي أرض رجلك تعود إليه." />
+    <string id="DYq30shK" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="dzWioKRa" text="مرحبا، أتبحث عن مباراة ودية؟ أو رهان ربما؟" />
+    <string id="E57VFXqU" text="سآخذ هذا." />
+    <string id="e9bLGCQu" text="يقولون إن {NOTABLE.LINK} يستأجر عمالا في {.%}{SHOP_TYPE}{.%} التي {?NOTABLE.GENDER}تملكها{?}يملكها{\?}. {?NOTABLE.GENDER}إنها ماكرة زلقة{?}إنه ماكر زلق{\?}." />
+    <string id="EA2JcVcb" text="ولك أن تعجب! إنها عادة إمبراطورية عريقة انتشرت الآن في أرجاء كالراديا. في الأيام الخوالي، كانوا يعطون مئة مجرم محكوم عليه بالموت سيوفا ويجعلونهم يتقاتلون حتى تغرق الرمال بالدماء!" />
+    <string id="EAPYyktd" text="أحد أزقتك فقد قائده أو ينقصه الجنود" />
+    <string id="Eb7KG1bi" text="لا بد أن {HERO.LINK} قريب من هنا، عند المنعطف..." />
+    <string id="edoXFdmg" text="وجدت ابنة {QUEST_GIVER.NAME}." />
+    <string id="eeIX6loR" text="لا يخطر ببالي أحد آخر." />
+    <string id="efdCZPw4" text="سأعود إلى عملي. سأذكر لك عونك..." />
+    <string id="EFjas6hI" text="في اللحظة الأخيرة، قررت الانحياز إلى حراس القافلة والدفاع عنهم." />
+    <string id="EFKxbLaO" text="أما اليوم فالأمور تختلف قليلا بطبيعة الحال. فقد قلق الأباطرة على أخلاق الناس فوجهوهم إلى ضروب أشرف من القتل، كالحروب. لكن الألعاب لا تزال قائمة، وإن بأسلحة مثلومة." />
+    <string id="EGC4BA4h" text="{PLAYER.NAME}! أهذا صحيح؟ اسمع، {?PLAYER.GENDER}أنت امرأة ذكية{?}أنت رجل ذكي{\?}. تعلم أن {TARGET_MERCHANT.LINK} يستطيع أن يدفع أكثر من هؤلاء الحثالة. خذ المال واحفظ سمعتك." />
+    <string id="EGI6ztlH" text="أريد التحدث إلى أسير." />
+    <string id="EiiHoraV" text="أوقات عصيبة... أوقات عصيبة حقا." />
+    <string id="EIsQnfLP" text="أخبرني كيف يكون ذلك في مصلحتي..." />
+    <string id="eKLH9fOb" text="أتأذن لي بخدمتك يا {?PLAYER.GENDER}سيدتي النبيلة{?}مولاي النبيل{\?}؟" />
+    <string id="eKy1II3h" text="شققت طريقك إلى الخارج، لكن {PRISONER.NAME} لقي إصابة بالغة أثناء الفرار. لم يكن لك خيار سوى أن تترك{?PRISONER.GENDER}ها{?}ه{\?} خلفك وأنت تتوارى في الأزقة الخلفية وتتسلل عبر البوابة.{INFORMATION_IF_PRISONER_DEAD}" />
+    <string id="ELfguvYD" text="التخلي عن الزقاق" />
+    <string id="Emw9ut4A" text="أوقات عصيبة... لا يجد المرء عونا صالحا هذه الأيام. نصفهم أجوع من أن يعملوا، والنصف الآخر لصوص. أما الأذكياء فقد رحلوا كلهم منذ أسابيع." />
+    <string id="EN3Zqyx5" text="سليط اللسان، أليس كذلك؟ عليه يا رجال!" />
+    <string id="EnOOqaqf" text="سأكون الخراف." />
+    <string id="eO7p1Q3C" text="نقطة تفتيش" />
+    <string id="eOle8pYT" text="لقد ربحت صك أرض من شريكي. وجئت لأستعيده." />
+    <string id="EPbHr2DX" text="طفلين معافيين" />
+    <string id="epepvysB" text="في بالي شخص آخر." />
+    <string id="eQfL2UmE" text="ليس هذا من شأنك." />
+    <string id="ETiAbgHa" text="سأتحدث إليهم فورا" />
+    <string id="evIohG6b" text="شكرا لك، لكن لا داعي. حين نخرج من هنا أستطيع العودة وحدي. أقدر جهودك. سأخبر الجميع في عشيرتي ببطولتك." />
+    <string id="ExltvaKo" text="دعني أرى ما لديك للبيع..." />
+    <string id="EYT7b2J5" text="يمكن لأي عدو أن يطلب من أي مسافر التجسس على الأماكن التي يرتادها. كيف لي أن أتعقب هذا؟" />
+    <string id="eZq11NVD" text="وبالمناسبة، نحن نتلقى الأوامر من {ALLEY_BOSS.NAME}، ولا أحد سواه." />
+    <string id="F44s8kPB" text="أين القافلة؟ لا يستطيع رجالي الانتظار هنا طويلا." />
+    <string id="F9Xjbchh" text="شكرا لك." />
+    <string id="fa8sla4i" text="دمر {SIEGE_ENGINE} التابع ل{BESIEGER_PARTY}." />
+    <string id="fasAZDvM" text="نحن في طريقنا إلى {HERO.LINK}..." />
+    <string id="fcqdfY09" text="{CLAN_MEMBER.NAME} مسؤول عن الزقاق." />
+    <string id="fCrVeHP3" text="آه! كنت أبحث عن هذا طوال اليوم. ما أكرمك إذ أعدته يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. حسنا، وقد عرفت الآن أي {?PLAYER.GENDER}سيدة نزيهة{?}رجل نزيه{\?} أنت، فلا ضير في أن أدعك تدخل لتلقي نظرة. تفضل بالدخول... لكن لتعلم فقط، سأحتفظ بالمفاتيح معي، تحسبا لأن تفكر في فك أغلال أحد." />
+    <string id="FdwZlCCM" text="يمكنكم جميعا الكف عن اتباعي والعودة إلى ما كنتم فيه." />
+    <string id="FEcAwSfk" text="سأكلف رفيقا مع {NEEDED_MEN_COUNT} رجلا من خيرة رجالي مدة {ALTERNATIVE_SOLUTION_DURATION} يوما." />
+    <string id="fF2BdOy9" text="لا أحتاج إلى شيء الآن." />
+    <string id="ff5XEKPB" text="أخشى أني لا أذكر أحدا بهذه الصفة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="fgRq7kF2" text="وافقت على أن تكلم {CULPRIT.LINK} في {QUEST_GIVER_SETTLEMENT} أولا، وتقنعه بالذهاب معك إلى {TARGET_NOTABLE.LINK} في {TARGET_SETTLEMENT}، لتتوسط في الخلاف بينهما سلميا وتضع حدا لسفك الدماء بلا داع. قال {QUEST_GIVER.LINK} إن{?QUEST_GIVER.GENDER}ها ستدفع{?}ه سيدفع{\?} لك {REWARD_GOLD} حين يعود الفتى في أمان." />
+    <string id="FgSIsasF" text="نعم، أنت محق. سأمضي في طريقي..." />
+    <string id="FguHzavX" text="لا يمكنك التدرب في الحلبة لأن بطولة تقام فيها الآن." />
+    <string id="fHc6fwrb" text="حسنا، لننه هذا." />
+    <string id="fiMZ696A" text="نعم، سألعب مجددا." />
+    <string id="FJ93PXVa" text="جرح جميع الأعداء" />
+    <string id="fkkYatnM" text="في الحقيقة، غيرت رأيي. سأكلم{?HERO.GENDER}ها{?}ه{\?} لاحقا..." />
+    <string id="fkOYvnVG" text="انتهت الجولة، وتأهل فريقك إلى المرحلة التالية من البطولة." />
+    <string id="FnkYfyGa" text="أصاب {WEAPON} {BESIEGER} آلات الرمي في {SETTLEMENT}!" />
+    <string id="FNLtDFbn" text="حان وقت ذبح الماشية وتمليح لحمها للشتاء." />
+    <string id="Fo47BuSY" text="حسنا، أنت تعرف {ALLEY_BOSS.NAME}، فلك أن تبقى هنا. لكن لا متاعب، أفهمت؟" />
+    <string id="Fpk3BUBs" text="لم ينته قتالك بعد!" />
+    <string id="FpNWdIaT" text="نعم، بالطبع. اسألني فحسب إن احتجت إلى أي شيء." />
+    <string id="fQaPv0Xl" text="سأبقى هنا بضعة أيام. أخبرني إن احتجت إلى خدماتي." />
+    <string id="fqKVojaV" text="لا، ليس الآن." />
+    <string id="fT57TeqJ" text="يمكنك العودة إلى شؤونك الآن، ولا حاجة بنا إلى أن نلتقي مرة أخرى أبدا." />
+    <string id="ftyp2ul1" text="أولئك المشاغبون ليسوا من أهل هذه الأنحاء. لا أصدق أنهم من هنا. صرت تسمع الناس يتكلمون بألسنة أجنبية أكثر فأكثر هذه الأيام، ولا ريب عندي أنهم هم." />
+    <string id="Fu47uNh4" text="زوج أختي في الحانة مع كل العاطلين، يبدد أجره على الشراب والنرد وعائلته تبكي. أرجو أن يجمع {NOTABLE.LINK} بعض الصالحين ويضرم فيها النار! ولحملت المشعل بنفسي، أقسم على ذلك." />
+    <string id="FUL8TcYa" text="أقسمت أن أحمي الفتى ولو كلفني ذلك حياتي. إن حاولت إيذاءه، فستنزف ثمنا لذلك." />
+    <string id="FvtAJE2Q" text="قررت زيارة القرى المجاورة للعثور على ابنة {QUEST_GIVER.LINK}." />
+    <string id="Fwm0PwVb" text="عظيم. كما قلت، نحتاج إلى {NUMBER} يوما على الأقل حتى يتراخوا في حذرهم. سأخبرك حين يحين الوقت. وتذكر، ننتظر ظلمة الليل لننقض." />
+    <string id="FxKgQECI" text="لوكون لوكون، هكذا قيل لي يا سيدي. ولد عجوزا وما زاد إلا هرما.{newline}يسكن قصرا من ذهب، حيث الظلام دائم والبرد دائم." />
+    <string id="G2IaEr2Z" text="استخدام" />
+    <string id="G3sImCKI" text="لا شيء... أظن أن رضاك يساوي أكثر من الدريهمات القليلة التي أتقاضاها عادة لقاء خدماتي." />
+    <string id="g5ofoKa8" text="أجل... الآن تذكرتك." />
+    <string id="g7qhnsnJ" text="غادرت عشيرة {CLAN_NAME} {KINGDOM_NAME}." />
+    <string id="GAq7KAf0" text="بالتأكيد! قل لي، تبدو مقاتلا. ينبغي أن تشارك. في الأيام الخوالي كانت كلها لمجرمين محكوم عليهم ونزالات حتى الموت، أما اليوم فيستخدمون أسلحة مثلومة." />
+    <string id="GAsVO8cZ" text="طاب يومك يا صديقي. أراهن أنك أتيت من أجل الألعاب، أو كما يسمونها هذه الأيام، البطولة!" />
+    <string id="gcB54MUl" text="سمك مجفف بالزبدة" />
+    <string id="GeJuBar0" text="سيقول لك بعضهم إن {NOTABLE.LINK} ليس خيرا من لص وضيع يستحق المشنقة، لكن ابن عمي يقول إن {NOTABLE.FIRSTNAME} أسدى إليه معروفا. فلا أدري بماذا أصدق..." />
+    <string id="GfHssUYV" text="والآن، ضع رهانك إن شئت." />
+    <string id="gfmU4wiM" text="{?INQUIRY_COMPANION.GENDER}امرأة تدعى{?}رجل يدعى{\?} {INQUIRY_COMPANION.LINK} نازل في حانتي. لعلك تود التحدث إليه." />
+    <string id="GFt9KiHP" text="أنت محق. ربما علينا إقناع {QUEST_GIVER.NAME}." />
+    <string id="gHnMYU9n" text="بلى، الآن تذكرت... في الحانة ليلة أمس... حاصر سكيرا وظل يلح عليه طلبا لمعلومات عن برج البوابة. كان ملتحيا، ذاك." />
+    <string id="GhPGpR90" text="طبق من التمر" />
+    <string id="gJNdkwHV" text="عصابة" />
+    <string id="GKl8U04i" text="أعرجني سهم في ساقي، والآن لا أستطيع العمل في الحقل، ولا نفع لي لأحد، كما يقولون." />
+    <string id="GkwOyJn9" text="{newline}تعلم لاحقا أن{?PRISONER.GENDER}ها ماتت{?}ه مات{\?} من جراح{?PRISONER.GENDER}ها{?}ه{\?}." />
+    <string id="GLRrAj61" text="لا أرغب في اللعب مع أمثالك." />
+    <string id="gm3wqjvi" text="تقدمنا." />
+    <string id="GmIluR4H" text="بالتأكيد. ولم لا؟" />
+    <string id="GMsZZQzI" text="هات ما عندك." />
+    <string id="gOWebWiK" text="اتجاههم معلم بسهم على خريطة الحملة." />
+    <string id="GPBja02V" text="لقد أعطيت كلمتي ل{QUEST_GIVER.LINK}، ولن أباع وأشترى." />
+    <string id="gPFfHluf" text="عشيرتك الآن مالكة المستوطنة. وبصفتك لورد المستوطنة، لم يعد بوسعك أن تكون طرفا في الأنشطة الإجرامية. لقد ألغي اتفاقك مع صاحب المهمة." />
+    <string id="gqdsXVNi" text="أصاب {WEAPON} التابع ل{SETTLEMENT} آلات الرمي لدى {BESIEGER}!" />
+    <string id="GrHJYz7O" text="حسنا جدا. والآن، أي جانب تختار؟" />
+    <string id="grhRXqen" text="واجه {HOSTILE_GANG_LEADER.NAME} بشأن هجوم{?HOSTILE_GANG_LEADER.GENDER}ها{?}ه{\?} على زقاقك." />
+    <string id="GvLZKQ1U" text="أريكة" />
+    <string id="GvpvZEba" text="حسنا، اعتن بنفسك." />
+    <string id="GW8ITTMb" text="نهبت {PRODUCTS}." />
+    <string id="GwHPEgsv" text="لا تستطيع التحرك. اختر بيدقا من بيادق خصمك لتزيله، ثم قم بنقلتك" />
+    <string id="GXk6f9ah" text="لدي مشكلة... {?TARGET_NOTABLE.GENDER}واسمها{?}واسمه{\?} {TARGET_NOTABLE.LINK}. ما فتئ {?TARGET_NOTABLE.GENDER}رجالها{?}رجاله{\?} يحومون خارج الأسوار، يسلبون لاعبي النرد والسكارى الذين يلهون تحت حمايتنا. أنا ورجالي متلهفون لتلقينهم درسا، لكني أحسب أن بعض السواعد الإضافية لن تضر." />
+    <string id="gYCSwLB2" text="ها؟ ماذا تعني بذلك؟" />
+    <string id="H2aaMAe5" text="أخبرني كيف تجري مباريات التدريب." />
+    <string id="h2tMadtI" text="سمعت هذه الحكاية من قبل. ماذا خسرت؟" />
+    <string id="H3fobmyO" text="اقترب" />
+    <string id="H4EVfKAh" text="زعيم عصابة يحتاج إلى العون للتغلب على العصابة المنافسة." />
+    <string id="HCmQmZbe" text="أنا ألقي نظرة فحسب. أيضيرك ذلك؟" />
+    <string id="HDCmeGhG" text="آسف، لكني قطعت وعدا، وأنا لا أنقض وعودي." />
+    <string id="HDhLMbt7" text="تحية لك أيها المسافر. أتلعب {GAME_NAME}؟ يعدني الناس سيدا في هذه اللعبة، وهي التسلية المتوارثة عند {CULTURE_NAME}. إن رغبت في اللعب، فاجلس ولنبدأ." />
+    <string id="HdT5YyAb" text="سآخذ الأبيض." />
+    <string id="HeIIW3EH" text="ننتظر منك البشرى يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="HF2GIpbI" text="أصغ إلي. هل قضى أحد المشاركين في البطولة ساعات طويلة في السوق والحانة؟ أكثر من المعتاد؟" />
+    <string id="HGRWs0zE" text="هل لقيت الرجل الذي أخذ صكي؟ هل استعدته؟" />
+    <string id="Hhd3KaKu" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. إن وجد رجالك ابنتي وأعادوها إلي، فسأظل ممتنا لك أبد الدهر. سأدفع لك {BASE_REWARD_GOLD}{GOLD_ICON} لقاء عنائك." />
+    <string id="hi6L6kTM" text="أنشئ ملف الحفظ هذا من دون الوحدة {MODULE_NAME}، وقد أضيفت إلى اللعبة. عليك تعطيل الوحدة لتحميل هذا الحفظ." />
+    <string id="HidEvGr4" text="علاج فرقة اللاعب" />
+    <string id="hJ1SFkmq" text="تمكنت من العثور على الجاسوس، لكنك خسرت المبارزة. {QUEST_GIVER.LINK} خائب الأمل." />
+    <string id="hkNrC5d3" text="كان ذلك ممتعا، لكني تعلمت ألا أنزل إذلالا كبيرا بمن يحملون السيوف. سآخذ مكاسبي وأتمتع بها الآن. وداعا!" />
+    <string id="HlrGpPkV" text="انتقلت {CLAN_NAME} من {OLD_FACTION_NAME} إلى {NEW_FACTION_NAME}." />
+    <string id="hM7LSuB1" text="يسرني أن أراك. لكن ما زال علينا أن ننتظر حتى يحل الغسق. قد يكون رجال {HERO.LINK} يراقبون، فلنبق بعيدين أحدنا عن الآخر حتى يهبط الليل." />
+    <string id="hnhKJYbx" text="ليس لديك من أفراد العشيرة من يصلح لتوليه هذا الزقاق. (مهارة {ROGUERY_SKILL} بمستوى {NEEDED_SKILL_LEVEL} أو أعلى، وسمة {TRAIT_NAME} بمقدار {MAX_TRAIT_AMOUNT} أو أدنى)" />
+    <string id="HtAr22re" text="حاول أن تنسى هذا كله، وعد إلى بيت أبيك." />
+    <string id="htfLEQlf" text="أعطني مفاتيح الزنازين، الآن!" />
+    <string id="hymvJALX" text="عقدت {KINGDOM_1} و{KINGDOM_2} تحالفا." />
+    <string id="HzabMi4t" text="كانت مباراة ممتعة. شكرا لك." />
+    <string id="i1sgAm0F" text="نجحت في الدفاع عن زقاقك أمام الهجوم. لعلك تود أن تترك بعض الجنود لتعوض خسائرك في القتال." />
+    <string id="i1sth9Ls" text="هزمك الوغد. ففر هو و{TARGET_HERO.NAME} بينما كنت فاقد الوعي. أخفقت في إعادة الابنة إلى {?QUEST_GIVER.GENDER}أمها{?}أبيها{\?} كما وعدت {QUEST_GIVER.LINK}. {?QUEST_GIVER.GENDER}إنها تستشيط{?}إنه يستشيط{\?} غضبا." />
+    <string id="I4SjNT6Y" text="سيكلفك هذا {BRIBE_COST}{GOLD_ICON}.{?ENOUGH_GOLD}{?} لا تملك ما يكفي من المال.{\?}" />
+    <string id="i4xzuOJE" text="بالتأكيد، سألعب بأصعب مستوى." />
+    <string id="i5fNZrhh" text="أرجوك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. إني أحبه حقا وأريد أن أقضي بقية عمري معه. أتوسل إليك، لا تقف في طريقنا." />
+    <string id="I6amLvVE" text="حسن، حسن. هذه أفضل طريقة لتدبير مثل هذه الأمور. اذهب إلى {TARGET_SETTLEMENT}، وجد صاحب المقامرة هذا، وامسح تلك الابتسامة المتعالية عن وجهه." />
+    <string id="i8HysulS" text="سآخذ الأسود." />
+    <string id="I8o7oarw" text="أريد التخلي عن هذه المنطقة." />
+    <string id="i96KTeph" text="أستطيع أن أبيعك معلومات عن {OWNER_CLAN}، أصحاب مدينتنا {SETTLEMENT}، مقابل {PRICE}{GOLD_ICON}." />
+    <string id="I979VDEn" text="نعم، أأحضرت {GOLD_AMOUNT}{GOLD_ICON}؟ هذا ما يدين به... مع الفائدة طبعا." />
+    <string id="IBhZGxxm" text="طبق من الزيتون" />
+    <string id="IboStvbL" text="ها هو المال، والآن أطلق سراحه!" />
+    <string id="IdKG3IaS" text="يسرني سماع ذلك." />
+    <string id="idPV1Csj" text="نعم... ولم لا؟ ليس لدي ما هو عاجل الآن." />
+    <string id="IeihUvCD" text="اصطد الأثرياء" />
+    <string id="IfeN8lYd" text="جئت لتقاتلنا، أليس كذلك؟ أهو {QUEST_GIVER.LINK} من حرضك على هذا؟ اسمع، لا حاجة إلى سفك الدماء. هذه المدينة تتسع لنا جميعا. لكن... إن كنت تريد الدم، فسيسعدنا أن نسقيك منه." />
+    <string id="IKeZLbIK" text="لا تؤاخذني أيها القائد، لكن إن كان الأمر كذلك فعليك أن تخرج أكثر. على أي حال، أنمضي إليه؟" />
+    <string id="ILrYPvTV" text="أتدري، أظنني أفضل أن آخذ الغنيمة كلها لنفسي." />
+    <string id="iLuezAbk" text="حتى حين لا تقام بطولة، يستحق المكان أن تمر به. كثير من المقاتلين يقضون أوقاتهم هنا في التدرب حفاظا على لياقتهم، ونكافئ الفائزين ببضع قطع نقدية لقاء عنائهم." />
+    <string id="IqhGJ8Dy" text="مرحبا يا صديقي. هل جئت من أجل البطولة؟" />
+    <string id="IrsaIJ4u" text="آه، إنها لأيام عصيبة حقا..." />
+    <string id="iRupMGI0" text="اهدئي! لقد أرسلني أبوك لأجدك." />
+    <string id="iSNrQKEN" text="أريد العودة إلى أمر ذكرته من قبل..." />
+    <string id="iVJlUlOg" text="اسمع يا صاحبي، سنأكل كلانا أفضل الليلة إن انتقلت إلى بقعة أخرى. حين نكثر، يتجنبنا السادة والسيدات من بعيد." />
+    <string id="ivNVRP69" text="أفضل أن تتولى هذا بنفسك، لكن أحد رفاقك الموثوقين ممن لهم ساعد قوية بالسيف وعقل يكفي لنصب كمين يستطيع إنجاز المهمة مع {TROOP_COUNT} مقاتلا. سنقتسم الغنيمة، وسأزيدك فوق ذلك مكافأة صغيرة." />
+    <string id="IXnvQ8kG" text="يعود {COMPANION.LINK} والرجال الذين أرسلتهم مع{?COMPANION.GENDER}ها{?}ه{\?} سالمين بنبأ النجاح. {QUEST_GIVER.LINK} مسرور، ويبعث إليك بتحيات{?QUEST_GIVER.GENDER}ها{?}ه{\?} مع {REWARD}{GOLD_ICON}، وهو المال الذي وعد به." />
+    <string id="IY5b9vZV" text="كل شيء خطأ. إنه من أسرة وضيعة، من أولئك الذين تجدهم دوما متورطين في حيلة لاغتصاب الأرض، أو يرون يتعاملون مع قطاع طرق معروفين. في كل قرية خروف أسود كهذا، لكني ما تخيلت قط أنه سينشب مخالبه في ابنتي!" />
+    <string id="J1TykdEn" text="سمعت أن هناك اجتماعات سرية في الغابات. أيمان مغلظة موقعة بالدم. ستهب ريح عاتية قريبا، تذكر كلامي." />
+    <string id="J5cQPqGQ" text="أنت محق. لك أن تقيم العدل كما تراه." />
+    <string id="J9fJlz2Y" text="يمكنك البدء." />
+    <string id="j9RrkCvM" text="هل تقام بطولة الآن؟" />
+    <string id="JaAltoKP" text="أم... ماذا تقول؟" />
+    <string id="jaFWM6sN" text="يسرنا وجودك هنا يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. سنسحقهم الآن سحقا." />
+    <string id="Jc8OiSZg" text="أوليك أوليك صارع دبا، فأرداه صريعا بلا غش ولا كذب.{newline}لا بسيف ولا برمح طعن، بل بأنفاس من ثوم وجعة نتن." />
+    <string id="Jdc2aaYo" text="أعط 10 حبوب" />
+    <string id="jfzErupx" text="إنه محق! هربت معه بمحض إرادتي. أحب {?QUEST_GIVER.GENDER}أمي{?}أبي{\?}، لكن{?QUEST_GIVER.GENDER}ها قد تكون طاغية{?}ه قد يكون طاغية{\?} حقا. أرجوك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، إن كنت تؤمن بالحرية والحب، فدعنا وشأننا." />
+    <string id="Jgkz4uo6" text="القرعة تحدد كذلك الأسلحة التي تحصل عليها. والفائزون في كل نزال يتأهلون إلى الجولة التالية. وحين لا يبقى إلا اثنان، يتقاتلان ليتوج أحدهما بطلا." />
+    <string id="JgrG0uoO" text="بوجود {TARGET_MERCHANT.LINK} إلى جانبك، نجحت في حماية القافلة." />
+    <string id="jGxotDqF" text="الأفضل ألا تغني هذا لكل غريب تلقاه يا صغيري." />
+    <string id="JhbbB2dp" text="يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، أتأذن لي بكلمة من فضلك؟" />
+    <string id="jjEzdO0Y" text="اتركه شاغرا" />
+    <string id="jjkOBPkY" text="لا يمكنك أن تتراخى في حذرك هنا. الأوغاد الذين يضمرون الشر كثيرون." />
+    <string id="JjtmptiD" text="أكثر الرجال ذوو شعر، لكن هذه قطعة أخرى من الفسيفساء." />
+    <string id="JjXETjYb" text="شكرا لك. وأود أن أضيف أني مستعد لأن أدفع لك {REWARD_GOLD}{GOLD_ICON} دينارا لقاء عنائك. إنه مختبئ في مكان قريب. اذهب وكلمه، وأخبره أنك هنا لتسوية الأمور." />
+    <string id="Jn0k20c3" text="انتهت الجولة، لقد نجوت في الجولة الأخيرة من البطولة." />
+    <string id="joCSXAQQ" text="سأسافر أسرع بكثير لو كان إلى جانبي مستطلع بارع." />
+    <string id="JPiId1fb" text="أبحث عن أناس ذوي مهارات بعينها لأستأجرهم. هل تعرف أحدا يبحث عن عمل في المدن القريبة؟" />
+    <string id="jPtG0Pu1" text="كشف ضباب الحرب" />
+    <string id="jqahxjWD" text="لتحمني السماء!" />
+    <string id="JqN5BSjN" text="بصفتك صاحب القضاء في هذه الناحية، قررت أن تسمح بأن يثأر {TARGET_NOTABLE.LINK} لقريب{?TARGET_NOTABLE.GENDER}ها{?}ه{\?}. أخفقت في حماية الجاني كما وعدت. {QUEST_GIVER.LINK} يستشيط غضبا." />
+    <string id="JQuCuaVv" text="سمعت أن {ENEMY_NAME} يشنون الغارات عبر الحدود... على الناس هنا أن يستيقظوا." />
+    <string id="Jss9UqZC" text="سأذهب فورا" />
+    <string id="JUjvu4XL" text="كنت أعلم أننا سنجدك في النهاية. والآن ستنال جزاءك العادل!" />
+    <string id="JxNlB547" text="أأنت مستعد للقتال؟" />
+    <string id="jxw54Ijt" text="حسنا، هل من شيء آخر أستطيع المساعدة فيه؟" />
+    <string id="jy1o5cNT" text="أنت محارب، أليس كذلك؟ الألعاب طريقة حسنة لتصنع لنفسك اسما. يجمع التجار المحليون صرة سمينة للفائز ليجتذبوا أصحاب المهارة." />
+    <string id="jZF4l0jY" text="آه، معذرة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أتأذن لي بخدمتك؟" />
+    <string id="k18dhQA1" text="أخذ الطاعون والدي، وأخذ عمي أرضهما. لكني أوثر التسول على أن أكون خادما في بيت رجل ثري!" />
+    <string id="k1b5crrx" text="أنت لاعب بارع. سأحفظ ذلك." />
+    <string id="K1ICRis9" text="سمعت أنك تبحث عن سيوف إضافية لحماية قافلتك. جئت أعرض عليك خدماتي." />
+    <string id="k3b5KqSc" text="هيا الآن. ظننتك الزعيم هنا." />
+    <string id="K5DgDU2a" text="جئت من أجل الفتى. {PRODIGAL_SON.LINK}. تعرف من أعني." />
+    <string id="K5mG9nDv" text="بكل سرور." />
+    <string id="k5R4qGtL" text="ماذا؟ أستتركني هنا لأقتل؟ لن ينسى أهلي هذا أبدا!" />
+    <string id="K8TSoRSD" text="هل أرسل{?QUEST_GIVER.GENDER}تك السيدة{?}ك اللورد{\?} {QUEST_GIVER.LINK} لإنقاذي؟" />
+    <string id="K9i5SaDc" text="دية الدم تليق بجريمة ارتكبت في سورة غضب. أما إن قتلت هذا الفتى بدم بارد، فستكون قاتلا حقيقيا في نظر القانون، ولا ريب أنك ستموت." />
+    <string id="KAvwytDK" text="لم تحضر {DAUGHTER.NAME} إلى {QUEST_GIVER.LINK}. لا بد أن {?QUEST_GIVER.GENDER}غضبها{?}غضبه{\?} الآن عارم." />
+    <string id="KbMew14D" text="مع أن زعيم العصابة وصاحب القافلة وحدا قواتهما، فقد هزمتهما بنجاح واحتفظت بالغنيمة لنفسك." />
+    <string id="kc6vCycY" text="ماذا تريدني أن أفعل بالضبط؟" />
+    <string id="KC8CqquX" text="انحل التحالف بين {KINGDOM_1} و{KINGDOM_2}." />
+    <string id="kDItfaaN" text="سأشرب كأسا أخرى فحسب تدفئني في طريق العودة إلى البيت." />
+    <string id="ke0IvBXb" text="هل من شيء آخر أشرحه لك؟" />
+    <string id="KeIGtpxb" text="يكفيني أن بطون أهل بيتي ممتلئة هذا العام. ولا يصح هذا القول في كل عام." />
+    <string id="keKEFagm" text="إذن، ما الخطة؟" />
+    <string id="kePH44eg" text="أنوي أن أمول قوافلي الخاصة، ومن يستطيع إدارتها سيكون مثاليا." />
+    <string id="KfrybSrr" text="شققت طريقك إلى الخارج، لكن {PRISONER.NAME} لقي إصابة بالغة أثناء الفرار. لم يكن لك خيار سوى أن تترك{?PRISONER.GENDER}ها{?}ه{\?} خلفك." />
+    <string id="kFWmcRpV" text="السماوات تجزي الإحسان بالإحسان يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="kG92fjCY" text="فقدت الوعي وأنت تدافع عن {CULPRIT.LINK}. وقد أخذ {TARGET_NOTABLE.LINK} بثأره. أخفقت في حماية {CULPRIT.LINK} كما وعدت {QUEST_GIVER.LINK}. {?QUEST_GIVER.GENDER}إنها تستشيط{?}إنه يستشيط{\?} غضبا." />
+    <string id="kiaN39yb" text="شكرا لك يا {PLAYER.NAME}. أنا واثق من أن رفيقك سيكون مقنعا." />
+    <string id="KJ61SXEU" text="لقد نجحت في حماية {CULPRIT.LINK} من الأذى كما وعدت. {QUEST_GIVER.LINK} ممتن لخدمتك، ويبعث إليك بتحياته مع صرة فيها {REWARD_GOLD}{GOLD_ICON} دينارا لقاء عنائك." />
+    <string id="KKvOQAVa" text="ننتظر قدوم {TRAVELING_ALLEY_LEADER.NAME}. وإلى أن {?TRAVELING_ALLEY_LEADER.GENDER}تصل{?}يصل{\?}، سنضاعف الحذر." />
+    <string id="KL8tVq8P" text="سأفعل ذلك." />
+    <string id="KLbeF6gf" text="أضف 1000 ذهب" />
+    <string id="KMThnMbt" text="سأذهب إلى الحانة وأستعيده بالطريقة نفسها التي خسرته بها." />
+    <string id="ko2Nb5im" text="أعلم أن الأوقات عصيبة، لكن {NOTABLE.LINK} يقول إن {?OWNER.GENDER}السيدة{?}اللورد{\?} {OWNER.LINK} {?OWNER.GENDER}تبذل{?}يبذل{\?} ما في وسعه، وأنا أثق ب{NOTABLE.FIRSTNAME}." />
+    <string id="KPfs7L7B" text="آه، معذرة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أبوسعي أن أخدمك بشيء؟" />
+    <string id="KQ3aYvp3" text="ستدرك يوما أني أسديت إليك معروفا. اجمع متاعك، عليك أن ترحل." />
+    <string id="kqXxvtwQ" text="لا تقلق، سأحرره." />
+    <string id="kr68V5pm" text="{ISSUE_GIVER.NAME} {?ISSUE_GIVER.GENDER}تريد العثور على ابنتها{?}يريد العثور على ابنته{\?}" />
+    <string id="Kto7RWKE" text="النجدة! السجناء يفرون!" />
+    <string id="KtrZs3yA" text="بالتأكيد! الساحة مفتوحة لكل من لا يبالي بالضربات القاسية. يبدو أن بعض فتياننا يتحمون الآن. يمكنك أن تذهب وتنضم إليهم إن شئت، أو أن تعود لاحقا حين تقام بطولة." />
+    <string id="Ku49Ipkf" text="سأقول لكل من يسأل: {NOTABLE.LINK} {?NOTABLE.GENDER}امرأة صالحة{?}رجل صالح{\?}، يتكلم باسم الفقراء. وعلى لوردات هذه الأرض أن يصغوا إلي{?NOTABLE.GENDER}ها{?}ه{\?}، وإلا حلت بنا المصائب." />
+    <string id="kUReBc04" text="جيد." />
+    <string id="KxEnNEoD" text="عشيرتك الآن مالكة المستوطنة. وبصفتك {?PLAYER.GENDER}سيدة{?}لورد{\?} المستوطنة، لم يعد بوسعك التورط في حروب العصابات. لقد ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="L5vAhxhO" text="لدي شؤون أهم أقضيها." />
+    <string id="L7ZQtIuM" text="الأرض" />
+    <string id="LaBQQ7ue" text="يقول {NOTABLE.LINK} إن السمكة تفسد من رأسها. حسنا، انظر حولك في هذا المكان. أظننا نعرف ما يرمي إليه." />
+    <string id="LaHWB3r0" text="آه... أخشى أن في الأمر سوء فهم. {PLAYER.NAME} معنا كما ترى. هل حشا {TARGET_MERCHANT.LINK} رأسك بالأكاذيب ثم أرسلك إلى حتفك؟ يا للعار، يا للعار. {?TARGET_MERCHANT.GENDER}إنها تفعل{?}إنه يفعل{\?} ذلك كثيرا، للأسف." />
+    <string id="LBiZ9Rie" text="لديك هذه المعلومات بالفعل." />
+    <string id="lbNl0a8t" text="وأيضا،" />
+    <string id="lbRMmZym" text="طفلا معافى" />
+    <string id="lc0YIqby" text="دبر هروبا من السجن" />
+    <string id="lcVauEKV" text="انتهت الجولة، وقد استبعدت من البطولة." />
+    <string id="LD4tGYCA" text="إنه صك قطعة من أرض زراعية. ليست قطعة كبيرة ولا ثمينة، فانتبه، لكني أفضل ألا أضطر إلى أن أشرح لرجالي لماذا لن يبذروها هذا العام. ستجد الرجل الذي أخذها مني في حانة {TARGET_SETTLEMENT}. يسمونه «صاحب المقامرة». كن صريحا فيما تفعله. فهو ليس في وضع يسمح له بفلاحة الأرض، ولا أظنه سيرفض فرصة ليجني منها مزيدا من المال. أعده إلي، و{REWARD}{GOLD_ICON} لك." />
+    <string id="LdCte9H0" text="سأقاتل العصابة الأخرى معك بنفسي." />
+    <string id="Ldp6ckgj" text="لا تقلق، سأتمكن أنا أو أحد رفاقي من العثور عليها ومعرفة ما يجري." />
+    <string id="lF5HkBDy" text="كما تشاء." />
+    <string id="LGrzKlET" text="أخبرني بمقدار التحدي الذي تطيقه ولنبدأ. أنا مستعد لأن أعرض عليك تحديا {DIFFICULTY} و{?IS_BETTING}رهانا قدره {BET_AMOUNT}{GOLD_ICON}.{?}مباراة ودية.{\?}" />
+    <string id="lGZLiIey" text="طهر المعسكر الرئيسي بجنودك." />
+    <string id="lh0so0uX" text="هل تريد تحميل اللعبة المحفوظة بوحدات مختلفة؟" />
+    <string id="LJ2AoQyS" text="حسنا، حسنا. ماذا لدينا هنا؟ لا بد أنه يوم من أيام حظنا، أليس كذلك؟ ألق كل ما تحمله من نفائس، ولن يصاب أحد بأذى." />
+    <string id="LKGivHYp" text="الفتات الذي يسمونه أجرا هذه الأيام... لا أريد أن أترك أهلي، لكني أفكر في أن أجرب حظي في مدينة أخرى." />
+    <string id="Ll2wN2Gm" text="هكذا تجري الأمور يا صديقي. هذه أرضنا. نحن نأتمر بأمر {ALLEY_BOSS.NAME}، و{?ALLEY_BOSS.GENDER}هي{?}هو{\?} بمنزلة {?ALLEY_BOSS.GENDER}الملكة{?}الملك{\?} هنا. فإن لم يكن لديك سبب وجيه لوجودك هنا، فارحل." />
+    <string id="Ll8q45h5" text="همف... حسنا جدا. سأمحو هذه الإهانة بدمك." />
+    <string id="LM1yg5tI" text="يقولون إن {NOTABLE.LINK} {?NOTABLE.GENDER}طردت أحد حرفييها{?}طرد أحد حرفييه{\?} من {.%}{SHOP_TYPE}{.%} إلى الشارع لأنه لم يحضر للعمل عند أول ضوء. إنها لأيام عصيبة." />
+    <string id="lM7AscLo" text="أجمع المال بأسرع ما أستطيع." />
+    <string id="LmoyzsTE" text="سيعتزل {PLAYER.NAME}. {HEIR_PART} هل تود المتابعة؟" />
+    <string id="lmVCRD4Q" text="آمل أن يتمكن {QUEST_GIVER.LINK} من تسوية تلك المشكلة مع قريب{?QUEST_GIVER.GENDER}ها{?}ه{\?}." />
+    <string id="ln3bGyIO" text="نعم، جئت لأعيدك." />
+    <string id="lOFR5sq6" text="هل تحدثت إلى {TARGET_MERCHANT.NAME}؟ سيكون هدرا ملعونا لو انتظرنا طويلا فتسرب خبر خططنا." />
+    <string id="Lol4clzR" text="اسمع، كانت محاولة جيدة، لكنهم لن يدفعوا. إطلاق سراح الفتى هو الخطوة الوحيدة المعقولة." />
+    <string id="LPBVTiV6" text="شريحة لحم خنزير مقدد" />
+    <string id="LPtWLajd" text="يمكنك أن تكف عن تتبعي الآن. شكرا." />
+    <string id="LqkxF5Op" text="خلال الألعاب، يشكل أفضل المقاتلين في الناحية فرقا ويوسع بعضهم بعضا ضربا. ليست بمتعة مشاهدة المصارعين وهم يسفحون أحشاءهم بالنسبة إلى الجمهور طبعا، لكنها أسلم للمشاركين." />
+    <string id="LsDRCPp0" text="وضعت {MOTHER.NAME}، من أفراد عشيرتك، {DELIVERED_CHILDREN}." />
+    <string id="ltbu3S63" text="نعم، ما سمعته صحيح. أبحث عن قائد كفء معه عدد وافر من الأتباع. ليس عليك إلا أن ترافق القافلة حتى تبلغ {TARGET_SETTLEMENT}. مهمة بسيطة، لكن الحمولة بالغة الأهمية. أنا مستعد لأن أدفع {MERCHANT_REWARD} دينار. وبالطبع، إن خنتني..." />
+    <string id="lustkZ7s" text="لعل{?QUEST_GIVER.GENDER}ها وضعت{?}ه وضع{\?} تلك الخطط لأن{?QUEST_GIVER.GENDER}ها تحبك{?}ه يحبك{\?}." />
+    <string id="lVx35dWp" text="بعد التفكير، لنبق هذه المباراة ودية." />
+    <string id="LWjIbTBi" text="أخفقت في حماية {CULPRIT.LINK} كما وعدت {QUEST_GIVER.LINK}. {QUEST_GIVER.LINK} يستشيط غضبا." />
+    <string id="lZjj3MZg" text="حين وصل {QUEST_GIVER.LINK}، وفيت بما عليك من الاتفاق وهاجمت القافلة" />
+    <string id="LztDzy8W" text="ولم لا؟ لست ذاهبا إلى أي مكان الآن، ولن أمانع في كأس أخرى." />
+    <string id="M0vxXQGB" text="نعم؟ ألديك ما تقوله؟" />
+    <string id="M3K8wUOO" text="إذن... هل يرضيك هذا يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}؟" />
+    <string id="MaGPKGHA" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. أنا واثق من أن رجالك سيحمون الفتى، ولن يبقى أمام {TARGET_NOTABLE.LINK} إلا قبول الدية. وأود أن أضيف أني مستعد لأن أدفع لك {REWARD_GOLD}{GOLD_ICON} دينارا لقاء عنائك." />
+    <string id="MaXA5HJi" text="يخبرك رفاقك أن ابنة {ISSUE_GIVER.LINK} عادت إلي{?ISSUE_GIVER.GENDER}ها{?}ه{\?} سالمة معافاة. {?ISSUE_GIVER.GENDER}إنها مسرورة، وتبعث{?}إنه مسرور، ويبعث{\?} إليك بتحيات{?ISSUE_GIVER.GENDER}ها{?}ه{\?} مع صرة كبيرة فيها {BASE_REWARD_GOLD}{GOLD_ICON}." />
+    <string id="mBPcZddA" text="يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، ما زلنا ننتظر أن يعيد رجالك ابنتي. أدعو لهم بالتوفيق." />
+    <string id="MbwG7Gy8" text="أيمكنني تغيير الصعوبة؟" />
+    <string id="mdJapWRd" text="حسنا... شيء ما يخبرني أنك لست متسولا عاديا. اسمع، أستطيع أن أساعدك على التخفي والابتعاد عن الأنظار قليلا، إن كان هذا ما تحتاجه." />
+    <string id="mDXzDXKY" text="جيد جدا. أنا واثق من أنك ستختار رجالا أكفاء ليعيدوا فتانا." />
+    <string id="mEsaiLOR" text="حسنا جدا إذن. إن صادف أن وقع في يدك مزيد من الأسرى، فأنت تعرف أين تجدني." />
+    <string id="Mf3vLIQp" text="عم" />
+    <string id="MFDb5duu" text="رائع! أظن أنك، بحكم عملك، تقع في يدك بعض الأسرى بين حين وآخر. يمكنني أن أخلصك منهم، وسأدفع لك بالطبع." />
+    <string id="mfVJBFUD" text="ضريبة على هذا، وضريبة على ذاك... والآن، ماذا تظنون أن {?OWNER.GENDER}سيدتنا الحبيبة{?}لوردنا الحبيب{\?} {OWNER.LINK} يصنع بها كلها؟" />
+    <string id="mgUoXwZt" text="عائلتي قلقة على حياة الفتى. لقد اختبأ في أرجاء مشاع القرية. نحتاج إلى من يحميه حتى يحتكم {TARGET_NOTABLE.LINK} إلى العقل، فيقبل الدية وينهي الثأر. سنكون ممتنين لك أبد الدهر إن استطعت مساعدة قريبي، وربما أخذته معك مدة من الزمن." />
+    <string id="mhgUwwZb" text="بالتأكيد. اتبعني." />
+    <string id="mimt3Qph" text="كل يوم... مزيد من الناس في الأسواق... مزيد من الناس عند البئر... من أين يأتون جميعا؟" />
+    <string id="MIxzaqzi" text="أخبرك {QUEST_GIVER.LINK} أنه خسر صك أرض في رهان في {TARGET_CITY}. وهو يحتاج إلى شرائه مجددا، ويريد من رفاقك أن يرهبوا البائع حتى يعرض ثمنا معقولا. طلبت من {COMPANION.LINK} أن يأخذ {TROOP_COUNT} من رجالك ويتولى الأمر. ينبغي أن يعودوا إليك بالخبر خلال {RETURN_DAYS} أيام." />
+    <string id="Mk3Qfb4D" text="لا أريد أي متاعب. إلى اللقاء." />
+    <string id="MLyBN51z" text="انتهت الجولة، وقد استبعد فريقك من البطولة." />
+    <string id="MN2v1AZQ" text="أكرهك! لقد قتلته! لا أصدق ذلك! سأكرهك من كل قلبي حتى آخر أيامي." />
+    <string id="mo4rbYvm" text="زوج من الذئاب القوية في مواجهة قطيع من الخراف العاجزة. {GAME_NAME} لعبة غير متكافئة الفرص، يبدو فيها الخصم قادرا على كل شيء. لكن بالحيلة والتضحية، يستطيع حتى الخراف أن تقهر الذئاب." />
+    <string id="MOmePlJQ" text="أيمكنك أن تعجل في هذا؟ لا أريده أن يجد مشتريا آخر. شكرا لك." />
+    <string id="Mr2rt8g8" text="الابن الضال من {CLAN_NAME}" />
+    <string id="mrtdsccq" text="طردني قومي من القرية. لم يكن صحيحا ما قالوه عني. طمعوا في أرضي، أقسم على ذلك." />
+    <string id="MU8nbzwJ" text="ليس لديك علي شيء. إن حاولت أن تأخذني إلى أي مكان فسأقتلك، وسيكون ذلك دفاعا عن النفس." />
+    <string id="MuzS4Et1" text="ليرحمنا الله. إن عجزت عن دفع الإيجار، فسينتهي بي المطاف على قارعة الطريق مع المعدمين الذين لا أرض لهم، أترقب عمل يوم." />
+    <string id="MzHbdTYe" text="حسنا، حسنا، حسنا، لم أتوقع أن أراك هناك. لا بد أن طيورا صغيرة تنقل إليك أخبار خططي. لكن ذلك لن يغير شيئا، فسأسحقك على أي حال." />
+    <string id="MZJhzaUJ" text="لديك الآن صلة في هذه المدينة." />
+    <string id="n1qrbQVa" text="لا أحتاج إليهم الآن." />
+    <string id="N1ZiaLRL" text="تحدثت إلى {TARGET_MERCHANT.LINK} كما طلب {QUEST_GIVER.LINK}. القافلة تنتظرك خارج البوابات لترافقها إلى {TARGET_SETTLEMENT}." />
+    <string id="N6UeziT8" text="ابدأ ({COST}{GOLD_ICON})" />
+    <string id="N7BFbQmT" text="لا يهمني الأمر." />
+    <string id="n9QRnxbC" text="لا ريب عندي أن {TARGET_NOTABLE.LINK} سيضطر إلى قبول العرض بعد أن يرى الفتى وخلفه هذا العدد من الرجال المسلحين. شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?} على مساعدتك في إنهاء هذا من دون مزيد من الدماء." />
+    <string id="nAM821Fb" text="تفضل." />
+    <string id="NazK9rwF" text="{NOTABLE.FIRSTNAME} {?NOTABLE.GENDER}امرأة كريمة{?}رجل كريم{\?}، بمقاييس الأغنياء. {?NOTABLE.GENDER}إنها تبقي دوما شيئا من الحبوب لتعين من أكلوا بذورهم في الشتاء، وتعرف{?}إنه يبقي دوما شيئا من الحبوب ليعين من أكلوا بذورهم في الشتاء، ويعرف{\?} قيمة السمعة الطيبة." />
+    <string id="ncvB4XRL" text="يمكنك أن تنضم إلي." />
+    <string id="ndDpjT8s" text="هل تمكنت من التحدث إلى فتاي بعد؟" />
+    <string id="NESB0CVc" text="لا مباريات تدريب بسبب البطولة." />
+    <string id="never_mind" text="لا عليك." />
+    <string id="Ng6Rrlr6" text="أفضل أن أفعل شيئا آخر" />
+    <string id="NGcKLV88" text="يستطيع المهندس البارع أن يعين على بناء آلات الحصار والمباني الجديدة في المدن." />
+    <string id="nh7a3Nog" text="حسنا، حسنا. من جلبت لترينا إياه؟ هل أحضر كفنه معه؟ أرجو ذلك. فلن يخرج من هنا حيا." />
+    <string id="Nhfl6tcM" text="ربما، لكن هذا واجبك تجاه أسرتك." />
+    <string id="NIzQb6nT" text="انصرف والق{?QUEST_GIVER.GENDER}ها{?}ه{\?} لاحقا" />
+    <string id="nMFY2Pb0" text="لقد هلكنا، أقولها لكم، هلكنا. الحاكم الذي لا يملك زمام أهوائ{?RULER.GENDER}ها{?}ه{\?} يجلب الخراب على المملكة." />
+    <string id="nMn63bV1" text="أنا {PLAYER.NAME}. كل ما أطلبه أن تذكر هذا الاسم، وما فعلته.{newline}أخبرني، ماذا ستفعل الآن؟" />
+    <string id="nmPaCLHp" text="{FIGHT_DEBRIEF} هل تريد المحاولة مرة أخرى؟" />
+    <string id="NMrzr7Me" text="والآن، ارحل بسلام..." />
+    <string id="nMzfnOFG" text="{GAME_NAME} لعبة متفاوتة الفرص تفاوتا هائلا. ملك واهن محاصر يجب أن يحاول الفرار من حشد من المهاجمين ينقضون عليه من كل صوب. ومن سخرية القدر أننا، نحن {CULTURE_NAME} الذين كنا يوما قادرين على كل شيء، قد صرنا الآن في الموضع نفسه." />
+    <string id="No04urXt" text="ارتفعت رتبة {CLAN} إلى {TIER_LEVEL}" />
+    <string id="NOb4GcOT" text="يقول {NOTABLE.LINK} إن علينا أن نثق بحكمة أولي الأمر ما داموا يتبعون شرائع السماوات." />
+    <string id="NoxFbtEa" text="انتظر هنا. سنرى إن كان{?ALLEY_BOSS.GENDER}ت ترغب{?} يرغب{\?} في الحديث معك. (غير مطبق)" />
+    <string id="NPhnQgQS" text="قطاع الطرق يتربصون خلف الأسوار مباشرة هذه الأيام. وماذا عن الضرائب التي ندفعها، أسألك؟ لماذا لا يؤدي رجال {?OWNER.GENDER}السيدة{?}اللورد{\?} {OWNER.LINK} عملهم؟" />
+    <string id="NPuHiggC" text="ابن عم" />
+    <string id="NQOQb0C9" text="«وآلاف الجثث تتعفن تحت الشمس {newline} لكن هذا ما لا بد منه إن أريد للممالك أن تكسب»" />
+    <string id="nRVrXSbv" text="ليس بعد يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، لكني أعمل على ذلك. الأفضل أن تعود الأسبوع المقبل." />
+    <string id="Ns6Svjsn" text="أتظن أن هذا سيبقى مخلصا لك سنين طويلة؟ أنا أعرف الوغد حين أراه." />
+    <string id="NVvfxdIc" text="الأفضل أن تكلم الزعيم." />
+    <string id="nwJPPIvn" text="أتستطيع أن تفتديني إن وقعت في الأسر؟" />
+    <string id="nxpyHb77" text="حسنا، ما زلت مبتدئا في هذه اللعبة، لكني تعلمت الكثير من اللعب معك." />
+    <string id="nxs2U0Yk" text="ارحل الآن ولا تعد أبدا! إن رأيناك هنا مرة أخرى فسنقتلك." />
+    <string id="nYCXzAYH" text="أنت! لقد شققت طريقك بين رجالي حصدا، لعنة الله عليك. ما رأيك أن نحسم هذا، رجلا لرجل؟" />
+    <string id="nZhPS83J" text="فقدت جوادك." />
+    <string id="O0Cjam62" text="آمل أن يكون رجالك حذرين في تصرفهم. سيكون من المؤسف أن يفلت ذلك الجاسوس." />
+    <string id="o0H8Qs0D" text="قواعد البطولة واحدة في أرجاء كالراديا، حتى خارج الإمبراطورية. نوزع المقاتلين على المباريات بالقرعة. أحيانا تكون ضمن فريق، وأحيانا تقاتل وحدك." />
+    <string id="O15PyNUK" text="بفضل مهارتك في الاستطلاع، تمكنت من تتبع آثارهم." />
+    <string id="o1KOn4WZ" text="إن أطلقت سراح هذا الفتى، فستذكر لك عائلته هذا المعروف. وتلك صفقة أفضل لك من قتال لا أمل لك في الفوز به." />
+    <string id="o3MDpesZ" text="بالطريقة التي {?NOTABLE.GENDER}تعين{?}يعين{\?} بها {NOTABLE.FIRSTNAME} ذوي قرباه العالة، لن يبقى ل{?NOTABLE.GENDER}ها{?}ه{\?} من البذور ما يزرعه في الموسم القادم، وأنا شخصيا سأضحك ملء فمي." />
+    <string id="O5PDH9Bc" text="لا شيء، لا شيء. امض في سبيلك." />
+    <string id="O7j0uzcH" text="علي أن أمضي في طريقي." />
+    <string id="oAaKaXEy" text="أعجبتني هذه الوجبة حقا. أود أن تقدم لكل رجالي." />
+    <string id="oaFFW2bo" text="الشياطين تأتيني ليلا وتسخر مني حتى الفجر. ماذا عساي أن أفعل؟" />
+    <string id="ob5SejgJ" text="لن أتخلى عن حبيبي يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}!" />
+    <string id="ocNWAQsu" text="انتهت الدعوة التي وجهتها مملكتك إلى {CALLED_KINGDOM} لخوض الحرب ضد {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="ocoHNhNk" text="همم... أنا منشغل كثيرا بتجارتي. لم أسمع بشيء كهذا." />
+    <string id="OCRafO5h" text="المنفاخ" />
+    <string id="oddzOnad" text="أطارد جاسوسا. وها قد وجدته." />
+    <string id="OeKgpuAv" text="بعد هجومك على زقاق العصابة المنافسة، قرر {QUEST_GIVER.LINK} تغيير خطط{?QUEST_GIVER.GENDER}ها{?}ه{\?}، ولم يعد بحاجة إلى مساعدتك. ألغيت المهمة." />
+    <string id="OgTUrRlR" text="كرسي" />
+    <string id="oIA9lkpc" text="لقد وضعت {DELIVERED_CHILDREN}." />
+    <string id="OIBiRTRP" text="{QUEST_GIVER.LINK} ينتظرك في {SETTLEMENT}." />
+    <string id="OiCCfAeC" text="سقطت {SETTLEMENT}. بدأ الاقتراع." />
+    <string id="ojpW4WRD" text="عشيرتك الآن في حرب مع لورد {QUEST_GIVER.LINK}. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="oJt4bemH" text="أخبرك {QUEST_GIVER.LINK}، أحد ملاك الأراضي في {QUEST_SETTLEMENT}، عن حادثة توشك أن تتحول إلى ثأر بغيض. قتل شاب شابا آخر في شجار، فرفضت عائلة القتيل الدية، وطالبت بالثأر بدلا منها." />
+    <string id="OJtUNAbN" text="حسنا جدا. ستجد القافلة تتأهب خارج البوابات. ستنال أجرك بعد إتمام المهمة. حظا موفقا يا صديقي." />
+    <string id="oL3amiu1" text="تعالي يا {DAUGHTER_NAME.NAME}، لنرحل قبل أن تشتم كلاب أخرى أثرنا... أعني... لا أقصد إهانة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="olKsdJmv" text="تزوجت رجلا سيئا، وتلك كانت بليتي. يشرب أجره ويضربني إن نطقت بكلمة، فصرت الآن أتسول الخبز لأطفالنا." />
+    <string id="OLWkIYxa" text="طهر المعسكر الرئيسي" />
+    <string id="OMKgidoP" text="أخفقت في إقناع التاجر بحراسة قافلت{?TARGET_MERCHANT.GENDER}ها{?}ه{\?} في الوقت المناسب. لا بد أن {QUEST_GIVER.LINK} يستشيط غضبا." />
+    <string id="OnaJowBF" text="صعب. لا تتراجع وإلا ندمت." />
+    <string id="onLDP7mP" text="حدثت مشكلة أثناء محاولة تحميل اللعبة المحفوظة." />
+    <string id="oPUVNuhN" text="سأضعك في حسباني" />
+    <string id="OPwO5RXC" text="مرحبا بك أيها الزعيم. يشرفنا وجودك هنا. وثق بأننا نراقب كل ما يجري." />
+    <string id="OQgBim7l" text="في الحقيقة، لدي أمور أخرى أقضيها." />
+    <string id="oQjsShmH" text="الأسرى" />
+    <string id="Osaupw6M" text="عفوا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، علي أن أعود إلى والدي. هل تحتاج إلى شيء؟" />
+    <string id="OSgBicif" text="ستندم على هذا!" />
+    <string id="oulvvl52" text="أنت متهم بجريمة في {SETTLEMENT}، ولم يعد {QUEST_GIVER.LINK} يثق بك في هذه المسألة." />
+    <string id="ovFbMMTJ" text="من أنت؟ أأنت أحد صيادي الجوائز الذين أرسلهم {QUEST_GIVER.LINK} ليتعقبونا؟ كأننا حيوانات أو ما شابه؟ اسمع يا صاحبي، لم نقترف أي خطأ. وكما أدركت على الأرجح، هذه المرأة وأنا يحب أحدنا الآخر. لم أرغمها على شيء." />
+    <string id="OwnoJUkn" text="يقولون إن {OWNER.LINK} {?OWNER.GENDER}امرأة نزيهة{?}رجل نزيه{\?}. لكن حتى {?OWNER.GENDER}هي لا تستطيع{?}هو لا يستطيع{\?} وقف كل السرقة والفساد هنا." />
+    <string id="oxb2FVz5" text="أبيدت العشيرة" />
+    <string id="OybG76Kf" text="شكرا لك لأنك أنقذتني يا سيدي. لن أنسى ما فعلته هنا اليوم." />
+    <string id="p1ETQbzg" text="أتفقد أحوالك فحسب." />
+    <string id="P5UbgK4c" text="كان {CLAN_MEMBER.NAME} مسؤولا عن الزقاق. {?CLAN_MEMBER.GENDER}لقد ماتت{?}لقد مات{\?}. سيهجر الزقاق بعد {REMAINING_DAYS} {?REMAINING_DAYS&gt;1}أيام{?}يوم{\?} ما لم يعين مشرف جديد." />
+    <string id="P7aRBg2h" text="الحمد للسماوات أن لدينا {?NOTABLE.GENDER}نساء{?}رجالا{\?} مثل {NOTABLE.LINK} لمعونة الفقراء في هذه الأوقات العصيبة." />
+    <string id="P98iCLjl" text="اغرب عن وجهي أيها المتسول الحقير." />
+    <string id="P99OLPWU" text="معذرة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، لكن علي أن أنصرف إلى شأني قريبا. هل تحتاج إلى شيء؟" />
+    <string id="pa3RY39w" text="بالتأكيد. يسرني أن أحول الورق إلى فضة... فلتكن 1000 دينار." />
+    <string id="PbDK3PIi" text="أيمكنني تغيير مقدار الرهان؟" />
+    <string id="PBq1FyrJ" text="أبيدت عشيرة {CLAN_NAME}." />
+    <string id="PDf52VCf" text="شكرا لك على وقتك على أي حال." />
+    <string id="pf4EIcBQ" text="أهناك شيء آخر؟ لأنه ما لم يكن لك شأن هنا، فالأفضل أن تمضي في سبيلك." />
+    <string id="pGfDkbBE" text="فتح كل وصفات الصناعة" />
+    <string id="pGu2mcar" text="خسرت المعركة أمام القوات المجتمعة ل{QUEST_GIVER.LINK} والقافلة." />
+    <string id="phavdGYA" text="أأنت متأكد من ذلك؟" />
+    <string id="pinSMuMe" text="حسنا، ثمة بطولة تبدأ في {CLOSEST_TOURNAMENT}، ثم أخرى في {NEXT_CLOSEST_TOURNAMENT}. ينبغي أن تتمكن من بلوغ أي منهما إن أسرعت." />
+    <string id="Piq3oYmG" text="أنا بخير، شكرا لك." />
+    <string id="PJ7BhyOy" text="قلت لذلك الوغد الذي لا خير فيه... قلت له: «ابتعد عن ابنتي، وإلا علم {NOTABLE.LINK} بالأمر». ها! لم أعد أراه يحوم كالهر حول بيتي، هذا مؤكد." />
+    <string id="PLbxHyPu" text="يتفاوت ذلك. أحسب أن لي عينا ثاقبة في تقدير الفدية. ثمة عشرات الأمور الصغيرة في الرجل تنبئك أهو ينام جائعا، أم يتبل لحمه بالفلفل والقرنفل الآتي من الشرق. والمال الحقيقي بالطبع عند الأرستقراطية، وإن أردت يوما أن تمارس عملي فعليك أن تتعلم كل شيء عن كل أسرة من ملاك الأراضي وكل زعيم قبيلة في كالراديا، وعن ضياعهم، وذريتهم الشرعية منها وغير الشرعية، وبالطبع عن سمعتهم الائتمانية لدى التجار." />
+    <string id="PLgOm8tV" text="أخبرك أهل المدينة أن الجاسوس ليس أصلع." />
+    <string id="PlIYRSIz" text="حسنا يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، سيكونون على أهبة الاستعداد." />
+    <string id="pmuEeFV8" text="ما زلنا نتفق مع رجالك على كيفية نصب هذا الكمين. لا تقلق، سيجري كل شيء على ما يرام." />
+    <string id="po79q14T" text="أخفقت في الدفاع عن زقاقك أمام الهجوم، وفقدت ملكيته." />
+    <string id="PRadDFN5" text="{SALUTATION}... حسنا، لم أتوقع هذا، لكني ممتن جدا." />
+    <string id="prJBRboS" text="نرعى الشرفاء هنا. ونحرص على ألا يحطم أحد دكاكينهم. وإن أرادوا أن يعطونا قطعة نقدية أو اثنتين على سبيل الشكر، فمن ذا الذي يمانع؟" />
+    <string id="pS0bBRjt" text="أنت! اذهب إلى أهلك وقل لهم أن يرسلوا إلينا الدية." />
+    <string id="PsmnVIcb" text="علاج البطل" />
+    <string id="PUtbpIFI" text="اجمع كل رفاقي في المستوطنة وتعالوا إلي." />
+    <string id="PuuVGOyM" text="سأرسل {NEEDED_MEN_COUNT} من رجالي مع أحد مساعدي لمدة {ALTERNATIVE_SOLUTION_DURATION} أيام ليعينوك." />
+    <string id="PV56VAFg" text="هيا انصرف يا صغيري." />
+    <string id="pW69nUp8" text="أنجز هذه المهمة قبل فوات الأوان." />
+    <string id="pWzdxd7O" text="باركتك السماوات يا {?PLAYER.GENDER}سيدتي المسكينة{?}صاحبي المسكين{\?}، لكني لا أملك قطعة نقدية أجود بها الآن." />
+    <string id="py6Y46sa" text="لا، لم أسمع بشيء..." />
+    <string id="PZq1EMcx" text="شكرا لك على عونك. ما زلت قلقا جدا على ابنتي {TARGET_HERO.FIRSTNAME}. أرجوك جدها وأعدها إلي بأسرع ما تستطيع." />
+    <string id="pzvQ1DkE" text="هزم رفيقك العصابة المنافسة وحمى مصالح {QUEST_GIVER.LINK} في {SETTLEMENT}." />
+    <string id="Q2RKkISe" text="نحن جماعة نسكن هذه الكهوف في الأعالي. نقتات جيدا على الجراد والعسل البري. بعضنا عرف الثروة والسلطان يوما، لكن ما نستطيبه الآن هو الحرية. التحرر من خشية ضياع ما نكنزه. والتحرر من خوف أن تغضب أفعالنا السماء. تلك هي الحرية الحقة الوحيدة. ونحن نرحب بالقادمين الجدد، من أمثالك الكرام." />
+    <string id="Q7B68CVK" text="{?PLAYER.GENDER}رائع{?}أحسنت يا رجل{\?}! هذا من فطنتك." />
+    <string id="Q7wBRXtR" text="نعم، معي. ({GOLD_COST} {GOLD_ICON})" />
+    <string id="QaAzicqA" text="كثير من الرجال ملتحون. ومع ذلك، هذا شيء." />
+    <string id="QaN26CZ5" text="جراحي ما زالت طرية. أحتاج إلى بعض الوقت لأتعافى." />
+    <string id="Qbp2AiRZ" text="أختار ألا أسمي أحدا. لن أشغل فكري بشؤون الدنيا بعد اليوم. (نهاية اللعبة)" />
+    <string id="QbzsgawM" text="حسنا، أبق عينيك مفتوحتين فحسب." />
+    <string id="QCuxL92I" text="طاب يومك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. كيف أخدمك؟" />
+    <string id="qdDRe8QC" text="اغرب عن وجهي أيها المتسول. ابحث عمن يخدم أمثالك." />
+    <string id="QdEGu0CW" text="مر من هنا {?INQUIRY_COMPANION.GENDER}امرأة تدعى{?}رجل يدعى{\?} {INQUIRY_COMPANION.LINK} في طريقه إلى {COMPANION_SETTLEMENT}. قد تلحق {?INQUIRY_COMPANION.GENDER}بها{?}به{\?} إن أسرعت." />
+    <string id="QdKWaabR" text="لا تقلق يا {ISSUE_OWNER.NAME}، سيعود رجالي بصكك في لمح البصر." />
+    <string id="QEgzLRnC" text="خسرت المعركة أمام {QUEST_GIVER.LINK}، وأخفقت في مساعدة التاجر كما وعدت." />
+    <string id="qeiVFn9s" text="انضمت {CLAN_NAME} إلى {NEW_FACTION_NAME}" />
+    <string id="QEynMlwL" text="اربح المبارزة" />
+    <string id="qFoMsPIf" text="يسرني أننا خرجنا سالمين. ماذا ستفعل الآن؟" />
+    <string id="QGdaakYW" text="{KEY} انهض" />
+    <string id="QHoCsSZX" text="وماذا لو عجزت عائلاتهم عن الدفع؟" />
+    <string id="qIQbIjVS" text="حسنا! سأعفو عن حياة الفتى. والآن اغرب عن وجهي" />
+    <string id="QjtOAyKE" text="سآخذ الذئاب." />
+    <string id="QkbkesNJ" text="ألغى {QUEST_GIVER.LINK} الكمين بعد أن تعرضت {TARGET_SETTLEMENT} لغارة." />
+    <string id="QMaYa25R" text="إن تجرأت على أن تنبس بكلمة واحدة ضد {TARGET_NOTABLE.LINK}، فستكون آخر كلماتك. أفهمت يا حثالة؟" />
+    <string id="qmqTLZ9R" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أنت منقذي." />
+    <string id="qN2LYVIO" text="نعم، أعرف {HERO.LINK}." />
+    <string id="QNpuyzc4" text="على رسلك. لم يعد لي أي اهتمام بالمكان. خذه." />
+    <string id="QP7L2YLG" text="يبدو ممتعا." />
+    <string id="qPRl07mD" text="حسنا إذن. سأجرب ذلك." />
+    <string id="qQ71Ux7D" text="تقاسم جيشك طعامه مع جنودك الجائعين. أنفقت {INFLUENCE}{INFLUENCE_ICON}." />
+    <string id="QR0V8Ae5" text="فتياننا مختبئون جيدا على مقربة، ينتظرون الإشارة لينقضوا على أولئك الأوغاد. لن أنسى هذا المعروف الصغير الذي تسديه إلي." />
+    <string id="QrBCe41Z" text="إدارة جنود الزقاق" />
+    <string id="qsavxffL" text="سآخذ المهاجمين." />
+    <string id="qsg7pZOs" text="شكرا. لكني سأمهل كدماتي بعض الوقت لتلتئم." />
+    <string id="qsJxhNGZ" text="رحلة آمنة يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="qSy4Ns1N" text="ثمة شخص قد يلبي حاجتك، وهو هنا يشرب الآن. يعرف باسم {INQUIRY_COMPANION.LINK}." />
+    <string id="qT4nbaAY" text="أنت، ماذا تفعل هنا؟" />
+    <string id="QTfliM5b" text="استمتعت بمباراتنا. لنلعب ثانية في وقت لاحق." />
+    <string id="QTZjjOXb" text="لنواصل المسير." />
+    <string id="qWLq2y84" text="طفلا ولد ميتا" />
+    <string id="qxhMagyZ" text="يسرني أن أحدا يتولى الأمر. احرص فقط على أن ينجزوه سريعا." />
+    <string id="QxIXbHai" text="أريد التحدث إلى سجين (غش)." />
+    <string id="qxY2ASqp" text="استول على الزقاق" />
+    <string id="QYFuj7H7" text="جد {PRISONER_NAME} وكلمه، ولا تنبه الحراس!" />
+    <string id="QyGQanO7" text="لا ريب أن {NOTABLE.FIRSTNAME} عنيد متصلب الرقبة كتيس عجوز، لكن لا يمكنك أن تنكر أن{?NOTABLE.GENDER}ها صادقة{?}ه صادق{\?} صدقا لا يشوبه شيء." />
+    <string id="R0AbAxqX" text="الإنجازات معطلة بسبب وحدات غير رسمية." />
+    <string id="R2HP4EiX" text="ليس لدي أسئلة أخرى." />
+    <string id="r7xdYj4q" text="عدم تطابق الوحدات" />
+    <string id="RAA6bEw8" text="إن كنت غريبا في هذه المدينة، فلا شك أنك ستجد من يتركك تبيت على كومة قش أو تحت جسر مقابل بضعة قروش نحاسية." />
+    <string id="RB4uQpPV" text="ستدفع لي الكثير إذن، {REWARD}{GOLD_ICON} على وجه الدقة. لكن بهذا الثمن، أوافق." />
+    <string id="Rb7g1U2s" text="أقنعت {TARGET_HERO.LINK} بإطلاق سراح {PRODIGAL_SON.LINK}. وبعد ذلك بقليل، {?QUEST_GIVER.GENDER}تبعث السيدة{?}يبعث اللورد{\?} {QUEST_GIVER.LINK} بأطيب تحيات{?QUEST_GIVER.GENDER}ها{?}ه{\?} ومبلغ {REWARD}{GOLD_ICON} مكافأة لك." />
+    <string id="rcoESVVz" text="آسف، لكننا لا نعرفك. لا يمكننا أن ندخل أي أحد. (الشهرة غير كافية)" />
+    <string id="RCsbpizl" text="إن كانت معك الدنانير فسننجز المهمة." />
+    <string id="RcY8uZA1" text="أضعت الهدف." />
+    <string id="Rf0QqRIX" text="اخترت الانحياز إلى زعيم العصابة المنافسة، {RIVAL_GANG_LEADER.LINK}. لا بد أن {QUEST_GIVER.LINK} يستشيط غضبا." />
+    <string id="rGaaVBBT" text="آه. حسنا جدا. لا أمانع في اختبار معدنك." />
+    <string id="rgTGzfzI" text="أجل. لدي مشكلة فعلا. {?TARGET_NOTABLE.GENDER}اسمها{?}اسمه{\?} {TARGET_NOTABLE.LINK}. ورجال{?TARGET_NOTABLE.GENDER}ها{?}ه{\?} يضايقون أصحاب الدكاكين الذين في حمايتنا، يطالبونهم بالمال ويهددونهم. دعني أخبرك شيئا: أصحاب الدكاكين أولئك أبقاري، ولا يحق لأحد غيري أن يحلبها. نحن مستعدون لنلقن هؤلاء الدخلاء درسا، لكني بحاجة إلى بعض العون." />
+    <string id="ribkM9dl" text="تملك زقاقا آخر في هذه المستوطنة بالفعل." />
+    <string id="rjHQpVDZ" text="أخبرك {QUEST_GIVER.LINK}، أحد ملاك الأراضي في {QUEST_GIVER_SETTLEMENT}، عن حادثة توشك أن تتحول إلى ثأر بغيض. قتل أحد الشبان شابا آخر أثناء شجار، وعائلة القتيل ترفض الدية تعويضا وتريد الدم." />
+    <string id="RJtCakaG" text="لا أحد في الداخل ليستقبلك الآن." />
+    <string id="rlAec9CM" text="حسنا جدا. اعتن بنفسك." />
+    <string id="rLcRwkqK" text="لعلك تود البحث هنا عن {?INQUIRY_COMPANION.GENDER}سيدة{?}رجل{\?} يدعى {INQUIRY_COMPANION.LINK}. أظن أن{?INQUIRY_COMPANION.GENDER}ها تملك{?}ه يملك{\?} مهارة من هذا النوع." />
+    <string id="rLlIVqmY" text="فإن حدث أن ظفرت ببعض الأسرى في إحدى مناوشاتك المظفرة، وأردت أن تريح نفسك من عناء رعايتهم وإطعامهم، فسيسعدني أنا أو أحد زملائي أن ندفع ثمنهم، على سبيل الاستثمار المرتقب." />
+    <string id="RlP8aYVJ" text="لا أحد يطلب العون الآن." />
+    <string id="roTCX8S8" text="ذكر {ISSUE_GIVER_1.LINK} شيئا عن حاجته إلى من يقوم ببعض العمل." />
+    <string id="RPgzaZeR" text="ستنتهي لعبتك." />
+    <string id="rqFKxm24" text="تحية لك يا صديقي. إن كنت جئت من أجل الألعاب، النزالات الكبرى، فأخشى أن الحظ لم يحالفك. لن تقام ألعاب، أو «بطولة» كما يقولون هذه الأيام، في وقت قريب." />
+    <string id="rshplAOt" text="همم." />
+    <string id="RsOmvdmU" text="جئنا لنتحدث! أصغوا إلينا فحسب أرجوكم!" />
+    <string id="rTrGXB1o" text="أجل... يقال إن {._}{ITEM_NAME} يباع جيدا في {TOWN_NAME}. ربح قدره {PRICE_DIFF}{GOLD_ICON} عن كل حمولة، كما يقولون." />
+    <string id="ruHt0Ub5" text="أنت عند سفح جبل إريثريس، البركان القديم الذي طالما كان ملاذا للعرافين والكهان والمتصوفة. في أعلى واد شديد الانحدار، تتبين عددا من الكهوف المحفورة في الصخر البركاني اللين. وحين تقترب، ترى أن في بعضها علامات سكنى. شيخ في أردية بالية ممزقة يجلس عند مدخل أحد هذه الكهوف، متأملا في هواء الجبل البارد." />
+    <string id="RUZKiW0u" text="التجارة رائجة، لا أنكر ذلك. لكن الأسعار مرتفعة وتزداد ارتفاعا." />
+    <string id="rVHbbrCQ" text="لا نحتجز أحدا هنا الآن. لا سبب يدعوك إلى الدخول." />
+    <string id="RXhBl8e1" text="تصرف بشكل طبيعي. هل جاء أحد المشاركين في البطولة إلى هنا يطرح أسئلة غريبة جدا؟" />
+    <string id="RyAH9Zvk" text="قال الرجل في السوق: «كل هذا البلاء والشقاء يعني أن السماوات غير راضية عمن يجلس على العرش». فقلت له: «هذا كلام خيانة!». بالطبع قلت ذلك." />
+    <string id="rzGqa5oD" text="سيؤخذ الثأر. وفر أنفاسك للقتال..." />
+    <string id="s0jKaYo0" text="يجب أن نهاجم قبل أن تسمع العصابة المنافسة بخطتنا. من الأفضل أن تسرع!" />
+    <string id="s1GWSE9Y" text="{QUEST_GIVER.LINK} يلغي خططك بسبب حصار {SETTLEMENT}. فلدي{?QUEST_GIVER.GENDER}ها{?}ه{\?} من المتاعب ما هو أسوأ من نزاع{?QUEST_GIVER.GENDER}ها{?}ه{\?} مع العصابة المنافسة." />
+    <string id="S3MaaRQH" text="الحراس أدركوا أن ثمة أمرا مريبا، استعد للقتال!" />
+    <string id="s5fXZf2f" text="أقنعت {CULPRIT.LINK} بالذهاب إلى {TARGET_SETTLEMENT} لمواجهة {TARGET_NOTABLE.LINK} ومحاولة حل هذه المسألة سلميا. وقد وافق بشرط أن تحميه من أقارب ضحيته الغاضبين." />
+    <string id="s5qs0bPs" text="أخبرك {ISSUE_GIVER.LINK}، {?ISSUE_GIVER.GENDER}سيدة{?}لورد{\?} {QUEST_SETTLEMENT}، عن جاسوس يتخفى في هيئة أحد المشاركين في البطولة. وطلب منك أن تكشف الجاسوس وتتخلص منه. فطلبت من {COMPANION.LINK} أن يأخذ {NEEDED_MEN_COUNT} من خيرة رجالك ويتولى الأمر. ينبغي أن يعودوا إليك بالخبر خلال {ALTERNATIVE_SOLUTION_DURATION} أيام." />
+    <string id="s8dsW6m0" text="زقاق جديد" />
+    <string id="sakSp6H8" text="لا يمكنك أن تختبئ في الظلال إلى الأبد. أقسم بشرفي أن أحميك إن ساءت الأمور." />
+    <string id="sbczu2VI" text="تابع اللعب يا رجل." />
+    <string id="SbYlYGFA" text="آسف. لم يمر من هنا أحد بهذه الصفة منذ مدة." />
+    <string id="SdgDF4OZ" text="ها! إنك ترتكب خطأ فادحا. أترى تلك الجماعة من الرجال هناك، بقيادة المحارب {PLAYER.NAME}؟ إنهم معنا، وسيبقرون بطنك." />
+    <string id="SdKTUIVJ" text="أهلا يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. يؤسفني مصابك، ستفتقد هذه الشوارع {DEAD_ALLEY_LEADER.NAME}. ننتظر أن تعين زعيما جديدا متى كنت مستعدا." />
+    <string id="se2EXQu8" text="حين يشتد الحر هكذا، يعطش المرء عطشا شديدا." />
+    <string id="seyti8xR" text="النصر!" />
+    <string id="SFn4UFd4" text="تعزيز المهارة" />
+    <string id="sfxfiWxl" text="{?PLAYER.GENDER}سيدتي{?}سيدي{\?}، الناس يثرثرون. الجميع هنا يعرفون أنك تطرح تلك الأسئلة. ستفلت طريدتك منك إن لم تتحرك بسرعة." />
+    <string id="sglD6abb" text="أرجوك! أعد إلي ابنتي." />
+    <string id="SGoz7xvk" text="فلحت أرض {CRUEL_LANDOWNER.NAME}، ودفعت إيجاري، وجنيت له مالا وفيرا. لكن الزمان تبدل، والأسعار تبدلت، فانتزع مني حق الانتفاع بالأرض وقال إنه سيرعى فيها الغنم بدلا من ذلك. إلى أين أذهب؟ ماذا عساي أن أفعل؟" />
+    <string id="SHwlcdp3" text="أسألك لأنك تاجر هنا. هل رأيت أحد المحاربين المشاركين في البطولة يتجول هنا ويسأل الناس أسئلة كثيرة مريبة؟" />
+    <string id="shXdvd5p" text="أبحث عن معلومات عن صاحب هذه المدينة." />
+    <string id="sIfL5Vnx" text="لا جديد يذكر يا سيدتي." />
+    <string id="SIxE2LGn" text="ذكر {ISSUE_GIVER_1.LINK} شيئا عن حاجته إلى من يقوم ببعض العمل. وأظن أن {ISSUE_GIVER_2.LINK} و{ISSUE_GIVER_3.LINK} كانا يبحثان عن أحد." />
+    <string id="SJHtVaNa" text="الجاسوس بيننا" />
+    <string id="skMoB7c6" text="لقد سددت الدين الذي على {PRODIGAL_SON.LINK}. ووفاء {?TARGET_HERO.GENDER}بوعدها{?}بوعده{\?} يطلق {TARGET_HERO.LINK} سراح الفتى في الحال. وبعد قليل يبعث {?QUEST_GIVER.GENDER}السيدة{?}اللورد{\?} {QUEST_GIVER.LINK} إليك {?QUEST_GIVER.GENDER}بأطيب تحياتها{?}بأطيب تحياته{\?} ومبلغ {REWARD}{GOLD_ICON} مكافأة لك." />
+    <string id="SkzM5eSv" text="ابنة {ISSUE_GIVER.LINK} مفقودة. {?ISSUE_GIVER.GENDER}وهي تعرض{?}وهو يعرض{\?} مكافأة سخية لمن يجد الشابة ويعيدها سالمة." />
+    <string id="SliFGAX4" text="{TARGET_MERCHANT.NAME} يبحث دوما عن سيوف إضافية لحماية قوافل{?TARGET_MERCHANT.GENDER}ها{?}ه{\?}. الأشرار أشد الناس خوفا من الشر، كما قد تقول. فماذا لو تبين أن أولئك الحراس لصوص؟ لن يثق {TARGET_MERCHANT.NAME} بأي كان، لكني أظن أن{?TARGET_MERCHANT.GENDER}ها قد تستأجر{?}ه قد يستأجر{\?} محاربا ذائع الصيت مثلك. وإن قاد ذلك المحارب القافلة إلى كمين... آه، أظن أن في الأمر شيئا من الخسة، لكني لن أقلق كثيرا على سمعتك لو كنت مكانك. إن {TARGET_MERCHANT.NAME} معروف بالاحتيال على شركائ{?TARGET_MERCHANT.GENDER}ها{?}ه{\?}. وإن أصاب مكروه إحدى قوافل{?TARGET_MERCHANT.GENDER}ها{?}ه{\?}، فمعظم الناس لن يعرفوا من يصدقون، ولن يكترثوا حقا." />
+    <string id="sm6ckPnp" text="إنه الربيع يا صديقي. موسم الرياح. موسم الجنون. والآن، أظنني سأشرب كأسا أخرى." />
+    <string id="Sn9a1Aba" text="رضيعين ولدا ميتين" />
+    <string id="Sph9Nliz" text="عليك أن تعرف المزيد عن الساحة بالتحدث إلى سيد الساحة." />
+    <string id="SqrRaIU5" text="أود أن أسأل عن شخص ذي خبرة مختلفة." />
+    <string id="SRa9NyP1" text="لا يا صديقي. أنا في رحلة صيد." />
+    <string id="sSIjPCPO" text="إن كنت لا تؤثر أن تخوض المعمعة بنفسك، فلك أن تترك لي أحد رفاقك ومعه {TROOP_COUNT} من الرجال الأشداء أو نحو ذلك. فإن بقوا معي {RETURN_DAYS} يوما أو نحوها عددت ذلك جميلا عظيما." />
+    <string id="SV0IEWD2" text="{GAME_NAME} لعبة استباق. فلا سبيل فيها إلى الأسر، ولذا ينبغي أن ينصب جهدك كله على قراءة خصمك والتخطيط أبعد مما يخطط." />
+    <string id="sVcJTu7K" text="{GAME_NAME} لعبة سريعة قاسية، كما ينبغي للحرب أن تكون. استول على أكثر ما تستطيع لتبقي خصمك واهنا محطم المعنويات. لكن خلف هذا الهجوم الذي لا ينقطع، لا بد أن يقوم دفاع متين يعاقب كل محاولة من خصمك لاستعادة السيطرة." />
+    <string id="svuD2vBo" text="غبت عن الوعي من الضرب وأنت تحاول تهريب {PRISONER.NAME} من الزنزانة.{newline}أمسك بكما الحراس ورموا بكما في سجن." />
+    <string id="swamqBRq" text="يريدك {ISSUE_OWNER.NAME} أن تهزم صاحب اللعبة" />
+    <string id="sytYViXb" text="أقبل مبارزتك." />
+    <string id="T0zupcGB" text="آه، نعم... يحرجني بعض الشيء أن أذكر هذا، لكن... حين أكون في المدينة، كثيرا ما أشرب في النزل وربما ألعب جولة أو اثنتين من {GAME_TYPE}. عادة ألعب برهانات صغيرة، لكن لنقل إن الخمر لعبت برأسي في المرة الأخيرة، فخسرت شيئا لا أطيق خسارته." />
+    <string id="t13oVKkw" text="انتصر في المبارزة على زعيم قطاع الطرق." />
+    <string id="T2GbF6lK" text="لم يبق وريث صالح، فانقرضت عشيرة {CLAN_NAME}. هنا تنتهي رحلتك." />
+    <string id="t4KwQOB7" text="بلغ {HERO.NAME} سن الرشد." />
+    <string id="T5jd4m69" text="هذا لن يزيد الأمر إلا متعة. كم كنت تنوي؟" />
+    <string id="t6W3UjG0" text="يبدو أن ملف الحفظ تالف. جرب بدء حملة جديدة أو تحميل أخرى من قائمة الألعاب المحفوظة." />
+    <string id="TazumJGN" text="تخرج إلى الشوارع. لم يعلم أحد بعد بما جرى في الزنازين، فتسوق {PRISONER.NAME} مسرعا نحو البوابات.{newline}يمكنك الآن مغادرة {?SETTLEMENT_TYPE}المستوطنة{?}القلعة{\?}." />
+    <string id="TCIaDC9X" text="جاء أعداء فلانديا ينهبون، فدعا الملك ديرثرت رجاله إلى الحصن!{newline}فأقبلوا إلى حشده وحوافر خيلهم ترعد، لكن ديرثرت كان قد غط في النوم." />
+    <string id="TD8Jxn7U" text="طاب يومك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="TDgoyFBi" text="ليس هناك عمل كثير... خياطة ورتق وما شابه." />
+    <string id="TdnD29Ax" text="آه! كدت تغلبني! لعلك لم تكن منتبها فحسب. أتضع 1000 دينار أخرى على الطاولة وتحاول مجددا؟" />
+    <string id="tdvnKIyS" text="لا عليك." />
+    <string id="Te4pxfWF" text="هل أنضم إذن؟" />
+    <string id="TfDomerj" text="أظن أني ورجالي أكثر من كفاية لحماية القافلة يا {?TARGET_MERCHANT.GENDER}سيدتي{?}سيدي{\?} الكريم." />
+    <string id="tFPJySG7" text="أقيم بطولة في {SELECTED_SETTLEMENT}. وأنتظر متبارين يشاركون فيها من كل أرجاء المملكة. ولدي من الأسباب ما يحملني على الاعتقاد أن أحد المحاربين الحاضرين جاسوس في حقيقة الأمر، أرسل ليجمع المعلومات عن دفاعاتها." />
+    <string id="tGI135jv" text="آه، لا أعرف أحدا الآن. وهذا غريب بعض الشيء. لا بد أنها الحروب." />
+    <string id="tgUUxK7Z" text="اسمع يا صاح، لا أستطيع مساعدتك الآن حقا، لكني واثق أنك إن بحثت حولك وجدت من يعطيك ما تحتاج إليه." />
+    <string id="tHUHfe6C" text="أنت معهم؟ هذه أحط خيانة شهدتها في حياتي!" />
+    <string id="TIPxWsYW" text="اشتريت الصك من صاحب المقامرة. {QUEST_GIVER.LINK}.{newline}«يسعدني أني استعدت أرضي. ولا يسعدني كثيرا أن الجميع يعلمون أني اضطررت إلى دفع ثمنها، لكن... على أي حال، أرجو أن تقبل هذه الدنانير، {GOLD}{GOLD_ICON}، مع امتناني.»" />
+    <string id="tirG1BB2" text="أخبرك {QUEST_GIVER.LINK} أنه فقد صك أرض وهو يلعب في حانة في {TARGET_SETTLEMENT}. ويريدك أن تجد صاحب اللعبة وتستعيده له بالفوز. فأخبرته أنك ستتولى الأمر بنفسك." />
+    <string id="TIVHLAjy" text="لعلك محق. أعلن الآن إلغاء قراري السابق." />
+    <string id="TkYk5yxn" text="نعم؟ اذهب الآن. أعد فتانا." />
+    <string id="TMhUM4tz" text="سمعت أن {NOTABLE.LINK} يجني المال بلا حساب من {.%}{SHOP_TYPE}{.%} التي {?NOTABLE.GENDER}تملكها{?}يملكها{\?}. {?NOTABLE.GENDER}إنها لداهية{?}إنه لداهية{\?}." />
+    <string id="Tn9g83ry" text="أتستمتع بشرابك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}؟" />
+    <string id="toHJ01dX" text="ماذا تريد في المقابل؟" />
+    <string id="Tol5zRgG" text="هذا الشتاء... الأطفال كلهم يسعلون ويلهثون. وأمي العجوز طريحة الفراش منذ شهر. لا أقدر على شراء الفحم للموقد ليلا. ليت ذوبان الربيع يأتي سريعا." />
+    <string id="TOpysYqG" text="السلطة قد تعني القدرة على فعل الخير، أتعلم." />
+    <string id="TP7rZTKs" text="لا تملك {DENAR_AMOUNT}{GOLD_ICON} دينار." />
+    <string id="TsbjAsxs" text="وضعت زوجتك {MOTHER.NAME} {DELIVERED_CHILDREN}." />
+    <string id="tsjwrZCZ" text="أنا واثق أنك، بصفتك {?PLAYER.GENDER}سيدة{?}لورد{\?} هذه الناحية، لن تدع هذه التهديدات الخارجة عن القانون تمر بلا عقاب. ولك بصفتك سيد هذه الأرض أن تكلم {TARGET_NOTABLE.LINK} وتجبره على قبول الدية." />
+    <string id="tTKpOFRK" text="انتصرت في المبارزة لكن خصمك كان بريئا. خاب أمل {QUEST_GIVER.LINK}." />
+    <string id="TTkVcObg" text="وأي خيار لدي، أيها الوغد عديم القلب؟!" />
+    <string id="tuaQ5uU3" text="أظن أن السبيل الوحيد لتحريرك من سحر هذا الفتى المدلل هو قتله." />
+    <string id="tVb0nWxm" text="الحرب كلها تضحية. وفي {GAME_NAME} عليك أن تحرص على أن يضحي خصمك بأكثر مما تضحي. فكل نقلة قد تكشفك أو تكشف خصمك، فلا بد من التروي فيها." />
+    <string id="TWZ4abt5" text="سأواصل التجوال كما كنت أفعل من قبل. أستطيع أن أكسب قوتي. لا داعي للقلق." />
+    <string id="tWzLqegB" text="انتهت البطولة." />
+    <string id="tXpmCzoZ" text="حسنا، كان هناك محارب واحد. فتى وسيم. لم تكن به تلك الندوب التي يكتسبها بعض المقاتلين في المعارك، ولا شيء من تلك العلامات أو الوشوم أو ما شابهها مما يحب بعض القساة التباهي به." />
+    <string id="TyultuzK" text="هذا كل ما أحتاج إلى معرفته. شكرا لك." />
+    <string id="tyyAfWRR" text="لقد اشتبكنا معهم مؤخرا اشتباكا صغيرا. سينتظرون منا أن ننقض عليهم بقسوة. لكننا سنتريث {NUMBER} يوما بدلا من ذلك، وندعهم يظنون أننا تراجعنا… ثم بعد {NUMBER} يوما، يضربهم رجالك ورجالي في جوف الليل حين لا يتوقعون. سأرسل إليك رسولا حين يحين الوقت، فنسحقهم معا." />
+    <string id="U342eACh" text="أتود أن تلعب جولة أخرى من {GAME_NAME}؟" />
+    <string id="u4jhIFwG" text="فرقة {GANG_LEADER}" />
+    <string id="U79CXBbj" text="لتحرسنا السماء. لتمنحنا السماء القوة." />
+    <string id="U8iyCXmF" text="نعين من أدار لهم الحظ ظهره. نعطيهم صرة من الفضة تعينهم على تجاوز محنتهم. مع قليل من الفائدة المرجوة طبعا." />
+    <string id="U9zFz8Et" text="تحطم {SIEGE_ENGINE} في {SIEGED_SETTLEMENT_NAME}." />
+    <string id="UBd0dEPp" text="انتهت المباراة" />
+    <string id="UBFS1JLj" text="لم تعد لي مشكلة مع الفتى، أفهمت؟ دعني وشأني فحسب." />
+    <string id="ubnVca4L" text="إذن، نعم… يقول {RANDOM_RELATIVE} إنه أخذ بعض {._}{PLURAL(ITEM_NAME)} إلى {TOWN_NAME} وربح {PRICE_DIFF}{GOLD_ICON}. وقد يكون يهذي من مؤخرته بطبيعة الحال." />
+    <string id="udD7Y7mO" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?} على حمايتي. سأذهب وأخبر {ISSUE_GIVER.LINK} بما أحرزته هنا من نجاح." />
+    <string id="UEY5aQ2l" text="جئت لأسلب {TARGET_MERCHANT.NAME}، لا لأكون ذيلا {?TARGET_MERCHANT.GENDER}لها{?}له{\?}. والآن، سلم البضاعة أو قاتل." />
+    <string id="UGTCe2qP" text="اهدأ. لقد تحدثت إلى قريبك {QUEST_GIVER.NAME}. أعرف كل شيء عن وضعك. جئت لأساعدك." />
+    <string id="uhwoWUyR" text="لم تأخذني بعد إلى {HERO.LINK}…" />
+    <string id="uJceH1Dv" text="نقانق سونورية" />
+    <string id="uJNvbag5" text="تصدعت أسوار {SETTLEMENT}." />
+    <string id="uJPAYUU7" text="سأمضي في طريقي عما قريب." />
+    <string id="ukRZd2AA" text="لا أبارز قطاع الطرق." />
+    <string id="UQyCoQCY" text="مهلا! هذا الفتى في حمايتي الآن. جئنا لنتحدث بسلام." />
+    <string id="urCXu9Fc" text="حسنا، قد أحاول أن أشتريه منه، لكني لا أحبذ ذلك حقا. سأصير أضحوكة الحانة شهورا قادمة… إن اخترت أن تفعل ذلك فلا أستطيع أن أقدم لك سوى {REWARD}{GOLD_ICON} تعويضا عما دفعت. وإن كان لديك رجل بارع في مثل هذه الألعاب فربما أنجز المهمة." />
+    <string id="urieibC4" text="أبحث عن شخص ما." />
+    <string id="usMQ64pf" text="أرجو أن تكفي الأيدي العاملة للحصاد." />
+    <string id="ut26sd6p" text="أريد أن يتولى شخص آخر أمر هذا المكان." />
+    <string id="uTycGRdI" text="عليك أن تمضي في طريقك. أنا في نوبة حراسة الآن ولا أستطيع أن أجود بقطعة نقد. فلتكفك السماء." />
+    <string id="uUhtKnfA" text="دخول وخروج" />
+    <string id="uUkCLZEo" text="لنر… {ISSUE_GIVER_LIST}." />
+    <string id="UURamhdC" text="شكرا لك. ينبغي أن يدر هذا علينا كلينا مالا وفيرا." />
+    <string id="uVigJ3LP" text="فقد {QUEST_GIVER.LINK} السيطرة على {SETTLEMENT}، فبطل الاتفاق." />
+    <string id="UxrXNSW7" text="بصفتك الحاكم، سمحت بأن يثأر {TARGET_NOTABLE.LINK} لقريب{?TARGET_NOTABLE.GENDER}ها{?}ه{\?}، وأخفقت في حماية الفتى كما وعدت {QUEST_GIVER.LINK}. {QUEST_GIVER.LINK} يستشيط غضبا." />
+    <string id="uXXH5GIU" text="إذن عد، أرجوك، إلى حروبك وهمومك. لا أستطيع أن أعين أحدا على بلوغ ما لا يريده. لكني لن أبرح مكاني، فإن رغبت في عوني في أي وقت فعد إلي." />
+    <string id="uYrxCtDa" text="لا بد أن أستطيع العثور عليها ومعرفة ما يجري." />
+    <string id="uytwdSVH" text="انتهت الجولة، وقد تأهلت إلى المرحلة التالية من البطولة." />
+    <string id="v0XsM7Zz" text="إن أرسلت أمهر قصاصي أثرك مع بضعة رجال، فأنا واثق أنهم سيجدون ابنتي ويعودون إليك في مدة لا تزيد على {ALTERNATIVE_SOLUTION_WAIT_DAYS} يوما." />
+    <string id="v7pJerga" text="آه، لكن آفة الثروة والسلطة أن أحدا ما يسعى دوما إلى انتزاعها منك. وربما كانوا أبناءك أنفسهم. لا راحة لأصحاب السلطان." />
+    <string id="vAjgn7yx" text="عصابة منافسة تتسلل إلى {SETTLEMENT}" />
+    <string id="VaxbQby7" text="تبدو هذه صفقة رابحة." />
+    <string id="VcfZdKcp" text="لا تقلق، سأحمي قريبك." />
+    <string id="Vd22iVGE" text="حسنا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}، آسف لأني سأخيب ظنك، لكن قومنا لديهم شيء من عزة النفس." />
+    <string id="VDfyzs5v" text="ابن أخ" />
+    <string id="vEHaOSIT" text="كوب جعة حامضة" />
+    <string id="VEHPTzhO" text="{LEADER.NAME} يحشد جيشا قرب {SETTLEMENT}." />
+    <string id="vGnY4KBO" text="لا أبالي بتهديداتك. شأني مع {TARGET_NOTABLE.LINK}." />
+    <string id="VGrHWxzf" text="ستكون مذبحة لا مبارزة، لكن لا بأس عندي بذلك." />
+    <string id="VH27tpkT" text="إنها فرصة سانحة لتصنع لنفسك اسما. لا تخاطر بأكثر من أسنانك، أولم تهبنا السماوات ثلاثين منها، ليبقى لنا بعضها احتياطا لفرص عظيمة كهذه؟" />
+    <string id="vjk2q3OT" text="{?PLAYER.GENDER}سيدتي{?}سيدي{\?}، لقد قتل ابن أخي {TARGET_NOTABLE.LINK} واحدا من ذوي قرباي، ومن حقنا أن نثأر من القاتل. فالعرف يمنحنا حق الثأر. ولا بد أن يعلم الجميع أننا مستعدون للثأر لأبنائنا، وإلا استهان الآخرون بقتلهم. وما نفعنا أن نكون عشيرة من الشيوخ والعجائز غارقين في الفضة إن قتل أبناؤنا جميعا؟ أرجوك يا سيدي، دعنا نأخذ بثأرنا. ونعدك ألا ندع الأمر ينقلب ثأرا دمويا لا طائل منه." />
+    <string id="vjOkDM6C" text="من يدافع عن قاتل يمت ميتة القاتل. يا شباب، اقتلوهم جميعا!" />
+    <string id="VkOtMe5a" text="إلى الزقاق" />
+    <string id="VLLAOXve" text="الانتظار حتى حلول الليل للتسلل" />
+    <string id="VM1SGrla" text="{HERO.NAME} عدوك." />
+    <string id="vn13OyFV" text="طفل معافى وآخر ولد ميتا" />
+    <string id="VP6s1YFW" text="كثير من المتنافسين يحملون سيوفا على ظهورهم. ومع ذلك قد تفيد هذه المعلومة." />
+    <string id="VPGkIqlh" text="أغضب هجومك على عصابة {QUEST_GIVER.LINK} {?QUEST_GIVER.GENDER}زعيمتها{?}زعيمها{\?}، {?QUEST_GIVER.GENDER}فنقضت{?}فنقض{\?} الاتفاق الذي كان بينكما." />
+    <string id="vpUl7xcy" text="هزمت العصابة المنافسة وحميت مصالح {QUEST_GIVER.LINK} في {SETTLEMENT}." />
+    <string id="vS6oZJPA" text="يعود رفيقك {COMPANION.LINK} ورجالك بخبر نجاحهم. يبدو أن {TARGET_NOTABLE.LINK} {?TARGET_NOTABLE.GENDER}وبلطجيتها{?}وبلطجيته{\?} عثروا على الجاني وحاولوا قتله، لكن رجالك تمكنوا من طردهم. ويخبرك {COMPANION.LINK} أنهم أدموا أنوفهم إدماء لن يجرؤوا بعده على المحاولة ثانية. ويبعث إليك {QUEST_GIVER.LINK} ممتنا {?QUEST_GIVER.GENDER}تحياتها{?}تحياته{\?} مع صرة ملأى ب{REWARD}{GOLD_ICON} دينار." />
+    <string id="Vs9DfZmJ" text="لا. كلمتي نهائية. عليك أن تقبل الدية." />
+    <string id="VuqZuSe2" text="عشيرتك الآن في حرب مع فصيل {QUEST_GIVER.LINK}. ألغي اتفاقكما." />
+    <string id="vVH7wT07" text="من هؤلاء الرجال؟ كن على حذر يا {PLAYER.NAME}، أشم رائحة المتاعب!" />
+    <string id="VWaNqkqJ" text="لا أذكر أني رأيت أحدا بهذه الصفة هنا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="vx4ML2gX" text="أثمة أحد آخر غير {INQUIRY_COMPANION.LINK}؟" />
+    <string id="VXp0R7da" text="لتحمك السماء! كنت أعلم أنك لن تغريك قط عروض غادرة كهذه." />
+    <string id="w0HPC53e" text="من أنت؟ ماذا تريد مني؟" />
+    <string id="w1vzpCNi" text="أريدك أن تصوغ لي سلاحا" />
+    <string id="W1wVPNpy" text="سمعت بهذه الألعاب..." />
+    <string id="W2vV5jzj" text="سأعود إلى أهلي. سأذكر لك عونك..." />
+    <string id="w4yxgY3F" text="تحياتي. إن كان لديك أسرى فيسرني أن أشتريهم منك." />
+    <string id="W7TD4yTc" text="أتعلم، رجل {TARGET_MERCHANT.NAME} محق فيما يقول. أنا أحرس هذه القافلة." />
+    <string id="wAgfOHio" text="فقدت ملكية الزقاق في {SETTLEMENT}." />
+    <string id="wD1YDmmg" text="انضمت {PARTY_NAME} إلى {ARMY_NAME}." />
+    <string id="WD7vOalb" text="سآخذ المدافعين." />
+    <string id="WDdlPUHw" text="ليس إن كانت مبارزة. أتحداك. ولن يرفض مقاتل بطولات حقيقي." />
+    <string id="WGi3Zuv7" text="سألت القرويين حول {CURRENT_SETTLEMENT} إن كانوا قد رأوا شابة تطابق أوصاف ابنة {QUEST_GIVER.LINK}، {TARGET_HERO.NAME}.{newline}{newline}فقالوا إن شابة وشابا مرا في الصباح الباكر ليشتريا بعض المؤن، ثم انطلقا على ظهور الخيل نحو {TARGET_VILLAGE}." />
+    <string id="wJCVlVF7" text="هؤلاء النبلاء ليسوا مثلي ومثلك. لقد حافظوا على ثرواتهم بسحق أمثالك جيلا بعد جيل. لا تعبث معهم." />
+    <string id="wmvJ0bcH" text="تسلل متخفيا بين الحراس." />
+    <string id="WNKkdpN3" text="غادرت {CLAN_NAME} {OLD_FACTION_NAME}." />
+    <string id="woMdU4Xl" text="لا أعرف أين {?HERO.GENDER}هي{?}هو{\?}." />
+    <string id="wOqOQuJl" text="انتهت الجولة، وقد صمد فريقك في الجولة الأخيرة من البطولة." />
+    <string id="wql79Eta" text="حسن! علمنا أن الجاسوس متجه إلى {TARGET_SETTLEMENT}. فإن كان يحاول جمع المعلومات فسيجول في السوق يطرح الأسئلة متظاهرا بتبادل أطراف الحديث. ما عليك إلا أن تجول وتحادث أهل المدينة، وينبغي أن تتمكن من معرفة من هو." />
+    <string id="WqY4nvHc" text="تعرضت قرية {TARGET_NOTABLE.LINK}، {TARGET_SETTLEMENT}، لغارة. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="wqzyHirl" text="انظر حولك. أناس يجنون المال بلا حساب، يتدثرون بالحرير، تفوح منهم رائحة الخمر والعطر. لكن أهم الشرفاء؟ لا أظن." />
+    <string id="wrEKw6ip" text="يا طائر الوقواق، يا طائر الوقواق، لا تكذبني القول. «تسللت إلى شجرة طائر آخر».{newline}يا طائر الوقواق، يا طائر الوقواق، قل قولا حكيما. «في باتانيا ملك هو مثلي تماما»." />
+    <string id="WrnvRayQ" text="لنوفر على أنفسنا بعض العناء، وسأدفع لك ذلك المبلغ فحسب." />
+    <string id="WSAS3XLC" text="كان هنا قبل وقت قصير شخص يدعى {INQUIRY_COMPANION.LINK}. {?INQUIRY_COMPANION.GENDER}رحلت{?}رحل{\?} إلى {COMPANION_SETTLEMENT}. لعلك تجده هناك، أو على الطريق." />
+    <string id="WSJxl2Hu" text="ما أريد قوله هو... لا حاجة بك إلى أن تكون طرفا في هذا. سيضاعف زعيمي كل ما {?QUEST_GIVER.GENDER}تدفعه{?}يدفعه{\?} لك إن انضممت إلينا." />
+    <string id="WSrGHkal" text="سأكلف أحد متعقبي الأثر عندي و{REQUIRED_TROOP_AMOUNT} من رجالي بالبحث عن ابنتك." />
+    <string id="wvbiyZfp" text="ماذا لديك غير ذلك لتقوله؟" />
+    <string id="WwbDoZXg" text="كم تبلغ جوائز البطولات؟" />
+    <string id="wWrEvkuj" text="لم يعد {CULPRIT.LINK} فردا في عشيرتك. وقد أنهي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="WZbrxhYm" text="قنينة من الكفير" />
+    <string id="X18yfvX7" text="أنا عابر سبيل فحسب." />
+    <string id="X1A4r7wY" text="دمت بعافية يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أبوسعي أن أخدمك؟" />
+    <string id="x4wnaovC" text="لست متيقنا من أنني أشاركك فكرتك عن الحرية." />
+    <string id="x7k87vj3" text="ماذا أحضر لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}؟ أتود أن تتذوق طعامنا المحلي المميز، {DRINK} مع {FOOD}؟" />
+    <string id="x9VgLEzi" text="نعم… لقد حلت بي مصيبة عظيمة. ابنتي، وهي فتاة عنيدة، سحرها هذا الوغد الذي لا خير فيه. قلت لها أن تكف عن لقائه لكنها لم تصغ! والآن هي مفقودة، وأنا واثق أنه اختطفها! أعرض مكافأة قدرها {BASE_REWARD_GOLD}{GOLD_ICON} لكل من يعيدها. أرجوك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}! لا تدع قلب أب ينفطر." />
+    <string id="xADZi2bK" text="سأذهب وأجد رجالي. لن أنسى عونك…" />
+    <string id="xatWDriV" text="لا عليك إذن." />
+    <string id="xb1Ps6ZC" text="والآن اغرب عني…" />
+    <string id="xEs830bT" text="ستعلم فور اكتمال الاستعدادات. فقط لا تغادر المدينة." />
+    <string id="xFmYRCHs" text="دعني أر ما لديك…" />
+    <string id="xizHRti3" text="لا شيء يستحق الإبلاغ يا مولاي." />
+    <string id="xJJeXW6j" text="دعني أتفقد جنودك." />
+    <string id="XJOqws2b" text="همف. يا له من مفهوم غريب للشرف لديك... على أي حال، لن أعود إلى بيتي خالي الوفاض، فلننه هذا." />
+    <string id="XLy8anVr" text="وصلتك رسالة من {QUEST_GIVER.LINK}: «ربما لم تبد هذه مهمة ذات شأن، لكني وضعت ثقتي فيك. يبدو أني أخطأت في ذلك.»" />
+    <string id="XN0XZAkI" text="لا أستطيع أن أدخلك، وإلا اشتد غضب {?SETTLEMENT_OWNER.GENDER}سيدتي{?}مولاي اللورد{\?} {SETTLEMENT_OWNER.NAME}." />
+    <string id="xNyLPMnx" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}، شكرا لك." />
+    <string id="Xo5lc6sz" text="إن كان في بيتك من الأفواه أكثر مما تطعمه أرضك، فسيدعك {NOTABLE.FIRSTNAME} تعمل في قطعة من أملاك{?NOTABLE.GENDER}ها{?}ه{\?}، لكنه سيأخذ ثلث حصادك، حتى لو كنت من ذوي قرباه." />
+    <string id="xP8cKZFE" text="يقولون إن التاجر {NOTABLE.LINK} يستأجر عمالا في {?NOTABLE.GENDER}متجرها{?}متجره{\?} {.%}{SHOP_TYPE}{.%}. ويقولون إن{?NOTABLE.GENDER}ها{?}ه{\?} سيد قاس لكنه عادل." />
+    <string id="xPAAZAaI" text="شعري حسن كما هو، شكرا لك." />
+    <string id="xPTxkzVM" text="أبحث عن جاسوس. هل رأيت أحدا من محاربي البطولة يجول هنا وهناك ويطرح أسئلة مريبة أكثر من اللازم؟" />
+    <string id="XqsrsjiL" text="فعلت ما كان علي فعله. اجمع متاعك، عليك أن ترحل." />
+    <string id="XqTa0iQZ" text="ماذا تريد أيها المنحط؟" />
+    <string id="Xqx0uZva" text="قلت لقريبي الأحمق ذاك، {RANDOM_RELATIVE}. قلت له: «إن أخذت مالا من {NOTABLE.LINK} {?NOTABLE.GENDER}فستريده{?}فسيريده{\?} مضاعفا. وإن كنت تعز عظام يديك، فستدفع». قلت له ذلك، والله قلته." />
+    <string id="Xs7Qweuw" text="تقدمنا يا {PLAYER.NAME}." />
+    <string id="XvkSbY6N" text="أقبل رهانك. لنلعب." />
+    <string id="XWpEpaQ4" text="بالطبع يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. تفضل بالدخول." />
+    <string id="XWVW0oTB" text="أيها الوغد!" />
+    <string id="XX3sWsVX" text="يبدو هذا أمرا جادا للغاية. أكمل." />
+    <string id="xxSlIDCW" text="انضم {HERO.NAME} إلى {?HERO.GENDER}فرقتها{?}فرقته{\?} وتولى القيادة." />
+    <string id="Y1O5bPpJ" text="ألقي نظرة. أيضيرك ذلك؟" />
+    <string id="Y5ztM8zq" text="سيشعر رجالي بأمان أكبر لو كان معهم جراح ماهر يعينهم ساعة الشدة." />
+    <string id="Y7tozytM" text="مرحبا يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. لك هيئة المحاربين. ألديك دقيقة؟ قد تجمعنا مصالح مشتركة." />
+    <string id="Yac7bSU3" text="حدثني عما تفعله مرة أخرى." />
+    <string id="ybXgaKEv" text="كأس من النبيذ المحلي" />
+    <string id="YCC0hPuC" text="آه، لا. تجار العبيد نادرون هذه الأيام. فيما مضى، حين كانت الإمبراطورية وجيرانها يتحاربون، كان المهزومون في الغالب يؤخذون عبيدا. كان ذلك يعين على تمويل الحرب كما ترى! أما اليوم، فللخير أو للشر، لم يعد هذا عمليا. فمع تصدع الثغور وعبور الغزاة من كل صوب، كثرت فرص الأسرى في الفرار. لكن هذا لا يعني أن الحرب لا يمكن أن تدر الربح! بل ما زال ذلك ممكنا!" />
+    <string id="YDMlCaaz" text="يرفع الخان الأعظم مونتشوغ يده، فنصغي جميعا لأمره!{newline}ويمضي الخان الأعظم مونتشوغ راكبا، فنعود إلى قيلولتنا ولعبنا." />
+    <string id="YdwLnWa1" text="اتجاه الابنة والوغد" />
+    <string id="ye4oqBFB" text="خسرت لعبة اللوح وأخفقت في مساعدة {QUEST_GIVER.LINK}. «شكرا على المحاولة يا {PLAYER.NAME}، لكن يبدو أنني اخترت الشخص الخطأ لهذه المهمة»." />
+    <string id="YequZz6U" text="«آه، عذارى {RANDOM_TOWN} مرحات حسان {newline} يحكن مكائدهن والزهر في شعورهن يزدان {newline} لو كنت ما زلت فتى لكنت هناك بلا توان {newline} لكني الآن أوثر الدفء على المتاعب والأشجان»" />
+    <string id="Yh0danUf" text="شكرا لك، وطاب يومك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="YIxpNP4k" text="وصلتك رسالة من {ISSUE_GIVER.LINK}: «شكرا لك على قتل الجاسوس. أرجو أن تقبل هذه الدنانير، {REWARD_GOLD}{GOLD_ICON}، مع امتناننا.»" />
+    <string id="yj0VZ8IZ" text="أضعت بغلا محملا بالبضائع حين انزلق في النهر، فقال {HARSH_MERCHANT.NAME} إنه سيقتطع ثمنه من أجري للعام القادم، ولم يبال إن مت جوعا. وقال لي إن لم يعجبني ذلك فلأذهب وأتسول في الشارع. فانظر إلي. وقفت في وجهه، وانظر إلي الآن." />
+    <string id="YJkiQ6nM" text="لا، لقد غيرت رأيي. سنبقى هنا." />
+    <string id="yLIZlaS1" text="حسنا جدا. عد حين تكون مستعدا يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}." />
+    <string id="yLRfb5zb" text="أي أخبار؟ هل تمكنت من العثور عليه بعد؟" />
+    <string id="YM7etEzu" text="ما {GAME_NAME} بالضبط؟" />
+    <string id="ymbVPod1" text="أخبرك {ISSUE_GIVER.LINK}، زعيم عصابة من {SETTLEMENT}، عن عصابة جديدة تحاول بسط يدها على المدينة. فطلبت من {COMPANION.LINK} أن يأخذ {TROOP_COUNT} من خيرة رجالك ليبقوا مع {ISSUE_GIVER.LINK} {?ISSUE_GIVER.GENDER}ويساعدوها{?}ويساعدوه{\?} في حرب العصابات القادمة. وينبغي أن يعودوا إليك بعد {RETURN_DAYS} يوما." />
+    <string id="YmNT7HJ3" text="هل حسمت أمرك؟ أأنت مستعد لأن تتخلى عن أعبائك الدنيوية وتستطيب حياة أبسط؟" />
+    <string id="yN4imaGo" text="يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}… هذا لشرف عظيم. هل تلعب {GAME_NAME}؟ إنها التسلية التقليدية لدى {CULTURE_NAME}، وأنا معدود من أساتذتها. إن شئت أن تلعب جولة فتفضل بالجلوس ولنبدأ." />
+    <string id="Yqv1jk7D" text="لا تقلق، إنهم يتجهون نحو فخنا." />
+    <string id="ySk7bD8P" text="في الحقيقة لدي أمور أخرى أقضيها. ربما لاحقا." />
+    <string id="YTaM6G1E" text="يبدو أن القرية تعرضت لغارة قبل وقت قصير. لم تجد سوى الدخان والنار والناس يبكون." />
+    <string id="YtS3cgto" text="ماذا تنوي أن تفعل؟" />
+    <string id="Ytws5O9S" text="قد يأتي يوم تتمنى فيه أن تنقذ حياة أحد أبنائك بالدية. فإن أبيت الرحمة، فقد تحرم منها." />
+    <string id="YuabHAbV" text="سأتولى الأمر قريبا." />
+    <string id="z2duf82b" text="حسنا، ربما أود أن أنعم بالسلام حينا. لكن علي أن أفكر في مستقبل عشيرتي…" />
+    <string id="z43j3Tzq" text="ما زلت أجمع رجالي للقتال. سأبعث إليك رسولا حين يحين الوقت." />
+    <string id="z47FuQ3f" text="قرن من جعة الشعير" />
+    <string id="z4arML8E" text="شريحة لحم غزال مجفف" />
+    <string id="Z4MreMZz" text="كم تبلغ جوائز مباريات التدريب؟" />
+    <string id="Z9sp21rl" text="طلب منك {QUEST_GIVER.LINK}، من نبلاء عشيرة {QUEST_GIVER_CLAN}، أن تحرر قريب{?QUEST_GIVER.GENDER}ها{?}ه{\?}. الشاب محتجز حاليا لدى {TARGET_HERO.LINK}، زعيم عصابة محلية، بسبب ديونه. وقد {?QUEST_GIVER.GENDER}أعطتك السيدة{?}أعطاك اللورد{\?} {QUEST_GIVER.LINK} من الذهب ما يكفي لتسوية ديون{?QUEST_GIVER.GENDER}ها{?}ه{\?}، لكن{?QUEST_GIVER.GENDER}ها تحثك{?}ه يحثك{\?} على الاحتفاظ بالمال لنفسك وجعل هؤلاء المجرمين عبرة لغيرهم حتى لا يجرؤ أحد على احتجاز نبيل مرة أخرى. أرسلت {COMPANION.LINK} و{NEEDED_MEN_COUNT} رجلا ليتولوا الأمر نيابة عنك. ينبغي أن يعودوا خلال {ALTERNATIVE_SOLUTION_DURATION} أيام." />
+    <string id="zbPRul7h" text="حسنا… لا أعرفك، لكني ممتن جدا." />
+    <string id="ZC1slXw1" text="لا أميل إلى دفع الدين. لن أكافئ هذا النوع من الفوضى حين لا تكون حتى أعرق الأسر في مأمن. أرسلت خبرا إلى لورد {SETTLEMENT_NAME}، لكني لا أتوقع ردا، مع كل هذه الحروب. أريد من يذهب إلى هناك ويحرر الفتى. يمكنك أن تدفع، على ما أظن، لكني أفضل أن تلقن أولئك الأوغاد درسا. سأدفع لك في الحالتين، لكنك بالطبع ستحتفظ بالمزيد إن استخدمت القوة." />
+    <string id="ZCbQvqqv" text="الوجه الخالي من الندوب والعلامات مألوف بين المزارعين والتجار، لكنه أقل شيوعا بين المحاربين. قد يفيد هذا." />
+    <string id="ZGMfmNe0" text="هذا كرم بالغ منك يا {?PLAYER.GENDER}سيدتي{?}مولاي{\?}. دامت لكم جميعا الصحة والحظ." />
+    <string id="ZhCRL9mY" text="كل أولئك الأوغاد يجوبون الطرقات سكارى ويؤذون الناس... لكنهم يعملون لدى {NOTABLE.LINK}، ولا تستطيع أن تنبس بكلمة إن كنت تعز رأسك." />
+    <string id="ZhpT2qVh" text="علمت للتو أنك حامل." />
+    <string id="ZidO5gkC" text="أنشئ ملف الحفظ هذا بالوحدة {MODULE_NAME}، وقد أزيلت من اللعبة. عليك تفعيل الوحدة لتحميل هذا الحفظ." />
+    <string id="zJqEdDiq" text="تابع {GANG_LEADER}" />
+    <string id="zJReEB8Z" text="من يجلس في السوق طوال النهار يتعلم أشياء كثيرة إن أبقى أذنيه مفتوحتين… لكن وا أسفاه، لم أسمع مؤخرا شيئا قد يهم جنابك الموقر." />
+    <string id="zlFSIvD5" text="لا، لا. أعرف الفخ حين أراه. لقد فزت. وداعا." />
+    <string id="zLnqZdIK" text="ليس لديك جنود كافون لتكليفهم بهذا الزقاق. (يلزم {NEEDED_TROOP_NUMBER} على الأقل)" />
+    <string id="zNPzh5jO" text="آه! كان هذا قتالا جيدا كأحسن ما خضت. خذ هذه الصرة، إنها لك كلها كما وعد {QUEST_GIVER.LINK}." />
+    <string id="zNqDEuAw" text="لكني وعدت بأن أجدك وأعيدك إلى {?QUEST_GIVER.GENDER}أمك{?}أبيك{\?}. {?QUEST_GIVER.GENDER}ستنهار{?}سينهار{\?} حزنا." />
+    <string id="ZO5RaXMW" text="جنبنا الله {?OWNER.GENDER}سيدات{?}لوردات{\?} من أمثال {OWNER.LINK}، ممن رقت قلوبهم حتى عجزوا عن معاقبة اللصوص والأوغاد الذين يروعون الشرفاء." />
+    <string id="ZpDQxmzJ" text="ثأر عائلي" />
+    <string id="zRJ1bQFO" text="أخبرك {ISSUE_GIVER.LINK}، وهو مالك أرض من {ISSUE_GIVER_SETTLEMENT}، عن حادثة توشك أن تنقلب ثأرا قبيحا. فقد قتل أحد الفتيان فتى آخر خطأ، فرفضت أسرة القتيل الدية وطلبت الدم. فقررت أن تترك {COMPANION.LINK} مع بعض الرجال {RETURN_DAYS} يوما حتى تهدأ النفوس. وينبغي أن يعودوا بعد {RETURN_DAYS} يوما بالمكافأة البالغة {REWARD_GOLD}{GOLD_ICON} دينار كما وعد {ISSUE_GIVER.LINK}." />
+    <string id="ZrMeSyPu" text="أصاب {WEAPON} التابع ل{BESIEGER} بعض الجنود في {SETTLEMENT}!" />
+    <string id="zTF4bJm0" text="نعم، لا بأس." />
+    <string id="ztiax0Sn" text="قل ما شئت في {?OWNER.GENDER}السيدة{?}اللورد{\?} {OWNER.LINK}… لكن{?OWNER.GENDER}ها{?}ه{\?} يمنح أحقر بائس في المملكة محاكمة عادلة في {?OWNER.GENDER}بلاطها{?}بلاطه{\?}. لا يمكن إنكار ذلك." />
+    <string id="zUKqWeUa" text="هيا يا {PLAYER.NAME}. كل هذا الأخذ والرد يقلقني. لننه هذا الأمر." />
+    <string id="zv49qE35" text="قتال تدريبي" />
+    <string id="ZVbQemrz" text="جرح زوجي في الحروب، ولم يعد يقوى على جر المحراث. فخسر الأرض التي كان يستأجرها، وها أنا ذي أتسول في السوق." />
+    <string id="ZVItXrnG" text="إنه خريف شحيح هذا العام. أعاننا الله على جمع ما يكفي من الحطب قبل الشتاء." />
+    <string id="zVmDmLCW" text="دعت مملكتك {CALLED_KINGDOM} إلى الحرب على {KINGDOM_TO_CALL_TO_WAR_AGAINST}." />
+    <string id="ZvzxcRbc" text="طاب يومك يا صديقي. يبدو أنك تعرف خبايا الساحات. كيف أخدمك؟" />
+    <string id="zxonBgY2" text="أوه، أظن أنني أستطيع بيعهم لجمهوريات جيرويا ليجدفوا في سفنها، وإن كان أهل جيرويا أنفسهم يفضلون هذه الأيام المجدفين الأحرار… لكن نادرا ما يبلغ الأمر ذلك. ستدهش من صنوف الكنوز التي يستطيع الفلاح أن ينبشها من حظيرة بقره أو يستدرجها من أبناء عمومته!" />
+    <string id="zXQwb3lj" text="إضافة 100 شهرة" />
+  </strings>
+</base>

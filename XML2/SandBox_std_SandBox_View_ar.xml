@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0tJ1oarX" text="متابعة الحملة" />
+    <string id="171fTtIN" text="الحملة الحرة" />
+    <string id="5Saniypu" text="استئناف" />
+    <string id="60LTq0tQ" text="تعذر العثور على ملف الحفظ لآخر لعبة محفوظة." />
+    <string id="6mN03uTP" text="المحفوظات" />
+    <string id="A7349NHy" text="قرار مصيري للمملكة" />
+    <string id="aWMZQKXZ" text="احفظ اللعبة مرة على الأقل للمتابعة" />
+    <string id="bFzZwwjT" text="تفحص" />
+    <string id="gbm8MssI" text="يوجد ملف حفظ آخر بالاسم نفسه. أتريد استبداله؟" />
+    <string id="j09m7S2E" text="الإنجازات معطلة في وضع الحملة الحرة!" />
+    <string id="oKTBTIu2" text="فشل نقل الحفظ" />
+    <string id="qP8YxzsH" text="بلغت الحد الأقصى لعدد ملفات الحفظ. احذف بعضها قبل نقل أي منها." />
+    <string id="XcVVE1mp" text="لا توجد ألعاب محفوظة." />
+  </strings>
+</base>

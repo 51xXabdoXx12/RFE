@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1nbU1tV5" text="سفينة" />
+    <string id="FiSENWMB" text="تخطي المشهد السينمائي" />
+    <string id="lb2hbQyx" text="لا تملك أي سفن" />
+    <string id="mx9zqEzQ" text="فك القيود" />
+    <string id="OGY9BKOM" text="تول قيادة السفينة" />
+    <string id="oqVVGxgb" text="سعة الطاقم" />
+    <string id="r2fvxfwZ" text="{TOTAL} ({MAIN_DECK}+{RESERVE})" />
+    <string id="zMvUzdKR" text="تطويرات السفينة" />
+  </strings>
+</base>

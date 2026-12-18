@@ -1,0 +1,9 @@
+<Languages DefaultLanguage="English">
+  <Language id="Arabic" DefaultFont="ShyizerArabic-Regular" LineSeperatorChar="-">
+    <Map From="FiraSansExtraCondensed-Light" To="ShyizerArabic-Regular"/>
+    <Map From="FiraSansExtraCondensed-Regular" To="ShyizerArabic-Regular"/>
+    <Map From="FiraSansExtraCondensed-Medium" To="ShyizerArabic-Bold"/>
+    <Map From="Galahad" To="ShyizerArabic-Bold"/>
+    <Map From="Galahad_Numbers_Bold" To="Galahad_Numbers_Bold"/>
+  </Language>
+</Languages>

@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="03G5GPec" text="القوافل المملوكة: {CARAVAN_COUNT}" />
+    <string id="05fdfc6e238429753ef282f2ce97c1f8" text="مقدار الحزمة: " />
+    <string id="08abd5af7774d311cadc3ed900b47754" text="النوع:" />
+    <string id="0mqdFC2x" text="صنع السلاح!" />
+    <string id="0Q4Xo2BQ" text="اختر قائد الفرقة الجديدة" />
+    <string id="0rmpC7jf" text="الحامية تتضور جوعا" />
+    <string id="0TauthlH" text="أبدا ({PERCENTAGE}%)" />
+    <string id="0xN2FaYa" text="الترقيات المتاحة" />
+    <string id="13wo3QQB" text="ثانوي" />
+    <string id="154a34f8caccfc833238cc89d38861e8" text="يتطلب:" />
+    <string id="1CXlqb2U" text="اختر:" />
+    <string id="1l4kpBDK" text="تعذر تطبيق التغييرات" />
+    <string id="1UbocG5B" text="تخل عن حقوقك وواجباتك في هذه الإقطاعية بإعادتها إلى المملكة." />
+    <string id="1xf8rHLH" text="لا يوجد لديك أسرى قابلون للتجنيد." />
+    <string id="2abtb4xu" text="مستقل" />
+    <string id="2ckyCKR7" text="الاحتياط" />
+    <string id="2Cq3tViJ" text="حد جنود الفرقة" />
+    <string id="2GWR9Cba" text="البيوت" />
+    <string id="2Hbr4TEj" text="لا يمكن أن يبدأ اسم الغرض أو ينتهي بمسافة فارغة." />
+    <string id="2lFwF07j" text="تغيير الاسم" />
+    <string id="2maftPJP" text="تعيين زعيما للعشيرة والفصيل" />
+    <string id="2nN1QuxZ" text="ستفشل هذه المهمة إن لم تنجز في هذا الوقت." />
+    <string id="3025020b83b218707499f0de3135ed0a" text="المناورة:" />
+    <string id="305cf7f98458b22e9af72b60a131714f" text="درع الحصان:" />
+    <string id="345a87fcc69f626ae3916939ef2fc135" text="سرعة الضربة:" />
+    <string id="3F0y3ugx" text="نجاح!" />
+    <string id="3sxtCWPe" text="مغادرة المملكة" />
+    <string id="43HYUImy" text="حصار {SETTLEMENT}" />
+    <string id="4p0M9T0N" text="لا يمكن تعيين أفراد في قرية." />
+    <string id="4U9EnZt5" text="نجاح باهر!" />
+    <string id="4uMWNDoi" text="سرعة الطعن" />
+    <string id="4vPm9bFW" text="لم يعد عرض التحالف هذا قائما." />
+    <string id="4vZLpzPi" text="+1 شهرة / يوم" />
+    <string id="4Y8u4JKO" text="لا يمكنك مغادرة المملكة وأنت ضمن جيش" />
+    <string id="5dec16fa0be433ade3c4cb0074ef366d" text="الدقة: " />
+    <string id="5dkPxmZG" text="أجور الحامية" />
+    <string id="5fa36d2798479803b4518a64beb4d732" text="طول السلاح:" />
+    <string id="63Ic1Ahe" text="الكلفة: {UPGRADE_COST} (لا تملكها)" />
+    <string id="68IlDbA2" text="تحتاج إلى ميزة {PERK_NAME} لترقية جندي من قطاع الطرق إلى جندي نظامي." />
+    <string id="6adabc1f82216992571c3e22abc164d7" text="حد الذخيرة:" />
+    <string id="6ayEZQE1" text="تنتهي خلال {DAYS} {?DAYS &gt; 1}أيام{?}يوم{\?}." />
+    <string id="6DuCoCc2" text="عليك تأكيد تغييراتك قبل أن تبدأ محادثة." />
+    <string id="74dc1908cb0b990e80fb977b5a0ef10d" text="السرعة:" />
+    <string id="7dXs9c2b" text="تجاوز السعة البحرية" />
+    <string id="7l0LGKRk" text="تاريخ البدء" />
+    <string id="7tBOCHm6" text="لون الشعار:" />
+    <string id="7tKjfMSb" text="الأزقة" />
+    <string id="84oSzquz" text="فر من الأسر مؤخرا" />
+    <string id="88WPmTKH" text="جلب المواد الخام من المستودع" />
+    <string id="8BJDQe6o" text="الأسرى الذين أسرهم {FACTION}" />
+    <string id="8BlMRMiR" text="رتبة الحصان" />
+    <string id="8cad4a279770f269c4bb0dc7a357ee1e" text="الصنف:" />
+    <string id="8d23bRmv" text="الوزن على اليابسة" />
+    <string id="8fqFGxD9" text="اضغط {KEY} للمقارنة مع: {ITEM}" />
+    <string id="8Jy9DnKk" text="ملحق ب{PARTY_NAME}" />
+    <string id="8lCWWK9G" text="ميزات الحدادة" />
+    <string id="8N1EdPB3" text="ستكسب {GOLD}{GOLD_ICON}" />
+    <string id="8qbkS5D2" text="سير الحرب" />
+    <string id="8szijlHj" text="صعوبة الطلب: {DIFFICULTY}" />
+    <string id="8xKky9ja" text="لا يمكن المتاجرة بهذا الغرض أو التخلص منه" />
+    <string id="94aHU6nD" text="البناء" />
+    <string id="9FJi2SaE" text="الدور" />
+    <string id="9i0wnjJK" text="المستوى 2 : {BONUS}" />
+    <string id="9sxECG6e" text="نوع المطية:" />
+    <string id="9WrJP0hD" text="نقل كل الجنود" />
+    <string id="a241aacb1780599430c79fd9f667b67f" text="معنويات الفرقة:" />
+    <string id="a4GDfSel" text="إعادة ضبط الدروس" />
+    <string id="a4oqWgUi" text="إن خلا المستودع من المواد الخام، تشتريها الورشة من السوق حتى يعاد ملؤه" />
+    <string id="a8NoW1Q2" text="أمتأكد أنك تريد إلغاء تغييراتك؟" />
+    <string id="a8nRxITn" text="أسير لدى {PARTY_NAME}" />
+    <string id="aAqMSU2d" text="سعة الحمولة في البحر" />
+    <string id="aFYwbosi" text="هذا البطل يقود فرقة بالفعل." />
+    <string id="aGJYQOef" text="أظهر موقع البطل على الخريطة." />
+    <string id="ahp6nVg0" text="تعيين أفراد" />
+    <string id="ANV8UV5f" text="استدع هذا الفرد إلى فرقتك." />
+    <string id="armorTier" text="رتبة الدرع:" />
+    <string id="aUq1M6Wa" text="تحتاج إلى أكثر من فرقة واحدة لإنشاء جيش" />
+    <string id="av51ur2M" text="تحتاج إلى {REQUIRED_AMOUNT} دينار على الأقل لتغيير نوع إنتاج هذه الورشة." />
+    <string id="aYm5Ehv1" text="يجب أن تختار غرضا" />
+    <string id="b7muQ9mt" text="أمتأكد أنك تريد إنهاء عقد ارتزاقك مع {KINGDOM_INFORMALNAME}؟" />
+    <string id="b8CqpGHx" text="تجنيد الأسرى" />
+    <string id="bAqDnkaT" text="سرعة المقذوف" />
+    <string id="BbLTwhsA" text="مختل النظام لمدة {REMAINING_TIME}" />
+    <string id="Bcs9s2tC" text="انقر بالزر الأيمن للإزالة" />
+    <string id="bd7oAQq6" text="يومي" />
+    <string id="bDwTWrru" text="بلا تأخير" />
+    <string id="BEXTcJaS" text="موعد الاستحقاق" />
+    <string id="bfWlTVjs" text="إزالة المكلف" />
+    <string id="BgqZWbga" text="سيمقتك نبلاء المملكة لنكثك يمين الولاء. أمتأكد أنك تريد مغادرة المملكة؟" />
+    <string id="BkDycbdq" text="خطأ أثناء عرض شجرة الجنود" />
+    <string id="BqLsZhhr" text="اختر غرضا لتكريره" />
+    <string id="BV5exuPf" text="إزالة من المفضلة" />
+    <string id="C2qpwFq5" text="مالك {SETTLEMENTS}" />
+    <string id="c5eYzHaM" text="{DAYS} {?DAY_IS_PLURAL}أيام{?}يوم{\?} ({PERCENTAGE}%)" />
+    <string id="c7638a0869219ae845de0f660fd57a9d" text="ضرر الاندفاع:" />
+    <string id="c9c5dfed2ca6bcb7a73d905004c97b23" text="الضرر:" />
+    <string id="C9tKA0ul" text="لا يمكن ترك اسم الشخصية فارغا" />
+    <string id="ca8b1e8956057b831dfc665f54bae4b0" text="المناورة: " />
+    <string id="CaRbMaZY" text="الأجر اليومي" />
+    <string id="cbbUzYX3" text="الصعوبة: {DIFFICULTY}" />
+    <string id="cblOOivk" text="الحمولة" />
+    <string id="cBqjZjfJ" text="سعة المتاع على اليابسة" />
+    <string id="cD1HTdYJ" text="مشروع التطوير النشط بالفعل" />
+    <string id="cDkHJOkl" text="يجب أن تكون ضمن مدى الرؤية، أو أن تسيطر مملكتك على هذه المستوطنة، أو أن يكون أحد أفراد عشيرتك فيها لترى تفاصيلها." />
+    <string id="cedvCZ73" text="لا توجد مدينة يملكها {FACTION}" />
+    <string id="cf61cce254c7dca65be9bebac7fb9bf5" text="درع الذراعين:" />
+    <string id="CGVK6l8I" text="امتيازات البطل" />
+    <string id="CK68QXen" text="لا يوجد أسرى أسرهم {FACTION}" />
+    <string id="Ck9HT8fQ" text="الخلاصة" />
+    <string id="cnmRwV4s" text="حد الذخيرة" />
+    <string id="CnsIzaWo" text="معركة ميدانية" />
+    <string id="CRi905Ao" text="في فرقتك" />
+    <string id="cUUI8u2G" text="تحمل الحدادة" />
+    <string id="cZCOa00c" text="مؤيدو {SUPPORTER_RANK} ({NUM})" />
+    <string id="d8jrv3nA" text="إضافة إلى المفضلة" />
+    <string id="DAmdTxuC" text="إدارة الجيش" />
+    <string id="DAYoD0aW" text="إنشاء فرقة" />
+    <string id="dbBAJ8yi" text="يمكنك تغيير رايتك واسم عشيرتك لاحقا من شاشة العشيرة" />
+    <string id="DbXZjPdf" text="تأثير الراية:" />
+    <string id="dD3kRDHi" text="هذا البطل فار يهرب من آسريه، وسيكون متاحا بعد حين." />
+    <string id="dEMUqz2Y" text="سترسل هذه الورشة 20% من أرباحها الزائدة على رأس مال قدره {INITIAL_CAPITAL} إلى خزينتك" />
+    <string id="DKJIp6xG" text="التأثيرات" />
+    <string id="DNXD37JL" text="الأيام المتبقية حتى نفاد طعام المستوطنة" />
+    <string id="dO95yR9b" text="ضرر الطعن" />
+    <string id="dOa7frHR" text="إظهار القطع المفتوحة فقط" />
+    <string id="DRJOxrRF" text="الجنود في الجيش" />
+    <string id="dWYm9GsC" text="يتطلب" />
+    <string id="eHVq6yDa" text="خصائص الغرض" />
+    <string id="eIgC6YGp" text="الجمارك" />
+    <string id="eIGFuGOx" text="منح المستوطنة" />
+    <string id="EkFDvG7z" text="مخزون طعام المستوطنة" />
+    <string id="eoVW9z54" text="متوسط المعنويات" />
+    <string id="F0a7hyp0" text="خطر التمرد" />
+    <string id="f2971dc587a9777223ad2d7be236fb05" text="شائعات التجارة" />
+    <string id="f4nc7FfE" text="الترقية إلى {UPGRADE_NAME}" />
+    <string id="f90A6PGd" text="التحالفات" />
+    <string id="faDegful" text="إزالة من قائمة الانتظار" />
+    <string id="fgyvzyB5" text="تجاوز السعة على اليابسة" />
+    <string id="fI7a7RoE" text="سعة المتاع" />
+    <string id="FjJi1DJb" text="هذا البطل جزء من فرقة أخرى بالفعل." />
+    <string id="flxDkoMh" text="اكتملت المرحلة" />
+    <string id="fpE7BQ7f" text="لا يوجد لديك جنود قابلون للترقية." />
+    <string id="fPoB2u5m" text="يجب أن يتراوح اسم الشخصية بين {MIN} و{MAX} حرفا" />
+    <string id="fRz2DJf4" text="سيكلفك إنشاء الفرقة {PARTY_COST}{GOLD_ICON}. أمتأكد؟" />
+    <string id="FYJC7cDD" text="السمات" />
+    <string id="fz2kQjFS" text="اختر ثقافة شخصيتك:" />
+    <string id="FzbeSkBb" text="فقد أحد أزقتك زعيمه أو بات يفتقر إلى الجنود. سيهجر بعد مضي {DAYS} أيام. إن شئت الاحتفاظ به فبإمكانك تعيين فرد جديد من العشيرة عبر شاشة العشيرة، أو السفر إلى الزقاق لإضافة مزيد من الجنود. وسيضيع كل من يبقى فيه من الجنود حين يهجر." />
+    <string id="g08mptth" text="في الطريق إلى فرقة ليتولى قيادتها" />
+    <string id="g1op0Thi" text="النزول من السفن" />
+    <string id="G2h0V10w" text="أهد هذه المستوطنة إلى عشيرة في مملكتك." />
+    <string id="GCaYjA5W" text="يجب أن تكون زعيم العشيرة لتغيير اسمها." />
+    <string id="Gd6zuUwh" text="البناء الحر" />
+    <string id="gduqxfck" text="لا تملك كل المواد المطلوبة!" />
+    <string id="GP3jpU0X" text="يحول النفوذ دوريا إلى دنانير لعشائر المرتزقة." />
+    <string id="GSiE1FPj" text="تعيين أفراد" />
+    <string id="gTbE6t9I" text="المتطلبات التالية غير مستوفاة:" />
+    <string id="gu5xmV0E" text="لا {WORKSHOP_NAME} أخرى هنا." />
+    <string id="gUUnZNGk" text="في الطريق إلى {SETTLEMENT_NAME} ليتولى حكمها" />
+    <string id="guxNZZWh" text="المتطلبات" />
+    <string id="GwA9oUBC" text="تحدد نقاط التركيز في المهارة سرعة نموها بالممارسة" />
+    <string id="h0xoKxxo" text="يجب أن يتراوح اسم الغرض بين {MIN} و{MAX} حرفا." />
+    <string id="heroRecovering" text="يتعافى" />
+    <string id="HfsUngkh" text="التجنيد معطل حاليا." />
+    <string id="HFZdseH9" text="لا يغير اسم المملكة إلا حاكمها." />
+    <string id="HHTQVp52" text="معدل شفاء الأبطال" />
+    <string id="HiJTlBgF" text="بيع الورشة" />
+    <string id="hn9TPqhK" text="رتبة السلاح" />
+    <string id="hOVPiG3z" text="تمرد مؤخرا" />
+    <string id="hr4MuPnt" text="المواد المطلوبة" />
+    <string id="hRSezxnT" text="بعض جنودك جاهزون للترقية." />
+    <string id="HTtWslIx" text="مخزون طعام السوق" />
+    <string id="hwrQqWir" text="لا مهارات" />
+    <string id="Hz8XO8wk" text="لا يستطيع الحكام قيادة فرقة متنقلة والبقاء حكاما في الوقت نفسه." />
+    <string id="I2sZ7K28" text="أتريد إعادة ضبط الدروس؟" />
+    <string id="i9OsCshW" text="لم يعد لقرار المملكة هذا أي جدوى." />
+    <string id="idRXFzQ6" text="أضيف إلى الجيش بالفعل." />
+    <string id="Iefr8Fra" text="أعيد ضبط الدروس التعليمية." />
+    <string id="IgoxNz2H" text="ترقية الجنود" />
+    <string id="IJdjwXvn" text="المستوى الحالي:" />
+    <string id="InqmgBiF" text="الطاقم المختار" />
+    <string id="Ioiqzz4E" text="يجب أن تكون ضمن جيش لتعزيز تماسكه" />
+    <string id="IQY9yykn" text="الأطعمة" />
+    <string id="IRcy3pWJ" text="لا يمكن ترك الاسم فارغا" />
+    <string id="iSZTOeYH" text="لا جيش لحله." />
+    <string id="iuKvbKJ7" text="يعمل" />
+    <string id="iZ3w6opW" text="التماسك" />
+    <string id="j12VrGKz" text="الجيش" />
+    <string id="j3iwQmoA" text="نقاط التركيز الحالية: {CURRENT_AMOUNT}" />
+    <string id="j4BdjLYp" text="ابدأ محادثة مع هذا الفرد من العشيرة." />
+    <string id="J8ddrAOf" text="تأثيرات الحاكم" />
+    <string id="jdbT6nc9" text="كل مؤيد من فئة {SUPPORTER_RANK} يمنح {INFLUENCE_BONUS} يوميا." />
+    <string id="JfmiJEHG" text="صعوبة الحدادة" />
+    <string id="JIr3Jc7b" text="التخلي عن كل الممتلكات" />
+    <string id="jmLg6HQh" text="عدد الميزات المتاح فتحها." />
+    <string id="jQdBl4hf" text="حاكم" />
+    <string id="JRKC4ed4" text="توقفت هذه الورشة عن الإنتاج منذ {DAY} {?PLURAL_DAYS}أيام{?}يوم{\?} لنقص المواد الخام في سوق المدينة." />
+    <string id="jVLJTuwl" text="اعرف المزيد" />
+    <string id="JYOcl7Ox" text="بلا جدوى!" />
+    <string id="K87pubLc" text="يمكن تفعيل الخيار «{DEPENDENT_OPTION}» بتشغيل وحدة «{MODULE_NAME}»." />
+    <string id="kjaACKUq" text="سيكلفك هذا الإجراء {GOLD}{GOLD_ICON}" />
+    <string id="KjuxDQfn" text="مات زعيم الزقاق." />
+    <string id="kMAQndom" text="تراجع عن التغييرات؟" />
+    <string id="knayk28P" text="ستتباطأ حركتك على اليابسة. احذر." />
+    <string id="kqeA8rjL" text="أمتأكد أنك تريد حل جيشك؟" />
+    <string id="kQsXUvgO" text="لست تابعا لأي مملكة." />
+    <string id="KTKBKmvp" text="معامل ضرر الطعن" />
+    <string id="KTTyBbsp" text="أقصى صحة" />
+    <string id="kWVbHPtT" text="المجموع" />
+    <string id="KxLoeSEO" text="إعادة التنظيم" />
+    <string id="KXQ7Mvec" text="اختيار كشخصية رئيسية" />
+    <string id="la6R4xaY" text="سير حرب الفصيل الخصم" />
+    <string id="laznt9ZK" text="تغير طعام المستوطنة" />
+    <string id="lc9s4rLZ" text="إنشاء جيش" />
+    <string id="ld0SelSH" text="يتطلب الوضع الحديدي خانة حفظ متاحة واحدة على الأقل." />
+    <string id="lhIpaGt9" text="{?(COUNT &gt; 1)}توجد{?}توجد{\?} {COUNT} {?(COUNT &gt; 1)}{PLURAL(WORKSHOP_NAME)}{?}{WORKSHOP_NAME}{\?} أخرى في هذه المدينة." />
+    <string id="lIGdkJGm" text="يجب أن تختار أقل من {NUMBER} {?NUMBER&gt;1}أغراض{?}غرض{\?}" />
+    <string id="LIYoQWOB" text="ضرر إضافي:" />
+    <string id="lkJfq1ap" text="تبقى المستوطنات المملوكة تحت سيطرتك، لكن النبلاء سيمقتون هذا الفعل المشين، وستعلن المملكة الحرب عليك." />
+    <string id="LlV29O9B" text="يجب أن تختار {TROOP_COUNT} من الجنود على الأقل" />
+    <string id="Lm6Mkhru" text="العواقب" />
+    <string id="LpsoPtOo" text="المشاريع" />
+    <string id="lSnejlxB" text="لا يمكنك المشاركة في قرارات المملكة الآن." />
+    <string id="Lt0PzKHN" text="الصعود للسفن" />
+    <string id="LVJKy6a8" text="يتطلب هذا الجندي ميزة {PERK_NAME} ({PERK_SKILL}) للترقية." />
+    <string id="LVmkE2Ow" text="الجنود الجاهزون للقتال" />
+    <string id="lVuGCYPC" text="مهارة الحدادة" />
+    <string id="LxWVtDF0" text="إدارة الورشة" />
+    <string id="m1Yynagz" text="الصفحة {NUMBER}" />
+    <string id="MaHMOzL2" text="ثقافة الشخصية" />
+    <string id="McJjNM50" text="الكلفة: {UPGRADE_COST}" />
+    <string id="mDFhzEMC" text="أقصى صحة" />
+    <string id="mdvnjI72" text="لا يمكن ترقية الجنود في هذه الشاشة." />
+    <string id="Mfbc4rQR" text="ضرر الاندفاع" />
+    <string id="mg7id9om" text="عدد المواد المستهلكة" />
+    <string id="mHVmrwRQ" text="أدخل اسمك" />
+    <string id="MkVTRqAw" text="الطلبات ({ORDER_COUNT})" />
+    <string id="mountTier" text="رتبة المطية:" />
+    <string id="MT5A04X8" text=" - نوع ضرر التأرجح غير مطابق. يجب أن يكون: {TYPE}" />
+    <string id="myMbtwXi" text="مكافأة المعنويات" />
+    <string id="N63XYX2r" text="الدعم" />
+    <string id="NC9bbrt5" text="الدنانير في نهاية اليوم" />
+    <string id="NcYbdiyT" text="تغيير القائد" />
+    <string id="NHZ1jNIF" text="دون المتطلبات" />
+    <string id="Nkue5MX8" text="انقر لتعديل راية عشيرتك" />
+    <string id="NkY3Kq9l" text="لا يمكن أن يحتوي اسم الغرض على رموز خاصة." />
+    <string id="NLFeyz7m" text="أطلق سراحه من الأسر مؤخرا" />
+    <string id="nNZ1ZtTE" text="أضف {BOOSTAMOUNT} إلى تماسك جيشك" />
+    <string id="no0chrAH" text="توقفت هذه الورشة عن العمل منذ {DAY} {?PLURAL_DAYS}أيام{?}يوم{\?} لأن إنتاجها لم يعد مربحا" />
+    <string id="NVUi4bB9" text="حين يمتلئ المستودع، تبيع الورشة منتجاتها في سوق المدينة" />
+    <string id="NxEy5Nbt" text="خطر تمرد مرتفع" />
+    <string id="nYYUQQm0" text="معامل ضرر التأرجح" />
+    <string id="o5G8A8ZH" text="دنانيرك" />
+    <string id="o79dIa3L" text="المدن التي يملكها {FACTION}" />
+    <string id="ocSW4WA2" text="إخفاق ذريع!" />
+    <string id="ODEnkg0o" text="قوة العشيرة" />
+    <string id="OGbskMfz" text="القطع المفتوحة:" />
+    <string id="oGgjuQav" text="لم يعد عرض الدعوة إلى الحرب هذا قائما." />
+    <string id="OhNYkblK" text="فر هذا البطل للتو من آسريه، وسيكون متاحا بعد حين." />
+    <string id="OkWLI5C8" text="الحجم:" />
+    <string id="oM2Ta1di" text="اضغط {CONSOLE_KEY_NAME} لضبط الكاميرا" />
+    <string id="Omjlnsk3" text="لا يمكن تجهيز {ITEM_NAME} في هذه الخانة." />
+    <string id="OMqHwpXF" text="فقدت إحدى فرقك قائدها، وستتفرق بعد مضي يوم. إن شئت الاحتفاظ بالفرقة فبإمكانك تعيين فرد جديد من العشيرة لقيادتها.{newline}{newline}هل تريد تعيين قائد جديد؟" />
+    <string id="omXaC1am" text="المادة" />
+    <string id="Oo3fkeab" text="الصعوبة:" />
+    <string id="oofSja21" text="لا يمكن أن يبدأ اسم الشخصية أو ينتهي بمسافة فارغة" />
+    <string id="OpsiBFCu" text="... و{COUNT} أغراض أخرى." />
+    <string id="opU0Nr2G" text="التقدم نحو فتح قطعة جديدة." />
+    <string id="oSfsqBwJ" text="لا ميزات" />
+    <string id="OSsSBHKe" text="طعام المستوطنة" />
+    <string id="otaUtXMX" text="+{AMOUNT} فرصة لتحسين العلاقة مع الوجهاء يوميا." />
+    <string id="OyyJSyIX" text="تدفع {FACTION_1} مبلغ {DENAR}{GOLD_ICON} جزية إلى {FACTION_2}، وتبقى {TRIBUTE_PAYMENTS_REMAINING} أيام." />
+    <string id="P0To9aRW" text="مدة السفر: {TRAVEL_TIME}" />
+    <string id="P1hk0m4o" text="لا يمكن أن يحتوي اسم الشخصية على رموز خاصة" />
+    <string id="P5YtNXHR" text="فرقة {LEADER.NAME}{.o}" />
+    <string id="p7raHA9x" text="التكرير" />
+    <string id="p9wUyxfb" text="أدنى طاقم للسفينة" />
+    <string id="Pa4K0Paz" text="سير حرب {FACTION1} ضد {FACTION2}" />
+    <string id="pBVbKYwo" text="ستفقد ملكية الزقاق والجنود الذين فيه. أمتأكد؟" />
+    <string id="PcLGc2bM" text="تعيين كمشروع التطوير النشط" />
+    <string id="pDAuV918" text="توقفت هذه الورشة عن الإنتاج منذ {DAY} {?PLURAL_DAYS}أيام{?}يوم{\?} بسبب نشاط المتمردين في المدينة." />
+    <string id="pF0SqQxL" text="تطبيق التغييرات؟" />
+    <string id="pnFgwLYG" text="الأجور الحالية" />
+    <string id="POjDNVW3" text="الطرق" />
+    <string id="PRE5RKpp" text="عليك أن تستريح وتمضي بعض الوقت قبل أن تقوم بهذا الإجراء." />
+    <string id="pRP2sOWP" text="المستوى 3 : {BONUS}" />
+    <string id="PS02CqPu" text=" {PARTY_MEMBER.LINK} (الصحة: {MEMBER_HEALTH}%)" />
+    <string id="PsMI3Bn5" text="لا يمكن تجهيز {ITEM_NAME} مع العتاد المدني." />
+    <string id="PTGsYoPc" text="عين أفراد عشيرتك في {SETTLEMENT_NAME}" />
+    <string id="pWyRg13f" text="الاتفاقيات التجارية" />
+    <string id="Q0j1umAt" text="المتطلب: {REQUIREMENT_NAME}" />
+    <string id="q1DVNQS7" text="تحت الهجوم! (تبقى {RESPONSE_TIME} {?RESPONSE_TIME&gt;1}أيام{?}يوم{\?}.)" />
+    <string id="q1J4a8rr" text="معدل التعلم" />
+    <string id="Q1KwpZYu" text="استخدام السلاح لا يطابق المتطلبات" />
+    <string id="Q8dhryRX" text="طعام الفرق" />
+    <string id="qaQqAYGc" text="إلى فرقة {LEADER.NAME}{.o}" />
+    <string id="QBB0KQ2Z" text="متوسط معنويات الفرق" />
+    <string id="qBq70qDq" text="المشروع الحالي" />
+    <string id="qbqimqMb" text="{GOVERNOR.NAME} في طريقه ليصبح الحاكم الجديد ل{SETTLEMENT_NAME}" />
+    <string id="qdoJOH0j" text="أجور الفرقة" />
+    <string id="qeclv74c" text="الضرائب" />
+    <string id="QeToaiLt" text="ضرر التأرجح" />
+    <string id="QFfMd5q3" text="الصفحة التالية" />
+    <string id="qgK86eSo" text="نقل كل الأسرى" />
+    <string id="qKUjgS6r" text="المستوطنة" />
+    <string id="QmfZjCo1" text="القيمة:" />
+    <string id="QMNWbmao" text="مسح التحديد" />
+    <string id="QQ03J6sf" text="لا يمكن ترك اسم الغرض فارغا." />
+    <string id="QSPrSsHv" text="بلا سرج!" />
+    <string id="Qu5clctb" text="الورشة تخسر المال. تدفع النفقات من خزينتك لأن رأس مال الورشة دون {LOWER_THRESHOLD} دينار" />
+    <string id="qZvNIVGV" text="لا يوجد في عشيرتك الآن من يستطيع قيادة فرقة." />
+    <string id="r0WIRUHo" text="السجل الإجرامي" />
+    <string id="R2AaCaPJ" text="التغير المتوقع" />
+    <string id="R4rTlKMU" text="ترقية الجنود معطلة حاليا." />
+    <string id="Ra17aK4e" text="رأس المال الحالي" />
+    <string id="Raa4j4rF" text="المطلوب: {UPGRADE_ITEM}" />
+    <string id="RClxLG6N" text="ملكية" />
+    <string id="recruitVerb" text="مجند" />
+    <string id="Rkh2k1OA" text="الإنجاز:" />
+    <string id="rkubGa4K" text="أمتأكد أنك تريد إعادة هذه المستوطنة إلى مملكتك؟" />
+    <string id="rOKAvjtT" text="إهداء المستوطنة" />
+    <string id="RrY2qMan" text="أدوار الفرقة" />
+    <string id="rsHPaaYZ" text="يجب أن يكون التماسك أقل من {MINAMOUNT} لتعزيزه" />
+    <string id="rThSy9ed" text="المطلوب: {UPGRADE_ITEM} (لا تملك أيا منه)" />
+    <string id="rUeWBOOi" text="اختر غرضا لصهره" />
+    <string id="rwKBR4NE" text="متوسط الأيام المتبقية حتى نفاد الطعام" />
+    <string id="s06mScpJ" text="إن كانت في المستودع بضائع فستنقل إلى فرقتك. أمتأكد؟" />
+    <string id="S1iS3OYj" text="قائد الفرقة يتولى الأدوار غير المسندة افتراضيا" />
+    <string id="saHYZKLt" text="لا توجد أغراض متاحة في السجل" />
+    <string id="SDhQWonF" text="تدفع {DENAR}{GOLD_ICON} جزية يوميا، وتبقى {TRIBUTE_PAYMENTS_REMAINING} أيام." />
+    <string id="SFB2uYHa" text="زعيم الزقاق في طريقه إليه. (تبقى {LEFT_TIME} {?LEFT_TIME&gt;1}ساعات{?}ساعة{\?}.)" />
+    <string id="SFebv4hH" text="إضافة للطابور" />
+    <string id="sffGeQ1g" text="هدية" />
+    <string id="sFiU3Ss2" text="انقر لإعادة ضبط الكاميرا" />
+    <string id="sFseX1Ka" text="تعذر تطبيق التغييرات." />
+    <string id="SK8G9QpE" text="كلفة الترقية" />
+    <string id="Sls0KQVn" text="الانتخابات" />
+    <string id="slzfQzl3" text="هذا البطل مفقود" />
+    <string id="sVZaIPoQ" text="سرعة التأرجح" />
+    <string id="sWWxrafa" text="الحد الحالي" />
+    <string id="Syha8biz" text="تعذر إتمام الطلب" />
+    <string id="SzuCFlNq" text="لم يحدد أي غرض." />
+    <string id="T9bndUYP" text="غارة {SETTLEMENT}" />
+    <string id="ta4R2RR7" text="أساسي" />
+    <string id="tAwRIPiy" text="كلفة البناء: {COST}" />
+    <string id="Tc5y7Tgd" text="حمولة البحر" />
+    <string id="TdWQM7QZ" text="يجب أن تختار أقل من {TROOP_COUNT} من الجنود" />
+    <string id="TEkWkzbH" text="القوافل المملوكة: {CARAVAN_COUNT}" />
+    <string id="TeZ3QzN6" text="إضافة ذهب إلى الاحتياطي" />
+    <string id="tf7301NC" text="معدل الشفاء" />
+    <string id="tnbCJyax" text="بعض أسراك قابلون للتجنيد." />
+    <string id="twtbH1zv" text="كمية الحزمة" />
+    <string id="Tx9Mynbt" text=" - نوع ضرر الطعن غير مطابق. يجب أن يكون: {TYPE}" />
+    <string id="txjiykNa" text="مراجعة" />
+    <string id="tYz4D8Or" text="أسير" />
+    <string id="TzLtVzdg" text="الجنود الجرحى" />
+    <string id="U3ksQXD3" text="التنازل" />
+    <string id="udPWHmOm" text="الصعوبة:" />
+    <string id="UHLcmf9A" text="حد أسرى الفرقة" />
+    <string id="uipNpzVw" text="لا يمكن حل الجيش الآن." />
+    <string id="uJro3Bua" text="فوق الحد" />
+    <string id="URbKirPS" text="عدد السفن" />
+    <string id="US7UmBbt" text="رتبة الدرع" />
+    <string id="UUaW0dba" text="إلى {SETTLEMENT_NAME}" />
+    <string id="v3OF6vBg" text="المردود" />
+    <string id="vdKiLwaf" text="مسافر" />
+    <string id="Ve5jkJqf" text="عرض تلقائي" />
+    <string id="VEss9aG5" text="لا يمكن تجهيز {ITEM_NAME} مع عتاد التسلل." />
+    <string id="vggt7exj" text="الطقم {CURINDEX}/{COUNT}" />
+    <string id="vIPrZCZ1" text="يمكنك التنازل عن القيادة من شاشة المملكة." />
+    <string id="Voa0sinH" text="المطلوب: {NEEDED_EXP_AMOUNT} خبرة (لديك {CURRENT_EXP_AMOUNT})" />
+    <string id="vOojEcIf" text="لا يمكنك تعيين فرد أسير قائدا جديدا للفرقة" />
+    <string id="VSUqbvbE" text="لا تملك ما يكفي من الذهب لإنشاء فرقة جديدة." />
+    <string id="VzCoqt8D" text="لا سرج مجهز. عقوبة -10% على سرعة الركوب والمناورة." />
+    <string id="VZjxs5Dt" text="مالك" />
+    <string id="w0slxNAl" text="إن كان الحد أدنى من الأجور الحالية فلن تجند الفرقة جنودا حتى تنخفض الأجور إلى الحد. وإن كان أعلى منها فستواصل الفرقة التجنيد." />
+    <string id="w1jJqTaJ" text="تحدد مدى صعوبة طرق التصميم. الصعوبات الأدنى من مهارة الحدادة لدى الصانع تخرج نتائج مقبولة على الأقل، أما الصعوبات الأعلى منها فتستهلك مزيدا من قدرة التحمل وقد تفضي إلى صنعة رديئة." />
+    <string id="w1tgTNvK" text="سعة جنود السفن" />
+    <string id="W3hmFcfv" text="هجر الزقاق" />
+    <string id="wcSSgFyK" text="لا يمكن أن يحتوي اسم الشخصية على مسافات فارغة متتالية" />
+    <string id="weaponTier" text="رتبة السلاح:" />
+    <string id="wGWYNYYX" text="لم تعد مرحلة التعليم هذه ذات جدوى." />
+    <string id="WHRq5Dp0" text="لا ميزات حدادة" />
+    <string id="Wir2xZIg" text="لم تفتح بعض القطع المحددة بعد." />
+    <string id="wMiLUTNY" text="أمتأكد أنك تريد صهر هذا السلاح؟ إنه مقفل في المتاع." />
+    <string id="woD234nb" text="يجب أن تختار أكثر من {NUMBER} {?NUMBER&gt;1}أغراض{?}غرض{\?}" />
+    <string id="WySAapWO" text="أجر غير محدود" />
+    <string id="wZGj3qO1" text="اختر ما تصنعه" />
+    <string id="X6eG4Q5V" text="سعة المستودع" />
+    <string id="xaeXEj8J" text="اختر شخصية للحدادة" />
+    <string id="XgkFpSdq" text="تعذر تطبيق التغييرات. عليك التراجع عن تغييراتك لتبدأ محادثة." />
+    <string id="XIioBPi0" text="لا تغييرات" />
+    <string id="Xmw93W6a" text="النفوذ غير كاف" />
+    <string id="xtlIFKaa" text="أمتأكد أنك تريد مغادرة المملكة؟{newline}إن كنت كذلك، فاختر طريقة مغادرتك." />
+    <string id="xtt9Oxer" text="المنتجات" />
+    <string id="XUtiwiYP" text="الطول:" />
+    <string id="xW4BPVLX" text="سجل الصناعة" />
+    <string id="xwRWjlar" text="لون الخلفية:" />
+    <string id="y6qCNFQj" text="تخزين المنتجات في المستودع" />
+    <string id="Y7qbwrWE" text="مهارات {HERO_NAME}" />
+    <string id="Y8EcVL1c" text="آخر تحديث" />
+    <string id="ybLA7ZXp" text="بلغ الحد الأقصى" />
+    <string id="YJkAqExw" text="مكافأة التسلل:" />
+    <string id="ysireFjT" text="بع هذه الورشة مقابل {GOLD_AMOUNT}{GOLD_ICON}" />
+    <string id="YT9giTet" text="حد التعلم" />
+    <string id="yuxBDKgM" text="إن كانت في المستودع بضائع فستضيع! أمتأكد؟" />
+    <string id="z2Slmx4N" text="ما زال هناك متسع لمزيد من الجنود. هل تريد المتابعة؟" />
+    <string id="z3Xg0IaG" text="القلاع التي يملكها {FACTION}" />
+    <string id="Z4GdqdgV" text="لا يمكن أن يحتوي اسم الغرض على مسافات فارغة متتالية." />
+    <string id="z8h0BRAb" text="الاحتفاظ بكل الممتلكات" />
+    <string id="zawBaxl5" text="المسافة : {DISTANCE}" />
+    <string id="zbyqlOX3" text="عين أفرادا. يلزم رفيق واحد على الأقل." />
+    <string id="ZcybPatO" text="طول السلاح" />
+    <string id="zduu7dpz" text="لا يمكن تجنيد الأسرى في هذه الشاشة." />
+    <string id="zFDoDbNj" text="العدد" />
+    <string id="zgnEagTJ" text="متوقف" />
+    <string id="ZgYAGfbD" text="سعة جنود البر" />
+    <string id="ZIn8W5ZG" text="القيمة" />
+    <string id="ZjaSde0X" text="تعاد المستوطنات المملوكة إلى المملكة. سيدرأ هذا حربا، وسيقل مقت النبلاء لك لنكثك يمين الولاء." />
+    <string id="zlcMGAbn" text="الصفحة السابقة" />
+    <string id="zLFsnaqR" text="بلا حاكم" />
+    <string id="zoX9akov" text="ستتباطأ حركتك في البحر. احذر." />
+    <string id="zrhr4rDA" text="أمتأكد أنك تريد حل هذا الجيش؟ سيؤدي ذلك إلى تراجع العلاقات." />
+    <string id="ZU4dlbym" text="انقر لتغيير الحداد" />
+    <string id="ZUgoQ1Ws" text="نوع الحصان" />
+    <string id="zWaVxD6T" text="سرعة الفرقة" />
+    <string id="zZlWRZjO" text="الحروب" />
+    <string id="ZZmlYrgL" text="لا توجد قلعة يملكها {FACTION}" />
+  </strings>
+</base>

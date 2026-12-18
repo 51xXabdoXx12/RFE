@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="25pNV9E3" text="ساحة القرية" />
+    <string id="centerretreatcomplex" text="الوسط" />
+    <string id="centertowncomplex" text="الوسط" />
+    <string id="DO7Vk4iw" text="الحانة" />
+    <string id="e7i3UP8q" text="البيت" />
+    <string id="O7lU6qaU" text="فناء القلعة" />
+    <string id="QTKck7Uj" text="قاعة اللوردات" />
+    <string id="XkrL8Wok" text="الزقاق" />
+  </strings>
+</base>

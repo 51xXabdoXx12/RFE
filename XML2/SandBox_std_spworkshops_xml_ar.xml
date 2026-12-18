@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="7hx2Nlmd" text="مدبغة" />
+    <string id="8MwqyFfS" text="تاجر حديد" />
+    <string id="AfiEQPky" text="في كل مدينة قلة من الحرفيين. فلا بد لأحد أن يصنع الحاجات اليومية لعامة الناس، ومعظمهم يصنعونها بأيديهم." />
+    <string id="boupIGPX" text="معصرة الزيتون" />
+    <string id="bZeZCHoa" text="مشغل الصوف" />
+    <string id="cawbOcb1" text="نعالج الجلود الخام بالجير وغيره من المواد، فنحولها إلى جلد لين." />
+    <string id="cxrsASao" text="يحول خام الفضة النادر إلى حلي، أنفس السلع التجارية قاطبة، في مشغل الصائغ." />
+    <string id="EBCKXbTa" text="مشغل المخمل" />
+    <string id="eS6nGak1" text="حائك الصوف" />
+    <string id="GsaLzLfl" text="مخمرة" />
+    <string id="hn82dw2C" text="ننقع الحبوب ونهرسها ونخمرها لنصنع الجعة، أحب الشراب إلى عامة الناس، ولا سيما في بلاد الشمال." />
+    <string id="HXuAkbcU" text="حائك المخمل" />
+    <string id="IO7Jgato" text="نجار" />
+    <string id="J2Ioper5" text="يصهر خام الحديد في الحدادة سبائك، ثم يطرق أدوات ومسامير وأسلحة ودروعا." />
+    <string id="llI5116T" text="نعصر العنب ونخمر عصيره. والطلب على النبيذ لا يفتر في أرجاء كالراديا." />
+    <string id="oFKrLaBy" text="نحيك الحرير الخام مخملا أنفس منه، لنصنع أفخر الثياب في كالراديا." />
+    <string id="ousGnzju" text="دباغ" />
+    <string id="PdvjpThP" text="خمار" />
+    <string id="pVjxlT1f" text="صانع الجعة" />
+    <string id="qF9UGd2S" text="نسحق الزيتون ثم نستخلص زيته ليستعمل في الطبخ وإنارة السرج وصنع الصابون وأغراض أخرى كثيرة." />
+    <string id="RLz2b53X" text="بزاز" />
+    <string id="silversmithworker" text="صائغ الفضة" />
+    <string id="silversmithworkshop" text="صائغ الفضة" />
+    <string id="Tj7ErPfn" text="مشغل الفخار" />
+    <string id="tK4IiP3J" text="مشغل الكتان" />
+    <string id="UiSes6XY" text="ورشة الخشب" />
+    <string id="uy2mSmw3" text="معصرة النبيذ" />
+    <string id="vDwDPFua" text="نخضع سيقان الكتان لعملية طويلة نفصل بها أليافها، ثم ننسجها قماشا كتانيا. وهو أخف من الصوف، رائج في الصيف وفي البلاد الحارة." />
+    <string id="VHLUHBaT" text="الحرفيون" />
+    <string id="w94Fl25I" text="نأخذ صوف الأغنام فننظفه أولا وننفشه، ثم نبلل أليافه ونضغطها معا فنصنع لبادا سميكا دافئا يرد البرد والبلل." />
+    <string id="wCuAxt4m" text="عصار الزيت" />
+    <string id="wLTQpbIM" text="خزاف" />
+    <string id="wUwYYcjM" text="حسنا، نأخذ جذوع الأخشاب الصلبة فنشقها ألواحا خشنة، ثم نصقلها ونشكلها بالمساحج والمناشير لنصنع ألواحا متينة. ويستعملها الناس في شتى أنواع البناء، أو في صنع السفن." />
+    <string id="yI0RHP6R" text="نصوغ الجرار من الطين ثم نشويها في الأفران. والناس يخزنون كل شيء تقريبا في الجرار، فالطلب عليها لا ينقطع." />
+  </strings>
+</base>

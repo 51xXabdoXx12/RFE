@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="7bjyJDaK" text="قائد مرتزقة فصيل اللاعب" />
+    <string id="EsJ3Drv7" text="قائد مرتزقة ستورجيا" />
+    <string id="GIRpmax8" text="قائد مرتزقة الأسراي" />
+    <string id="jHVTqyI4" text="قائد مرتزقة الإمبراطورية" />
+    <string id="ugbfHGZ3" text="قائد مرتزقة العالم" />
+    <string id="VPis3atP" text="قائد مرتزقة الخوزايت" />
+    <string id="XhbgteUK" text="قائد مرتزقة فلانديا" />
+    <string id="y6E1CTsv" text="قائد مرتزقة باتانيا" />
+  </strings>
+</base>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1B57e3WC" text="تجاوز {HERO} إرادة مجلس {FACTION}" />
+    <string id="3aYSoETE" text="وضعت {MOTHER.LINK} مولودا معافى." />
+    <string id="6q9sb18u" text="قتل {HERO_2.LINK} غدرا." />
+    <string id="7SHqWNzE" text="طهر {COMMON_AREA} في {SETTLEMENT} من البلطجية." />
+    <string id="7tx9sch3" text="اكتشف مخبأ" />
+    <string id="8Klpa7Xa" text="أقسم {INSULTER.LINK} على الثأر من {INSULTEE.LINK}." />
+    <string id="8wlvxzuP" text="التقى {HERO_1.LINK} ب{HERO_2.LINK}." />
+    <string id="a0qduLNq" text="{SETTLEMENT} آمنة الآن." />
+    <string id="aheVbtmm" text="{ITEM} لدى {FACTION}" />
+    <string id="aowJMil0" text="دمرت {KINGDOM}." />
+    <string id="AQK4ADS5" text="اغتال {HERO_1.LINK} {HERO_2.LINK}" />
+    <string id="AxMrFoea" text="حوصرت {TOWN_NAME} من قبل قوات يقودها {LORD.LINK} من {FACTION_NAME}!" />
+    <string id="bNAxWneP" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} يبتز المال من أصحاب المشاريع." />
+    <string id="bNDUtygL" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} يحتكر البضائع ليرفع الأسعار." />
+    <string id="Bovy7D7s" text="وضعت {MOTHER.LINK} مولودها، لكنه ولد ميتا." />
+    <string id="bZvmjYPE" text="{PARTY} تدافع عن {SETTLEMENT}." />
+    <string id="Cae69FRp" text="{PARTY} تدافع عن {SETTLEMENT}." />
+    <string id="cOnCiZeH" text="هاجم {HERO1} الساحة العامة التابعة ل{HERO2} في {SETTLEMENT}{ADDITIONAL_INFO}" />
+    <string id="dfAE3liA" text="انضمت عشيرة {CLAN_NAME} إلى {FACTION}." />
+    <string id="dmqy8OyY" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} يمارس التجارة بلا أمانة." />
+    <string id="dzJOruIi" text="خسر {COMMON_AREA} في {SETTLEMENT} لصالح {HERO.LINK}." />
+    <string id="EHFibjkM" text="حوصرت {TOWN_NAME} من قبل الجيش الذي يقوده {LORD.LINK} من {FACTION_NAME}!" />
+    <string id="ELFgdGJZ" text="{MOTHER.LINK} حامل الآن." />
+    <string id="eMRMptST" text="وضعت {MOTHER.LINK} مولودها." />
+    <string id="ExbVzTZA" text="تعاقدت {CLAN} على القتال إلى جانب {KINGDOM}." />
+    <string id="F3MPgmhR" text="يقول {CLAIMANT.LINK} إن {SETTLEMENT_NAME} يجب أن تكون ملكا ل{CLAIMANT_CLAN} لا ل{CURRENT_OWNER_CLAN}." />
+    <string id="FZdiWaBs" text="استولي على ساحة {HERO} العامة." />
+    <string id="h5rkbVu3" text="المالك الجديد ل{SETTLEMENT} هو {LORD.LINK}." />
+    <string id="h78oPYTs" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} مهرطق." />
+    <string id="hbWhfoWH" text="أغار {LORD.LINK} من {FACTION_NAME} على {SETTLEMENT}" />
+    <string id="hJFCi1zu" text="عقدت {FACTION1} و{FACTION2} الصلح." />
+    <string id="hopvV6Ch" text="{RULER_NAME} حاكم {FACTION1_NAME} يعلن الحرب على {FACTION2_NAME}." />
+    <string id="hP57Caab" text="{VICTOR_PARTY} من {VICTOR_FACTION} تهزم {DEFEATED_PARTY} من {DEFEATED_FACTION}." />
+    <string id="Jo3Lux3w" text="{HERO_1.LINK} مسؤول عن موت {HERO_2.LINK}" />
+    <string id="jZcV4gI7" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} تسبب في نكسة بساحة المعركة بجبنه." />
+    <string id="KbakhGqB" text="هزم {HERO_1.LINK} فرقة {HERO_2.LINK}." />
+    <string id="kMwv4QJK" text="تشاجر {INSULTER.LINK} مع {INSULTEE.LINK} بسبب خطبة." />
+    <string id="kqwNCCbZ" text="حوصرت {TOWN_NAME} من قبل جيش يقوده {LORD.LINK} من {FACTION_NAME}!" />
+    <string id="ksr1bSTC" text="{PARTY} تقتحم {SETTLEMENT}." />
+    <string id="MoYYusXJ" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} تسبب في نكسة بساحة المعركة لعصيانه الأوامر." />
+    <string id="nbVW2cJ8" text="أغار الجيش الذي يقوده {LORD.LINK} من {FACTION_NAME} على {SETTLEMENT}" />
+    <string id="nPF738Cb" text="اتهم {INSULTER.LINK} {INSULTEE.LINK} بإثارة الفتن بين الناس." />
+    <string id="orDGbYZE" text="تشاجر {INSULTER.LINK} مع {INSULTEE.LINK}." />
+    <string id="P9RGAGFC" text="ماتت {MOTHER.LINK} أثناء الولادة." />
+    <string id="pBMMXwVa" text="يزعم {INSULTER.LINK} أن {INSULTEE.LINK} يحاول الاستيلاء على الأراضي بالاحتيال." />
+    <string id="pHyqL3bw" text="ولد {HERO.LINK} ل{MOTHER.LINK} و{FATHER.LINK}." />
+    <string id="PLiydbpQ" text="بدأت {PARTY} الإغارة على {SETTLEMENT}." />
+    <string id="PsU1ri42" text="خاضت {PARTY1} معركة مع {PARTY2}." />
+    <string id="RpVrqXOU" text="تشاجر {INSULTER.LINK} مع {INSULTEE.LINK} على إقطاعية." />
+    <string id="S0oFKYfB" text="لم تعد {CLAN} في خدمة {KINGDOM}." />
+    <string id="SLAkSrb5" text="{FACTION1_NAME} تعلن الحرب على {FACTION2_NAME}." />
+    <string id="TsYCa2fZ" text="عقدت {FACTION1} و{FACTION2} الصلح." />
+    <string id="WiiRaLyK" text="يقول {INSULTER.LINK} إن {INSULTEE.LINK} تسبب في نكسة بساحة المعركة لتهوره." />
+    <string id="WYHqMwwo" text="أبيدت {CLAN}." />
+    <string id="XRTcnnR2" text="{HERO.LINK} فار." />
+    <string id="yUaE3eeX" text="طهرت {SETTLEMENT}." />
+    <string id="ZQ0bn7l7" text="{HERO_1} مسؤول عن موت {HERO_2}" />
+  </strings>
+</base>

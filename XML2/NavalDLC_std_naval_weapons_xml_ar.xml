@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0jbO6asM" text="فأس رمي منقوش متوازن" />
+    <string id="3cLifFla" text="سيف اقتحام القراصنة" />
+    <string id="3UBvbi2h" text="فأس رمي نوردي متوازن" />
+    <string id="4GjEF7BD" text="بلطة نوردية مكسوة بالجلد" />
+    <string id="5JAR12rb" text="فأس رمي نوردي" />
+    <string id="5sOaCRMf" text="سيف فالشيون القراصنة" />
+    <string id="6JDP59hC" text="كاسر الرؤوس" />
+    <string id="7UJtcxQL" text="سيف الحرس الخاص المنقوش بالرونية" />
+    <string id="ahLWzXL8" text="رمح قصير بعقد" />
+    <string id="auw0MX3B" text="فأس القراصنة" />
+    <string id="azZbPrLH" text="رمح حرس الخيالة" />
+    <string id="bFCgpmjI" text="رمح الثين الطويل" />
+    <string id="bJ62ET4v" text="فأس رمي نوردي مكسو بالجلد الخام" />
+    <string id="BTjW1WU1" text="فأس نوردي" />
+    <string id="C87U8HwK" text="سيف الهيردمان" />
+    <string id="c8vjF1OV" text="سيف مزخرف بيد واحدة" />
+    <string id="CHIq1ODq" text="فأس جناح الغراب" />
+    <string id="cJ5LcMg5" text="فأس قصير خاطف" />
+    <string id="Co7OJ4xk" text="أتغير الأولفهيدنار" />
+    <string id="cpB5VNjK" text="سيف نوردي مخطط" />
+    <string id="cQPMKMvU" text="فأس مجنح مجوف مدعم" />
+    <string id="D9NTPNfb" text="قاصم العالم" />
+    <string id="dQgzH73b" text="فأس مجنح مجوف" />
+    <string id="EfxxVF1z" text="فأس تزيكوريون القراصنة" />
+    <string id="EvQfwcbG" text="فأس البارغاست الكبير" />
+    <string id="gqbjCBld" text="فأس رمي شمالي" />
+    <string id="Hn6nlQ8W" text="جنبية" />
+    <string id="HoMaQ6dN" text="فأس الدرينغر الطويل" />
+    <string id="HZzitkbA" text="فأس نوردي مجوف بيدين" />
+    <string id="I5a7SGbS" text="سيف الأولفهيدنار" />
+    <string id="i9emJMhc" text="رمح الحرس الخاص" />
+    <string id="IrfkUehV" text="رمح تدريب مزخرف" />
+    <string id="j18j5Qq6" text="فأس الهائج" />
+    <string id="j8O8a16o" text="رمح الهيردمان" />
+    <string id="JNaO6ZbL" text="سيف القراصنة المعقوف" />
+    <string id="ksvfuLlS" text="رمح قصير مثقوب على شكل ورقة" />
+    <string id="N7raeGmP" text="فأس رمي منقوشة" />
+    <string id="nUY0R3C5" text="فأس رمي نوردية للتدريب" />
+    <string id="P3BMHUI7" text="رمح رجال اليارل" />
+    <string id="p6Qcfrwq" text="بلطة عمل نوردية" />
+    <string id="PCz9YN6I" text="فأس الدرينغر" />
+    <string id="Pds2TJAU" text="سيف الوارغ المزخرف" />
+    <string id="pgVdvzwq" text="فأس حرب نوردية مكسوة بالجلد" />
+    <string id="PhdM4gka" text="سيف رجال اليارل" />
+    <string id="pIXFkzbE" text="سيف قرصان" />
+    <string id="PtsMdvmg" text="فأس نوردية محفورة" />
+    <string id="qrYvaqWi" text="فأس حرب نوردية" />
+    <string id="qX8OuuUy" text="فأس جناح الغراب المدعمة" />
+    <string id="qxDt8gnY" text="فأس نوردية مدعمة" />
+    <string id="SHawi5VS" text="فأس الفلق" />
+    <string id="sik8hNaJ" text="سيف الأونغمان" />
+    <string id="smRZRR4f" text="سيف الثين العريض" />
+    <string id="T1isi5ow" text="سيف نوردي عظيم" />
+    <string id="tndayFqm" text="شعاع الإله" />
+    <string id="twF8wm6u" text="المخلب الذهبي" />
+    <string id="UNqJ6cGH" text="فأس حرب مدعمة مكسوة بالجلد" />
+    <string id="UnzLkDwh" text="أتغير للتدريب" />
+    <string id="VAl57s9g" text="فأس الجناح الخاطف" />
+    <string id="vsbna9At" text="فأس حرب مقساة مكسوة بالجلد" />
+    <string id="vxO2Ndmn" text="سيف نوردي مزخرف" />
+    <string id="Wa2UM4an" text="سيف البيرسيركر" />
+    <string id="wpUnYAKD" text="بلطة نوردية" />
+    <string id="x9yX5WY1" text="أتغير الوارغ" />
+    <string id="yPv2NFcd" text="حربة رمي نوردية" />
+    <string id="YY2saHfd" text="فأس حرب نوردية منقوشة" />
+    <string id="ZslvBWEf" text="رمح ورقي مزخرف" />
+  </strings>
+</base>

@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="01oUah9e" text="شوهد آخر مرة يبحر قرب {SETTLEMENT} أسيرا لدى فرقة {PARTY_LEADER}{.o}." />
+    <string id="0AUZvSAq" text="{COMPANY_OF_TROUBLE_PERSUADE_ATTEMPT_1}" />
+    <string id="0MUhpB1E" text="أنت تنقذ الناجين من الماء." />
+    <string id="0QtMuKEQ" text="أسر أحد أفراد العشيرة" />
+    <string id="0gwQGnm4" text="{ARMY_OWNER_TEXT} {ARMY_BEHAVIOR}" />
+    <string id="0oD6hGf4" text="مع أي عشيرة تريد إنهاء الثأر؟" />
+    <string id="0oItvT2C" text="اختر اسم عشيرة {COMPANION.NAME}{.o}: " />
+    <string id="0rKfapmF" text="نعم. هاك المال. لنضع حدا لسفك الدماء." />
+    <string id="15CPbtUh" text="تلمح بعض رجال القرية ممن يبدو أنهم قد يصلحون مجندين لا بأس بهم. يمكنك أن ترغمهم على المجيء معك، لكن ذلك سيضر بعلاقاتك مع القرية." />
+    <string id="18KcBMFI" text="التاريخ: {DATE}" />
+    <string id="1DtUj996" text="أحد أفراد العشيرة أعدم سيدا" />
+    <string id="1FrwohfQ" text="اصل إلى المخرج مع الأسير لتفر." />
+    <string id="1PsfmmY5" text="ما زالت بضع جثث ملقاة هنا وهناك من تلك المعركة بين {WRECKAGE_VICTOR_NAME} و{WRECKAGE_DEFEATED_NAME}. ولعل فيها بعض الغنائم أيضا." />
+    <string id="1tiF5JhE" text="{TITLE} &gt; {SUBTITLE}" />
+    <string id="26Zlbbla" text="- يضر بسمعتك{newline}- يشعل ثأرا دمويا{newline}- خسارة فادحة في العلاقة مع {CLAN_NAME}{newline}- خسارة معتدلة في العلاقة مع حلفاء {CLAN_NAME}" />
+    <string id="2DID1Cju" text="فرصة {CHANCE}% أن يجرح {AMOUNT} من جنودك" />
+    <string id="2EjZcRgF" text="F5" />
+    <string id="2KCwxRly" text="ابدأ تاجرا لديه ورشة وقافلة قائمتان بالفعل." />
+    <string id="2aM84VZh" text="لا شيء آخر الآن." />
+    <string id="2nOppdq8" text="إعدام {VICTIM.NAME} بأمر من {CLAN_NAME}" />
+    <string id="3A5ULTR9" text="البذرة" />
+    <string id="3O5eo4Ws" text="هذا البطل مكلف بالفعل بأقصى عدد مسموح به من المهام." />
+    <string id="3RvhG1HN" text="لقد أشعلت ثأرا دمويا مع {CLAN}." />
+    <string id="3YHL3wpM" text="{BROTHER.NAME}:" />
+    <string id="3nTeojbI" text="=" />
+    <string id="3rHeoq6r" text="{SETTLEMENT_NAME}." />
+    <string id="3tJq5QyQ" text="{HEALTHY_NUM}+{WOUNDED_NUM}ج" />
+    <string id="3tiEeycT" text="حطام المعركة" />
+    <string id="46vWdakp" text="Y" />
+    <string id="4G3Aeqna" text="{KING.NAME}" />
+    <string id="4LiDro4x" text="تعود إلى ساحة المعركة التي كنت تفتشها." />
+    <string id="4NaOKslb" text="-" />
+    <string id="4Rtrz5U2" text="ابدأ متسولا وضيعا لا يملك شيئا." />
+    <string id="4YDqx6uZ" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. سآخذك إلى الدارة بحيث نصل ليلا. وأشك أنهم سيكونون على حذر بعد كل ما سرقوه منا من نبيذ." />
+    <string id="5Adr6toM" text="{MENU_TEXT}" />
+    <string id="5C6QGFXB" text="ابدأ ملكا على {KingdomId}." />
+    <string id="5FVxxNxG" text="السيناريو: {SCENARIO}" />
+    <string id="5QpTaCa0" text="W" />
+    <string id="5opu0SNu" text="يجرح {AMOUNT}% من جنودك" />
+    <string id="6bsob8Jg" text="ابدأ عشيرة مستقلة في خدمة الارتزاق لدى {KingdomId}." />
+    <string id="6fgFwhVd" text="تعود إلى ساحة المعركة التي كنت تفتشها. يمكنك مواصلة مداواة الجرحى الذين كنت تعالجهم." />
+    <string id="6qYaQkDD" text="{COUNT} + {PRISONER_COUNT}أ" />
+    <string id="7KbpRJ5x" text="أثر مهارة اللصوصية لدى اللاعب" />
+    <string id="7MU008BT" text="F11" />
+    <string id="7SSytk7Z" text="U" />
+    <string id="7aYV4L9z" text="+{NUMBER}" />
+    <string id="7vU9GKFS" text="عثرت على {TOTAL_WOUNDED_COUNT} من الناجين الجرحى من المعركة. وبصفته أمهر أفراد الفرقة في الطب، يرى {HIGHEST_MEDICINE_SKILLED_MEMBER} أن إنقاذهم جميعا ممكن. ستستغرق مداواتهم {RECOVER_DURATION_HOURS} ساعات أخرى. أو يمكنك التفرغ لجمع الغنائم." />
+    <string id="8BdF6a4j" text="{LEFT} - {RIGHT}" />
+    <string id="8IP5qoyq" text="{CLAN_MEMBER.NAME}، {RELATION}، أسير لدى {OTHER_CLAN} في {SETTLEMENT}. ولأن بين عشيرتيكما ثأرا دمويا، فإنهم يعتزمون إعدام{?CLAN_MEMBER.GENDER}ها{?}ه{\?} خلال {DAYS} {?DAYS &gt; 1}أيام{?}يوم{\?}." />
+    <string id="8L9W34D6" text="{NPC_EXPERIENCE_LINE}" />
+    <string id="8LhfzIQE" text="ج" />
+    <string id="8RJpNhWh" text="عد ليلا لتتحدث إلى القروي." />
+    <string id="8WrQ9fnb" text="C" />
+    <string id="8ZZgNNaY" text="{USE_KEY}" />
+    <string id="8cTc5fLY" text="أنت تفتش بين القتلى." />
+    <string id="8t4KDZfU" text="E" />
+    <string id="8tQRrAgZ" text="المدة الأساسية للتفتيش" />
+    <string id="99k8PGvq" text="أشعلت {CLAN} ثأرا دمويا مع عشيرتك، {PLAYER_CLAN}." />
+    <string id="9Mjatr99" text="فرصة {CHANCE}% أن يجرح {AMOUNT}% من جنودك، ولكل جندي فرصة {DEATH_CHANCE}% أن يموت" />
+    <string id="9NjDfz5Z" text="({LEFT} / {RIGHT})" />
+    <string id="9OTgBLHx" text="أمر {CLAN_MEMBER} بإعدام {LORD}، مواصلا الثأر الدموي بين {PLAYER_CLAN} و{OTHER_CLAN}." />
+    <string id="9aaKyNQM" text="قائد المملكة" />
+    <string id="9pEc15Sb" text="S" />
+    <string id="A0bqGRQc" text="F" />
+    <string id="ABZbb0xQ" text="يحدث أحد ما يلي:" />
+    <string id="AInsSCZ7" text="طيور الجيف تحوم في الأعالي، ورائحة الموت تملأ الهواء. لقد عثرت على بقايا معركة." />
+    <string id="ARfa9HpP" text="الإنجازات معطلة بسبب خيارات البدء المتقدمة." />
+    <string id="AVoWvlue" text="{RANK} ({NUMBER})" />
+    <string id="AZaCxlzZ" text="{BLOOD_ICON} في ثأر الدم مع {CLAN_NAME}" />
+    <string id="AaiqI22d" text="فرصة {CHANCE}% أن تخسر {AMOUNT} من جنودك" />
+    <string id="Aau831CL" text="واصل تفتيش الحطام." />
+    <string id="AhZvfb86" text="سمعت أنك ألقيت نظرة على حطام تلك المعركة، حيث هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. ويقال إن صيادي هذه الأنحاء يتجنبون تلك المياه، إذ يزعمون أنهم يرون أشباح الغرقى في الأعماق.." />
+    <string id="ApD0xQXT" text="{STR1}: {STR2}" />
+    <string id="AvUWvm8b" text="شوهد آخر مرة مع جيش {ARMY_LEADER}{.o} {?IS_IN_SETTLEMENT}في{?}قرب{\?} {SETTLEMENT}." />
+    <string id="B62L9P8A" text="اندلع ثأر الدم" />
+    <string id="B7rEq40B" text="{LORD_INTRODUCTION_STRING} {TOWN_INFO_STRING}" />
+    <string id="BHFxYCpv" text="لا يمكنك القيام بهذا بينما الفرقة في طور الحل" />
+    <string id="BKIIzzUq" text="شوهد آخر مرة يبحر قرب {SETTLEMENT}." />
+    <string id="BSdIYN9F" text="P" />
+    <string id="BTnce6OE" text="ثمة سفن خرجت تفتش كل ذلك الحطام، هناك حيث هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. وهذا خبر سار لأي ناجين، على ما أظن." />
+    <string id="Bdg4kSqC" text=" ({NUMBER_OF_MEN})" />
+    <string id="BmoamTbF" text="إعدام الأسير سيضر بسمعتك. وستشعل كذلك ثأرا دمويا مع عشيرة الأسير، مما يعني أن أفرادها سيعدمون كل من يأسرونه من عشيرتك. ولن ينتهي الثأر الدموي إلا إذا استطعت تحسين العلاقات، أو دفعت مبلغا كبيرا لسمسار فدية لتسويته." />
+    <string id="C2ZGNwwh" text="{COMPANION.NAME} {COMPANION_SCALED_PARAMETERS}" />
+    <string id="CCKZv6GM" text="{ITEMNAME} مثلوم" />
+    <string id="CExQ40Ux" text="{PARTY_1S_MEMBERS}   " />
+    <string id="CK7Li6bL" text="عثرت على {TOTAL_WOUNDED_COUNT} من الناجين الجرحى من المعركة. وبصفته أمهر أفراد الفرقة في الطب، يرى {HIGHEST_MEDICINE_SKILLED_MEMBER} أنه لا يمكن إنقاذ سوى {EFFECTIVE_COUNT} منهم. ستستغرق مداواتهم {RECOVER_DURATION_HOURS} ساعات أخرى. أو يمكنك التفرغ لجمع الغنائم." />
+    <string id="CLvFTdTn" text=" {TOOLTIP_TROOPS} (؟)" />
+    <string id="CWytG1yK" text="يجعل الحالة الابتدائية لكالراديا عشوائية بالقدر الذي تختاره، في حدود المعقول." />
+    <string id="CaQqcqAU" text="حسنا، إن قتلت إحدى الأسر الكبرى في هذه البلاد فردا من عشيرة أخرى، فقد يعلن ذوو القتيل الثأر. وعندها يعدم الطرفان في العادة كل من يقع في أيديهما من أسرى العشيرة الأخرى، دون أن ينالا الاستنكار المعتاد. وأحيانا نستطيع التوسط لإنهاء هذا الثأر، وإن كان ذلك مكلفا." />
+    <string id="CiIWjF3f" text="+{PRISONERAMOUNT}أ" />
+    <string id="CkaSSJz1" text="{NOTABLE.LINK}..." />
+    <string id="CqAhj27p" text=" {ITEM_NAME} ×{ITEM_NUMBER}" />
+    <string id="CwUg1jS5" text="حسنا، لقد قتلوا منكم أكثر مما قتلتم منهم، فلعل الأمر لن يكلفك كثيرا. أظنني أستطيع تسوية الأمر مقابل {BLOOD_MONEY_COST}{GOLD_ICON} دينار. أتوافق؟" />
+    <string id="CyTa1Z5d" text="{TEXT} [{HOTKEY}]" />
+    <string id="D09ujLro" text="شوهد آخر مرة أسيرا لدى {PARTY_LEADER} {?IS_IN_SETTLEMENT}في{?}قرب{\?} {SETTLEMENT}." />
+    <string id="D0xDRqvm" text="{PERSUASION_REACTION}" />
+    <string id="DNq9bdvV" text="{THRUST_DAMAGE_FACTOR}" />
+    <string id="DStYh5rg" text="ما بعد المعركة البحرية قرب {CLOSEST_SETTLEMENT_NAME}" />
+    <string id="DTt1aeSj" text="{?IS_POSITIVE}+{?}-{\?}{ITEM_AMOUNT} {ITEM_TYPE}" />
+    <string id="DWYEZAMC" text="لا مكلف" />
+    <string id="DZKPjzGb" text="فالدروس" />
+    <string id="Dqydb21E" text=" {PARTY_SIZE}" />
+    <string id="Dy6WCsjb" text="رداء متسول" />
+    <string id="E8DvVxmw" text="ابدأ خارجا عن القانون مطلوبا لدى كل فصيل في العالم." />
+    <string id="E90zM22N" text="يلمح مراقبوك نوارس تحوم في الأعالي، وأخشابا محطمة في الماء. لقد عثرت على بقايا نزال بين سفن." />
+    <string id="EGKekOeV" text="يرفض القرويون تسليم بضائعهم ويتخذون موقعا دفاعيا. إن هزمتهم فلك أن تأخذ مؤنهم، لكن ذلك سيضر بعلاقاتك مع القرية." />
+    <string id="EH2wycm4" text="({PARAM})" />
+    <string id="EIdFCZrx" text="تحياتي. إن كان لديك مزيد من الأعمال لي، فأعلمني." />
+    <string id="ENta0wCu" text="الشخصية" />
+    <string id="ETxm7IBL" text="F18" />
+    <string id="EWq48MmD" text="{LEFT}: {RIGHT}" />
+    <string id="Ee0WbUjr" text="الجنود المستردون" />
+    <string id="EeaQQaFU" text="أثر أضعف في البحر" />
+    <string id="EgivK0mt" text="فرصة {CHANCE}% أن {?AMOUNT &gt; 0}تأخذ{?}تطلق{\?} {ABS(AMOUNT)} {CHARACTER.NAME}" />
+    <string id="FHBoO2sp" text="6" />
+    <string id="FNHbbbbn" text="{REPRISONER_DECISION}" />
+    <string id="FPPb7ur6" text="({INFLUENCE_AMOUNT}{INFLUENCE_ICON})" />
+    <string id="FdGiTS7H" text="جدف نحو الأرصفة وناد على رئيس الميناء." />
+    <string id="Ffwgecvr" text="{PLUS_OR_MINUS}{BONUSEFFECT}" />
+    <string id="FmL3Jixd" text="بما أنك تتعامل مع الأسرى، أتعرف شيئا عن الثارات الدموية؟" />
+    <string id="Fxg41jrF" text="الحطام" />
+    <string id="GG1W8qGd" text="{COMPANY_OF_TROUBLE_PERSUADE_ATTEMPT_2}" />
+    <string id="GtgGnMe1" text="{PLAYER_OPTION}" />
+    <string id="GxzLctcG" text="يدفع {DENAR}{GOLD_ICON} يوميا، والأيام المتبقية {TRIBUTE_PAYMENTS_REMAINING}." />
+    <string id="H1hi1kfF" text="أقصى عدد متاح من الوحدات" />
+    <string id="HCZ5XSEL" text="{?IS_POSITIVE}+{?}-{\?} {NUMBER}" />
+    <string id="HDBkwjgf" text="{NOBLE_ANSWER}" />
+    <string id="HDNedIxl" text="{newline}        {BUILDING_NAME}: {LEVEL_LOST}" />
+    <string id="HDV63kra" text="4" />
+    <string id="HHyqabMX" text="{LEFT}/{RIGHT}" />
+    <string id="HVa0okoe" text="F9" />
+    <string id="Hq7xzqmq" text="إذن فقد نهب كل ما تبقى من تلك المعركة بين {WRECKAGE_VICTOR_NAME} و{WRECKAGE_DEFEATED_NAME} عن آخره. لا معنى لترك الغنائم الجيدة ملقاة، على ما أظن." />
+    <string id="IEO3gvnz" text="...." />
+    <string id="ISJ8Tt8a" text="{COUNT} {.%}{?(COUNT &gt; 1)}{PLURAL(ITEM)}{?}{ITEM}{\?}{.%}" />
+    <string id="IXeSHR2Y" text="كن تابعا لمملكة في لعبة أخرى لفتح هذه البداية." />
+    <string id="IYLn67Xm" text="X" />
+    <string id="IahiWHHW" text="K" />
+    <string id="IcQ2doLo" text="×{QUANTITY}" />
+    <string id="IiyN5krb" text="{TRAIT_NAME} ({TRAIT} {TRAIT_VALUE}){newline}{newline}{TRAIT_DESCRIPTION}" />
+    <string id="Is3O8NXW" text=" ({NUMBER_OF_MEN}+{NUMBER_OF_WOUNDED_MEN}ج)" />
+    <string id="J83ajkAA" text="الساعات المتبقية: {REMAINING_HOURS}{REMAINING_HOURS_EXPLANATIONS}{EFFECTIVE_INVESTIGATION_REASON}" />
+    <string id="JAFIo7cM" text=":" />
+    <string id="JCcbydcJ" text="{KEY} {ACTION}" />
+    <string id="JH37caDx" text="ما زالت الجثث ملقاة في الميدان حيث تقاتل {WRECKAGE_VICTOR_NAME} و{WRECKAGE_DEFEATED_NAME}. وأظن أن هناك غنائم وفيرة أيضا، إن كنت لا تبالي بقليل من الدم والوحل." />
+    <string id="JK7f0ZuO" text="{LEFT}،{newline}{RIGHT}" />
+    <string id="JOquYB4T" text="خريطة بدائية إلى مخبأ قريب" />
+    <string id="JfBTbsX2" text="{EFFECT_DESCRIPTION}{NEW_LINE_1}{SKILL_DESCRIPTION}{NEW_LINE_2}{ATTRIBUTE_DESCRIPTION}" />
+    <string id="Jq8h4XAg" text="يدفع الجزية ل{PLAYER_KINGDOM}" />
+    <string id="JrT9bBEK" text="{ETHNIC_TERM} {FACTION_LIEGE}" />
+    <string id="Jyfkahka" text="{VALUE} ({?POSITIVE}+{?}{\?}{DELTA_VALUE})" />
+    <string id="JzEdv4Ol" text="{FIRSTNAME} الفظ" />
+    <string id="KE9rdUhD" text="- {HERO_NAME}" />
+    <string id="KONClayU" text="\" />
+    <string id="Kv7bQSkn" text="السماح بنهب القرى" />
+    <string id="L91XKoMD" text="{TEAM_LEADER}: {PLAYER_NAME}، {BEHAVIOR}" />
+    <string id="LEiZWuZm" text="{SKILL_NAME}: {SKILL_VALUE}" />
+    <string id="LLZCYIzm" text="الفرار من السجن" />
+    <string id="LjNnWa7R" text="F10" />
+    <string id="LnbzQIz6" text="300{GOLD_ICON}" />
+    <string id="Lp0byzGQ" text="I" />
+    <string id="LuC5ZZMu" text="{CRIMINAL_RATING} ({INCREASE}){CRIME_ICON}" />
+    <string id="LuaC2Lz2" text="خيارات البداية المتقدمة" />
+    <string id="MJOHNban" text="الوضع السريع" />
+    <string id="MNEnRBg8" text="إعدام فرد من العشيرة" />
+    <string id="MQJMLdV7" text="{ROMANTIC_REACTION} {ROMANTIC_DEFICIENCY}" />
+    <string id="MXHkvySm" text="F7" />
+    <string id="Mbbm6eGd" text="تعود إلى الحطام الذي كنت تفتشه. يمكنك مواصلة مداواة الجرحى الذين كنت تعالجهم." />
+    <string id="MhEbgb8c" text="{newline}تحتاج إلى {REQUIRED_TROOP_COUNT} جندي على الأقل لتفتيش هذا الحطام تفتيشا كاملا. وبعدد أقل لن تجد إلا غنائم زهيدة." />
+    <string id="Mz8nYf6M" text="مجهول." />
+    <string id="N46eaKXb" text="ما زال الحطام يجرفه الموج إلى الشاطئ من حيث هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. ربما تجد بعض النفائس بين الأخشاب الطافية." />
+    <string id="N5fmlTza" text="{LEFT}، {RIGHT}" />
+    <string id="N84HlDaV" text="{NUMBER_OF} {ITEM} ({AMOUNT}{GOLD_ICON})" />
+    <string id="N89Qpc5N" text="يضر بسمعتك" />
+    <string id="NFavDfWG" text="بقايا المعركة" />
+    <string id="NnZ5w9zm" text="{NUM1} ({NUM2})" />
+    <string id="NrM7h508" text="لا يمكنك الإبحار وأنت عضو في جيش." />
+    <string id="O0EcDd0a" text="{ITEMNAME} مهترئ" />
+    <string id="O9nwLrYp" text="+{WOUNDEDAMOUNT}ج" />
+    <string id="OTaPfaJl" text="{PARTY_2S_MEMBERS}   " />
+    <string id="OUvloo88" text="يبدأ العالم على حالته المعتادة في وضع اللعب الحر." />
+    <string id="OWUiQbHx" text="سأعود ليلا." />
+    <string id="ObwRgNuJ" text="البضائع المنتشلة" />
+    <string id="OjbWbnhT" text="يرى القرويون حجم قوتك، فيقفون عاجزين وجنودك يستعدون لاجتياح القرية. سيضر هذا بعلاقتك بالقرية." />
+    <string id="OlajLkbl" text="F13" />
+    <string id="OpTyzPdb" text="أولئك القراصنة" />
+    <string id="OtS4DYD1" text="T" />
+    <string id="P8FS1iNL" text="عثرت على {TOTAL_WOUNDED_COUNT} من الناجين الجرحى من المعركة. ويرى {HIGHEST_MEDICINE_SKILLED_MEMBER}، بصفته أمهر أفراد الفرقة في الطب، أن إنقاذهم جميعا ممكن. ستستغرق مداواتهم {RECOVER_DURATION_HOURS} ساعة أخرى. أو يمكنك أن تنصرف إلى جمع الغنائم." />
+    <string id="PACe9VHN" text="&lt;" />
+    <string id="PF3Tao8I" text="حسنا يا {PLAYER.NAME}. أتنتظر الرحمة؟ ستلقى من الرحمة ما أظهرته لذوي قرباي. سأقطع رأسك!" />
+    <string id="PGXitpMN" text="{SETTLEMENT_NAME} - ({COMMON_AREA_NAME})" />
+    <string id="PJZ8QYgA" text="L-I : {BONUS}" />
+    <string id="PSYezDpZ" text="- {HERO_NAME} (قتيل)" />
+    <string id="Pdo7PpS3" text="{TASK_NAME} {CURRENT_PROGRESS}/{TARGET_PROGRESS}" />
+    <string id="PsIAb1eF" text="بعض النفائس" />
+    <string id="PtI8voo3" text="F8" />
+    <string id="Px3DDMvV" text="قررت ألا تمضي في ثأر الدم مع عشيرة {CLAN}، فانتهى الثأر." />
+    <string id="Q1kAeH3b" text="F16" />
+    <string id="Q4CaZ0nb" text="شوهد آخر مرة أسيرا في {SETTLEMENT}." />
+    <string id="QBRtMnrM" text="يحمل القرويون السلاح ويستعدون للدفاع عن بيوتهم. إن انتصرت فلك أن تنهب القرية، لكنك ما إن تأمر بالهجوم حتى تصير في حرب مع {KINGDOM}." />
+    <string id="QG3JTWa8" text="موقع مناوشة" />
+    <string id="QKj2VII4" text="يأذن لك آمر الميناء بالرسو عند الأرصفة ودخول القلعة." />
+    <string id="QScLurk9" text="يرفض أعيان القرية طلبك للمجندين، ويقفون مع أتباعهم متأهبين لمقاومتك. إن هزمتهم فلك أن تجمع بعض الناجين وتكرههم على الانضمام إلى صفوفك. لكن هذا سيضر بعلاقتك بالقرية." />
+    <string id="QShvtYe8" text="بدء ثأر الدم" />
+    <string id="QbIJIMth" text="{?AMOUNT &gt; 0}أسر{?}أطلق سراح{\?} {ABS(AMOUNT)} {CHARACTER.NAME}." />
+    <string id="Qbz9VJGw" text="{Modifier} + {KEY}" />
+    <string id="QlbkxoSp" text=" {TOOLTIP_TROOPS} ({PARTY_SIZE})" />
+    <string id="R170aDUL" text="يجرح {AMOUNT}% من جنودك، ولكل وحدة احتمال {DEATH_CHANCE}% أن تموت" />
+    <string id="R7z9qNqS" text="اعثر على الأسير وكلمه دون أن تنبه الحراس." />
+    <string id="RBjAz2Gf" text="تعود إلى الحطام الذي كنت تفتشه." />
+    <string id="RFXFM2Az" text="بلغت الحد الأقصى للأدوار" />
+    <string id="RJYaI2XT" text="مدة التفتيش المتبقية" />
+    <string id="RSn1j3tA" text="اختر اسم عائلتك: " />
+    <string id="ReqtAxsC" text="سفن كبيرة" />
+    <string id="RpFf4SkZ" text="الخيارات العامة" />
+    <string id="Rvt11UBE" text="{BASIC_EVAL} {REPUTATION}" />
+    <string id="SRxvvau6" text="شوهد آخر مرة مبحرا في جيش {ARMY_LEADER}{.o} قرب {SETTLEMENT}." />
+    <string id="SeXdiWJL" text="سفن صغيرة" />
+    <string id="SfpoMma5" text="لا يمكنك محادثة رفاقك أثناء إدارة الحامية." />
+    <string id="Sjgu1vwL" text="لأن بينك وبينهم ثأر دم، فإن إعدام الأسير لن يؤثر في علاقاتك بفصيله أو عشيرته. لكنه سيظل يضر بسمعتك." />
+    <string id="So8MyZrJ" text="البحر فقط" />
+    <string id="Sta6PbVU" text="لا يمكنك القيام بهذا الإجراء وأنت على متن عبارة." />
+    <string id="T29epQk3" text="100{GOLD_ICON}" />
+    <string id="TSJHk5YJ" text="اعتبره قد تم." />
+    <string id="TZTEWlgx" text="حجم المعركة: {COUNT} جندي" />
+    <string id="TkEibGTE" text="البر فقط" />
+    <string id="TvmDFK6o" text="{REWARD}" />
+    <string id="UOEOCf69" text="اخسر {AMOUNT} من جنودك" />
+    <string id="UPpRGWae" text="يتلقى الجزية من {PLAYER_KINGDOM}" />
+    <string id="UQGaJM5S" text="المنتصر: {PARTY} ({FACTION})" />
+    <string id="UWH1KUIO" text="خسرت {AMOUNT} من جنودك" />
+    <string id="UYlpJeM1" text="خليج أوزريك" />
+    <string id="Um9djvw8" text="عواقب معركة {CLOSEST_SETTLEMENT_NAME}" />
+    <string id="UufjeVy5" text="{?AMOUNT &gt; 1}يجرح{?}يجرح{\?} {AMOUNT} من جنودك" />
+    <string id="V4F2jNj7" text="السماح بالأسطول البحري" />
+    <string id="V5pVt2tn" text="جنودك يفتشون بين القتلى." />
+    <string id="VAtNIoKC" text="L" />
+    <string id="VFWSFv3S" text="أثر حجم فرقة اللاعب" />
+    <string id="VeOqrmx5" text="{LEFT}{FOCUS_ICON}{RIGHT}" />
+    <string id="Verpiszy" text="مواصلة ثأر الدم" />
+    <string id="W1tsTWZv" text=" {PARTY_MEMBER.LINK} ({MEMBER_HEALTH}%)" />
+    <string id="WRMZFxxK" text="يلمح رقباؤك نوارس تحوم في السماء وأخشابا محطمة في الماء. لقد وقعت على بقايا معركة بحرية كبرى." />
+    <string id="WSs33gt0" text="نشر {FACTION} {COUNT} جندي" />
+    <string id="Wgfb1nSf" text="يمكن ترتيب ذلك، لكنك قتلت منهم أكثر مما قتلوا منكم، وأسرة مثل عشيرة {CLAN} لن ترضى أن يقال عنها إنها تبخس دماءها. لقاء {BLOOD_MONEY_COST}{GOLD_ICON} أظنني أستطيع ترتيب تسوية. أتوافق على الدفع؟" />
+    <string id="Wkp84g8U" text="{FIRSTNAME} الكئيب" />
+    <string id="Wr2DX9Go" text="F23" />
+    <string id="X3nxRojo" text="{?AMOUNT &gt; 0}خذ{?}أطلق سراح{\?} {ABS(AMOUNT)} {CHARACTER.NAME} {?AMOUNT &gt; 0}{?AMOUNT &gt; 1}أسرى{?}أسيرا{\?}{?}{\?}" />
+    <string id="X5cSNxHf" text="5" />
+    <string id="XOgUKPHA" text="واصل تفتيش ساحة المعركة." />
+    <string id="XcIDr42e" text="سفن متوسطة" />
+    <string id="XqWloWK0" text="{PLAYER_ACCEPTED_AS_VASSAL}" />
+    <string id="YAbjcegI" text="تهيمن {InvasionScenarioFactionId} على معظم أرجاء كالراديا." />
+    <string id="YHTTPKMb" text="500{GOLD_ICON}" />
+    <string id="YReiFwhE" text="امتلك قافلة في لعبة أخرى لفتح هذه البداية." />
+    <string id="YZv1752W" text="D" />
+    <string id="YsiGo09u" text="ابدأ تابعا ل{KingdomId}." />
+    <string id="Z3RafE8A" text="بداية اللاعب الافتراضية." />
+    <string id="Z6JlB48N" text="يخرج القرويون على مضض ما لديهم لك. يمكنك أخذ المؤن. ستنحل ميليشيا القرية، لكن {KINGDOM} ستعد فعلتك جريمة." />
+    <string id="ZGjnsItg" text=" {TOOLTIP_TROOPS} ({PARTY_SIZE}) + ؟" />
+    <string id="ZV7bt7Il" text="{newline}{PARTY_NAME} : {PARTY_MORALE}" />
+    <string id="ZewnkWoO" text="G" />
+    <string id="ZwjHn603" text="لن تتمكن من التراجع عن هذا الإجراء." />
+    <string id="a1snO91x" text="لا ميزات أو تأثيرات ذات صلة" />
+    <string id="a2IgAY6g" text="نصل خشن" />
+    <string id="a5EFOx2U" text="{BLOOD_ICON} بعض الأفراد بينهم وبين عشيرة {CLAN_NAME} ثأر دم" />
+    <string id="aBEgjWgj" text="انتهى ثأر الدم" />
+    <string id="aJAMnniz" text="{LEFT} و{RIGHT}" />
+    <string id="aNfu8vPF" text="تلمح بعض رجال القرية ممن يبدو أنهم سيصيرون مجندين لا بأس بهم. لن تقاومك ميليشيا القرية وستتفرق إن مضيت في الأمر، لكن {KINGDOM} ستعد فعلك هذا جريمة." />
+    <string id="aTdrjrEh" text="{SWING_DAMAGE_FACTOR}" />
+    <string id="aTs9tbol" text="لم يُختر أي خيار" />
+    <string id="aUGSXFHX" text="فرغ رجالك من تفتيش الحطام، فوجدوا {LISTED_ELEMENTS} بين الركام." />
+    <string id="aVcBbuKJ" text="F22" />
+    <string id="aWDfG0RO" text="F3" />
+    <string id="acqAYxhr" text="،" />
+    <string id="aeUaoEYs" text="سعة طاقم سفينتك الضحلة أقل من أن تسمح بعمل عدائي. يلزم طاقم من {NUMBER} على الأقل. استعمل سفينة أكبر أو أضف سفينة أخرى." />
+    <string id="anSH3M5W" text="{NUM1} × {NUM2}" />
+    <string id="ap1wEfdW" text="V" />
+    <string id="ar2Y8Xs9" text="{LEFT}: " />
+    <string id="arena_master_31" text="{NEARBY_TOURNAMENT_STRING}" />
+    <string id="avjZZbch" text="يُخرج القرويون ما لديهم لك على مضض. سيضر أخذ مؤنهم بعلاقاتك مع القرية." />
+    <string id="aw46CzG3" text="{ITEMNAME} خشن" />
+    <string id="b1h7b7oj" text="{BATTLES_WON}/{BATTLES_LOST}/{ALL_BATTLES}" />
+    <string id="b8TV0bRy" text="في ثأر دم" />
+    <string id="bDKb7ACL" text="أنا طرف في ثأر دم، وأود أن أنهيه." />
+    <string id="bGSbaT2n" text="حذاء مصفح شمالي" />
+    <string id="bGbIRSmD" text="." />
+    <string id="bNf3bCtB" text="تحالف" />
+    <string id="bPFjmYCI" text="{SHOP_NAME} × {SHOP_DIFFERENCE_COUNT}" />
+    <string id="bR39Nv4Y" text="يلمح مراقبوك نوارس تحوم في الأعلى، وأخشابا محطمة تطفو على الماء. لقد عثرت على بقايا معركة بحرية." />
+    <string id="bRXbbfUX" text="رجالنا" />
+    <string id="bSo9hKwr" text="{PERSUASION_OPTION_LINE} {SUCCESS_CHANCE}" />
+    <string id="bVPj3GPv" text="لعلك سمعت بتلك المعركة في عرض البحر، حين هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. وقد يكون بين الحطام بعض الناجين أيضا، إن بلغهم أحد في الوقت المناسب." />
+    <string id="bZ5rXBY5" text="{ALLEY_ACTIVITY_STRING}" />
+    <string id="baeO5Zkk" text="{TITLE}... {GRIEVANCE_SHORT_DESCRIPTION}" />
+    <string id="bdqzhsnR" text="السماح بالتبرع بالجنود للحاميات" />
+    <string id="bgwA4Pd8" text="2" />
+    <string id="billionabbr" text=" مليار" />
+    <string id="bsgYHDLg" text="سمعت أنك ألقيت نظرة على موضع تلك المعركة، حيث هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. يا له من أمر كئيب." />
+    <string id="bsiRNJtk" text="{NAME}:" />
+    <string id="btoiLePb" text="{HERO} ({PLACE})" />
+    <string id="bxtraSPF" text="{STR1}{newline} {newline}{STR2}" />
+    <string id="c7tVGjOl" text="بعض الجنود الجرحى" />
+    <string id="cK5DE88I" text="غير متاح" />
+    <string id="cbVajmuo" text="أُطلق سراح فرد من العشيرة" />
+    <string id="ck36TZFP" text="400{GOLD_ICON}" />
+    <string id="cp80Mq2W" text="؛" />
+    <string id="ct0coyrR" text="A" />
+    <string id="czYbd1vo" text="H" />
+    <string id="dB6cFDmz" text="/" />
+    <string id="dThvSaza" text="أولئك اللصوص" />
+    <string id="dVqowrRz" text=" - {STAT} {REQUIREMENT}" />
+    <string id="ddymPMWg" text="{VILLAGER_GREETING}" />
+    <string id="dfr903U9" text="وجدت {TOTAL_WOUNDED_COUNT} من الجرحى الناجين من المعركة. ويرى {HIGHEST_MEDICINE_SKILLED_MEMBER}، بصفته أمهر أفراد الفرقة في الطب، أنه لا يمكن إنقاذ سوى {EFFECTIVE_COUNT} منهم. وسيستغرق علاجهم {RECOVER_DURATION_HOURS} ساعة أخرى. أو يمكنك أن تنصرف إلى جمع الغنائم." />
+    <string id="di4MlBRx" text="{NUMBER_OF} {ITEM}" />
+    <string id="e8AmrZQ9" text="نُسخ" />
+    <string id="eDZk4ajJ" text="يرفض القرويون تسليم بضائعهم ويتخذون مواقع دفاعية. إن هزمتهم أمكنك أخذ مؤنهم، لكن ما إن تصدر أمر الهجوم حتى تصير في حرب مع {KINGDOM}." />
+    <string id="ePmSvu1s" text="{AMOUNT}{GOLD_ICON}" />
+    <string id="eTw2aNV5" text="+" />
+    <string id="eZsVkuQD" text="8" />
+    <string id="eqaVrGK4" text="يبدو أن كليكما سفك من الدم قدر ما سفك الآخر، وقد استوفي الشرف حقه. أظنني أستطيع ترتيب تسوية مقابل {BLOOD_MONEY_COST}{GOLD_ICON}. أتوافق على الدفع؟" />
+    <string id="evc8yBIy" text="M" />
+    <string id="fEqd7jXj" text="{EFFECT_NAME}: +{NUM}" />
+    <string id="fW0XS9JC" text="{ELEMENT_NUMBER} {ELEMENT_CHAR_NAME}" />
+    <string id="fpYTcwqI" text="F24" />
+    <string id="fsfeamMz" text="انتهى ثأر الدم بينك وبين {CLAN}، إذ دفعت لهم مالا لتسويته." />
+    <string id="g4VjAbMG" text="J" />
+    <string id="g81SWtDs" text="كالراديا العشوائية" />
+    <string id="gPAkLi7l" text="({STR})" />
+    <string id="gV00oRYJ" text="لم يبق في العالم سوى {TwoFactionWarFaction1Id} و{TwoFactionWarFaction2Id}، وهما في حرب." />
+    <string id="gYATKZJp" text="{NUMBER}%" />
+    <string id="genericcharacterfirstname" text="{CHARACTER_FIRSTNAME}" />
+    <string id="genericcharactername" text="{CHARACTER_NAME}" />
+    <string id="genericclanname" text="{CLAN_NAME}" />
+    <string id="generickingdomname" text="{KINGDOM_NAME}" />
+    <string id="generickingdomshortname" text="{KINGDOM_SHORT_NAME}" />
+    <string id="gflnRhhe" text="({PRIMARY_ROLE}/{SECONDARY_ROLE})" />
+    <string id="gwKPbSVE" text="{TRAIT}{newline}{newline}{TRAIT_DESCRIPTION}" />
+    <string id="gxdqiK8m" text="تعيينه {PARTY_ROLE}" />
+    <string id="h70VQ44K" text="الأبطال الراحلون:" />
+    <string id="hDaYab60" text="البذرة: {SEED}" />
+    <string id="hMORvBsG" text="30% فرصة لبقاء رمحك مثبتا بعد القتل." />
+    <string id="hUSmlhNh" text="{CURRENT_PAGE}/{TOTAL_PAGES}" />
+    <string id="hk5aNGtg" text="أنت تعالج الجنود الجرحى." />
+    <string id="hourabbr" text="س" />
+    <string id="iNPcIqUj" text="انتهى ثأر الدم بينك وبين {CLAN} بعد أن تحسنت العلاقات بين عشيرتيكما." />
+    <string id="iXXTONWb" text=" ({PARTY_SIZE})" />
+    <string id="ibdGpCkR" text="بلغ المخرج واهرب مع الأسير." />
+    <string id="iblHebbT" text="F1" />
+    <string id="ijTpwdn1" text="أفكر في عشيرة أخرى" />
+    <string id="ikGTjlbd" text="انتصر {UnitedEmpireUnifierKingdomId} في الحرب الأهلية وأعاد إقامة الإمبراطورية الكالرادية." />
+    <string id="invalidkey" text="-" />
+    <string id="j8uZBakZ" text="{PROPERTIES}" />
+    <string id="jCdZY3i4" text="{PERK_NAME} ({SKILL_LEVEL} - {SKILL})" />
+    <string id="jIcGy6gI" text="{LEFT} : {RIGHT}" />
+    <string id="jVjIkODa" text="{ALLEY_ACTIVITY_STRING} {ALLEY_ACTIVITY_ADDITION}" />
+    <string id="jZmBbA5M" text="{newline}        {BUILDING_NAME}" />
+    <string id="jd9ZG2CI" text="R" />
+    <string id="kFs940kp" text="{COMPANY_OF_TROUBLE_PERSUADE_ATTEMPT_3}" />
+    <string id="kKg8oyGu" text="F19" />
+    <string id="kPTp6TPT" text="({AGENT_ROLE})" />
+    <string id="kUxmw6U3" text="ثارات الدم" />
+    <string id="kak4GxOh" text="F6" />
+    <string id="keqS2dGa" text="؟؟؟" />
+    <string id="kfdxjIad" text="، " />
+    <string id="koXLDZR6" text="مملكة البداية" />
+    <string id="kqum1fH5" text="يحمل القرويون السلاح ويستعدون للذود عن بيوتهم. سيضر هذا بعلاقاتك مع القرية." />
+    <string id="kuKad3dj" text="{MISSION_MODE}" />
+    <string id="lQa4geng" text="{CHANCE}% فرصة لإصابة {AMOUNT}% من جنودك بجراح" />
+    <string id="lW5khtgd" text="خصص تجربة الحملة الحرة على هواك." />
+    <string id="lg3XLwkq" text="اختر من بين مجموعة من بدايات اللاعب." />
+    <string id="lra67ngl" text="{HERO.NAME} مكلف بالحد الأقصى من الأدوار، وسيُعفى من دور{?HERO.GENDER}ها{?}ه{\?} بصفة {OTHER_ROLE}. أتريد المتابعة مع ذلك؟" />
+    <string id="lsxqkhy6" text="O" />
+    <string id="lxwGbRwu" text="× {SHOP_DIFFERENCE_COUNT}" />
+    <string id="m1TXvhpl" text="لعلك سمعت بتلك المعركة القريبة من هنا، حين هزم {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME}. لا تزال الجثث في الميدان، وربما بعض الناجين أيضا." />
+    <string id="m1rzHfxI" text="{VILLAGE_ENCOUNTER_RESULT}" />
+    <string id="m3R1ubdZ" text="لم يعد {CLAN_MEMBER.NAME} ({RELATION}) أسيرا لدى {FEUDED_CLAN}، ولم يعد مهددا بالإعدام بسبب ثأر الدم بينك وبينهم." />
+    <string id="m5Mxxqqg" text="يرى القرويون حجم قوتك، فيقفون عاجزين وجنودك يتأهبون لاجتياح القرية. إن مضيت في الأمر فستغنم الغنائم وتتفرق ميليشيا القرية، لكن {KINGDOM} ستعد فعلك هذا جريمة." />
+    <string id="m6n7bAoQ" text="{newline}- {STR}" />
+    <string id="mDhGN2y1" text="فرغت من تفتيش ساحة المعركة، فوجدت {LISTED_ELEMENTS} بين القتلى." />
+    <string id="mG4rCrfE" text="0" />
+    <string id="mHm5SLhb" text="200{GOLD_ICON}" />
+    <string id="mVtRsLwa" text="عادة ما تستنكر عشائر كالراديا الكبرى أن يعدم أحد أبناء طبقتها الأرستقراطية نبلاء آخرين أُسروا في المعركة، إذ ترى أن الحفاظ على تقليد الفدية فيه نفع للجميع. غير أن ثمة استثناء كبيرا واحدا: فحين تقتل عشيرة فردا من عشيرة أخرى، يعلن أهل القتيل في الغالب ثأر دم، إرواء لغليل الانتقام، وحفاظا على سمعتهم، وردعا لغيرهم. وإلى أن يُسوى هذا الثأر، تعدم كلتا العشيرتين أفراد خصمها كلما سنحت لها الفرصة. وينتهي ثأر الدم إذا وافقت إحدى العشيرتين على دفع تعويض مالي للأخرى، أو إذا تحسنت العلاقات بينهما حتى يمكن طرح العداوة جانبا.{newline}{newline}يمكن للاعبين التواصل مع سمسار الفدية إن أرادوا تسوية ثأر." />
+    <string id="mapbardenarvalue" text="{DENAR_AMOUNT}{VALUE_ABBREVIATION}" />
+    <string id="mdNRYlfS" text="لا عليك." />
+    <string id="meFS5F4V" text="-{DAMAGE}" />
+    <string id="millionabbr" text=" مليون" />
+    <string id="minuteabbr" text="د" />
+    <string id="ndXuPWYV" text="{NUM1}×{NUM2}" />
+    <string id="nnr8sANN" text="{PARTY_LIST_TAG}({COUNT} + {WEAK_COUNT} ج)" />
+    <string id="npdmTVcg" text="واصل الإنقاذ." />
+    <string id="nxQaab9d" text="{SHOPNAME} ({SHOPTYPE})" />
+    <string id="nxkYh5Ut" text="اعثر على الأسير" />
+    <string id="nykOrXhv" text="لا أقدر على ذلك الآن." />
+    <string id="o1pZHZOF" text="{ATTACK_TEXT}!" />
+    <string id="o8WjGqS4" text="Z" />
+    <string id="oFhpZ1Gy" text="تُستعمل البذرة لتوليد حالة الحملة العشوائية.{newline}{newline}قد يؤدي استعمال البذرة نفسها مع خيارات بداية مختلفة إلى حالة حملة مختلفة." />
+    <string id="oUhd9YhP" text="{PARTY_LEADERS_FACTION}" />
+    <string id="obY78MnQ" text="{HERO.LINK}" />
+    <string id="obmd0SWw" text="السماح بالانضمام إلى جيوش أخرى" />
+    <string id="ol0rBSrb" text="{STR1}{newline}{STR2}" />
+    <string id="pGVMM2vJ" text="{LastStandKingdomId}، وقد بلغت شفير الفناء، تخوض صمودها الأخير في آخر مدنها." />
+    <string id="pHBad5rE" text="زارفيثي" />
+    <string id="pVrv5hnp" text="B" />
+    <string id="pfVrdaAf" text="هزم: {PARTY} ({FACTION})" />
+    <string id="ptTtBHU1" text="طعام الجيش" />
+    <string id="qNdiPWQO" text="تفحص ساحة المعركة." />
+    <string id="qS0z458V" text="~" />
+    <string id="qSJZyoro" text="F2" />
+    <string id="qYbSovv1" text="فرغ رجالك من تفتيش ساحة المعركة، فوجدوا {LISTED_ELEMENTS} بين القتلى." />
+    <string id="qtmj7h2r" text="  0" />
+    <string id="quantitysign" text="#" />
+    <string id="rClFoou7" text="اتركهم" />
+    <string id="rKvjSSri" text="F14" />
+    <string id="rMeHWobg" text="{PLAYER.NAME}. لنا عندك دين دم، ولذلك فحياتك مهدورة." />
+    <string id="rNiESgEo" text="]" />
+    <string id="rVCb112K" text="خيارات البداية" />
+    <string id="rYOlQr92" text="ترسو على مسافة تسمح بالمناداة من المرفأ، فيستدعي الحراس هناك مدير الميناء." />
+    <string id="raa8Qxeh" text="لا شيء ذا قيمة" />
+    <string id="ranksign" text="#" />
+    <string id="rgo5t91d" text="مع ترقب حراس قطاع الطرق، يغدو الهجوم المباشر على المخبأ ليلا بالغ الخطورة." />
+    <string id="rjrVuhbW" text="{newline}الخسائر:" />
+    <string id="rtqgLTiF" text="كتفيات حرشفية برونزية بحواف جلدية" />
+    <string id="rxTqpENB" text="F20" />
+    <string id="rySjTkeH" text="يرفض وجهاء القرية طلبك للمجندين، ويقفون مستعدين لمقاومتك مع أتباعهم. فإن هزمتهم أمكنك أن تجمع بعض الناجين وتجبرهم على الانضمام إلى صفوفك، لكنك ما إن تأمر بالهجوم حتى تصبح في حرب مع {KINGDOM}." />
+    <string id="sB9m2SKE" text="سفينتك تبحث بين الحطام." />
+    <string id="sC4ZLZ8x" text="{COMMENT}" />
+    <string id="sSCh8BIb" text="تفحص الحطام." />
+    <string id="sUb6FHIE" text="{REMAINING_TROOP_COUNT}/{TOTAL_TROOP_COUNT}" />
+    <string id="secondabbr" text="ث" />
+    <string id="skLedR3E" text="ساعد الجرحى" />
+    <string id="startoptions_alternativecalradia" text="منخفض" />
+    <string id="startoptions_alternativecalradia_fractured" text="عال" />
+    <string id="startoptions_alternativecalradia_shattered" text="شديد" />
+    <string id="startoptions_beggar" text="متسول" />
+    <string id="startoptions_category_campaignscenarios" text="بداية اللاعب" />
+    <string id="startoptions_category_globalmodifiers" text="المعدلات" />
+    <string id="startoptions_category_worldscenarios" text="سيناريو الحملة" />
+    <string id="startoptions_default" text="افتراضي" />
+    <string id="startoptions_desc_alternativeCalradia" text="اختر درجة العشوائية." />
+    <string id="startoptions_desc_highrebellion" text="تزداد فرص التمرد في كل الأنحاء." />
+    <string id="startoptions_desc_increasedglobalmovementspeed" text="تزداد سرعة السفر في كل الأنحاء." />
+    <string id="startoptions_desc_invasion" text="الفصيل الذي يحكم معظم كالراديا." />
+    <string id="startoptions_desc_laststand" text="الفصيل الذي يخوض صموده الأخير." />
+    <string id="startoptions_desc_recruitmentrate" text="ينخفض ظهور المجندين انخفاضا كبيرا في كل الأنحاء." />
+    <string id="startoptions_desc_risenbandits" text="يزداد وجود قطاع الطرق زيادة كبيرة." />
+    <string id="startoptions_desc_scenario" text="اختر سيناريو حملة يطبق عند بدء اللعبة." />
+    <string id="startoptions_desc_twofactionwar1" text="أول الفصيلين الباقيين." />
+    <string id="startoptions_desc_twofactionwar2" text="ثاني الفصيلين الباقيين." />
+    <string id="startoptions_desc_unitedempire" text="الفصيل الإمبراطوري الذي يوحد الإمبراطوريات الثلاث." />
+    <string id="startoptions_king" text="ملك" />
+    <string id="startoptions_mercenary" text="مرتزق" />
+    <string id="startoptions_name_alternativeCalradia" text="درجة العشوائية" />
+    <string id="startoptions_name_highrebellion" text="اضطرابات أهلية" />
+    <string id="startoptions_name_increasedglobalmovementspeed" text="سفر سريع" />
+    <string id="startoptions_name_invasion" text="الفصيل الغازي" />
+    <string id="startoptions_name_laststand" text="الفصيل الصامد الأخير" />
+    <string id="startoptions_name_recruitmentrate" text="شح المجندين" />
+    <string id="startoptions_name_risenbandits" text="تفشي قطاع الطرق" />
+    <string id="startoptions_name_scenario" text="السيناريو" />
+    <string id="startoptions_name_twofactionwar1" text="الفصيل الأول" />
+    <string id="startoptions_name_twofactionwar2" text="الفصيل الثاني" />
+    <string id="startoptions_name_unitedempire" text="فصيل الإمبراطورية" />
+    <string id="startoptions_outlaw" text="طريد" />
+    <string id="startoptions_scenario_invasion" text="الغزو" />
+    <string id="startoptions_scenario_laststand" text="الصمود الأخير" />
+    <string id="startoptions_scenario_none" text="افتراضي" />
+    <string id="startoptions_scenario_twofactionwar" text="حرب الفصيلين" />
+    <string id="startoptions_scenario_unitedempire" text="الإمبراطورية الموحدة" />
+    <string id="startoptions_trader" text="تاجر" />
+    <string id="startoptions_vassal" text="تابع" />
+    <string id="swdKFkfu" text="F21" />
+    <string id="sxFsZAeC" text="1" />
+    <string id="t6NXmyoF" text="{.a} {STR}" />
+    <string id="tOGIagn0" text="أسرت {FEUDED_CLAN} {CLAN_MEMBER.NAME} من ذويك ({RELATION}). وما لم {?CLAN_MEMBER.GENDER}تحرر{?}يحرر{\?}، فالأرجح أنهم سيعدمون{?CLAN_MEMBER.GENDER}ها{?}ه{\?} في غضون أيام قليلة." />
+    <string id="tbGol5PT" text="F4" />
+    <string id="thousandabbr" text="ألف" />
+    <string id="trbPP3ae" text="لا تأثيرات" />
+    <string id="troopclassname" text="{FORMATION_CLASS}" />
+    <string id="uBM2UY8b" text="فرغت من تفتيش الحطام، فوجد رجالك {LISTED_ELEMENTS} بين الأنقاض." />
+    <string id="uBRn8Je8" text="3" />
+    <string id="uEiFfbOq" text="{DAY} {SEASON}، {YEAR}" />
+    <string id="uFDiRV1Z" text="({PRIMARY_ROLE})" />
+    <string id="uOqfaqbk" text="{PARTY_LIST_TAG}({COUNT} / {MAX_COUNT})" />
+    <string id="uRXlSUVh" text="N" />
+    <string id="ucyy9Sc5" text="{LEFT} / {RIGHT}" />
+    <string id="ukw0Zi1X" text="[" />
+    <string id="v2664Qeo" text="..." />
+    <string id="v3iyZWKq" text="إذن فبقايا تلك المعركة التي سحق فيها {WRECKAGE_VICTOR_NAME} {WRECKAGE_DEFEATED_NAME} قد جردت من كل شيء على ما يبدو. ولا معنى لترك غنيمة جيدة ملقاة، على ما أظن." />
+    <string id="v4nltcfz" text="{PARTY_LIST_TAG}{TOTAL_COUNT}/{MAX_COUNT} ({COUNT} + {WEAK_COUNT}ج)" />
+    <string id="v7sfiv5m" text="{INSULT_NEWS} {GAME_ACTION_NOTES}" />
+    <string id="vAnlshLW" text="9" />
+    <string id="vILXBINS" text="لا سبيل إلى التسلل بين الحراس في وضح النهار." />
+    <string id="vLaBJFGy" text=" {PARTY_MEMBER.LINK} ({PARTY_SIZE})" />
+    <string id="vbxQoyN3" text="{RANDOM_HIRE_SENTENCE}" />
+    <string id="vvCwVo7i" text="{DAMAGE} {DAMAGE_TYPE}" />
+    <string id="wALUbsrH" text="طيور الجيف تحوم في الأعالي، ورائحة الموت تملأ الهواء. لقد عثرت على بقايا مناوشة." />
+    <string id="wKgpciSx" text="{AMOUNT}{INFLUENCE_ICON}" />
+    <string id="wMe5p2HG" text="7" />
+    <string id="wUU08HXG" text="شوهد آخر مرة أسيرا في جيش {ARMY_LEADER}{.o} {?IS_IN_SETTLEMENT}في{?}قرب{\?} {SETTLEMENT}." />
+    <string id="wmpwMa8j" text="{?IS_POSITIVE}+{?}-{\?}{CHANGE}" />
+    <string id="wuQo5VtM" text="{newline} • زيادة السمعة بصفة {TRAIT}" />
+    <string id="wygub2sh" text="F15" />
+    <string id="x7qfk550" text="Q" />
+    <string id="xEquRfRF" text="10" />
+    <string id="xGf9VgY9" text="طيور الجيف تحوم في الأعالي، ورائحة الموت تملأ الهواء. لقد عثرت على بقايا معركة كبرى." />
+    <string id="xGjug9Sd" text="!" />
+    <string id="xYdOZblK" text="على كل حال، إن كان لديك عمل آخر لي فأعلمني من فضلك." />
+    <string id="xcxvDFeR" text="لي على عشيرتك دين دم. سأقطع رأسك." />
+    <string id="xg6aoZsH" text="ساحة المعركة" />
+    <string id="xhKJAmQM" text="{?BARTER_RESULT}{STR_BARTER_DECLINE_OFFER}{?}{STR_CHANGE_SIDES_DECLINE_OFFER}{\?}" />
+    <string id="xq9Vxpyc" text="&lt;a style=&quot;HeadshotTitle.Text&quot; &gt;&lt;b&gt;{TITLE}&lt;/b&gt;&lt;/a&gt;" />
+    <string id="xsC8Ierj" text="({BATTLE_COMBATANT})" />
+    <string id="xwMNKupG" text="تمضي {EXECUTOR_CLAN} في ثأرها منك فتعدم {CLAN_MEMBER.NAME} من ذويك ({RELATION})." />
+    <string id="y2dJ4jTd" text="حتى لو لم يبق بين أهلك وأهلي من بعد اليوم إلا الدم، فلن أرحمك. سأقطع رأسك." />
+    <string id="y3Lm2X8p" text="اعتل عرش مملكة في لعبة أخرى لتفتح هذه البداية." />
+    <string id="y3yN7QyC" text="{LEADER.LINK}، {LIEGE}" />
+    <string id="y5FGfFdf" text="F17" />
+    <string id="y9gPk8Hx" text="السنون والفصول أقصر، مما يسرع وتيرة اللعب الطويل المرتكز على السلالة." />
+    <string id="yRIPADWl" text="{TROOP_COUNT}/{TOTAL_TROOP_COUNT}" />
+    <string id="ym6bSrNo" text="{STILL_ESCORTING_ANSWER}" />
+    <string id="z87HHfvm" text="كن مرتزقا لدى مملكة في لعبة أخرى لتفتح هذه البداية." />
+    <string id="zPf03RS6" text="سفنك تبحث بين الحطام." />
+    <string id="zTFbqJ6R" text="&#x27;" />
+    <string id="zUXxshZK" text="F12" />
+    <string id="zhMhaaLK" text="اختر المملكة التي تبدأ بها في السيناريو." />
+    <string id="zzZkRNrD" text="شوهد آخر مرة مبحرا قرب {SETTLEMENT} أسيرا في جيش {ARMY_LEADER}{.o}." />
+  </strings>
+</base>

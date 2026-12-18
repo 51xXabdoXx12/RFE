@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0yCa27tK" text="يمكنك الضغط مطولا على {LEAVE_AREA_KEY} لمغادرة المنطقة الحالية." />
+    <string id="1xtmifKD" text="الجزية المحصلة" />
+    <string id="2wiUtuu5" text="طلبات الصناعة المنجزة" />
+    <string id="3Dhbg955" text="مجموع الإجرام المكتسب" />
+    <string id="3GDgVYim" text="عشائر العدو المنشقة" />
+    <string id="3o6FDRsq" text="المدن المحتلة" />
+    <string id="4IZnbvlD" text="بودين" />
+    <string id="4v3Lb6BU" text="قوالب الصعوبة" />
+    <string id="57QbB8cu" text="الدنانير المكتسبة من الضرائب" />
+    <string id="584IPqj2" text="أغلى سلاح مصنوع (الاسم / القيمة)" />
+    <string id="5gLojbx4" text="البطولات المكسوبة" />
+    <string id="6o10SHat" text="سهل (+5% فرصة النجاح)" />
+    <string id="6SRPa65F" text="سهل جدا (+10% فرصة النجاح)" />
+    <string id="776J8Fng" text="بالديموس" />
+    <string id="7ZhNilg8" text="سهل (+5% سرعة)" />
+    <string id="7ZOp7cg5" text="القلاع المحتلة" />
+    <string id="8byRf9zO" text="عام" />
+    <string id="8eYtra7T" text="حدد صعوبة اللعبة" />
+    <string id="9a6ZBSGw" text="أكبر جيش شكله اللاعب" />
+    <string id="9l5RgXiU" text="اختر إن كانت إشعارات الخريطة الدائرية ستظهر في الجانب الأيمن من خريطة الحملة." />
+    <string id="9WimyleE" text="المعارك" />
+    <string id="aaEgGfCX" text="لا رفاق لديهم قتلى" />
+    <string id="APt3biyJ" text="الأيام المقضية في الأسر" />
+    <string id="AQfVclN8" text="الجائزة" />
+    <string id="aWeYcDKm" text="فتح قائمة الغش" />
+    <string id="ax9PEsfp" text="صعوبة الإقناع" />
+    <string id="B8qJSb66" text="الجنود المأسورون" />
+    <string id="bfiDLULr" text="أقل بـ50%" />
+    <string id="bLwIgxXa" text="صعوبة التجنيد" />
+    <string id="BNynfsuy" text="عشائر العدو المبادة" />
+    <string id="BqImNuSm" text="يحدد إن كان يمكن أن تموت أنت و/أو الأبطال الآخرون في المعركة." />
+    <string id="BskZLZRb" text="اختر إن كان الأبطال يشيخون ويتناسلون." />
+    <string id="btC3Y3hb" text="لا يمكن تغيير هذا الخيار لاحقا." />
+    <string id="CCFwzq24" text="أكبر معركة كسبتها قائدا" />
+    <string id="cKOZjVU0" text="لم تصنع أي أغراض" />
+    <string id="cLHMjwb5" text="من قتلتهم فرقتك أو أسقطتهم" />
+    <string id="cpWFA3dl" text="بطلك لا يموت في المعارك" />
+    <string id="CQZJLWfw" text="يمكنك إعادة تعيين ميزاتك عند مدير البطولات... مقابل الثمن المناسب." />
+    <string id="czU1QREp" text="الرفيق صاحب أكثر المشكلات المحلولة" />
+    <string id="d4O49oLs" text="المعارك (فوز/خسارة/الكل)" />
+    <string id="D9GkBqyW" text="يمكنك مغادرة ساحة التدريب بالضغط مطولا على {LEAVE_KEY}{newline}ويمكنك العودة في أي وقت من خريطة الحملة." />
+    <string id="debaZA1j" text="لا يمكن تغيير هذا الخيار إلا عند إنشاء الشخصية." />
+    <string id="DEH8AvZt" text="يحدد صعوبة أسلوب اللعب القائم على التخفي والتنكر." />
+    <string id="DELVwiEM" text="تيرا" />
+    <string id="DFMhzFGV" text="قد يزيد إبقاء عدد من الخيل في مخزونك سرعة فرقتك زيادة كبيرة، لأنها تزيد قدرتك على الحمل ويمتطي المشاة الخيل الاحتياطية. أما خيل الحمل والبغال فلا تنفع إلا في حمل البضائع." />
+    <string id="DV7u7B6A" text="الأبطال المأسورون" />
+    <string id="ehdBvNmN" text="لا يموت أي بطل في المعارك" />
+    <string id="EhELIf65" text="تيروين" />
+    <string id="fbaQp3ox" text="تفعيل التوزيع التلقائي للميزات على أفراد عشيرتك." />
+    <string id="fDQuQ8Ph" text="الأسرى المجندون" />
+    <string id="FiRWs5vF" text="يقصرك وضع الرجل الحديدي على ملف حفظ واحد، ويحفظ تلقائيا عند خروجك من اللعبة." />
+    <string id="FlhW2QWY" text="منطقة الدورية" />
+    <string id="freebooterdifficulty" text="قرصان" />
+    <string id="GbSZ3ZXh" text="الدنانير المكتسبة من القوافل" />
+    <string id="GCqWwDWg" text="بالدير" />
+    <string id="ggMFUCVT" text="الأبطال القتلى في المعارك" />
+    <string id="GkTR3n2o" text="لقد اعتزلت." />
+    <string id="gRVHCPak" text="إعادة ضبط كل الدروس" />
+    <string id="H9X6MFgL" text="أعلى مرتبة في لوحة صدارة البطولات" />
+    <string id="HHaRDiuO" text="من قتلتهم أو أسقطتهم بنفسك" />
+    <string id="hLijkSTy" text="يمكن أيضا تفعيل قائمة الغش بالضغط مطولا على «الزر الكتفي الأيسر + الزناد الأيمن + أسفل لوحة الاتجاهات» على الخريطة." />
+    <string id="HVrobtL5" text="اسم المملكة الجديد:{newline} - لا يجوز أن يحتوي على أرقام.{newline} - لا يجوز أن يزيد على {MAX_LETTER_COUNT} حرفا.{newline} - لا يجوز أن يقل عن {MIN_LETTER_COUNT} أحرف." />
+    <string id="HWNEo6pa" text="لم تلتق بهذه الشخصية بعد." />
+    <string id="irBV6UE4" text="{MINUTE} {?IS_PLURAL}دقائق{?}دقيقة{\?}" />
+    <string id="IWD56KMc" text="سرعة التنقل في الخريطة" />
+    <string id="izbANsTI" text="يحدد صعوبة الذكاء الاصطناعي في القتال" />
+    <string id="JbFRrjqM" text="حين تكون في مشهد مدينة أو قرية، يؤدي الضغط مطولا على {MISSION_INDICATORS_KEY} إلى إظهار علامات على الأشخاص المهمين ونقاط الاهتمام." />
+    <string id="jKn9B0bh" text="لقد فتحت كالراديا!" />
+    <string id="JMhKt2W1" text="صعب" />
+    <string id="JR6UgiT1" text="سهل (-50% ضرر)" />
+    <string id="k4CF68S6" text="نمتنع" />
+    <string id="k71J6bVH" text="الانتصارات" />
+    <string id="khb5YDgN" text="اختر إعدادا مسبقا للصعوبة." />
+    <string id="Kqkf6HBN" text="لا رفاق حلوا مشكلات" />
+    <string id="lCHii7V0" text="يحدد فرصة نجاح الإقناع." />
+    <string id="lF6dauOB" text="يحدد احتمال موت أفراد عشيرتك في المعركة." />
+    <string id="lfDzgLTa" text="{PROFESSION} في {LOCATION}" />
+    <string id="lJ28AH1a" text="لا يمكن تغيير هذا الخيار إلا بتفعيل تعديل الوضع السريع أو تعطيله من المشغل في الألعاب الجديدة." />
+    <string id="LQAb6X5j" text="يحدد عدد الجنود المتاحين من الأعيان." />
+    <string id="ltfL5OSA" text="يحدد الضرر الذي يتلقاه جنودك." />
+    <string id="m0907jTh" text="حين تنظر إلى تلميح، يمكنك الضغط على {EXTEND_KEY} لعرض نسخة موسعة منه." />
+    <string id="M7HGkj18" text="المواليد" />
+    <string id="m7RFdwFt" text="مجموع الدنانير" />
+    <string id="mD89ih8N" text="تغيير اسم العشيرة" />
+    <string id="MMv0U5Yr" text="بانرلورد" />
+    <string id="mY4hNpbk" text="موت الأبطال في المعارك" />
+    <string id="N6fz1efb" text="يتخطى الدرس التعليمي في بداية اللعبة." />
+    <string id="nJefkQ3Z" text="المالية" />
+    <string id="npLZ741I" text="عشيرتك لا تموت في المعارك" />
+    <string id="NQfjuHcs" text="النفوذ المكتسب" />
+    <string id="o81neN4A" text="تفعيل الولادة والشيخوخة" />
+    <string id="ob84Szvh" text="سهل جدا (-75% ضرر)" />
+    <string id="Oea9a5nY" text="الضرر الذي يتلقاه الجنود الحلفاء" />
+    <string id="OKjjmsPq" text="يتطلب هذا الخيار تفعيل «{OPTION}»." />
+    <string id="OPPcXXSJ" text="كل الأبطال قد يموتون" />
+    <string id="opUBnFym" text="تيرته" />
+    <string id="OXVO6LUN" text="الدنانير المكتسبة من الورش" />
+    <string id="pyvRcBws" text="نقبل القرار الشعبي" />
+    <string id="QBbSD4fG" text="فتح {KEY}" />
+    <string id="qc9Llr3x" text="البطل" />
+    <string id="QEjoqEe0" text="مدة لعب الحملة (زمن الحملة)" />
+    <string id="QZHSvGrD" text="بالدريم" />
+    <string id="QzmJL5I7" text="سهل (+1 جنود)" />
+    <string id="ReNnVfEn" text="تغيير اسم المملكة" />
+    <string id="rweyNfS3" text="المخابئ المطهرة" />
+    <string id="Rx13jX4M" text="الرفيق صاحب أكثر القتلى" />
+    <string id="RZFAxCMp" text="سهل جدا (+10% سرعة)" />
+    <string id="S2NCdsTo" text="الوضع السريع مفعل" />
+    <string id="Sfd3aqia" text="باندان" />
+    <string id="SFGwg8op" text="عدد القطع المفتوحة" />
+    <string id="sp8Kred0" text="يجب أن يكون الفرد في فرقة اللاعب للقيام بهذا الإجراء." />
+    <string id="SrkDqNdb" text="تفعيل النوافذ التعليمية" />
+    <string id="SrP38hbU" text="عدد الرفاق المستأجرين" />
+    <string id="sYVFg9ai" text="صعوبة ذكاء القتال" />
+    <string id="t47EzcbW" text="تفعيل الدرس" />
+    <string id="TAgQrIxj" text="الأسلحة المصنوعة" />
+    <string id="taU38mMa" text="مدة لعب الحملة (الزمن الحقيقي)" />
+    <string id="Tv35SPaB" text="الدنانير المكتسبة من الفديات" />
+    <string id="Tz0aWGfB" text="استدعاء الجنود {KEY}" />
+    <string id="TZ9ugd1p" text="توزيع ميزات أفراد العشيرة تلقائيا" />
+    <string id="uBajEuVL" text="في نوافذ اللعبة، يمكنك فتح مدخل الموسوعة لأي عنصر بالضغط على {ENCYCLOPEDIA_SHORTCUT}. ويعمل ذلك على صور الجنود وأيقونات المدن ومعظم العناصر الأخرى." />
+    <string id="UcgNVM0P" text="سهل جدا (+2 جنود)" />
+    <string id="UfQotsfo" text="المرتبة #" />
+    <string id="uG2Alcat" text="صعوبة اللعبة" />
+    <string id="V4PXAgJB" text="لعب متسارع." />
+    <string id="veterandifficulty" text="مخضرم" />
+    <string id="vNLVkLT5" text="وضع الرجل الحديدي" />
+    <string id="VRSsxx1g" text="المشكلات المحلولة" />
+    <string id="VtEF7wle" text="موت أفراد العشيرة في المعارك" />
+    <string id="WBkmgu69" text="الجنود المجندون من المدن والقرى" />
+    <string id="Wgu9EK8b" text="صعوبة التخفي والتنكر" />
+    <string id="wZrW5FEB" text="يحدد سرعة حركة فرقتك في أثناء السفر." />
+    <string id="XsIq2RFs" text="بالديم" />
+    <string id="Y0GDVFiN" text="القرى المغار عليها" />
+    <string id="YhwN5u7f" text="لم تعد لعشيرتك باقية!" />
+    <string id="yKJ9c8IV" text="تفعيل إشعارات الخريطة الدائرية في الجانب الأيمن" />
+    <string id="yLa9ftit" text="يضبط الفاصل الزمني بين عمليات الحفظ التلقائي." />
+    <string id="YuNsJ7bD" text="الصناعة" />
+    <string id="yvdQ9MD6" text="تيريا" />
+    <string id="Z33uQl2f" text="تاريا" />
+    <string id="ZWiFWA2W" text="تخطي درس القصة" />
+  </strings>
+</base>

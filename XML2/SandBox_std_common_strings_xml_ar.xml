@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="18NtjryL" text="ليس بعد، لكن قريبا." />
+    <string id="1ELK1UbN" text="{HERO.NAME} في رحلة بحرية حاليا." />
+    <string id="6P1ruzsC" text="ربما..." />
+    <string id="6QoSHiWC" text="زقاق بلا زعيم" />
+    <string id="9ACJsI6S" text="محجوب" />
+    <string id="9NuttOBC" text="تحميل" />
+    <string id="9y0zpKUF" text="يجب أن تكون مالك هذه المستوطنة!" />
+    <string id="akHsjtPh" text="لم تلتق هذا البطل بعد." />
+    <string id="aN85Kfnq" text="تعرضت {SETTLEMENT} لغارة. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="averageWealthStatus" text="متوسط" />
+    <string id="awjomtnJ" text="أمتأكد؟" />
+    <string id="bGyrPe8c" text="الإنتاج" />
+    <string id="bqeWVVEE" text="أشعلت أفعالك حربا مع فصيل {QUEST_GIVER.LINK}. {?QUEST_GIVER.GENDER}فألغت{?}فألغى{\?} اتفاقك، وفشلت المهمة." />
+    <string id="cc1d7mkq" text="الرتبة" />
+    <string id="CDXUehf0" text="حسن، حسن." />
+    <string id="CH7b5LaX" text="لقد غيرت رأيي." />
+    <string id="cKz1cyuM" text="عشيرتك الآن في حرب مع {QUEST_GIVER_SETTLEMENT_FACTION}. ألغيت المهمة." />
+    <string id="ddEu5IFQ" text="أرجو ذلك." />
+    <string id="dQBArrqh" text="إدارة الزقاق" />
+    <string id="ds294zxi" text="أهناك شيء آخر؟" />
+    <string id="dzXaXKaC" text="حسنا." />
+    <string id="FdzsOvDq" text="هذا الإجراء معطل أثناء المهمة" />
+    <string id="g8qb3Ame" text="شكرا لك." />
+    <string id="GEvP9i5f" text="ستواصل بشخصية {HEIR.NAME}." />
+    <string id="gJG0xmAq" text="تعرضت قرية {QUEST_SETTLEMENT} التابعة ل{QUEST_GIVER.LINK} لغارة. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="hCavIm4G" text="ستدفع {AMOUNT}{GOLD_ICON} دينار." />
+    <string id="Hxf6bzmR" text="الدنانير الحالية" />
+    <string id="I1CMeL9R" text="رماة الخيل" />
+    <string id="I8raOMRH" text="آسف. لا تقدم بعد." />
+    <string id="iW9iKbb8" text="لا شيء." />
+    <string id="jcEoUPCB" text="أنت متنكر." />
+    <string id="k7ebznzr" text="نعم؟" />
+    <string id="LZbHWkCB" text="التفاوض مع {PARTY_NAME}" />
+    <string id="maptrack" text="تتبع" />
+    <string id="MIylzRc5" text="لا يمكنك القيام بهذا الإجراء أثناء حدث على الخريطة." />
+    <string id="mp68RYnD" text="حد حجم الفرقة" />
+    <string id="nFl0ufe3" text="فرقة بلا قائد" />
+    <string id="oJmRg2ms" text="غني جدا" />
+    <string id="OlOhuO7X" text="لا، شكرا. طاب يومك." />
+    <string id="pdqi2qz1" text="لا يمكنك القيام بهذا الإجراء بينما زقاقك يتعرض لهجوم." />
+    <string id="poorWealthStatus" text="ضعيف" />
+    <string id="ppi6eVos" text="كما تشاء." />
+    <string id="PXT6aA4J" text="خيارات الحملة" />
+    <string id="qGIFpahv" text="لا أملك ما أجود به عليك من مال. آسف. السماء ترزقك." />
+    <string id="rkQ7D36f" text="ألغيت المهمة لأن فرقتك ضمت من الرفاق أكثر مما تستطيع إدارته." />
+    <string id="RzFyGnWJ" text="المؤيدون" />
+    <string id="SixPXaNh" text="فقير جدا" />
+    <string id="SlubkZ1A" text="أبيد" />
+    <string id="UbRqC0Yz" text="غني" />
+    <string id="uYjEknNX" text="إعدام {VICTIM.NAME} على يد {EXECUTER.NAME}" />
+    <string id="uZhHh7pm" text="صنع {CURR_TEMPLATE_NAME}" />
+    <string id="vaUlAZba" text="عشيرتك الآن في حرب مع {QUEST_GIVER.LINK}. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="vW6kBki9" text="عشيرتك الآن في حرب مع مملكة {QUEST_GIVER.LINK}. ألغي اتفاقك مع {QUEST_GIVER.LINK}." />
+    <string id="wlKtDR2z" text="شكرا لك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="xpCdwmlX" text="لا تملك ما يكفي من الذهب لتجعل {HERO.NAME} قائد فرقة." />
+    <string id="YuLLsAUb" text="لا تملك {GOLD_AMOUNT}{GOLD_ICON}." />
+    <string id="zpqP5LsC" text="سأذهب في الحال." />
+  </strings>
+</base>

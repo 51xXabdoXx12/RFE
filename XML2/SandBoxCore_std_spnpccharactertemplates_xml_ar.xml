@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="aseraipeasantman" text="فلاحة أسراي" />
+    <string id="battaniapeasantman" text="فلاحة باتانية" />
+    <string id="empirepeasantman" text="فلاحة إمبراطورية" />
+    <string id="khuzaitpeasantman" text="فلاحة خوزايتية" />
+    <string id="sturgiapeasantman" text="فلاحة ستورجية" />
+    <string id="vlandiapeasantman" text="فلاحة فلاندية" />
+  </strings>
+</base>
