@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/RealmStore.cs  v2 (14/12/2026: AI food convoys buy food with treasury gold when the granary is empty; any food
 //  item delivered goes into the stores; AI escort never under minEscort)  v1 (13/12/2026) — the state's money and food, and the king's convoys. Studio rule "realmStore"
 //  (الممالك). Server decides everything; the storage hook also runs on players' games so the town screen shows the same.
@@ -80,6 +80,7 @@ namespace Aurelion.Core
         static readonly List<Convoy> convoys = new List<Convoy>();
         public static List<Convoy> Convoys { get { return convoys; } }
         static bool loaded, subscribed, dirty;
+        static DateTime nextSaveAttempt = DateTime.MinValue;
         static ItemObject grain;
         static ItemObject Grain() { if (grain == null) try { grain = MBObjectManager.Instance.GetObject<ItemObject>("grain"); } catch { } return grain; }
 
@@ -119,7 +120,11 @@ namespace Aurelion.Core
                 });
             }
             Road();
-            if (dirty) { dirty = false; Save(); }
+            if (dirty && DateTime.UtcNow >= nextSaveAttempt)
+            {
+                nextSaveAttempt = DateTime.UtcNow.AddSeconds(30);
+                if (Save()) { dirty = false; nextSaveAttempt = DateTime.MinValue; }
+            }
         }
         static readonly object owner = new object();
 
@@ -392,7 +397,7 @@ namespace Aurelion.Core
         // ------------------------------------------------------------ file (convoys on the road survive a restart)
         static string FilePath() { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "Aurelion", "Admin", "state", "realm-convoys.json"); }
         static string Cid() { try { return Campaign.Current.UniqueGameId ?? ""; } catch { return ""; } }
-        static void Save()
+        static bool Save()
         {
             try
             {
@@ -402,8 +407,9 @@ namespace Aurelion.Core
                 var p = FilePath(); Directory.CreateDirectory(Path.GetDirectoryName(p));
                 var tmp = p + ".tmp"; File.WriteAllText(tmp, Jw.Write(d), new UTF8Encoding(false));
                 if (File.Exists(p)) File.Replace(tmp, p, null); else File.Move(tmp, p);
+                return true;
             }
-            catch { }
+            catch (Exception e) { Log.W("RealmStore save: " + e.Message); return false; }
         }
         static void Load()
         {

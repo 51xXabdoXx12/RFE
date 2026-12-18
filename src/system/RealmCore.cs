@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/RealmCore.cs  v2 (13/12/2026: the capital is the ruler's choice — an automatic capital is only temporary, marked
 //  "auto", until the ruler (player or AI, RealmCommands.cs) chooses; Publish() for the other systems) — v1 (13/12/2026) — the foundation of the kingdoms system, step 1: event bus + state ledger.
 //  Server only. Studio rule "realmCore" (قواعد اللعب ← الممالك).
@@ -174,7 +174,7 @@ namespace Aurelion.Core
         }
         static readonly Dictionary<string, KState> ks = new Dictionary<string, KState>(StringComparer.Ordinal);
         static readonly Dictionary<string, CState> cls = new Dictionary<string, CState>(StringComparer.Ordinal);
-        static string campaignId = ""; static bool loaded, dirty, eventsDirty, reconcileSoon;
+        static string campaignId = ""; static bool loaded, dirty, eventsDirty, reconcileSoon, ledgerWriteBlocked;
         static DateTime nextSave = DateTime.MinValue, nextReconcile = DateTime.MinValue, nextEvents = DateTime.MinValue, nextReport = DateTime.UtcNow.AddMinutes(30), lastSaved = DateTime.MinValue;
 
         public static KState Kingdom(string id) { KState k; return id != null && ks.TryGetValue(id, out k) ? k : null; }
@@ -192,12 +192,12 @@ namespace Aurelion.Core
             {
                 if (!File.Exists(LedgerPath)) { Log.W("RealmCore: no ledger yet, a new one is made for campaign " + campaignId); dirty = true; return; }
                 var d = Mj.Parse(File.ReadAllText(LedgerPath, Encoding.UTF8)) as Dictionary<string, object>;
+                if (d == null) throw new InvalidDataException("invalid ledger format");
                 var fileCampaign = Mj.S(d, "campaign", "");
                 if (fileCampaign != campaignId)
                 {
-                    var keep = Path.Combine(StateDir, "realm-ledger-" + (fileCampaign.Length > 0 ? fileCampaign : "old") + ".json");
-                    try { if (File.Exists(keep)) File.Delete(keep); File.Move(LedgerPath, keep); } catch { }
-                    Log.W("RealmCore: the ledger belonged to campaign " + fileCampaign + ", this is " + campaignId + ": a new ledger is made (old one kept as " + Path.GetFileName(keep) + ")");
+                    if (!PreserveLedger("other-campaign")) { ledgerWriteBlocked = true; return; }
+                    Log.W("RealmCore: ledger belonged to another campaign; archived before starting a new ledger");
                     dirty = true; return;
                 }
                 var kd = Mj.D(d, "kingdoms");
@@ -216,13 +216,33 @@ namespace Aurelion.Core
                     }
                 Log.W("RealmCore: ledger loaded for campaign " + campaignId + ": " + ks.Count + " kingdom(s), " + cls.Count + " clan(s), saved " + Mj.S(d, "saved", "?"));
             }
-            catch (Exception e) { Log.W("RealmCore: ledger could not be read (" + e.Message + "), a new one is made; the old file is kept"); try { File.Copy(LedgerPath, LedgerPath + ".bad", true); } catch { } dirty = true; }
+            catch (Exception e)
+            {
+                ks.Clear(); cls.Clear();
+                Log.W("RealmCore: ledger could not be read: " + e.Message);
+                if (!PreserveLedger("unreadable")) { ledgerWriteBlocked = true; return; }
+                dirty = true;
+            }
+        }
+        // Keep every old copy; never replace the ledger unless its previous contents were preserved.
+        static bool PreserveLedger(string reason)
+        {
+            try
+            {
+                if (!File.Exists(LedgerPath)) { Log.W("RealmCore: ledger disappeared before it could be archived"); return false; }
+                var backup = LedgerPath + "." + reason + "-" + DateTime.UtcNow.ToString("yyyyMMdd-HHmmss", IC) + "-" + Guid.NewGuid().ToString("N") + ".bak";
+                File.Copy(LedgerPath, backup, false);
+                Log.W("RealmCore: previous ledger preserved as " + Path.GetFileName(backup));
+                return true;
+            }
+            catch (Exception e) { Log.W("RealmCore: cannot preserve ledger; ledger writes blocked: " + e.Message); return false; }
         }
         static void ReadNum(Dictionary<string, object> s, Dictionary<string, double> t) { if (s != null) foreach (var kv in s) t[kv.Key] = Mj.ToD(kv.Value, 0); }
         static void ReadStr(Dictionary<string, object> s, Dictionary<string, string> t) { if (s != null) foreach (var kv in s) t[kv.Key] = kv.Value == null ? "" : kv.Value.ToString(); }
 
         static void Save()
         {
+            if (ledgerWriteBlocked) return;
             var d = new Dictionary<string, object>();
             d["campaign"] = campaignId; d["version"] = Version; d["saved"] = DateTime.UtcNow.ToString("yyyy-MM-dd HH:mm:ss", IC) + "Z";
             try { d["day"] = Math.Round(CampaignTime.Now.ToDays, 2); } catch { }
@@ -235,11 +255,12 @@ namespace Aurelion.Core
             foreach (var c in cls.Values)
                 cd[c.Id] = new Dictionary<string, object> { { "name", c.Name }, { "kingdom", c.Kingdom }, { "treasury", c.Treasury }, { "loyalty", c.Loyalty }, { "gone", c.Gone } };
             d["clans"] = cd;
-            WriteAtomic(LedgerPath, Jw.Write(d));
-            dirty = false; lastSaved = DateTime.UtcNow;
+            if (WriteAtomic(LedgerPath, Jw.Write(d)))
+            { dirty = false; lastSaved = DateTime.UtcNow; }
+            else dirty = true;
         }
 
-        static void WriteAtomic(string path, string text)
+        static bool WriteAtomic(string path, string text)
         {
             try
             {
@@ -247,8 +268,9 @@ namespace Aurelion.Core
                 var tmp = path + ".tmp";
                 File.WriteAllText(tmp, text, new UTF8Encoding(false));
                 if (File.Exists(path)) File.Replace(tmp, path, null); else File.Move(tmp, path);
+                return true;
             }
-            catch (Exception e) { Log.W("RealmCore: write " + Path.GetFileName(path) + ": " + e.Message); }
+            catch (Exception e) { Log.W("RealmCore: write " + Path.GetFileName(path) + ": " + e.Message); return false; }
         }
 
         // the campaign is the truth: new kingdoms/clans get an entry, ended ones are marked, capitals are checked
@@ -337,18 +359,18 @@ namespace Aurelion.Core
                 if (reconcileSoon || now >= nextReconcile) { reconcileSoon = false; nextReconcile = now.AddMinutes(10); Reconcile("check"); }
                 double every = Math.Max(1, Math.Min(60, Mj.N(r, "saveMinutes", 5)));
                 if (now >= nextSave && (dirty || (now - lastSaved).TotalMinutes >= 30)) { nextSave = now.AddMinutes(every); Save(); }
-                if (eventsDirty && now >= nextEvents && Mj.B(r, "eventsFile", true)) { nextEvents = now.AddMinutes(1); eventsDirty = false; WriteEvents(); }
+                if (eventsDirty && now >= nextEvents && Mj.B(r, "eventsFile", true)) { nextEvents = now.AddMinutes(1); if (WriteEvents()) eventsDirty = false; }
                 if (now >= nextReport) { nextReport = now.AddMinutes(30); Report(); }
             }
             catch (Exception e) { Log.W("RealmCore tick: " + (e.InnerException ?? e).Message); }
         }
 
-        static void WriteEvents()
+        static bool WriteEvents()
         {
             var l = new List<object>();
             foreach (var e in recent)
                 l.Add(new Dictionary<string, object> { { "t", e.Type }, { "day", Math.Round(e.Day, 2) }, { "at", e.At.ToString("HH:mm:ss", IC) }, { "a", e.A }, { "b", e.B }, { "c", e.C }, { "info", e.Info } });
-            WriteAtomic(Path.Combine(StateDir, "realm-events.json"), Jw.Write(new Dictionary<string, object> { { "campaign", campaignId }, { "events", l } }));
+            return WriteAtomic(Path.Combine(StateDir, "realm-events.json"), Jw.Write(new Dictionary<string, object> { { "campaign", campaignId }, { "events", l } }));
         }
 
         static void Report()

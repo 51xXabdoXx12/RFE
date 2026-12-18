@@ -25,12 +25,21 @@ namespace Aurelion.Core
 
         static bool escHooked, brushHooked; static DateTime fontTry = DateTime.MinValue;
 
+        static readonly System.Collections.Generic.Dictionary<string, DateTime> uiErrors = new System.Collections.Generic.Dictionary<string, DateTime>();
+        static void UiError(string name, Exception e)
+        {
+            var now = DateTime.UtcNow; DateTime next;
+            if (uiErrors.TryGetValue(name, out next) && now < next) return;
+            uiErrors[name] = now.AddMinutes(1);
+            Log.W("UiKeep " + name + ": " + (e.InnerException ?? e).Message);
+        }
+
         public static void Tick()
         {
-            try { SlotsScreen.Tick(); } catch { }
-            try { HeroCard.Tick(); } catch { }
-            try { UiScreens.Tick(); } catch { }   // شاشات البداية (UiStart.cs)
-            try { RealmUi.Tick(); } catch { }     // قايمة أوريليون جوه شاشة المملكة والعشيرة (RealmUi.cs)
+            try { SlotsScreen.Tick(); } catch (Exception e) { UiError("SlotsScreen", e); }
+            try { HeroCard.Tick(); } catch (Exception e) { UiError("HeroCard", e); }
+            try { UiScreens.Tick(); } catch (Exception e) { UiError("UiScreens", e); }
+            try { RealmUi.Tick(); } catch (Exception e) { UiError("RealmUi", e); }
             try
             {
                 var bf = TaleWorlds.Engine.GauntletUI.UIResourceManager.BrushFactory;
@@ -44,7 +53,7 @@ namespace Aurelion.Core
                     else if (DateTime.UtcNow >= fontTry) { fontTry = DateTime.UtcNow.AddSeconds(2); AurFont.Ensure(); }
                 }
             }
-            catch { }
+            catch (Exception e) { UiError("resources", e); }
         }
 
         static void OnBrushChange() { AurFont.Ready = false; fontTry = DateTime.MinValue; }

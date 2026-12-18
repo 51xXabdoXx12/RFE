@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  PlayerArchive.cs (v1, 10/12/2026) — the Studio's "شخصيات اللاعبين" page: every real player's character, alive
 //  or dead, kept for good. Server only, read-only (nothing in the game is changed).
 //
@@ -49,22 +49,22 @@ namespace Aurelion.Core
 
         static void Load()
         {
-            known = new Dictionary<string, Dictionary<string, object>>(StringComparer.Ordinal);
-            try
+            var loaded = new Dictionary<string, Dictionary<string, object>>(StringComparer.Ordinal);
+            var f = File_;
+            if (File.Exists(f))
             {
-                var f = File_;
-                if (!File.Exists(f)) return;
                 var d = Mj.Parse(File.ReadAllText(f, Encoding.UTF8)) as Dictionary<string, object>;
                 object l;
-                if (d == null || !d.TryGetValue("players", out l) || !(l is List<object>)) return;
+                if (d == null || !d.TryGetValue("players", out l) || !(l is List<object>))
+                    throw new InvalidDataException("invalid players archive; preserving the existing file");
                 foreach (var o in (List<object>)l)
                 {
                     var p = o as Dictionary<string, object>;
                     var id = p == null ? "" : Mj.S(p, "id", "");
-                    if (id.Length > 0) known[id] = p;
+                    if (id.Length > 0) loaded[id] = p;
                 }
             }
-            catch (Exception e) { Log.W("PlayerArchive: old file not read (" + e.Message + "), starting a new one"); }
+            known = loaded;
         }
 
         static void Write(TaleWorlds.CampaignSystem.Campaign cmp)
@@ -99,7 +99,7 @@ namespace Aurelion.Core
             var text = "{\"at\":\"" + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) + "\",\"players\":" + body + "}";
             File.WriteAllText(f + ".tmp", text, new UTF8Encoding(false));
             // swap in one step, so the Studio reading every second never finds the file missing
-            if (File.Exists(f)) { try { File.Replace(f + ".tmp", f, null); } catch { File.Delete(f); File.Move(f + ".tmp", f); } }
+            if (File.Exists(f)) File.Replace(f + ".tmp", f, null);
             else File.Move(f + ".tmp", f);
             if (!logged) { logged = true; Log.W("PlayerArchive v" + Version + ": " + n + " player character(s) in players-archive.json (updated every second when something changes)"); }
         }
