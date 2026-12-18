@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0647tsif" text="الملف" />
+    <string id="08KLQa3P" text="بانتظار أعضاء الفرقة" />
+    <string id="0af2iQvw" text="لا إعلانات لدى العشيرة" />
+    <string id="0DnHFlia" text="لست في عشيرة" />
+    <string id="0FVlAbbJ" text="ذهبي 3" />
+    <string id="0tUYng4e" text="مستوى جديد!" />
+    <string id="18yFEEIL" text="وقت الانتظار المقدر" />
+    <string id="1A1t1naG" text="غادرت مباراة مصنفة جارية. يرجى العودة إليها." />
+    <string id="1imGhhZl" text="المساعدات" />
+    <string id="1pwQgr04" text="طلب مطابقة" />
+    <string id="1UaxKbn6" text="جار العودة إلى الردهة..." />
+    <string id="2baWg4Gq" text="المضيف" />
+    <string id="2faDtaGz" text="ذهبي 1" />
+    <string id="2FaZ6E1k" text="نسبة القتل/الموت" />
+    <string id="2KZLf51A" text="انتهت مباريات التقييم" />
+    <string id="2YIVRuRa" text="إزالة من الأصدقاء" />
+    <string id="36ll5uSI" text="الإعدادات الافتراضية" />
+    <string id="4dRTWSN3" text="النقاط" />
+    <string id="4gfAb1ar" text="اختر خانة" />
+    <string id="4nr9Km6t" text="الهزائم" />
+    <string id="4ZE6i9nW" text="مغادرة العشيرة" />
+    <string id="56FyokuX" text="نمط اللعب ودي" />
+    <string id="58O7bWrD" text="إدارة الاستفزازات" />
+    <string id="5baU17n0" text="ميزة المطابقة معطلة حاليا" />
+    <string id="5coyTZOI" text="المباراة تبدأ!" />
+    <string id="5gGyaTPL" text="إعادة الاتصال" />
+    <string id="5Pea977J" text="الفصيل:" />
+    <string id="5Z0pvuNL" text="المستوى {LEVEL}" />
+    <string id="5zNfxZ7B" text="أمير الحرب" />
+    <string id="65oGXBYQ" text="إنشاء" />
+    <string id="67hsZZor" text="أمتأكد أنك تريد مغادرة عشيرتك؟" />
+    <string id="6MQaCah5" text="انضم لمباراة" />
+    <string id="6mrCNU5U" text="ستحصل على هذا الاستفزاز" />
+    <string id="6mZymVS8" text="بلغت الرتبة الأخيرة" />
+    <string id="6zYeU0VO" text="انقطع اتصالك بإحدى المباريات" />
+    <string id="76HlhP7r" text="عليك أن تسلم القيادة لعضو آخر قبل أن تغادر" />
+    <string id="77jmd4QF" text="كتم دائم" />
+    <string id="7APa598U" text="القتلى بآلة حصار" />
+    <string id="7gQkFJqA" text="بقيت {RATING} نقطة للرتبة التالية" />
+    <string id="7HA99oUg" text="الضربات الجانبية والطعنات كلتاهما تسقط الفرسان عن خيولهم" />
+    <string id="7jMnNlXG" text="تغيير تفضيل الساحة" />
+    <string id="7R0i82Nw" text="تغيير الشعار" />
+    <string id="7uILxbP5" text="ستحصل على هذا العنصر" />
+    <string id="7vbGaapv" text="غنائمك: {LOOT}" />
+    <string id="8DSymjRe" text="الوقفة اليسرى" />
+    <string id="8eZFlPVu" text="الوفيات" />
+    <string id="8nJFaJio" text="كلمة المرور" />
+    <string id="942B3LfA" text="رفض طلب الصداقة" />
+    <string id="9ET13VOe" text="متوسط النتيجة" />
+    <string id="9FSk2daF" text="القادة المقتولون" />
+    <string id="9hJtoWot" text="ذهبي 2" />
+    <string id="9M4G8DDd" text="أبيد فريقك" />
+    <string id="9P0VL49j" text="لا تملك صلاحية الوصول إلى اللعب الجماعي." />
+    <string id="9w9JsBYP" text="مغادرة الفرقة" />
+    <string id="a9TcHtVw" text="الفصيل ب" />
+    <string id="AaAcmalE" text="دعيت إلى الانضمام إلى فرقة من قبل" />
+    <string id="aalbxe7z" text="حجم الجيش" />
+    <string id="ab2cbidI" text="مجموع النقاط" />
+    <string id="aB4Md0if" text="فيه لاعبون" />
+    <string id="aBCi76ig" text="عرض المزيد" />
+    <string id="abxndmIh" text="اجتماعية" />
+    <string id="ADPaaX8R" text="أفضل لاعبي هذه المعركة" />
+    <string id="aeDp7IEK" text="يستعمل مع {USAGE}" />
+    <string id="Agtv9l7S" text="هذا الاسم موجود مسبقا" />
+    <string id="AGUXiN8u" text="الفويفود" />
+    <string id="aO3avkK9" text="المطابقة معطلة" />
+    <string id="aRzlp5XH" text="إنشاء" />
+    <string id="aVixswW5" text="اختيار الفريق" />
+    <string id="avYRbfHA" text="إلغاء التجهيز" />
+    <string id="aWzdkfvn" text="لست حاليا عضوا في عشيرة ولا تملك عشيرة. عليك أن تنشئ فرقة من لاعبين غير منتسبين إلى عشائر لتؤسس عشيرتك الخاصة." />
+    <string id="aZnS9ECC" text="دعوة" />
+    <string id="AZSbwcG5" text="كتم الجميع" />
+    <string id="B1KQ4i9q" text="لم تنل هذا الوسام بعد. يرجى مراجعة شروطه." />
+    <string id="b2aqL7T2" text="خسارة" />
+    <string id="b31ITmm0" text="مقدار الحزمة" />
+    <string id="B5bcj3pC" text="مملوك" />
+    <string id="Ba50zU7Z" text="تغيير" />
+    <string id="BBmEESTT" text="يسمح هذا الخادم بالوحدات الاختيارية." />
+    <string id="BcEN71ts" text="يريد لاعب الانضمام إلى فرقتك." />
+    <string id="bD8nTS86" text="الندرة" />
+    <string id="BDdVhfuJ" text="المفضلة" />
+    <string id="bExIl1A2" text="طول الاسم غير صالح" />
+    <string id="bhQiSzOU" text="الملف الشخصي غير متاح" />
+    <string id="bn0v5ST0" text="رقيت!" />
+    <string id="bON4Kn6B" text="تعيين تلقائي" />
+    <string id="BrYUHFsg" text="اختر مباراة" />
+    <string id="BSUteZmt" text="قبول طلب الصداقة" />
+    <string id="BUOtUW1u" text="{RATING} نقطة" />
+    <string id="BUQsaZMg" text="يعيق الحركة عند الاستخدام" />
+    <string id="bXAIlBHv" text="لا يجوز أن يحوي ألفاظا مسيئة" />
+    <string id="BXI1ObU8" text="ترقية إلى ضابط في العشيرة" />
+    <string id="bynNUfSr" text="لا تضم فرقتك عددا كافيا من الأعضاء لتأسيس عشيرة." />
+    <string id="BZcFB1My" text="يرجى الانتظار ريثما يعاد اتصالك بالمباراة" />
+    <string id="c0ZdKSkn" text="بالانتظار" />
+    <string id="c6c9eYrD" text="انهارت معنويات الفريق العدو" />
+    <string id="C7OHivNl" text='يريد صديقك &lt;a style="Strong"&gt;&lt;b&gt;{PLAYER_NAME}&lt;/b&gt;&lt;/a&gt; أن تدعو اللاعب أدناه إلى فرقتك.' />
+    <string id="CacPs8hA" text="برونزي 1" />
+    <string id="CIVPNf2d" text="رفع الكتم الدائم" />
+    <string id="cjBboOaH" text="تدرب ريثما تنتظر" />
+    <string id="cl2DnRYR" text="لا يجوز أن يحوي الاسم كلمات مسيئة" />
+    <string id="clxT9H4T" text="اكتب اسمك" />
+    <string id="CNR4cZwZ" text="الوحدات متوافقة" />
+    <string id="cO2FDHCa" text="تبدأ المبارزة مع {OPPONENT_NAME} خلال {DUEL_REMAINING_TIME} ثانية." />
+    <string id="CW2JkWzC" text="أمتأكد أنك تريد حذف هذا الإعلان؟" />
+    <string id="cw5QyeRU" text="سبب الإبلاغ" />
+    <string id="d7ysGcsN" text="إزالة الصديق" />
+    <string id="D9zIAw9y" text="دعوة للعشيرة" />
+    <string id="DAVb2Pzg" text="ضرر الاندفاع" />
+    <string id="Dbkx4v90" text="خسرنا الجولة" />
+    <string id="Dc3fFblo" text="كانت الغلبة للفريق العدو عند انتهاء الوقت" />
+    <string id="dkPL25g9" text="بانتظار فريق خصم" />
+    <string id="dMdmyb3Y" text="محمي بكلمة مرور" />
+    <string id="DraJ6bxq" text="صوت للخريطة التالية" />
+    <string id="DUrxKsJj" text="فضي 1" />
+    <string id="DyeaObj5" text="يرجى إلغاء طلب البحث عن مباراة قبل تسجيل الخروج." />
+    <string id="E0q43haK" text="يرجى الانتظار حتى يتم تسجيل دخولك." />
+    <string id="E3Bqugs0" text="غير مصنف" />
+    <string id="e3IeNR9W" text="برونزي 2" />
+    <string id="ECb8IPbA" text="تأسيس عشيرة" />
+    <string id="eCOJSSUH" text="({BOT_COUNT} آلي)" />
+    <string id="EFU3uo0y" text="كسبت {POINTS} نقطة" />
+    <string id="ehkVpzpa" text="تعذر جلب معلومات العناصر التجميلية" />
+    <string id="EQAjujjO" text="تعذر جلب معلومات تأسيس العشيرة" />
+    <string id="eQPSEUml" text="متروكة" />
+    <string id="erp8X0KD" text="+{LOOT} من الأوسمة" />
+    <string id="Etjqamlh" text="{PLAYER_COUNT} لاعبين" />
+    <string id="eWPN3HmE" text="بطل باتانيا" />
+    <string id="F2h2cT4q" text="صفوة الخان" />
+    <string id="F70rOpkK" text="القائد" />
+    <string id="F7dBjl83" text="ميزة المعركة المخصصة معطلة حاليا" />
+    <string id="FaKWQccs" text="الذهب المكتسب من الأهداف" />
+    <string id="FD7EQDmW" text="جار البحث عن مباراة" />
+    <string id="fdR3xpBS" text="أوسمة MVP" />
+    <string id="FgaORzy5" text="مرفوض" />
+    <string id="FgFUsncP" text="تنازلي" />
+    <string id="FhnKJODX" text="الفصيل أ" />
+    <string id="FjmxNxZJ" text="الوسم يحوي محارف غير صالحة" />
+    <string id="fLddxLjh" text="دعوة للعشيرة" />
+    <string id="ftoSCQ0x" text="الطول" />
+    <string id="FzFqhHKU" text="لا غنائم كافية" />
+    <string id="FzG3CmEe" text="الانضمام مشرفا" />
+    <string id="g1lgiwn1" text="لم تسجل الدخول" />
+    <string id="g5W32uf4" text="اكتب إعلانك" />
+    <string id="GAZ5QLZi" text="أعزل" />
+    <string id="gcl2duJH" text="إعادة تعيين وسامك" />
+    <string id="gGa3ZhqN" text="سيكتم هذا اللاعب تلقائيا." />
+    <string id="GGseMDd3" text="المتانة" />
+    <string id="ghjSIyIL" text="اختر الثقافة" />
+    <string id="gk5dCG1j" text="طرد" />
+    <string id="goQ0MZhr" text="لا يملك هذا اللاعب ملفا شخصيا فعالا في بانرلورد." />
+    <string id="gowlLS2b" text="تنزيل من رتبة ضابط العشيرة" />
+    <string id="GPfkMajw" text="انتهت المعركة" />
+    <string id="gqNxq11A" text="الأهداف" />
+    <string id="GRpGNYHW" text="ترقية إلى زعيم العشيرة" />
+    <string id="GXosklej" text="ودية" />
+    <string id="gzdNEM76" text="إنشاء مباراة" />
+    <string id="hbwp3g3k" text="+{FRIEND_COUNT} {newline} {?PLURAL}أصدقاء{?}صديق{\?}" />
+    <string id="hCNnqVgK" text="الوسم غير صالح" />
+    <string id="HGqvwRJt" text="فضي 3" />
+    <string id="hPbppi6E" text="لست في الردهة" />
+    <string id="HUndnpNw" text="خفضت رتبتك!" />
+    <string id="HXxNfncd" text="نهاية المعركة" />
+    <string id="i0OEsfLt" text="المعركة المخصصة معطلة" />
+    <string id="i2mNBaxE" text="احصل عليه" />
+    <string id="i3dJSlD0" text="لم تكن الغلبة لأي فريق عند انتهاء الوقت" />
+    <string id="iCaRFZpG" text="مع هؤلاء اللاعبين" />
+    <string id="Ie9I2Bha" text="ضرر الطعن" />
+    <string id="iKtIhlbo" text="الجولات" />
+    <string id="imUnCFgZ" text="إعادة المعاينة" />
+    <string id="iNqucBor" text="جار الدخول" />
+    <string id="IS4SifJG" text="فوز" />
+    <string id="Ise5gWw3" text="{PLAYED_GAMES} / {TOTAL_GAMES} مباريات تقييم لعبت" />
+    <string id="Iu2eFSsh" text="انتصارات المشاة" />
+    <string id="J0vjDOFO" text="سرعة الطعن" />
+    <string id="J2wEawTl" text="الفئة" />
+    <string id="JdEiK70R" text="لوحة صدارة العشائر" />
+    <string id="jPXglGWT" text="أبيد الفريق العدو" />
+    <string id="JTMegIk4" text="مقبول" />
+    <string id="JY2pBVHQ" text="الإعلانات" />
+    <string id="JYIURZLb" text="+{LOOT} من المباراة" />
+    <string id="jyJXcOLe" text="لا يجوز أن يحوي الوسم كلمات مسيئة" />
+    <string id="k7fJ7TF0" text="يجب ألا يقل عن" />
+    <string id="K8CGzQYL" text="الطلبات الواردة" />
+    <string id="kF3b8cH1" text="أسس عشيرتك" />
+    <string id="kG0xuyfE" text="الترسانة" />
+    <string id="klkYFik9" text="أبلغت عن هذا اللاعب من قبل." />
+    <string id="KOVHgkVq" text="ينتهي التصويت خلال:" />
+    <string id="kVII0pqT" text="عرض بطاقة اللاعب" />
+    <string id="Kvqb1lQR" text="{SCORE} نقطة" />
+    <string id="L3DJHTdY" text="أدخل معرف بانرلورد" />
+    <string id="L6eaNe2q" text="أمتأكد أنك تريد طرد {MEMBER_NAME} من العشيرة؟" />
+    <string id="lGbrWyEe" text="إلغاء طلب الصداقة" />
+    <string id="lO1hok44" text="الاسم يحوي محارف غير صالحة" />
+    <string id="lQ0T2pbY" text="الأحداث والإعلانات" />
+    <string id="LrE2cUnG" text="معطل حاليا" />
+    <string id="lugGPVOb" text="دخول" />
+    <string id="lWDq0Uss" text="انضمام" />
+    <string id="lX9Qx7Wo" text="تبدأ المباراة التالية خلال:" />
+    <string id="LzdUwRJo" text="اختر منطقة للعب السريع والمباراة المخصصة" />
+    <string id="mFMPj9zg" text="جار البحث عن مباريات" />
+    <string id="MjnlWhih" text="طول الوسم غير صالح" />
+    <string id="MNXyaVCT" text="أدخل كلمة مرور المشرف" />
+    <string id="mOmFzU78" text="تصاعدي" />
+    <string id="MPgnsZoo" text="بانتظار الرد" />
+    <string id="mprankgeneral" text="عام" />
+    <string id="MS4Ng2iw" text="أمتأكد أنك تريد ترقية {MEMBER_NAME} إلى ضابط في العشيرة؟" />
+    <string id="MsokbMx2" text="لا يدعم ميزة العشائر" />
+    <string id="MxRJ4CWL" text="لن يسري هذا الخيار حتى المهمة التالية." />
+    <string id="N0DXasar" text="جار إعادة الاتصال" />
+    <string id="n6yb5VCI" text="أوسمة الإنجازات" />
+    <string id="NaZ6xg33" text="تعذر العثور على خادم مناسب للانضمام." />
+    <string id="NJolh9ye" text="المباريات الأخيرة" />
+    <string id="nLdQvaRK" text="حدث تفضيل الساحة إلى {ARENA_TYPE}." />
+    <string id="NMh61YLB" text="أمتأكد أنك تريد الخروج؟" />
+    <string id="nqYaiEo2" text="أوسمتي" />
+    <string id="NUSH5bJu" text="{EXPERIENCE} خبرة للتالي" />
+    <string id="NwiYsUwm" text="لا وصف لدى العشيرة" />
+    <string id="nWJGjCgy" text="محارف" />
+    <string id="oeSrXaKt" text="عليك أن تنزل رتبة أحد الضباط" />
+    <string id="oF27vprQ" text="صوت للثقافة التالية" />
+    <string id="oFWcihyW" text="حل العشيرة" />
+    <string id="Ogr2N5bx" text="أتقبل طلب الانضمام إلى فرقتك؟" />
+    <string id="OiWquyWY" text="يجب أن تكون قائد الفرقة لتأسيس عشيرة" />
+    <string id="OJbpmlXu" text="رماة" />
+    <string id="oMiNaY1E" text="نشره" />
+    <string id="oMYz0PvL" text="خسرت {POINTS} نقطة" />
+    <string id="OUvFT99g" text="الوسم" />
+    <string id="oYS9sabI" text="(اختياري)" />
+    <string id="oyVeCtlg" text="القائمة" />
+    <string id="OzifZbSB" text="نوع المباراة" />
+    <string id="ozREO8ev" text="تغيير معرف بانرلورد" />
+    <string id="P1MybNr7" text="حذف الإعلان" />
+    <string id="P5Z9owOy" text="الشعار" />
+    <string id="P7moPm3F" text="تعيينه قائدا للفرقة" />
+    <string id="p83IO9ls" text="يجب أن تختار ثقافة" />
+    <string id="partykick" text="طرد" />
+    <string id="PE5LqC9O" text="مباريات الفرق" />
+    <string id="pguhTmXw" text="نتائج المعركة" />
+    <string id="Po8jNaXb" text="لا يجوز أن يحوي إلا حروفا" />
+    <string id="pSb1P6ZA" text="أمتأكد أنك تريد تنزيل {MEMBER_NAME} من رتبة ضباط العشيرة؟" />
+    <string id="pSheKLB4" text="متفرج" />
+    <string id="Pwi1YCjH" text="نسخ معرف بانرلورد" />
+    <string id="q2Y7aHSF" text="اقتراح دعوة" />
+    <string id="q3uBjUyB" text='يريد لاعب الانضمام إلى فرقتك عن طريق عضو فرقتك &lt;a style="Strong"&gt;&lt;b&gt;{PLAYER_NAME}&lt;/b&gt;&lt;/a&gt;.' />
+    <string id="Q50X65NB" text="الأصناف" />
+    <string id="q7VcSSbp" text="اختر الشعار" />
+    <string id="qa9aOxLm" text="أتريد الانضمام إلى هذه العشيرة؟" />
+    <string id="QDNcl3DH" text="دعوة إلى الفرقة" />
+    <string id="qe46yXVJ" text="مقفل لأجل التوازن" />
+    <string id="qFPBhVh4" text="تحديث" />
+    <string id="QfTt7YRB" text="معدل الرمي" />
+    <string id="qipBkhys" text="انتصارات الفرسان" />
+    <string id="qTYsYJ9V" text="إرسال" />
+    <string id="QwbVdMLi" text="الطلبات المرسلة" />
+    <string id="qyuhC21P" text="يريد {ACTION}" />
+    <string id="r223yChR" text="نظرة عامة" />
+    <string id="R28ac5ij" text="{NUMBER} لاعبين" />
+    <string id="r5WzivPb" text="وقت الجولة" />
+    <string id="RbazQjFt" text="انتهت المباراة" />
+    <string id="Rc95Kq8r" text="يرجى الانتظار..." />
+    <string id="RCuCoVgd" text="ربحنا الجولة" />
+    <string id="re37GzKI" text="طلب انضمام للفرقة" />
+    <string id="RfXJdNye" text="اللاعبون" />
+    <string id="Rhcberxf" text="بانتظار الخادم" />
+    <string id="RNgWFLIO" text="ضرر الضرب" />
+    <string id="Rov73lC3" text="تغييرات غير محفوظة" />
+    <string id="RSx1e5Wf" text="تعديل الشخصية" />
+    <string id="rWm5udCd" text="يجب أن تدخل معرف بانرلورد صالحا" />
+    <string id="RzROgBkv" text="دعوة إلى الفرقة" />
+    <string id="S2bKbhTc" text="بحث تلقائي" />
+    <string id="S8pZEPni" text="طرد من العشيرة" />
+    <string id="saZ1OvPt" text="يمكنك الضغط على زر تسجيل الدخول لإنشاء الاتصال" />
+    <string id="sEbeLmZP" text="لا يسمح هذا الخادم بالوحدات الاختيارية." />
+    <string id="sFDrUfNR" text="حظر" />
+    <string id="SIIgjILk" text="مباريات المجتمع" />
+    <string id="SoQcsslF" text="الفريق الحالي" />
+    <string id="sPkRekRL" text="التخصيص" />
+    <string id="SS5WyUWR" text="المبارزات الرابحة" />
+    <string id="sTVcpXkf" text="كل الخيارات في هذه الفئة تتطلب إعادة التشغيل." />
+    <string id="sVVaMyvb" text="تنقصك خريطة واحدة على الأقل ({MAP_NAME}) مما يلعب على الخادم، أو أن نسختك المحلية غير مطابقة. نزل كل الخرائط الناقصة من الخادم إن أردت الانضمام إليه." />
+    <string id="sWnQva5O" text="الرتبة الحالية" />
+    <string id="SwSaXwQg" text="خبرة" />
+    <string id="SzRVIPeZ" text="رفع كتم الجميع" />
+    <string id="tC9C8TLi" text="إضافة صديق" />
+    <string id="tidE1V1k" text="قبول المبارزة" />
+    <string id="tjioq56N" text="الأصدقاء" />
+    <string id="Tlc2buKG" text="رسمي" />
+    <string id="tSMckUw3" text="دعوة أعضاء" />
+    <string id="tTwQsP6j" text="اللاعب غير موجود" />
+    <string id="TzYWE9tA" text="لا توجد مباريات أخيرة" />
+    <string id="u0HNU5pA" text="لديك تغييرات غير محفوظة. أتريد تطبيقها قبل المتابعة؟" />
+    <string id="U4dzbzNb" text="يرجى الانتظار ريثما يتم اتصالك بالخادم" />
+    <string id="UEgS8RcB" text="الاسم يحوي محتوى غير صالح" />
+    <string id="ulzyykHO" text="هذا الوسم موجود مسبقا" />
+    <string id="uOrwqeQl" text="يجب أن تختار أيقونة للشعار" />
+    <string id="uoVKchoC" text="المنطقة" />
+    <string id="usLhlY2j" text="يرجى الانتظار حتى تنزل بيانات اللاعب." />
+    <string id="uUoSmCBS" text="في بانرلورد" />
+    <string id="UwkpJq9N" text="إضافة صديقا" />
+    <string id="V0bpuzV3" text="معاينة كـ" />
+    <string id="V0k0urbO" text="حصلت عليه" />
+    <string id="V2lpn6dc" text="أرسل طلب تغيير معرف بانرلورد الخاص بك بنجاح." />
+    <string id="V305MaOP" text="متصل" />
+    <string id="v4hVLpap" text="دعوة لاعبين إلى العشيرة" />
+    <string id="v6J8ILV3" text="بلا كلمة مرور" />
+    <string id="VFqoa6vD" text="أتريد دعوة هذا اللاعب إلى فرقتك؟" />
+    <string id="vlACTion" text="فتحت كل الأوسمة!" />
+    <string id="vW1VgmaP" text="أمتأكد أنك تريد حل عشيرتك؟" />
+    <string id="vw6Va7ho" text="لا لاعبين في لوحة الصدارة حاليا." />
+    <string id="W4DLzPSb" text="الخادم غير ممتلئ" />
+    <string id="W51HSyXy" text="اضغط {VIEW_OPTIONS_KEY} لعرض الخيارات" />
+    <string id="wGjQgQlY" text="تبدأ المباراة التالية خلال:" />
+    <string id="WHKG5Rbq" text="يريد هذا الفريق الانضمام إلى المباراة التي أنشأتها." />
+    <string id="wlz3eQWp" text="لا صلاحية لدعوة اللاعب." />
+    <string id="wNAl9o4A" text="وصلتك دعوة من" />
+    <string id="wTtyFa89" text="العب" />
+    <string id="wuKqRvc3" text="المباراة: {GAME_TYPES}  |  المنطقة: {REGIONS}" />
+    <string id="WW2N3zJf" text="الانتصارات" />
+    <string id="wwbIcqsq" text="الفاتح" />
+    <string id="wyKhcvbd" text="انتصارات الرماة" />
+    <string id="WZQnNSwV" text="تطبيق التغييرات" />
+    <string id="x1HZy70i" text="كانت الغلبة لفريقك عند انتهاء الوقت" />
+    <string id="XEGaQB2G" text="التقدم في الرتب" />
+    <string id="XJTX8w8M" text="مرحلة الإحماء - {GAME_MODE}{newline}بانتظار انضمام اللاعبين" />
+    <string id="xkV9g4le" text="أتقبلهم خصما لك؟" />
+    <string id="XKWGPrYt" text="آلات الحصار المدمرة" />
+    <string id="Xsq7z0PG" text="برونزي 3" />
+    <string id="XtVZe9cC" text="لا يمكن الحصول على العنصر" />
+    <string id="xxuzZJ3G" text="انهارت معنويات فريقك" />
+    <string id="y1AGNqyV" text="تأسيس العشائر غير متاح" />
+    <string id="yA45PqFc" text="ابحث عن مباراة" />
+    <string id="YAaAlbkX" text="متوسط اللعب" />
+    <string id="yI9EV0II" text="أوسمة خاصة" />
+    <string id="yJsE4Ayo" text="سرعة الضرب" />
+    <string id="YLPJWgqF" text="تحد" />
+    <string id="YLZV7dxI" text="نوع الساحة هذا هو المفضل بالفعل." />
+    <string id="yQ0p8Glo" text="اختر الثقافة" />
+    <string id="yQstzabbe" text="إغلاق" />
+    <string id="yUpH2mQ4" text="الذخيرة" />
+    <string id="Z0TW2cub" text="أمتأكد أنك تريد ترقية {MEMBER_NAME} إلى زعيم العشيرة؟ ستفقد زعامتك." />
+    <string id="ZAejS7WF" text="اختر لاعبين لدعوتهم إلى عشيرتك" />
+    <string id="zEMWM4h3" text="في عشيرة بالفعل" />
+    <string id="zpAamvDv" text="فضي 2" />
+    <string id="zravuI1b" text="اكتب معلومات العشيرة" />
+    <string id="Zv1lg272" text="غير متصل" />
+    <string id="ZwN6rzTC" text="لا صلاحية" />
+    <string id="ZYF2t1VI" text="ضابط" />
+  </strings>
+</base>

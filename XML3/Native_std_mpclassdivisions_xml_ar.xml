@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0o6o94sk" text="أنت بارع في الانقضاض بمطيتك لتحطيم الخطوط الدفاعية.{newline} {newline}+50% ضرر إضافي من السرعة على ظهر المطية" />
+    <string id="0TtCRwmr" text="رياضي" />
+    <string id="0yGhTKey" text="يمنحك سهاما إضافية." />
+    <string id="10u6mqIX" text="يستبدل القوس القصير البدوي بقوس منحن معكوس، يحدث ضررا أكبر لكنه أبطأ." />
+    <string id="1MaVHrmf" text="يمنحك رمح خيزران طويلا، أطول وأخف.{newline} {newline}يمنحك رمح خيزران" />
+    <string id="25f3yj3M" text="سيف أطول" />
+    <string id="2BpUBMJS" text="حسنت درعك بصفائح معدنية متينة.{newline} {newline}+10 للدرع{newline}-20% من ضرر القطع المتلقى" />
+    <string id="2cNN7lem" text="تتقدم الانقضاض ولا تأبه بأسلحة العدو البعيدة. يمنحك كونتوس ثقيلا. {newline} {newline}يمنحك كونتوس ثقيلا{newline} {newline}-35% من الضرر المتلقى من الأسلحة البعيدة {newline}-35% من الضرر الذي تتلقاه المطية من الأسلحة البعيدة" />
+    <string id="2NofSpJ0" text="الجراح تلقي بك في سعار مسعور؛ فكلما ازددت جراحا قل ما تتلقاه من ضرر وزاد ما تحدثه منه في الالتحام.{newline} {newline}+5% ضرر لكل 20 نقطة صحة مفقودة{newline}-5% من ضرر هجمات الالتحام المتلقى لكل 20 نقطة صحة مفقودة" />
+    <string id="384xoQfD" text="يستبدل الفالكس بالرومفايا، أطول لكنها أقل ضررا وأبطأ. تحدث ضررا إضافيا على التروس." />
+    <string id="3hTJgq6V" text="أنت بارع في القتال على ظهور الخيل.{newline} {newline}يمنحك رمحا فرسانيا طويلا{newline} {newline}+33% مكافأة سرعة لهجمات الطعن من على المطية" />
+    <string id="3J2Py6eg" text="سيف بيدين، فعال في المبارزة والطعن، يحمل باليدين.{newline} {newline}يمنحك سيفا بيدين{newline}+5% لسرعة الحركة" />
+    <string id="4bzbhbaP" text="حطاب" />
+    <string id="4Gi8asWk" text="يستبدل القوس المنحني المعكوس بقوس مركب، يشد أسرع ويحدث ضررا أكبر." />
+    <string id="4O4xjMMd" text="رامي البدو الرحل" />
+    <string id="4t6A2jY8" text="فأس وترس" />
+    <string id="5aZNQczb" text="يستبدل مطيتك بحصان أخف مناورة." />
+    <string id="5f6TSkM1" text="مناوشة على الخيل" />
+    <string id="5FPhltaZ" text="يستبدل القوس والنشاب بأرباليست، أفضل ما في كالراديا. ذراع قوسه مدعمة تزيد مداه الفعال." />
+    <string id="5JQFx3EW" text="يستبدل مطيتك بحصان أسرع وأخف مناورة." />
+    <string id="68e7N73f" text="تعرف كيف تنتفع بعتاد لم يعد للموتى فيه حاجة. القتل والمساعدة فيه يدران عليك الذهب.{newline} {newline}+20 ذهبا لكل قتيل" />
+    <string id="68oQg85B" text="أنت بارع في حماية نفسك ومطيتك.{newline} {newline}يمنحك ترسا أمتن{newline}-33% من الضرر المتلقى من الأسلحة البعيدة{newline}-33% من الضرر الذي تتلقاه مطيتك من الأسلحة البعيدة" />
+    <string id="6bdcoGI1" text="يستبدل مطيتك بحصان أسرع وأخف مناورة." />
+    <string id="6CDEbd1S" text="الخازق" />
+    <string id="6M5TbvlU" text="درع صيغت من مواد أجود.{newline} {newline}+ 13 للدرع" />
+    <string id="6W3s9mVH" text="المقاتل" />
+    <string id="722U31od" text="يستبدل مطيتك بحصان أخف مناورة وأشد احتمالا لكنه أبطأ، وصدمته أفتك." />
+    <string id="73DALTsR" text="يستبدل المنجل بمطرقة، فعالة ضد الخصوم المدرعين." />
+    <string id="7cX6AQlT" text="خطوك محكم لا تشوبه شائبة، فلا تتأثر دقة تصويبك كثيرا أثناء الحركة.{newline} {newline}+50% للدقة أثناء الحركة{newline}+5% لسرعة الحركة" />
+    <string id="7dQz83TL" text="يمنحك سيفا معقوفا ثقيلا، أطول وأشد ضررا." />
+    <string id="7h6y99Mx" text="يمنحك سيفا وترسا، فيسهل عليك الصد وتغدو فعالا في الالتحام. {newline} {newline}يمنحك سباثا طويلة{newline}يمنحك ترسا مستديرا {newline}يمنحك +5% لسرعة الحركة" />
+    <string id="7HVIIZ8M" text="الجراح تلقي بك في سعار غاضب، فكلما أثخنت بالجراح اشتد ضربك في الالتحام.{newline} {newline}يمنحك فأسا{newline} {newline}+5% من الضرر لكل 20 نقطة صحة مفقودة" />
+    <string id="7I7fd6OQ" text="يمنحك هراوة ثقيلة، فعالة ضد الخصوم المدرعين." />
+    <string id="7mssfSVp" text="تلبس طبقات إضافية من الحشو تحت درعك.{newline} {newline}+10 للدرع{newline}-33% من الضرر الراض المتلقى" />
+    <string id="7qB0WKMW" text="اللورد السخي" />
+    <string id="7sWKjye0" text="حصان أسرع" />
+    <string id="7ZHPR7pJ" text="تروس منهوبة" />
+    <string id="8B7pGxj4" text="ترسك أمتن، وتتلقى ضررا أقل من الهجمات البعيدة.{newline} {newline}يمنحك ترسا أمتن{newline}-30% من الضرر المتلقى من الأسلحة البعيدة" />
+    <string id="8Ca2z4HB" text="أنت قوة يحسب لها ألف حساب، تنزل ضررا أكبر بالأهداف المتحركة والتروس.{newline} {newline}+40% لضرر السرعة الإضافي راجلا {newline}+25% من الضرر الإضافي على التروس" />
+    <string id="8NHaOWIO" text="أنت خبير في القتال.{newline} {newline}+5% لسرعة الحركة{newline}+10% لضرر أسلحة الالتحام" />
+    <string id="8pBro9eG" text="صنع هذا القوس من خشب لين، فيشد أسرع بكثير." />
+    <string id="8wsIzdlM" text="يستبدل المينافليون بمينافليون ثقيل، أطول لكنه أبطأ.{newline} {newline}يخترق الصد بالضربات العلوية." />
+    <string id="8zwWEfSs" text="مشاة متوسطة" />
+    <string id="98Uh0FjL" text="دراغون" />
+    <string id="9EcreTkL" text="يستبدل القوس المنحني بقوس مركب، أسرع شدا وأشد ضررا لكنه أقل دقة." />
+    <string id="9MSG1p0W" text="خطوك محكم لا تشوبه شائبة، فلا تتأثر دقة تصويبك كثيرا أثناء الحركة.{newline} {newline}+80% للدقة أثناء الحركة{newline}+5% لسرعة الحركة" />
+    <string id="9XtgLuAL" text="خبير الفؤوس" />
+    <string id="a6HqLFC7" text="أنت مقاتل من السهوب، تبقى في القتال سريع الحركة خطرا لتكشف ظهور أعدائك.{newline} {newline}يمنحك رمحا قصيرا{newline} {newline}+5% لضرر الالتحام" />
+    <string id="AApw8sqj" text="خبرتك في الصف الأمامي تجعلك أمضى في الالتحام.{newline} {newline}يمنحك سيفا أفضل بيدين{newline} {newline}+5% لسرعة الحركة {newline}-60% من عقوبة الدقة أثناء الحركة" />
+    <string id="aeWqECxF" text="قوس طويل أسرع" />
+    <string id="aPnYFXVX" text="أنت خبير في الانقضاض لكسر خطوط الدفاع. يمنحك رمح فرسان أشد ضررا.{newline} {newline}يمنحك رمح فرسان{newline} {newline}+50% لضرر السرعة الإضافي على ظهر الخيل" />
+    <string id="AW8XDIIP" text="جلد غليظ" />
+    <string id="aZIG2v6p" text="أنت من صفوة جنودك، ترمي بدقة أكبر.{newline} {newline}+50% للدقة الأولية للرمي{newline}+80% لسرعة ازدياد دقة الرمي" />
+    <string id="b1AcD5zT" text="تقود الانقضاض ولا تبالي بأسلحة العدو البعيدة.{newline} {newline}يمنحك كونتوس{newline} {newline}-30% من الضرر المتلقى من الأسلحة البعيدة" />
+    <string id="b2w4dmy2" text="الحارس" />
+    <string id="b4CYRWEr" text="أنت من صفوة جنودك، ترمي بدقة أكبر.{newline} {newline}+60% للدقة الأولية للرمي{newline}+70% لسرعة ازدياد دقة الرمي" />
+    <string id="b6D2xgke" text="يمنحك سيفا وترسا، فيسهل عليك الصد وتغدو فعالا في الالتحام. {newline} {newline}يمنحك سيفا شماليا{newline}يمنحك ترسا مستديرا {newline}يمنحك +5% لسرعة الحركة" />
+    <string id="BbV2Pwzb" text="درع معززة" />
+    <string id="BHXqTA0N" text="يستبدل الفليسا بالكاسكارا، أطول وأشد ضررا." />
+    <string id="bIRS8ZSU" text="ترمي الفؤوس أسرع بكثير وبدقة أعظم، وتنزل فؤوس الرمي ضررا إضافيا بالتروس.{newline} {newline} يمنحك فؤوس رمي{newline} {newline}+30% من الضرر بالتروس" />
+    <string id="blqDgCtL" text="صياد الطرائد الكبيرة" />
+    <string id="bxUVwypQ" text="تعرف كيف تتدبر أمرك في الالتحام، يمنحك ترسا وهراوة.{newline} {newline}يمنحك ترسا معدنيا صغيرا{newline}يمنحك هراوة ثقيلة{newline}+7% لسرعة الحركة" />
+    <string id="bZyzMko7" text="يستبدل مطيتك بأخرى أسرع، والتدريع الكامل بنصف تدريع. أسرع وأخف مناورة.{newline} {newline}يمنحك نصف تدريع {newline}يمنحك حصانا أسرع" />
+    <string id="C9ufRSsL" text="سيف وترس" />
+    <string id="CD8bLYRc" text="الجراح تلقي بك في سعار غاضب، فكلما أثخنت بالجراح اشتد ضربك في الالتحام.{newline} {newline}+10% من الضرر لكل 20 نقطة صحة مفقودة" />
+    <string id="cfSgK0nk" text="حصان رشيق" />
+    <string id="chvOaryz" text="يستبدل رمح الفارس الذي معك بآخر عشوائي من أي ثقافة." />
+    <string id="CQBiJLgv" text="جمل" />
+    <string id="cQHeVV3V" text="أنت بارع في إسقاط الحيوانات الضخمة، ولا سيما بأسلحة الرمي.{newline} {newline}يمنحك رمح رمي{newline} {newline}+50% من الضرر البعيد بالمطايا" />
+    <string id="D1eUvgh1" text="ترمي الحراب أسرع.{newline} {newline}يمنحك 5 جريدات إضافية{newline}  {newline} +10% لسرعة التهيؤ" />
+    <string id="D36uGqf8" text="الأسلحة المشتركة" />
+    <string id="d3NMiZmW" text="يمنح +2 من الجنود الإضافيين." />
+    <string id="d7Z3ka1m" text="قوس أفضل" />
+    <string id="DciUJ0pY" text="أنت بارع في القتال البعيد وأنت تجول على مطيتك.{newline} {newline}يمنحك حرابا{newline} {newline}-25% من عقوبة الدقة أثناء الحركة{newline}-25% من عقوبة الدقة أثناء الالتفاف" />
+    <string id="DeWp2GjP" text="كاسر التروس" />
+    <string id="dIbTJvfA" text="ترمي الحراب أسرع.{newline} {newline}يمنحك 2 من الجريدات الإضافية{newline} {newline} +10% لسرعة التهيؤ" />
+    <string id="DlKYZgA3" text="درع محسنة" />
+    <string id="Do4Mmbs9" text="درع مصفحة" />
+    <string id="drDLzIzS" text="الدروجينا" />
+    <string id="DrWY4I8X" text="خبير الهراوات" />
+    <string id="dTpTyUtb" text="الإمداد المتجدد" />
+    <string id="du7l3z5b" text="صلب" />
+    <string id="DYUfnBHb" text="الفلاح" />
+    <string id="E0sUI9sm" text="لك خبرة بالقوس على ظهر الخيل، فدقتك أفضل بكثير.{newline} {newline}يمنحك قوسا قصيرا وسهاما{newline}-50% من عقوبة الدقة أثناء الحركة" />
+    <string id="E1bKcoaT" text="كاسر الفرسان" />
+    <string id="E7WWiQCf" text="قوس طويل للرمي" />
+    <string id="E8f6ngSe" text="أنت سبب أرق جنود العدو، وحاصد أرواح لا يوقفه شيء.{newline} {newline}+9 للدرع{newline}+10% لسرعة الضرب على ظهر الخيل{newline}+10% للضرر بالأسلحة الراضة" />
+    <string id="ebGVm8Ve" text="يمنحك ترسا عشوائيا متفاوت الجودة." />
+    <string id="EcYwrKTf" text="فأس ثقيلة وترس" />
+    <string id="efYCG9u2" text="نصل مدرع" />
+    <string id="EjyFIpP6" text="ترسك أمتن ويغطي مساحة أوسع، وتتلقى ضررا أقل من الأسلحة الطاعنة.{newline} {newline}يمنحك ترسا أمتن{newline}+20% لمساحة الترس أمام الأسلحة البعيدة{newline}-30% من الضرر المتلقى من الأسلحة الطاعنة" />
+    <string id="eLoZTNYa" text="أنت بارع في القتال وأنت تتنقل بقوسك.{newline} {newline}+25% لسرعة الحركة أثناء التنقل والتصويب{newline}-80% من عقوبة الدقة أثناء الالتفاف{newline}-80% من عقوبة الدقة أثناء الحركة" />
+    <string id="eMd39oQf" text="أنت خبير في قتال الفرسان راجلا، وقد أتقنت قلب سرعتهم عليهم.{newline} {newline}يمنحك رمحا طويلا.{newline} {newline}+100% من الضرر بالمطايا بأسلحة الالتحام{newline}+50% لضرر السرعة الإضافي بأسلحة الالتحام في الهجمات الطاعنة" />
+    <string id="EqbLGvGF" text="أدركت أن الحجم أعظم ميزة في القتال.{newline} {newline}يمنحك رمح فارس أطول{newline} {newline}يمنحك ترسا أكبر{newline} {newline}-25% من الضرر الذي تتلقاه مطيتك من الأسلحة البعيدة" />
+    <string id="eQLORdgE" text="سهام إضافية" />
+    <string id="eSBNJlzS" text="يستبدل القوس والنشاب بقوس ونشاب ثقيل أسهل شدا، وإعادة تعبئته أسرع." />
+    <string id="f2A3Mhpd" text="نشاب سريع" />
+    <string id="F2J9upsv" text="أنت خبير في القتال.{newline} {newline}+5% لسرعة الحركة{newline}+5% لضرر أسلحة الالتحام" />
+    <string id="f2OE1CBp" text="أنت خبير في القتال.{newline} {newline}+10% لضرر أسلحة الالتحام" />
+    <string id="fAnbXffX" text="رمح الفرسان" />
+    <string id="FK3jA1pT" text="أنت قوة يحسب لها ألف حساب، تنزل ضررا أكبر بالأهداف المتحركة والتروس.{newline} {newline}+33% لضرر السرعة الإضافي راجلا {newline}+100% من الضرر الإضافي على التروس" />
+    <string id="FLKxfaGn" text="طبقة غليظة من العضلات تقيك الكدمات.{newline} {newline}-20% من الضرر الراض المتلقى" />
+    <string id="FqHvkh44" text="يستبدل مطيتك بحصان صدمته أفتك." />
+    <string id="fVaqYLsw" text="خبرتك راميا ماهرا تتيح لك إطلاق سهام أثقل بدقة أكبر.{newline} {newline}يمنحك سهاما أقوى{newline} {newline}+100% لمدة الدقة القصوى" />
+    <string id="fzxdjq8G" text="قوس سهوب فاخر" />
+    <string id="G4nZNi6t" text="صيرتك أيامك في البرية قويا قوة غير مألوفة، فرمياتك أشد ضررا.{newline} {newline}يمنحك رمح رمي{newline} {newline}+20% لضرر الرمي" />
+    <string id="gcmyaxK9" text="تعرف أين تصيب أهدافك، فرمياتك تنزل ضررا إضافيا ولا سيما في الرأس.{newline} {newline}+5% من الضرر بالمقذوفات {newline}+5% من الضرر الإضافي بإصابات الرأس" />
+    <string id="gnb4493C" text="يستبدل السيف بعصا غليظة، فعالة ضد الخصوم المدرعين." />
+    <string id="gQtU8qqy" text="يمنحك فأسا، فعالة ضد التروس." />
+    <string id="h5Oj84Wu" text="الجراح تلقي بك في سعار غاضب، فكلما أثخنت بالجراح قل ما تتلقاه من ضرر واشتد ضربك في الالتحام.{newline} {newline}+7% من الضرر لكل 20 نقطة صحة مفقودة{newline}-7% من الضرر المتلقى من هجمات الالتحام لكل 20 نقطة صحة مفقودة" />
+    <string id="H6y5zvHY" text="طبقة غليظة من العضلات تقيك الجروح والكدمات.{newline} {newline}+7 للدرع{newline}-30% من الضرر الراض المتلقى" />
+    <string id="H8MYgA6i" text="مينافليون أطول" />
+    <string id="ha2b1k4u" text="خبرتك صيادا تتيح لك إصابة المطايا في مقاتلها فتنزل بها ضررا أكبر.{newline} {newline}يمنحك سهاما شائكة{newline} {newline}+60% من الضرر بالمطايا" />
+    <string id="Ha8HVTck" text="ترمي الحراب أسرع بكثير.{newline} {newline}يمنحك حرابا إضافية{newline} {newline}+5% لسرعة إطلاق المقذوفات {newline} +10% لسرعة التهيؤ" />
+    <string id="HbngeqNq" text="الرماح" />
+    <string id="HBqsJ7a5" text="أخذت أداة ما من مزرعتك إلى الحرب، وقد ألفت التعامل مع الدواب.{newline} {newline}يمنحك أداة زراعية عشوائية{newline} {newline}+50% من الضرر بالمطايا" />
+    <string id="HgJetcmG" text="يمنحك قوسا ونشابا ذا ذراع مدعمة تزيد مداه الفعال." />
+    <string id="Hm1Qo6iv" text="حسن العتاد" />
+    <string id="HMbGb1V2" text="ميليشيا القرية" />
+    <string id="HoVaJ0BH" text="مرزبة بيدين" />
+    <string id="HQ20qb3g" text="يستبدل مطيتك بحصان أسرع لكنه أقل احتمالا." />
+    <string id="hvINBQ1p" text="يكسو مطيتك بدرع ويمنحها حماية إضافية من الأسلحة البعيدة.{newline} {newline}+17 لدرع المطية{newline}-20% من الضرر الذي تتلقاه مطيتك من الأسلحة البعيدة" />
+    <string id="HYxbTcNS" text="يستبدل الطبر بسيف وترس، فتنال جنودا أكثر ومرونة وحماية.{newline} {newline}يمنحك سيفا معقوفا ثقيلا{newline}يمنحك ترسا{newline}+2 من الجنود الإضافيين" />
+    <string id="i6OSr5QM" text="قوس للرمي" />
+    <string id="IAhuOhEW" text="أنت متأهب للمعركة. تنال ترسا وسهاما إضافية." />
+    <string id="iHljS6n5" text="الكابوس المقنع" />
+    <string id="iISeUaCU" text="شرف المحارب يحرم عليك الموت، فأنت أشد صمودا أمام الضرر.{newline} {newline}يمنحك ترسا صغيرا{newline} {newline}-10% من الضرر المتلقى" />
+    <string id="ILVb8Klx" text="صلبتك خبرتك في ميليشيا القرية، فتتلقى ضررا أقل.{newline} {newline}يمنحك حجارة للرمي{newline} {newline}-5% من الضرر المتلقى" />
+    <string id="Isppj4D1" text="يمنحك فأسا أفضل وترسا أكبر." />
+    <string id="ITnsSkJr" text="أنت متمرس في كل فنون القتال بالفأس، وبينك وبين الخشب حقد دفين.{newline} {newline}يمنحك فأسا{newline} {newline}+20% من الضرر بالتروس" />
+    <string id="IUsT27oV" text="يمنح +9 للدرع." />
+    <string id="Ixwvwhg9" text="أنت بارع في القتال وأنت تتنقل بقوسك.{newline} {newline}-25% من عقوبة الحركة عند التصويب بالأسلحة البعيدة{newline}-80% من عقوبة الدقة أثناء الالتفاف{newline}-80% من عقوبة الدقة أثناء الحركة" />
+    <string id="JbWbiO6O" text="قوس وسهام" />
+    <string id="jf8luKVV" text="مفتول" />
+    <string id="jk3I7cqY" text="درع من الجلد المدبوغ" />
+    <string id="jKYWiUZA" text="يستبدل مطيتك بحصان أصلب وأخف مناورة لكنه أبطأ، وصدمته أفتك." />
+    <string id="jpc34Myp" text="زادك وفير وتحسن إنفاقه، فتعيد التعبئة أسرع.{newline} {newline}يمنحك سهاما أكثر{newline} {newline}+25% لسرعة إعادة التعبئة" />
+    <string id="jPX5Uhwn" text="يستبدل القوس المنحني بقوس ونشاب، أشد ضررا بكثير لكنه بطيء الرمي." />
+    <string id="Jstm1A5q" text="تعرف كيف تجني بعض الذهب الإضافي من وراء الستار.{newline} {newline}+20 ذهبا لكل قتيل" />
+    <string id="jTJa8tBY" text="تلبس طبقات إضافية من الحشو تحت درعك.{newline} {newline}+10 للدرع{newline}-20% من الضرر الراض المتلقى" />
+    <string id="JxDrcvDO" text="تعرف مواطن ضعف التروس، فهجماتك عليها فعالة على نحو خاص.{newline} {newline}+100% من الضرر بالتروس" />
+    <string id="K5ab4UuF" text="يستبدل الفأس ذات اليدين بمرزبة بيدين، فعالة ضد الخصوم المدرعين وقادرة على إسقاط الفرسان عن خيولهم بالضربات الجانبية.{newline} {newline}تخترق الصد بالضربات العلوية." />
+    <string id="k5wDzNqz" text="كاسر الصفوف" />
+    <string id="KGYSP8Sn" text="اركض كالريح" />
+    <string id="ko852qPg" text="خبرتك صيادا تتيح لك إصابة المطايا في مقاتلها فتنزل بها ضررا أكبر.{newline} {newline}يمنحك أسهم نشاب قوية{newline} {newline}+60% من الضرر بالمطايا" />
+    <string id="KrEPteFM" text="تعرف مواطن ضعف التروس، فهجماتك عليها فعالة على نحو خاص.{newline} {newline}+30% من الضرر بالتروس" />
+    <string id="Kt605dRo" text="ذراعك القوية تتيح لك الرمي أسرع وبقوة أفتك بكثير.{newline} {newline}+5% لسرعة إطلاق المقذوفات{newline} {newline}+15% لضرر أسلحة الرمي" />
+    <string id="KXwN1PW4" text="فأس عظيمة" />
+    <string id="l2Qy5kbg" text="تحصد كل شيء وكل من يجرؤ على اعتراض طريقك {newline} {newline}+17% من الضرر القاطع بأسلحة الالتحام" />
+    <string id="LB32tvzS" text="عنيد" />
+    <string id="LiRwNCZA" text="أنت رياضي، تركض أسرع.{newline} {newline}+5% لأقصى سرعة جري" />
+    <string id="ljy7FbRB" text="شرف المحارب يحرم عليك الموت، فأنت أشد صمودا أمام الضرر.{newline} {newline}يمنحك ترسا أكبر{newline} {newline}-10% من الضرر المتلقى" />
+    <string id="lKdJbwYz" text="أنت بارع في القتال على ظهر الخيل. يمنحك رمح فارس ثقيلا أشد ضررا.{newline} {newline}يمنحك رمح فارس ثقيلا{newline} {newline}+15% لمكافأة السرعة في الهجمات الطاعنة من على المطية" />
+    <string id="loPT6GUc" text="يمنحك ترس بافيز، فيسهل عليك الصد، فعال ضد الوحدات البعيدة." />
+    <string id="lQTHNi5P" text="زعيم" />
+    <string id="LSO3BsYq" text="أنت رياضي، تركض أسرع.{newline} {newline}+7% لأقصى سرعة جري" />
+    <string id="lWl3W0do" text="درع محشوة" />
+    <string id="M5BDshPv" text="درعك المحشوة تخفف وقع الأسلحة الراضة.{newline} {newline}-40% من الضرر المتلقى من الأسلحة الراضة" />
+    <string id="maaVSxDj" text="أنت خبير بأسلحة الرمي على ظهر المطية، فدقتك أفضل.{newline} {newline}يمنحك حرابا{newline} {newline}-25% من عقوبة الدقة أثناء الحركة{newline}-25% من عقوبة الدقة أثناء الالتفاف" />
+    <string id="mbIhGIcV" text="أنت خبير في قتال الفرسان راجلا، وقد أتقنت قلب سرعتهم عليهم.{newline} {newline}+75% من الضرر بالمطايا بأسلحة الالتحام{newline}+50% لضرر السرعة الإضافي بأسلحة الالتحام في الهجمات الطاعنة" />
+    <string id="mDU16Bih" text="تدع الفلاحين يتولون العمل القذر وتدفع لهم أجرهم، بينما تستأثر أنت بمجد القتل كله.{newline} {newline}ينال الحلفاء +20 ذهبا عن كل مساعدة في قتلاك." />
+    <string id="MW6PtdCh" text="خبرتك صيادا متسللا تتيح لك إصابة المطايا في مقاتلها فتنزل بها ضررا أكبر.{newline} {newline}يمنحك سهاما شائكة{newline} {newline}+50% من الضرر بالمطايا" />
+    <string id="n3q8k0lB" text="تجفاف" />
+    <string id="n56qzZ6j" text="يستبدل البلطة بفأس بيدين، فعالة على نحو خاص ضد التروس وقادرة على إسقاط الفرسان عن خيولهم بالضربات الجانبية. {newline} {newline}+5% لسرعة الحركة" />
+    <string id="n5d7CnPo" text="صلبتك خبرتك في ميليشيا القرية، فتتلقى ضررا أقل.{newline} {newline}يمنحك حجارة للرمي{newline} {newline}-15% من الضرر المتلقى" />
+    <string id="nDxTYPmt" text="يحسن درعك الجلدية فتحميك من الطعنات والمقذوفات.{newline} {newline}+4 للدرع{newline}-20% من الضرر الطاعن المتلقى" />
+    <string id="NezswS6S" text="أنت خبير بالقوس على ظهر الخيل، فدقتك أفضل بكثير.{newline} {newline}-50% من عقوبة الدقة أثناء الحركة{newline}-50% من عقوبة الدقة أثناء الالتفاف" />
+    <string id="nGJvuvD3" text="رامي الفؤوس" />
+    <string id="NjXTLWSr" text="بصفتك من نخبة الدروجينا صقلت مهارتك في الركوب على مر السنين.{newline} {newline}يمنحك رمح فارس أطول{newline} {newline}+15 لمهارة الركوب" />
+    <string id="nzHUV2oZ" text="تعرف أين تصيب أهدافك، فرمياتك تنزل ضررا إضافيا ولا سيما في الرأس.{newline} {newline}+15% من الضرر بالمقذوفات {newline}+5% من الضرر الإضافي بإصابات الرأس" />
+    <string id="O3vdRYyZ" text="خبرتك حامل حربة تتيح لك استعمال الحربة الطويلة بفعالية أكبر وطعنا أسرع.{newline} {newline}يمنحك حربة طويلة{newline} {newline}+20% لسرعة التهيؤ للطعن" />
+    <string id="o9a3hgVH" text="سيف المبارزة" />
+    <string id="OAUd9UU8" text="تعرف أين تصيب أهدافك، فإصاباتك في الرأس تنزل ضررا إضافيا.{newline} {newline}يمنحك ذخيرة أقوى{newline} {newline}+10% من الضرر بإصابات الرأس" />
+    <string id="oBBE3ggU" text="المجند" />
+    <string id="OjaeHZVO" text="يستبدل مطيتك بحصان أسرع." />
+    <string id="oZ9KbXPI" text="ولدت أصلب عودا من معظم الناس، فقتلك عسير.{newline} {newline}-15% من الضرر المتلقى من هجمات الالتحام." />
+    <string id="p06HSYkq" text="المختص" />
+    <string id="P1VHoGL2" text="رجال القبائل" />
+    <string id="p4y5G7MD" text="خبرتك حارسا تجعلك أمضى في الالتحام.{newline} {newline}يمنحك رمحا طويلا {newline}+5% لسرعة الحركة" />
+    <string id="p9ygw8X7" text="خبرتك رماحا تجعلك أمضى في مواجهة الفرسان.{newline} {newline}يمنحك رمحا{newline} {newline}+75% من الضرر بالمطايا" />
+    <string id="pblXb1ae" text="يمنحك هراوة، فعالة ضد الخصوم المدرعين." />
+    <string id="PFTzVdJg" text="يمنح +9 للدرع." />
+    <string id="Pg0oCeeA" text="يستبدل الطبر ببرديش، أبطأ لكنه أشد ضررا وقادر على إسقاط الفرسان عن خيولهم بالضربات الجانبية." />
+    <string id="Pg2BjZ7v" text="أنت خبير في قتال الفرسان راجلا، وقد أتقنت قلب سرعتهم عليهم. يمنحك رمحا طويلا أشد ضررا. {newline} {newline}يمنحك رمحا طويلا.{newline} {newline}+100% من الضرر بالمطايا بأسلحة الالتحام{newline}+50% لضرر السرعة الإضافي بأسلحة الالتحام في الهجمات الطاعنة" />
+    <string id="PhvYB5Jh" text="يستبدل حصانك بآخر عشوائي." />
+    <string id="pI8Ak491" text="صيرتك أيامك في البرية قويا قوة غير مألوفة، فرمياتك أشد ضررا.{newline} {newline}يمنحك بيلوم{newline} {newline}+20% لضرر الرمي" />
+    <string id="pJGFNLOz" text="سفاك" />
+    <string id="pjgUeOSa" text="أنت بارع في إسقاط الحيوانات الضخمة، ولا سيما بأسلحة الرمي.{newline} {newline}يمنحك رمح رمي{newline} {newline}+100% من الضرر البعيد بالمطايا" />
+    <string id="pjq5Nkn4" text="يستبدل الفأس بفأس أطول وأثقل، فعالة على نحو خاص ضد التروس وقادرة على إسقاط الفرسان عن خيولهم بالضربات الجانبية." />
+    <string id="pn9OIMbK" text="أنت مقاتل من السهوب، تبقى في القتال سريع الحركة خطرا لتكشف ظهور أعدائك.{newline} {newline}يمنحك رمحا قصيرا{newline} {newline}+7% لسرعة الحركة{newline}+5% لضرر الالتحام" />
+    <string id="Pnzm9fvH" text="حشو الدرع" />
+    <string id="pqaYbQBy" text="تعرف مواطن ضعف التروس، فهجماتك عليها فعالة على نحو خاص.{newline} {newline}+20% من الضرر بالتروس" />
+    <string id="ptxHd7K1" text="رأس الحربة" />
+    <string id="PzgDEcZ5" text="الرامي الفارس" />
+    <string id="q5G5Hxbi" text="يستبدل السيف بالغلايف، سلاح خوزايتي ذي قناة طويلة قادر على إسقاط الفرسان عن خيولهم بالضربات الجانبية، فتغدو قوة يحسب لها ألف حساب في الالتحام{newline} {newline}يمنحك الغلايف{newline}يمنحك +5% لسرعة الحركة" />
+    <string id="QDxixJH9" text="المساند" />
+    <string id="QFu6m9aA" text="أنت بارع في حماية نفسك. {newline} {newline}يمنحك ترسا أمتن{newline}-15% من الضرر المتلقى من الأسلحة البعيدة{newline}-15% من الضرر المتلقى من أسلحة الالتحام" />
+    <string id="QJo0xake" text="يمنحك قوسا طويلا من خشب صلب، يرمي بسرعة ولمدى بعيد على نحو خاص." />
+    <string id="QXF6TpBp" text="يمنحك رمحا أطول أشد ضررا.{newline} {newline}يمنحك رمح فرسان" />
+    <string id="qZctRzJS" text="الحركة" />
+    <string id="qzm0fL63" text="يمنحك قوسا طويلا من خشب لين، يشد أسرع بكثير." />
+    <string id="R2X605jB" text="زادك وفير وتحسن إنفاقه، فتعيد التعبئة أسرع.{newline} {newline}يمنحك 10 أسهم نشاب إضافية{newline} {newline}+25% لسرعة إعادة التعبئة" />
+    <string id="rc3a4QFp" text="يمنحك قوسا طويلا من خشب لين، يشد أسرع بكثير." />
+    <string id="RhNKYZZk" text="أنت بارع في القتال على ظهر الخيل.{newline} {newline}يمنحك فأسا هجينة قادرة على إسقاط الفرسان عن خيولهم بالضربات الجانبية.{newline} {newline}+10% لسرعة الضرب على ظهر الخيل{newline}+10% للضرر بالأسلحة القاطعة على ظهر الخيل" />
+    <string id="RI9hmnDu" text="يحسن درع حصانك ويضيف حماية إضافية من الأسلحة البعيدة.{newline} {newline}+11 لدرع المطية{newline}-25% من الضرر الذي تتلقاه مطيتك من الأسلحة البعيدة" />
+    <string id="rJFGyaBS" text="مولوخ" />
+    <string id="Rl0GV742" text="يمنحك سيفا بيدين للمبارزة" />
+    <string id="rnO8lCtE" text="أنت بارع في القتال على ظهر الخيل. يمنحك رمح فارس ثقيلا أشد ضررا.{newline} {newline}يمنحك رمح فارس ثقيلا{newline} {newline}+33% لمكافأة السرعة في الهجمات الطاعنة من على المطية" />
+    <string id="RW2X4CgM" text="يمنحك فأسا، فعالة في تمزيق اللحم وتحطيم التروس." />
+    <string id="s5qRvBOp" text="الرامي الماهر" />
+    <string id="sFJfF1Gb" text="يستبدل الغلاديوس بالسباثا، أطول وأشد ضررا." />
+    <string id="sfK8Dkso" text="ولدت أصلب عودا من معظم الناس، فقتلك عسير.{newline} {newline}-20% من الضرر المتلقى من هجمات الالتحام." />
+    <string id="SjiFP0za" text="يستبدل العصا الغليظة بسيف، فعال في المبارزة والطعن." />
+    <string id="skPA7s3Q" text="يمنحك سيفا طويلا وترسا أكبر." />
+    <string id="sOARp3Dc" text="يمنحك ترسا، فيسهل عليك الصد، فعالا ضد الوحدات البعيدة." />
+    <string id="sQCpO6sp" text="خبير الالتحام" />
+    <string id="tbDajRvE" text="سلاح ذو قناة كالفأس القصيرة، يشق الدروع واللحم والمعنويات." />
+    <string id="tbQZitYG" text="يستبدل السيف القصير بسيف أطول وأشد ضررا." />
+    <string id="TcaKHUUK" text="يمنحك قوسا ونشابا أسهل شدا، وإعادة تعبئته أسرع." />
+    <string id="Tci07nbZ" text="قوس السهوب للرمي" />
+    <string id="tFWBFpji" text="يستبدل مطيتك بجمل، صدمته أفتك، أخف مناورة وأشد احتمالا لكنه أبطأ ولا يستطيع القفز." />
+    <string id="TGcbxiOD" text="رميت بالسهام مرات لا تحصى حتى تعلمت كيف تخفف عن نفسك ضرر الأسلحة البعيدة.{newline} {newline}-35% من الضرر المتلقى من الأسلحة البعيدة" />
+    <string id="THpbhFDV" text="أورثتك سنوات السلب والإغارة ذراعا قوية، فترمي أسرع بكثير.{newline} {newline}يمنحك حرابا أقوى{newline} {newline}+10% لسرعة إطلاق المقذوفات {newline}+10% لسرعة التهيؤ" />
+    <string id="tiw9b4f6" text="لك خبرة بالقوس على ظهر الخيل، فدقتك أفضل بكثير.{newline} {newline}يمنحك قوس صيد وسهاما{newline}-40% من عقوبة الدقة أثناء الحركة" />
+    <string id="TK0GvrJR" text="يستبدل السيف بسيف المرتفعات الطويل، أشد ضررا وأطول لكنه أبطأ." />
+    <string id="tN6LRGbm" text="حصان منهوب" />
+    <string id="tpbjS8J8" text="تعلمت كيف تقاتل الخصوم المدرعين. {newline}يمنحك هراوة ثقيلة {newline}+ 4 للدرع" />
+    <string id="trR3odix" text="يستبدل الفولج بسيف وترس ورمح معا، فتنال مرونة وحماية.{newline} {newline}يمنحك سيفا{newline}يمنحك ترسا {newline}يمنحك رمحا" />
+    <string id="tUEn8Si4" text="دربتك سنوات القتال على تسخير سرعة سلاحك وساقيك لصالحك.{newline} {newline}+35% لضرر السرعة الإضافي بأسلحة الالتحام{newline} {newline}+5% لسرعة الحركة" />
+    <string id="Ty7PjLFt" text="صف أول" />
+    <string id="tZgHdSOX" text="نصف تدريع" />
+    <string id="TzlcYzfg" text="تعرف كيف تتدبر أمرك في الالتحام، يمنحك ترسا وهراوة.{newline} {newline}يمنحك ترسا صغيرا{newline} {newline}يمنحك هراوة ثقيلة{newline} {newline}-25% من عقوبة الحركة عند التصويب بالأسلحة البعيدة" />
+    <string id="uaY0BfoI" text="نشاب بعيد" />
+    <string id="uCJlbbVD" text="يستبدل الفولج بسيف وترس، فتنال جنودا أكثر ومرونة وحماية.{newline} {newline}يمنحك سيفا طويلا{newline}يمنحك ترسا{newline}+2 من الجنود الإضافيين" />
+    <string id="UkukckV4" text="تعرف كيف تنتفع بعتاد لم يعد للموتى فيه حاجة. القتل والمساعدة فيه يدران عليك الذهب.{newline} {newline}+10 ذهبا لكل قتيل" />
+    <string id="urTZJjZK" text="يستبدل المينافليون بمينافليون طويل، أطول لكنه أبطأ. طعنه أشد وضربه الجانبي أضعف، وقادر على إسقاط الفرسان عن خيولهم بالطعن." />
+    <string id="uTBqXeKJ" text="يمنحك منجلا حربيا طويلا بيدين، فعالا في إسناد المشاة من بعيد وقادرا على إسقاط الفرسان عن خيولهم بالضربات الجانبية." />
+    <string id="uTfm0blH" text="يمنحك قوسا قصيرا يتيح لك الرمي من على ظهر الخيل." />
+    <string id="uxSlnb7y" text="صنع هذا القوس من أنفس الخشب، فدقته استثنائية." />
+    <string id="V2SKzX1e" text="حصان الصدام" />
+    <string id="v2WKbNZo" text="الرمي السريع" />
+    <string id="v3TAosde" text="الرامي الملكي" />
+    <string id="v4w8KeMQ" text="يستبدل السيف القصير بسيف طويل، أطول وأشد ضررا." />
+    <string id="vBvDZCtw" text="يستبدل الطبر بسيف بيدين، فعال في المبارزة والطعن." />
+    <string id="Vf4mofBO" text="مال الدم" />
+    <string id="vHIIkFQF" text="سعار الدم" />
+    <string id="vhyTjeAR" text="ذراعك القوية تتيح لك الرمي أسرع وبقوة أفتك بكثير.{newline} {newline}+5% لسرعة إطلاق المقذوفات{newline} {newline}+20% لضرر أسلحة الرمي" />
+    <string id="VmoAFrzI" text="أنت خبير في قتال الفرسان راجلا، وقد أتقنت قلب سرعتهم عليهم. يمنحك رمحا طويلا أشد ضررا.{newline} {newline}يمنحك رمحا طويلا.{newline} {newline}+100% من الضرر بالمطايا بأسلحة الالتحام{newline}+50% لضرر السرعة الإضافي بأسلحة الالتحام في الهجمات الطاعنة" />
+    <string id="vn2uYMOj" text="تعرف أين تصيب أهدافك، فإصاباتك في الرأس تنزل ضررا إضافيا.{newline} {newline}يمنحك ذخيرة أقوى{newline} {newline}+10% من الضرر بإصابات الرأس" />
+    <string id="VPmy8IN2" text="طبقة غليظة من العضلات تقيك الكدمات.{newline} {newline}-30% من الضرر الراض المتلقى" />
+    <string id="VR2SwarS" text="حصان أصلب" />
+    <string id="vyI2KVKM" text="صميم" />
+    <string id="W4GfVIbC" text="صلبتك خبرتك في ميليشيا القرية، فتتلقى ضررا أقل.{newline} {newline}يمنحك رمحا قصيرا{newline}يمنحك ترسا صغيرا" />
+    <string id="WapSyVbv" text="تجفاف كامل" />
+    <string id="wHWD8N3u" text="قوس طويل من خشب صلب، أبعد رميا وأبطأ وأشد وقعا." />
+    <string id="wiBmTEGi" text="يستبدل مطيتك بحصان أشد احتمالا." />
+    <string id="wjQCNHTO" text="يستبدل مطيتك بأخرى أخف مناورة، والتدريع الكامل بنصف تدريع. أسرع وأخف مناورة.{newline} {newline}يمنحك نصف تدريع {newline}يمنحك حصانا رشيقا" />
+    <string id="WkPDOnyD" text="خبرتك رماحا تجعلك أمضى في مواجهة الفرسان.{newline} {newline}يمنحك رمحا طويلا{newline} {newline}+75% من الضرر بالمطايا" />
+    <string id="WqJdn2ET" text="جلد الهائج" />
+    <string id="wv6Jpubk" text="تتولى دور المساند في القتال وتنال ذهبا جزاء كل مساعدة.{newline} {newline}+20 ذهبا لكل مساعدة" />
+    <string id="wv9g9Kyr" text="قوس أسرع" />
+    <string id="WxMGCqPw" text="يستبدل المنجل بمعول، فعال ضد التروس." />
+    <string id="X4Hvkakc" text="يستبدل السيف بمطرقة بيدين، فعالة ضد الخصوم المدرعين.{newline} {newline}تخترق الصد بالضربات العلوية." />
+    <string id="x6MdhTmR" text="يكسو مطيتك بدرع.{newline} {newline}+20 لدرع المطية" />
+    <string id="X8hLXbIc" text="ترسك أمتن، وتتلقى ضررا أقل من الهجمات البعيدة.{newline} {newline}يمنحك ترسا أمتن{newline} {newline}-15% من الضرر المتلقى من الأسلحة البعيدة" />
+    <string id="XavOmQlX" text="جالوت" />
+    <string id="xbfjF5Xz" text="خبرتك في التعامل مع الدواب تعلمك أين يكون الألم أشد، فتنزل بالمطايا ضررا أكبر.{newline} {newline}يمنحك حربة طويلة{newline} {newline}+75% من الضرر بالمطايا" />
+    <string id="XgH6b7LY" text="يمنحك فأسا وترسا أمتن. فعال في الالتحام مع الجنود الثقال." />
+    <string id="xRK4nurx" text="زادك وفير وتحسن إنفاقه، فتعيد التعبئة أسرع.{newline} {newline}يمنحك 20 سهم نشاب إضافيا{newline} {newline}+25% لسرعة إعادة التعبئة" />
+    <string id="xSz6m21N" text="هراوة" />
+    <string id="xuad1OP3" text="يستبدل مطيتك بأشد خيول السهوب احتمالا." />
+    <string id="XUo9YBoQ" text="كثير السهام" />
+    <string id="XXj8htD5" text="يضيف طبقة إضافية من الزرد تحت درعك تحميك من الطعنات والمقذوفات.{newline} {newline}+4 للدرع{newline}-20% من الضرر الطاعن المتلقى" />
+    <string id="XyrRqfb6" text="يمنحك قوسا طويلا من خشب صلب، يرمي بسرعة ولمدى بعيد على نحو خاص." />
+    <string id="Y0btl1Dx" text="يستبدل السيف القصير بفأس، أثقل وأنجع ضد التروس." />
+    <string id="Y30Y1Ywt" text="يمنحك سيفا متينا مع ترس." />
+    <string id="ydALXo9b" text="التعزيزات" />
+    <string id="YeRH0SUc" text="مشاة السهوب" />
+    <string id="Yh1C24vG" text="يمنحك سيفا وترسا، فيسهل عليك الصد وتغدو فعالا في الالتحام، ويزيد كذلك سرعة حركتك.{newline} {newline}يمنحك سيفا طويلا {newline}يمنحك ترسا طائريا {newline}يمنحك +5% لسرعة الحركة" />
+    <string id="YjmSNwpY" text="عززت درعك بصفائح معدنية متينة.{newline} {newline}+10 للدرع{newline}-10% من الضرر القاطع المتلقى" />
+    <string id="Yjs1ySjJ" text="ترس ورمح" />
+    <string id="YnnrpaFO" text="زرد إضافي" />
+    <string id="yRTNfCfm" text="نشاب أسرع" />
+    <string id="ytSKeWyX" text="يستبدل العصا الغليظة بفأس، فعالة ضد التروس." />
+    <string id="YUauBtTT" text="ذراع قوس من خشب صلب، تجعل هذا القوس يرمي بسرعة ولمدى بعيد على نحو خاص." />
+    <string id="YVwl3BgB" text="خبرتك راميا ماهرا تتيح لك إطلاق سهام أثقل بدقة أكبر.{newline} {newline}يمنحك سهاما أقوى{newline} {newline}+100% لمدة الدقة القصوى" />
+    <string id="YYt0iLC7" text="يمنحك رمحا، فعالا ضد الفرسان.{newline} يمنحك ترسا أمتن." />
+    <string id="ZATaNNCu" text="يستبدل مطيتك بحصان أشد احتمالا وصدمته أفتك." />
+    <string id="ZBEwVayp" text="يمنحك الغلايف، سلاحا خوزايتيا ذا قناة طويلة، فتاكا على ظهر الخيل وقادرا على إسقاط الفرسان عن خيولهم بالضربات الجانبية." />
+    <string id="ZE9TaGQ7" text="لا ينكسر" />
+    <string id="ZEdfJJP2" text="المطوق" />
+    <string id="zNe4nkar" text="يستبدل السيوف القصيرة بفؤوس وسيوف وبعض الهراوات." />
+    <string id="ZxqXs36U" text="الذراع القوية" />
+    <string id="zzGL0N0t" text="أنت بارع في القتال البعيد وأنت تجول على مطيتك.{newline} {newline}يمنحك حرابا{newline} {newline}-50% من عقوبة الدقة أثناء الحركة{newline}-50% من عقوبة الدقة أثناء الالتفاف" />
+  </strings>
+</base>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="074YAjOk" text="طردت بسبب الخمول" />
+    <string id="2SEofGth" text="تغيير الفريق" />
+    <string id="4mMySbxI" text="خطأ غير محدد" />
+    <string id="a0IHtkoa" text="طردك مضيف المباراة" />
+    <string id="A6OFgTIU" text="ألغيت المباراة لمغادرة أحد اللاعبين أثناء الإحماء." />
+    <string id="aKjpbRP5" text="سبب مجهول" />
+    <string id="CtMEl2NP" text="ألغيت المباراة" />
+    <string id="EXqcmGy4" text="العودة إلى الردهة" />
+    <string id="EzeFJo65" text="انقطع اتصالك بالخادم!" />
+    <string id="IzJ7f5SQ" text="الخادم ممتلئ" />
+    <string id="JluTW3Qw" text="انتهت المباراة" />
+    <string id="JQVixeQs" text="تعذر الوصول إلى خادم اللعبة" />
+    <string id="KO2adj2I" text="يجب أن تكون في الردهة لتنضم إلى مباراة مخصصة" />
+    <string id="KQrpWV1n" text="يجب أن تكون قائد الفرقة لتنضم إلى مباراة مخصصة" />
+    <string id="KRNdlbkq" text="المباراة توشك على الانتهاء" />
+    <string id="LCzAvLUB" text="وحدات بعض اللاعبين لا تطابق وحدات الخادم" />
+    <string id="lxq6SaQn" text="أمتأكد أنك تريد الخروج؟" />
+    <string id="Mm1Kb1bS" text="كلمة المرور خاطئة" />
+    <string id="mO9bh5sy" text="تعذر الانضمام للمباراة" />
+    <string id="MVLleAaZ" text="دعوة الأصدقاء" />
+    <string id="O1bGoaE8" text="تعذر جلب حالة الخادم. يرجى إعادة المحاولة." />
+    <string id="OhF7NqSb" text="حظرت من المباراة بتصويت" />
+    <string id="srAJw3Tg" text="اللاعب محظور من الخادم" />
+    <string id="T8IniCKU" text="خادم اللعبة غير متاح" />
+    <string id="tKSxGy5p" text="الخادم لا يستجيب" />
+    <string id="tlsmbvQX" text="ليس كل اللاعبين جاهزين للانضمام" />
+    <string id="vkpMgobZ" text="خطأ في خادم اللعبة" />
+    <string id="wbFB3N72" text="طردت من المباراة بتصويت" />
+    <string id="wLpJEkKY" text="انهار خادم المعركة" />
+    <string id="WvGviFgt" text="انتهت مهلة اتصالك بالخادم" />
+    <string id="Yza0JYJt" text="تغيير الجندي" />
+  </strings>
+</base>

@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="02Qqpama" text="إمالة الكاميرا يمينا (مع عقارب الساعة)." />
+    <string id="08oulGov" text="إلقاء السلاح الذي تحمله." />
+    <string id="0BwwHF1s" text="تحريك كاميرا الخريطة إلى اليسار في خريطة الحملة." />
+    <string id="0EDGnl1C" text="رماة فقط" />
+    <string id="0fLpwDzk" text="يضبط وضع النافذة.{newline}نافذة: تعمل اللعبة داخل نافذة.{newline}ملء الشاشة: تعمل اللعبة بملء الشاشة.{newline}ملء الشاشة بلا حواف: تعمل اللعبة في نافذة مكبرة بلا حواف." />
+    <string id="0ftxDUQU" text="تبديل التسريع على الخريطة" />
+    <string id="0HNrwVGG" text="حسب الحركة" />
+    <string id="0MvDMsEl" text="طريقة الحجب" />
+    <string id="0ot0eBzv" text="تدوير الكاميرا مع الحصان (منظور أول)" />
+    <string id="0YV6wbsq" text="إيقاف الزمن في الخريطة." />
+    <string id="16EUzfcH" text="اضبط مستوى التعريض حسب رغبتك باستخدام شريط التمرير." />
+    <string id="1awQTVqN" text="عدد الجثث المتهاوية" />
+    <string id="1CLLOxAt" text="إظهار أسماء عامة للاعبين. يستبدل هذا الخيار أسماء جميع اللاعبين بأسماء عامة." />
+    <string id="1dQFNvhQ" text="Numpad +" />
+    <string id="1ebaa1Wf" text="تبديل وضع المشي/الركض" />
+    <string id="1uCaibsd" text="كامل" />
+    <string id="1WsmBXkN" text="حد الإطارات" />
+    <string id="22o7UHXL" text="اختر المجموعة 1." />
+    <string id="23Tcbb4W" text="الانزلاق يمينا" />
+    <string id="25KihbcP" text="يحدد عدد موجات التعزيزات التي تظهر في المهمة القتالية. القيمة الأعلى تعني عموما مدة أطول للمهمة. في الإعدادات الأدنى من «غير محدود» قد تحسم الحصارات دون أن يشارك كل الجنود في القتال." />
+    <string id="2Ao5DCb6" text="الفرقة للأسفل" />
+    <string id="2AyPP3rw" text="عال" />
+    <string id="2bPTx7So" text="تنتقل شخصيتك إلى وضعية الانحناء." />
+    <string id="2cVkbPYO" text="أولوية ظهور الوحدات" />
+    <string id="2e8wI3EM" text="تجهيز السلاح 2" />
+    <string id="2EnLU2ZC" text="تغيير حجم الواجهة" />
+    <string id="2h2148cq" text="إرسال رسالة إلى الجميع" />
+    <string id="2IooI8Ki" text="عال" />
+    <string id="2p3Llq2x" text="تفعيل أيقونات تنبيه الشبكة" />
+    <string id="2xO6VDCj" text="هذا الخيار معطل لأن الدقة الديناميكية معطلة." />
+    <string id="2ZJQylWo" text="التبديل بين وضعي الركض والمشي." />
+    <string id="3awgWrma" text="اختبار الأداء" />
+    <string id="3CN7LUCf" text="تبديل ظهور المؤشر." />
+    <string id="3Dngsvya" text="التقدم إلى الأمام" />
+    <string id="3oUbmqJY" text="يزامن اللعبة مع معدل تحديث الشاشة، فيقضي على تمزق الصورة." />
+    <string id="3P7eDKEY" text="جهز الغرض 4" />
+    <string id="3sULxlX1" text="اضغط مطولا للتحدث." />
+    <string id="3y9Q1m1n" text="لغة التعليق الصوتي المفضلة لديك." />
+    <string id="3YwMXbAT" text="تسريع الزمن في خريطة الحملة." />
+    <string id="44akzqlm" text="سهم يمين" />
+    <string id="45yEpDdE" text="مقياس الدقة" />
+    <string id="48faf387" text="إمالة الكاميرا يسارا" />
+    <string id="4aAvY4yO" text="منخفض" />
+    <string id="4e0ycN1Q" text="يسمعه الجميع" />
+    <string id="4Gdng2Tt" text="اضغط مطولا لتحريك الكاميرا بسرعة أكبر على خريطة الحملة." />
+    <string id="4lZDJDb2" text="حدد مقدار تغير الحساسية عند تقريب الكاميرا." />
+    <string id="4Nw1hF2R" text="اركل أعداءك لتكسر دفاعهم حين لا تكون مهاجما أو مدافعا. واضربهم بعتادك وأنت تدافع." />
+    <string id="4Q9pzbqM" text="تفعيل اهتزاز وحدة التحكم." />
+    <string id="4R4shVxp" text="مقدار الحدة" />
+    <string id="4X0GQ1zO" text="الجماعي فقط" />
+    <string id="4x1wGwW9" text="اختيار الأمر 7" />
+    <string id="54c9cZO4" text="إظهار الشخصيات." />
+    <string id="56Mz7EZU" text="محاولة اقتحام السفينة المستهدفة." />
+    <string id="5B3ptxje" text="مطور الشخصية" />
+    <string id="5c7l7r31" text="زر الفأرة الأيسر" />
+    <string id="5JTMe54k" text="اختر المجموعة 3." />
+    <string id="5jxcNYlU" text="Numpad 6" />
+    <string id="5QfcrJ5r" text="الوضع الليلي" />
+    <string id="5siWUJPw" text="ملء الشاشة" />
+    <string id="5TYDm7Vv" text="وضع تتبع الكاميرا" />
+    <string id="5WDQLWCk" text="ذكاء الحملة" />
+    <string id="6AnHiJGR" text="الشاشة المختارة" />
+    <string id="6CeL6iOp" text="اختر المجموعة 1" />
+    <string id="6d56kv7p" text="مقياس الحركة العمودية لإيماءات الاتجاه" />
+    <string id="6fx0h6Ud" text="تغيير كاميرا السفينة." />
+    <string id="6g0y182U" text="تفاصيل البيئة" />
+    <string id="6HJxnF3G" text="فشل الحفظ!" />
+    <string id="6ibNX7Rr" text="وضع الرسوميات" />
+    <string id="6Jcchu9g" text="تفعيل المؤشر أثناء فتح لوحة النتائج." />
+    <string id="6koNIQJi" text="تعذر إنشاء بيانات الحفظ. بلغت الحد الأقصى لملفات الحفظ." />
+    <string id="6QiPm27r" text="تحريك فرقتك إلى الأعلى في خريطة الحملة." />
+    <string id="6sIFj7K9" text="تسريع الزمن" />
+    <string id="6Uh76bYG" text="إيقاف الزمن" />
+    <string id="6uNvJbdx" text="اختر المجموعة 4" />
+    <string id="7fnNx8uP" text="تدوير كاميرا الخريطة إلى اليمين." />
+    <string id="7hytmlkz" text="تفعيل الصور الرمزية العامة" />
+    <string id="7kYSyt9K" text="جرى تفعيل محتوى جديد!" />
+    <string id="7phVPcDc" text="يضبط جودة المظللات. القيمة الأعلى تعني مؤثرات رسومية أفضل." />
+    <string id="7QKjVON8" text="القفز" />
+    <string id="7S1aCWFa" text="اقفز وأنت راجل أو راكب." />
+    <string id="7tYiV9Vw" text="متباين 8X" />
+    <string id="7vl1ebVZ" text="Left Ctrl" />
+    <string id="7X6fZ5kQ" text="يفعل انعكاسات فضاء الشاشة." />
+    <string id="7XmaJYuh" text="تحريك فرقتك إلى اليمين في خريطة الحملة." />
+    <string id="7ZmtmleI" text="يضبط مقياس الدقة. القيم الأدنى قد تحسن الأداء.{newline}{newline}يستخدم تقنية «الدقة الفائقة فيديليتي إف إكس 1.0» من إيه إم دي{newline}{newline}لا يؤثر في جودة الواجهة" />
+    <string id="8AiDqTFB" text="الخريطة للخلف" />
+    <string id="8b45xcyL" text="يضبط جودة الأشجار والعشب." />
+    <string id="8FbEybTx" text="تفعيل أيقونات تنبيه الشبكة.{newline}1. زمن الاستجابة{newline}2. فقدان الحزم{newline}3. ضعف أداء الخادم" />
+    <string id="8fYfD6Uw" text="اختيار الأمر 8." />
+    <string id="8hArJQWf" text="إظهار شعيرة التصويب" />
+    <string id="8iwie5KL" text="اختيار الأمر 5" />
+    <string id="8kO2jDVf" text="يؤثر في جودة الخامات." />
+    <string id="929oYf3G" text="تبعيد" />
+    <string id="92ZztgDd" text="جودة الملصقات" />
+    <string id="9bHr3oNj" text="شعيرة تظهر عند استعمال سلاح بعيد المدى." />
+    <string id="9F323ez4" text="ثلاثي" />
+    <string id="9gAVbJAR" text="استئناف الزمن" />
+    <string id="9HdllyAZ" text="بدء اختبار أداء بانرلورد." />
+    <string id="9hRcH7kV" text="أشعة الشمس" />
+    <string id="9N0zXegH" text="تفعيل سجل الدردشة." />
+    <string id="9OHGqgjH" text="قرب المنظر للتصويب على الأعداء أو للنظر أبعد." />
+    <string id="9qZw55vR" text="مستوى الصوت الرئيسي." />
+    <string id="9scrSz4i" text="يضبط وضع الرسوميات.{newline}الأداء: تعمل اللعبة بمعدل 60 إطارا في الثانية بدقة ديناميكية وإعدادات جودة أدنى ووحدات أقل في المعارك.{newline}الدقة البصرية: تعمل اللعبة بمعدل 30 إطارا في الثانية بالدقة الأصلية وإعدادات جودة أعلى ووحدات أكثر في المعارك." />
+    <string id="9TrnHXRG" text="الدقة" />
+    <string id="9w4fFMFZ" text="منخفض" />
+    <string id="9xKCz9BE" text="التبديل بين منظور الشخص الأول والثالث." />
+    <string id="9zns14aF" text="اختر طريقة الصد. الوضع التلقائي يعتمد «حسب اتجاه النظر» في اللعب الجماعي." />
+    <string id="a5l0tTLE" text="سجل الأحداث" />
+    <string id="a8MvWaSN" text="فرض المزامنة العمودية في القوائم (كالردهة والمتاع والفرقة والشخصية والمهام وغيرها)" />
+    <string id="Aa2Yokz3" text="Numpad *" />
+    <string id="aAaF9FWC" text="Right Ctrl" />
+    <string id="aAAl11qM" text="التبديل بين تثبيت المنظر على العدو الذي تركز عليه وتحريره. اضغط مطولا لرؤية العرض المفصل." />
+    <string id="aAXqgbDv" text="تعذر إنشاء بيانات الإعدادات. بلغت الحد الأقصى للإعدادات." />
+    <string id="accbLVWL" text="يحدد تقنية تنعيم الحواف." />
+    <string id="AD4phxAT" text="تلقائي (الفردي فقط)" />
+    <string id="advpV8PE" text="عند التفعيل تظهر مؤشرات رايات الجنود الحلفاء دائما، لا عند الضغط على مفتاح إظهار المؤشرات فحسب." />
+    <string id="aGb5H9Ni" text="يكتم مصادر الصوت الواقعة خلف العوائق. مفعل إجباريا في اللعب الجماعي." />
+    <string id="AhrWBKx9" text="جهز الغرض 1" />
+    <string id="aIwUX5EF" text="اضغط {CONSOLE_KEY_NAME} للمتابعة" />
+    <string id="AJFpx99v" text="ضبط التعريض" />
+    <string id="aJxmDbur" text="اضغط مطولا للمغادرة." />
+    <string id="altgamekey" text="Alt" />
+    <string id="aMCChr97" text="تحريك كاميرا الخريطة إلى الأسفل في خريطة الحملة." />
+    <string id="amdYLZ6o" text="نافذة المهام" />
+    <string id="an5aw1wc" text="بعض الخيارات التي غيرتها لن تسري حتى تغادر وتبدأ مهمة جديدة." />
+    <string id="aombIn07" text="اضبط مقدار التعريض." />
+    <string id="ArbT3oZw" text="بديل" />
+    <string id="asrbFBbn" text="قائمة الأوامر" />
+    <string id="asYEb2j7" text="مرتفع جدا (250)" />
+    <string id="au7tXcD1" text="ستيريو" />
+    <string id="aufrcNmq" text="تفاصيل الجسيمات" />
+    <string id="AuwOJ4Oz" text="يلزم إعادة تشغيل المهمة" />
+    <string id="avDb6Y66" text="زر الفأرة الأوسط" />
+    <string id="averageCampaignAI" text="متوسط" />
+    <string id="averageCombatAI" text="متوسط" />
+    <string id="AXnSAaoi" text="تفعيل الأسماء العامة" />
+    <string id="aydCb7WA" text="متوسط" />
+    <string id="ayYYRfPP" text="الإبلاغ عن الضرر الشخصي" />
+    <string id="Az084VJK" text="الدفاع" />
+    <string id="b00385oX" text="فتح الموسوعة من الخريطة" />
+    <string id="b1OtYhnF" text="ترشيح الخامات" />
+    <string id="b7cHW5DS" text="يعرض سجل الدردشة. يبدأ الكتابة في الدردشة العامة في اللعب الجماعي." />
+    <string id="B8aTbaQo" text="اختر المجموعة 4." />
+    <string id="b9rDOY21" text="اختيار الأمر 2" />
+    <string id="bbxpBzPr" text="إغماد السلاح" />
+    <string id="bdJv9dcm" text="تقريب الشخصية" />
+    <string id="BDSEgN41" text="يضبط الإعداد المسبق العام لجودة الرسوميات." />
+    <string id="BDSLNk4Q" text="تدوير الخريطة يسارا" />
+    <string id="bEJsGiBK" text="جودة النباتات" />
+    <string id="BfebVHWv" text="إظهار لوحة النتائج" />
+    <string id="bfis1Rqj" text="تفعيل مؤشرات مواضع الموت التي تبين أين يسقط رفاقك في الفريق." />
+    <string id="bfxMfZrk" text="السماح بخفض دقة العرض للحفاظ على معدل الإطارات المستهدف.{newline}{newline}يستخدم تقنية «الدقة الفائقة فيديليتي إف إكس 1.0» من إيه إم دي{newline}{newline}لا يؤثر في جودة الواجهة" />
+    <string id="BgjaAUNf" text="يضبط جودة الماء. القيمة الأعلى تعني محاكاة أدق للماء." />
+    <string id="BGKHITSN" text="إيقاف اللعبة عند فقدان نافذتها للتركيز." />
+    <string id="bGZeJJAH" text="إمالة الكاميرا يسارا (عكس اتجاه عقارب الساعة)." />
+    <string id="Bl8cKwhL" text="معايرة العرض" />
+    <string id="bmpagYCb" text="جهز ترسك أو بدله بالتالي." />
+    <string id="bOCScBYy" text="معدل إطارات محاكاة الفيزياء الديناميكية" />
+    <string id="BPiWCOco" text="اختيار الأمر 7." />
+    <string id="bqb2K5b1" text="التحرك يمينا" />
+    <string id="bqUsNucg" text="يضبط جودة عرض الجسيمات. القيمة الأعلى تعني جسيمات أوضح." />
+    <string id="bT77aWti" text="تبديل استعمال السلاح" />
+    <string id="bubp5ys1" text="التقاط صورة." />
+    <string id="bvJUmRBd" text="اختر المجموعة 2" />
+    <string id="bW2urPqE" text="اختيار الأمر 6" />
+    <string id="Bw6fZdOh" text="هذا الخيار معطل لأن الدقة الديناميكية مفعلة." />
+    <string id="byOZcjuE" text="لغة الصوت" />
+    <string id="bYwwY9qh" text="Numpad 5" />
+    <string id="c49AY7yF" text="منخفض (128)" />
+    <string id="C7zwur4k" text="Esc" />
+    <string id="cAkgnVr5" text="Num Lock" />
+    <string id="CBwEl28t" text="تفعيل مؤشر موضع الموت" />
+    <string id="CbwmI1JY" text="يفعل عمق الميدان." />
+    <string id="CfjTvLNl" text="إنهاء الدردشة" />
+    <string id="CLpUemXL" text="إيقاف اللعبة عند فقدان التركيز" />
+    <string id="CnhQBgei" text="الأشرعة" />
+    <string id="CNjxn3eB" text="سماعات" />
+    <string id="Co9aqFIB" text="تبديل وضع تتبع الكاميرا" />
+    <string id="cOgmdp9e" text="رفض" />
+    <string id="combatkick" text="ركل / ضرب" />
+    <string id="controlgamekey" text="التحكم" />
+    <string id="Crf6Z1S5" text="Page Up" />
+    <string id="cryvNnsO" text="العناصر المرئية للأوامر التي تظهر أثناء إصدارها في المعارك." />
+    <string id="CsEtp6Az" text="تسمع المجموعة 3" />
+    <string id="CTiemsyh" text="Numpad 3" />
+    <string id="Cvdaadvs" text="مرتفع جدا" />
+    <string id="cvhQOE38" text="إظهار اتجاه الهجوم" />
+    <string id="cWRA5VVr" text="Left Alt" />
+    <string id="D008gyKC" text="اختيار الأمر 1" />
+    <string id="D0Ps9ddi" text="إخفاء الواجهة" />
+    <string id="d5a3QdBR" text="تعذر الوصول إلى مجلد الحفظ." />
+    <string id="d6DkPU2b" text="العام" />
+    <string id="d75b5uSL" text="ثنائي" />
+    <string id="d7YTtqlO" text="الخريطة للأسفل" />
+    <string id="dbkFMtJw" text="تقريب الخريطة" />
+    <string id="DbpgZxxK" text="مسافة كاميرا الشخص الثالث" />
+    <string id="dC1MBjrO" text="يؤثر في حجم ذاكرة بث الخامات المؤقتة. القيمة الأعلى تتطلب ذاكرة فيديو أكبر لكنها تمنح تجربة أكثر سلاسة." />
+    <string id="deletekey" text="Delete" />
+    <string id="Dg0SKmCS" text="وصف سرعة القتال" />
+    <string id="dg6yQU6z" text="إرسال رسالة إلى الفريق" />
+    <string id="DGRmXCg4" text="أيقونات (الفردي فقط)" />
+    <string id="DiK2cKUi" text="جهاز الصوت" />
+    <string id="dkLG4JC4" text="Enter" />
+    <string id="dkYmFAk2" text="تتبع المستوطنات المهاجمة" />
+    <string id="DqFxOjTp" text="دقة الشاشة" />
+    <string id="drbgOAqx" text="تفعيل التقارير عن اكتساب الخبرة." />
+    <string id="drG1OL8d" text="تمرير الفأرة لأعلى" />
+    <string id="DTSHoHbu" text="نافذة المتاع" />
+    <string id="dTyINo1B" text="تثبيت الهدف" />
+    <string id="dV5ar9eP" text="أقصى (1000)" />
+    <string id="Dw58UUua" text="تشتت ما تحت السطح" />
+    <string id="DxgwxziA" text="بدء الدردشة (ثانوي)" />
+    <string id="DYcLYL6E" text="شريط" />
+    <string id="dzR8cr1m" text="نمط الصوت" />
+    <string id="E5xbXlLB" text="يفعل أشعة الشمس." />
+    <string id="ea8kNj32" text="جهاز إخراج الصوت المفضل لديك." />
+    <string id="EaOcWkH3" text="فتح الموسوعة." />
+    <string id="eDRzvYz5" text="تفعيل التتبع التلقائي للمستوطنات حين تهاجم." />
+    <string id="eHb2U0dA" text="إظهار صور رمزية عامة للاعبين. يستبدل هذا الخيار صور جميع اللاعبين الرمزية بصور عامة." />
+    <string id="EkzORIiZ" text="الدردشة العامة." />
+    <string id="EMzCDjIR" text="اختر المجموعة 2." />
+    <string id="EvOLbiqM" text="اختر المجموعة 3" />
+    <string id="evzb1cmP" text="تجهيز الغرض الموجود في خانتك الرابعة." />
+    <string id="eXa0p5uN" text="تعذر إنشاء بيانات الإعدادات." />
+    <string id="exportbuffersetting" text="تصدير تصورات المخازن المؤقتة" />
+    <string id="EyYqpm5b" text="اضبط مضاعف الحركة العمودية لإيماءات الاتجاه مقارنة بالحركة الأفقية. لا يؤثر في حركة الكاميرا." />
+    <string id="F2yX5CXI" text="تعذر إنشاء بيانات الإعدادات. بيانات الحفظ تالفة." />
+    <string id="fBXuMgdm" text="وصف ذكاء الحملة" />
+    <string id="FEDEsbCx" text="تحريك فرقتك إلى الأسفل في خريطة الحملة." />
+    <string id="ffHX9L80" text="Numpad 0" />
+    <string id="fJnqJx8m" text="نافذة الشخصية" />
+    <string id="fldPHfP6" text="يضبط معدل تحديث اللعبة." />
+    <string id="FLLnblfP" text="الإبلاغ عن الخسائر" />
+    <string id="FqvJUBRn" text="أدنى" />
+    <string id="FrCGTRdy" text="النقر المزدوج بالخريطة" />
+    <string id="fsI2wuHa" text="تسمع المجموعة 2" />
+    <string id="fUaihaa7" text="إظهار مؤشرات رايات الجنود الحلفاء دائما" />
+    <string id="FwcM7taa" text="غير طريقة إخراج الصوت إلى الأنسب لإعداد مكبرات الصوت لديك." />
+    <string id="G17kWzwi" text="مرتفع جدا (600)" />
+    <string id="G2e8xucc" text="إن لم تكن الأنماط المربعة ظاهرة داخل الإطارات فجرب تحريك أشرطة التمرير.{newline}اضبط الأشرطة إلى الحد الذي تكاد الأنماط عنده لا تظهر." />
+    <string id="g4Iq82iw" text="فتح دردشة الفريق." />
+    <string id="G8ug5Bwx" text="الدردشة" />
+    <string id="G9oAjFL7" text="أدنى (200)" />
+    <string id="GaZ6W7MD" text="اختيار الأمر 2." />
+    <string id="gCDjIGB6" text="إظهار الدماء" />
+    <string id="Gd2iUUHa" text="يضبط جودة الجسيمات. القيمة الأعلى تعني جسيمات أكثر تفصيلا." />
+    <string id="gIsqhwTs" text="مجال الرؤية الأول" />
+    <string id="Gl2S6WEW" text="يحدد الشاشة التي تعرض عليها نافذة اللعبة." />
+    <string id="Gl7wgtPQ" text="الفرقة للأعلى" />
+    <string id="gn9F3nRk" text="طي/نشر الأشرعة." />
+    <string id="goodCampaignAI" text="جيد" />
+    <string id="goodCombatAI" text="جيد" />
+    <string id="grNuIieh" text="حساسية المؤشر/الكاميرا" />
+    <string id="gu2JU5zq" text="نوع الشعيرة" />
+    <string id="GxHV8b1b" text="Numpad 1" />
+    <string id="gxTsIPaS" text="اختيار الأمر 3." />
+    <string id="gzMIzYTF" text="نافذة سجل اللعبة" />
+    <string id="H1kB8qEb" text="اختيار الأمر 6." />
+    <string id="h6wUbray" text="عدد الجثث" />
+    <string id="haLX0kbG" text="انقر للمتابعة" />
+    <string id="haX0xRHa" text="تسريع الكاميرا" />
+    <string id="HC2sdqca" text="تلميحات الدروس" />
+    <string id="hdbb0Jjp" text="نافذة الموسوعة" />
+    <string id="hdLs35aB" text="منخفض (25)" />
+    <string id="HeCR9aex" text="تفعيل التقارير النصية للصيحات." />
+    <string id="hHxSj7tY" text="اختيار الأمر 3" />
+    <string id="Hiv0420V" text="اختر المجموعة 6." />
+    <string id="Hj1bsSbW" text="فرض VSync بالقوائم" />
+    <string id="hjsLo4ri" text="عرض الأوامر." />
+    <string id="hkiuDcb6" text="اختر المجموعة 5." />
+    <string id="HmgPBPeq" text="دقة سطح المكتب" />
+    <string id="HNTCnUYY" text="نافذة الفرقة" />
+    <string id="homekey" text="Home" />
+    <string id="Hs1CYfbc" text="تجهيز السلاح التالي" />
+    <string id="hS4wYBa8" text="عكس مجموعة الأوامر" />
+    <string id="HsljR1NL" text="تجهيز السلاح 1" />
+    <string id="hUyPaplJ" text="حجم المعركة" />
+    <string id="hwzQGpYa" text="حجب الصوت" />
+    <string id="HxIqxjmk" text="اختيار الجميع" />
+    <string id="hXLUOoaE" text="تفعيل نصوص المسافة للتشكيلات. عند التعطيل يتغير حجم أيقونات التشكيلات للدلالة على المسافة." />
+    <string id="hZEAeoCk" text="تحريك فرقتك إلى اليسار في خريطة الحملة." />
+    <string id="I3eooo5c" text="يضبط جودة التضاريس." />
+    <string id="I3rTzBae" text="تفاصيل الشخصيات" />
+    <string id="i5xbEcE3" text="استئناف الزمن أو إيقافه في خريطة الحملة." />
+    <string id="I9PN1qny" text="Numpad Enter" />
+    <string id="Iam02fhz" text="منخفض (300)" />
+    <string id="IaoVYeZi" text="يفعل التقسيم." />
+    <string id="iazKqdH1" text="إبلاغ الصيحات" />
+    <string id="IcEPmXxM" text="يحدد تقنية الحجب المحيطي." />
+    <string id="ICgda8Is" text="مزدوج لأعلى: اندفاع" />
+    <string id="ID9lG6xg" text="عرض الأوامر" />
+    <string id="igGLkaf6" text="جهز الغرض 2" />
+    <string id="iGi5HsGS" text="Left Shift" />
+    <string id="ihAadMd5" text="فتح الموسوعة على خريطة الحملة" />
+    <string id="IjhCSwNn" text="إبعاد الكاميرا عن شخصيتك في منظور الشخص الثالث." />
+    <string id="IjLcnwpz" text="زيادة تركيز الكاميرا." />
+    <string id="IjRHUbbN" text="التقسيم" />
+    <string id="ikbBAZtA" text="تصدير تصورات المخازن المؤقتة." />
+    <string id="IKjxVh2N" text="ضبابية الحركة" />
+    <string id="ikoUJQyl" text="يفعل مؤثر التوهج." />
+    <string id="iljRgsvP" text="نوع تخطيط الأوامر" />
+    <string id="IOZ4aWVp" text="اختر المجموعة 8" />
+    <string id="iPbtrFzF" text="يفعل تقنية الدقة الفائقة فيديليتي إف إكس من إيه إم دي." />
+    <string id="Irhxad7u" text="جودة الماء" />
+    <string id="iUFgqwkA" text="متوسط (256)" />
+    <string id="iuQk8map" text="صوت التعليق" />
+    <string id="iwO3g6Rz" text="اختر مدى صعوبة الذكاء الاصطناعي في القتال." />
+    <string id="ixHHmobT" text="تفعيل إمكانية تثبيت النظر على الأعداء أثناء استعمال سلاح التحام." />
+    <string id="ixTwtPt0" text="4 موجات" />
+    <string id="IxzTvJH9" text="الصوت في الخلفية" />
+    <string id="IyenJVb1" text="يؤثر في معدل إطارات أخذ عينات الحركة. القيمة الأعلى تتطلب موارد معالج أكثر لكنها تمنح حركة أنعم." />
+    <string id="Iz2vu6xM" text="تمرير الفأرة لأسفل" />
+    <string id="iZAwcZSV" text="تتبع المستوطنة" />
+    <string id="j2g8BSOF" text="الثابتة والديناميكية" />
+    <string id="J2pcA6KR" text="عرض الشخصية" />
+    <string id="j3k8PiPo" text="يفعل العشب القابل للانثناء." />
+    <string id="jaeLYPIG" text="إيقاف الزمن" />
+    <string id="jafcz97A" text="جودة الظلال" />
+    <string id="JAzv5xYY" text="تفعيل التقارير النصية للضرر الموقع." />
+    <string id="jbLwdd6z" text="سماعات رأس" />
+    <string id="JDDANRcS" text="معدل حساسية التقريب" />
+    <string id="jgCb0sga" text="تفعيل الشعيرة للأسلحة بعيدة المدى." />
+    <string id="JKH8aiDE" text="إظهار الشخصيات" />
+    <string id="jkwgSmhl" text="يمكنك التبديل بين أنماط مزج مختلفة تناسب ذوقك." />
+    <string id="JLqe3lrb" text="صعوبة ذكاء القتال" />
+    <string id="JLtTANZg" text="يسارا" />
+    <string id="JmvywkK6" text="الخريطة للأعلى" />
+    <string id="jOGbGqOC" text="تفعيل التصحيح العمودي للتصويب" />
+    <string id="JP1y1i0A" text="تجهيز السلاح 4" />
+    <string id="Js1lhJkk" text="اللغة" />
+    <string id="js6LONvV" text="التحرك إلى الخلف" />
+    <string id="Ju6btXsv" text="التحكم في اتجاه الهجوم" />
+    <string id="JXdwIX8Q" text="اضبط سماكة آثار الأسلحة." />
+    <string id="jy9orOJz" text="العب" />
+    <string id="JZFXI1LK" text="مقياس الواجهة" />
+    <string id="jZs8I1Uq" text="يفعل حبيبات الفيلم." />
+    <string id="JZYQGUF3" text="الضغط المزدوج لأسفل: توقف مفاجئ" />
+    <string id="k4E1gylQ" text="يضبط مقدار مؤثر الحدة." />
+    <string id="k7gJYLLj" text="Numpad 8" />
+    <string id="K80z5onY" text="يحدد بعد الكاميرا في منظور الشخص الثالث." />
+    <string id="kCXjabff" text="يعرض سجل الدردشة. يبدأ الكتابة في دردشة الفريق في اللعب الجماعي." />
+    <string id="ke34iiXU" text="الإبطاء أثناء إصدار الأوامر" />
+    <string id="kG4051e5" text="اختيار الأمر 7" />
+    <string id="KGaaYZi1" text="معدل التحديث" />
+    <string id="Kh8qRccB" text="تراجع." />
+    <string id="KHbdmIfF" text="الثابتة فقط" />
+    <string id="khHVSEiK" text="تحريك كاميرا الخريطة إلى الأعلى في خريطة الحملة." />
+    <string id="KiY5M2uk" text="أنشئت بيانات الحفظ بنجاح." />
+    <string id="KjZas5Xs" text="يحدد بطاقة العرض التي تعمل عليها اللعبة." />
+    <string id="KKNmozPI" text="سهم يسار" />
+    <string id="Kksv0KyL" text="اختر المجموعة 7." />
+    <string id="KL8cGTao" text="دائري" />
+    <string id="KM7uAbL8" text="الضرر الذي تلقاه اللاعب" />
+    <string id="kNpWwJcc" text="عال (500)" />
+    <string id="KO5zuUvN" text="الفعل" />
+    <string id="KShlkb9M" text="تدوير كاميرا الخريطة إلى اليسار." />
+    <string id="KtYtBnvP" text="يضبط حد الإطارات." />
+    <string id="KUGomrhD" text="لا تظهر مجددا" />
+    <string id="KwNTg7BT" text="وضع العرض" />
+    <string id="l4ex8t6l" text="5 موجات" />
+    <string id="l5aKnGy3" text="بدء الدردشة" />
+    <string id="l7Rfaa8f" text="اختر المجموعة 8." />
+    <string id="L8UiZT7R" text="AMD FidelityFX™ Super Resolution" />
+    <string id="L992LXVF" text="تبديل وضع تتبع الكاميرا. التبديل بين «التركيز على اللاعب» و«الكاميرا الحرة»." />
+    <string id="lCucoVwJ" text="ذاكرة الرسوم المقدرة" />
+    <string id="lG7AlfxK" text="تتبع المستوطنة" />
+    <string id="lgOBD6MF" text="تفعيل علامات اتجاه الهجوم." />
+    <string id="lgzmPG6K" text="الانحناء" />
+    <string id="LJZAvH8f" text="جودة الخامات" />
+    <string id="ll2iP8yo" text="استهلاك ذاكرة تتجاوز ما يتوفر لمعالج الرسوميات قد يسبب هبوطا حادا في الأداء ومشكلات في الاستقرار. تابع بحذر." />
+    <string id="Lm5Wj9ty" text="صوت الدردشة الصوتية" />
+    <string id="Lo0bRwYO" text="تعذر إنشاء بيانات الحفظ. بيانات الحفظ تالفة." />
+    <string id="LroTz1rL" text="تفعيل إبطاء اللعبة أثناء إصدار اللاعب للأوامر." />
+    <string id="lsQ1kFLn" text="قائمة تبديل العتاد" />
+    <string id="LsX8rTwl" text="فتح شاشة تطوير الشخصية." />
+    <string id="LTxU2AST" text="يحدد الفاصل الزمني بين عمليات الحفظ التلقائي. القيمة بالدقائق." />
+    <string id="Lu1sjJKR" text="التحجيم الديناميكي للدقة" />
+    <string id="m1PinhQd" text="فتح شاشة الفرقة." />
+    <string id="M1ZFZR5I" text="جودة التضاريس" />
+    <string id="M3bY9bLu" text="تفعيل الرسائل الإعلامية." />
+    <string id="m4Lketfz" text="عكس المحور العمودي للتحكم في الكاميرا. (لا يعمل على خريطة الحملة.)" />
+    <string id="m7B471Hw" text="يضبط جودة الإضاءة." />
+    <string id="m7IunCRL" text="فتح شاشة محرر الراية." />
+    <string id="mBYYRzog" text="الدردشة الصوتية" />
+    <string id="Mf5qVgAv" text="جهز الغرض 3" />
+    <string id="MFbBFDqx" text="تحرك سريع" />
+    <string id="MfsNAPh6" text="يفعل تشتت ما تحت السطح." />
+    <string id="MfunBOxF" text="معايرة مستويات التباين." />
+    <string id="Mja6xKiX" text="نمط عرض الأوامر" />
+    <string id="MkKL3Y4P" text="Numpad 7" />
+    <string id="mkQiThTA" text="أنشئت بيانات الإعدادات بنجاح." />
+    <string id="mLtHlKzD" text="Right Alt" />
+    <string id="mMYoHaaA" text="يحدد سلوك أدوات التحكم في زمن الخريطة عند النقر المزدوج.{newline}الافتراضي: نقرة واحدة للعب العادي، ونقرة مزدوجة للتسريع.{newline}بديل: النقر المزدوج يبدل بين وضعي اللعب العادي والتسريع.{newline}معطل: النقر المزدوج يعمل كالنقرة الواحدة، ويجب تغيير وضع التحكم في الزمن يدويا." />
+    <string id="MNsKxGzK" text="ميزانية بث الخامات" />
+    <string id="MvzBnDkq" text="تبديل التحكم في منجنيق السفينة." />
+    <string id="mWnA4X5D" text="اختيار الأمر 6" />
+    <string id="mWT9b9ZM" text="متوسط (75)" />
+    <string id="Mxnj08mB" text="الفرقة يمينا" />
+    <string id="n23hFPye" text="تغيير وضع المؤشر" />
+    <string id="nbXC9aIe" text="وضع 120 هرتز" />
+    <string id="nD11hOsQ" text="فتح سجل المهام." />
+    <string id="nDjFBDvE" text="يحدد الحد الأقصى لعدد الوحدات في المعارك. القيمة الأعلى تتطلب معالجا ومعالج رسوميات أقوى." />
+    <string id="nLhH8JhZ" text="صوت الدردشة الصوتية." />
+    <string id="NMP6nR8C" text="دي إل إس إس - الأداء" />
+    <string id="NN7DHB1A" text="تسمع المجموعة 1" />
+    <string id="noYzJpKr" text="تبديل التقريب" />
+    <string id="nTEif0m6" text="اختيار السفينة المستهدفة لإصدار الأوامر لها." />
+    <string id="nwdlr4MI" text="رفض التصويت الجاري." />
+    <string id="o0QPZODk" text="الفرقة يسارا" />
+    <string id="o2wElwi5" text="متجانس" />
+    <string id="o9Bk7aLz" text="استفزاز بالنقر، وفتح عجلة الاستفزاز بالضغط المطول." />
+    <string id="O9ed2AWr" text="إنهاء الرسالة إن كان مربع الدردشة نشطا، وإلا فتفعيل مربع الدردشة." />
+    <string id="oc8iXF9Z" text="جودة انعكاسات فضاء الشاشة" />
+    <string id="ocNVbyPJ" text="ملء الشاشة بلا حواف" />
+    <string id="oCtaP2tZ" text="هذا الخيار معطل لأن تقنية دي إل إس إس مفعلة." />
+    <string id="odsVjkbO" text="فتح المتاع." />
+    <string id="oEdTBobd" text="متباين الخواص ضعفان" />
+    <string id="OeJ53VmM" text="معدل الإطارات المستهدف الذي يحافظ عليه إعداد «التحجيم الديناميكي للدقة».{newline}{newline}ننصحك بضبطه على أدنى معدل إطارات ترتاح للعب به. ضبط قيمة مرتفعة أكثر من اللازم سيسبب انخفاضات غير ضرورية في الدقة." />
+    <string id="OgXnrvcA" text="يفعل محاكاة الأقمشة. يستهلك موارد معالج الرسوميات." />
+    <string id="oI1gktYa" text="مستوى صوت المؤثرات الصوتية." />
+    <string id="OiB50fga" text="تحديد بالخريطة" />
+    <string id="oIuCX8KW" text="تجهيز/إلقاء العتاد" />
+    <string id="oMaTg568" text="تقريب الكاميرا من خريطة الحملة." />
+    <string id="Oo7wQbfG" text="زر الفأرة الجانبي الثاني" />
+    <string id="Op68a8dO" text="اختصارات القوائم" />
+    <string id="opGK2hO0" text="يخفي عناصر واجهة المعركة أثناء وجود اللاعب في مهمة." />
+    <string id="otHjiYlN" text="جودة الجسيمات" />
+    <string id="owS8kqZs" text="حدد أولوية ظهور الوحدات.{newline}الافتراضي: تظهر الوحدات وفق ترتيبها في قائمة الفرقة.{newline}مستوى مرتفع: تظهر الوحدات ذات المستوى المرتفع أولا.{newline}مستوى منخفض: تظهر الوحدات ذات المستوى المنخفض أولا.{newline}متجانس: تظهر الوحدات بتجانس بحسب أنواع جنودها لا مستوياتها. يحاول هذا الخيار ملء الصفوف بكل نوع من الوحدات بالنسبة نفسها متجاهلا رتبها.{newline}تنطبق الإعدادات أعلاه على تشكيلة اللاعب الأولى فقط، ولا تؤثر في الذكاء الاصطناعي." />
+    <string id="OYaqdNAI" text="اختيار الأمر 2" />
+    <string id="P4rblFQN" text="تبعيد الخريطة" />
+    <string id="P5x1HU1u" text="تنعيم الحواف" />
+    <string id="P7E3rS3m" text="صوت الموسيقى." />
+    <string id="pa8A2VG3" text="تفعيل الإطار الأحمر حول الشاشة عندما يتلقى اللاعب ضررا." />
+    <string id="PADeKaAu" text="قائمة سياق الخريطة" />
+    <string id="PBzbWfGF" text="تثبيت الهدف" />
+    <string id="PC77pnRB" text="القائد فقط" />
+    <string id="pialOblr" text="أمر الثبات" />
+    <string id="PksJtzwJ" text="Space" />
+    <string id="pnEeRPAk" text="تسمع المجموعة 7" />
+    <string id="pNocZkrx" text="تفعيل مؤثرات تلقي الضرر" />
+    <string id="poorCampaignAI" text="ضعيف" />
+    <string id="poorCombatAI" text="ضعيف" />
+    <string id="pQLVaBuN" text="عكس محور Y للكاميرا" />
+    <string id="pQVSwtfn" text="تقريب الكاميرا من شخصيتك في منظور الشخص الثالث." />
+    <string id="PRsSB9B8" text="التفاعل مع الأسلحة والمطايا والأبواب والناس وغيرها." />
+    <string id="ps103cxD" text="نفذ هجوما بسلاحك." />
+    <string id="psDownDirectionButton" text="زر الأسفل" />
+    <string id="pshodFff" text="ظهور آثار الأسلحة" />
+    <string id="psLeftDirectionButton" text="زر اليسار" />
+    <string id="psLeftStick" text="العصا اليسرى" />
+    <string id="psLeftStickDown" text="اليسرى للأسفل" />
+    <string id="psLeftStickLeft" text="اليسرى لليسار" />
+    <string id="psLeftStickRight" text="اليسرى لليمين" />
+    <string id="psLeftStickUp" text="اليسرى للأعلى" />
+    <string id="psRightDirectionButton" text="زر اليمين" />
+    <string id="psRightStick" text="العصا اليمنى" />
+    <string id="psRightStickDown" text="اليمنى للأسفل" />
+    <string id="psRightStickLeft" text="اليمنى لليسار" />
+    <string id="psRightStickRight" text="اليمنى لليمين" />
+    <string id="psRightStickUp" text="اليمنى للأعلى" />
+    <string id="psUpDirectionButton" text="زر الأعلى" />
+    <string id="PvNGaexX" text="اضغط مطولا لإظهار علامات الأشخاص المهمين والأماكن ولوحات الأسماء وغيرها." />
+    <string id="py0auN0A" text="{ESTIMATED} MB / {TOTAL} MB" />
+    <string id="QaMie1KY" text="الالتحام فقط" />
+    <string id="QBzjt1c4" text="المفتاح الإضافي 1" />
+    <string id="QcNaK9xX" text="جودة أخذ عينات الحركة" />
+    <string id="qDhDbZKh" text="تتبع المستوطنة التي يحوم فوقها المؤشر حاليا" />
+    <string id="qDVoGsb9" text="اضغط مطولا لإصدار الأوامر بذراع التحكم." />
+    <string id="QfsXhxOI" text="فائق (800)" />
+    <string id="qggjceRq" text="إخراج الصوت" />
+    <string id="qIRQRIQD" text="فتح الأسطول." />
+    <string id="QiYy3Ja4" text="اختيار أمر العودة" />
+    <string id="QKy9a176" text="انزلاق يسارا" />
+    <string id="qmplQd0Q" text="ثلاثي" />
+    <string id="qNPmVDmU" text="يحدد طريقة دي إل إس إس من إنفيديا إن كانت متاحة." />
+    <string id="QObLf5jh" text="تحديد بالخريطة" />
+    <string id="qOcw1xap" text="Page Down" />
+    <string id="QoGjzEwI" text="للخلف" />
+    <string id="Qp3i4PrW" text="تلفاز" />
+    <string id="QpUkFQnj" text="يثبت معدل الإطارات على 40 هرتز في وضع الدقة البصرية ويحرره في وضع الأداء." />
+    <string id="qR4S6PeD" text="DLSS جودة" />
+    <string id="QsdUafoH" text="اختيار الأمر 5" />
+    <string id="qsrqjK0B" text="يحدد مستوى تفاصيل عناصر البيئة." />
+    <string id="qtgBKzY8" text="يحدد عدد الجثث الظاهرة." />
+    <string id="qvaJYO9c" text="متباين 16X" />
+    <string id="qW1FWX0C" text="سهم أسفل" />
+    <string id="r4wEESkT" text="تفعيل سجل الأحداث في خريطة الحملة والمهام." />
+    <string id="r5onpWZW" text="دائما" />
+    <string id="R9cQCadq" text="اختر طريقة تنفيذ الهجمات." />
+    <string id="r9tGsO4Z" text="يلزم إعادة تشغيل اللعبة" />
+    <string id="RaijrIxP" text="التفاعل" />
+    <string id="Rh7aDJ3n" text="نافذة الراية" />
+    <string id="rHeu8Ndg" text="فتح توليد الوجه." />
+    <string id="Rhl5E2ut" text="يحدد نوع الظلال." />
+    <string id="RhUd5Y2T" text="قبول التصويت الجاري." />
+    <string id="ro0NhUnJ" text="اضبط مجال الرؤية لكاميرا الشخص الأول." />
+    <string id="roJLc9oH" text="نصف" />
+    <string id="rP058aIm" text="جهز غرض الخانة الأولى." />
+    <string id="rs0wImmD" text="تعذر إنشاء بيانات الحفظ." />
+    <string id="rS6nO0wb" text="التظليل الطرفي" />
+    <string id="RSmsn6mb" text="استئناف/إيقاف الزمن" />
+    <string id="RX76Kfa8" text="تبديل الكاميرا" />
+    <string id="rXftSOjn" text="تدوير الخريطة يمينا" />
+    <string id="rYCYUZu5" text="تسمع المجموعة 5" />
+    <string id="RZ1x41t2" text="تفعيل رسائل الدردشة الصوتية الواردة من لاعبي فريقك." />
+    <string id="s4r1xdg0" text="تسمع المجموعة 6" />
+    <string id="s533kEjf" text="الموسيقى" />
+    <string id="s7yWjpeB" text="بطاقة العرض" />
+    <string id="saDoGzvp" text="ثبت محتوى جديد!" />
+    <string id="sAoWNAwZ" text="نافذة" />
+    <string id="sbUBtOTb" text="الإبلاغ عن الضرر" />
+    <string id="sCjtEbTF" text="أزيلت هذه الوحدات البرمجية من اللعبة:" />
+    <string id="SEucYSln" text="Numpad 2" />
+    <string id="ShDZ4GgG" text="تجهيز السلاح 3" />
+    <string id="sIayThg0" text="إظهار نصوص مسافة التشكيلات" />
+    <string id="sPqkglTv" text="إخفاء واجهة المعركة" />
+    <string id="sQCP8t0U" text="انتظار" />
+    <string id="StaoHYba" text="تسمع المجموعة 4" />
+    <string id="sTlHHQPs" text="يجب إعادة تشغيل بانرلورد ليسري هذا الإعداد" />
+    <string id="SuYh3GtG" text="تبديل وضع السلاح" />
+    <string id="SWDHaFCK" text="اختيار الأمر 4" />
+    <string id="SWk141EO" text="أغمد سلاحك المجهز." />
+    <string id="sxIWNefq" text="القديم" />
+    <string id="t0vgSn7D" text="المجموعة التالية" />
+    <string id="T3Ex0K1p" text="End" />
+    <string id="T6IJg6wq" text="وضع تتبع كاميرا الخريطة" />
+    <string id="TbCbHxeF" text="تبديل اختيار المجموعات" />
+    <string id="tbwhjsqS" text="زر الفأرة الأيمن" />
+    <string id="Tdf5AbRp" text="فتح شاشة العشيرة." />
+    <string id="TEuOMadV" text="Tab" />
+    <string id="tFZspabL" text="الانتقال إلى التبويب السابق" />
+    <string id="TgIAHPHs" text="اختيار الأمر 4" />
+    <string id="tifiQGTa" text="فتح شاشة المملكة." />
+    <string id="TIYrYxpr" text="اختر المجموعة 5" />
+    <string id="tkCbjgfx" text="Numpad -" />
+    <string id="TlpNyR2U" text="منخفض" />
+    <string id="tlR1jGNH" text="قائمة الإيقاف" />
+    <string id="TOebahlA" text="تسريع الزمن على الخريطة" />
+    <string id="toHFqO2G" text="اختيار الأمر 5." />
+    <string id="TRmaxjal" text="تفعيل التصحيح العمودي للتصويب في منظور الشخص الثالث." />
+    <string id="tsPjK1Ke" text="مفعل" />
+    <string id="ttCcMbwO" text="سهم أعلى" />
+    <string id="TtWjblNo" text="تبديل الإظهار" />
+    <string id="TUWeNFOv" text="لقطة شاشة" />
+    <string id="TvGJqPGp" text="تفعيل التقارير عن القتلى والمغشي عليهم." />
+    <string id="tw5Wxv3b" text="Numpad ." />
+    <string id="TWbbfaUu" text="تحريك كاميرا الخريطة إلى اليمين في خريطة الحملة." />
+    <string id="TybJcG0A" text="أدنى (64)" />
+    <string id="tZGftbOD" text="اضغط للتحدث" />
+    <string id="TzpULeDH" text="اختيار أمر العودة." />
+    <string id="u2dQaVY2" text="جهز غرض الخانة الثالثة." />
+    <string id="U58amXO0" text="اضغط مطولا لإظهار قائمة تبديل العتاد." />
+    <string id="U5xKAHGi" text="التوهج" />
+    <string id="u6QCWQvu" text="رباعي" />
+    <string id="u7FkCtRN" text="تسمع المجموعة 0" />
+    <string id="U8NaF1bo" text="معايرة" />
+    <string id="Uaae1eBV" text="مزدوج يمين: انعطاف يمينا" />
+    <string id="UboDNGJw" text="اختر المجموعة 7" />
+    <string id="Uc1n5MRj" text="NVIDIA DLSS" />
+    <string id="UFHqkvah" text="العشب التفاعلي" />
+    <string id="uGEcLaqw" text="إمالة الكاميرا يمينا" />
+    <string id="UItoMdHh" text="تعذر إنشاء بيانات الإعدادات. لا توجد مساحة كافية." />
+    <string id="UixNc11t" text="صد الهجمات بسلاحك أو ترسك." />
+    <string id="UNmUcizM" text="اختيار الأمر 3" />
+    <string id="Uojm77jP" text="جودة الإضاءة" />
+    <string id="UoxjMhfJ" text="اختيار الأمر 1" />
+    <string id="UqB9zKfE" text="تجهيز السلاح الأساسي" />
+    <string id="uQfDuGem" text="تبعيد الشخصية" />
+    <string id="urbLiiQJ" text="ضبط التعريض" />
+    <string id="uSGPBRFS" text="تقريب" />
+    <string id="UtSpnjeS" text="تغيير كاميرا السفينة" />
+    <string id="UTU6yVsp" text="استئناف الزمن في خريطة الحملة." />
+    <string id="uUHUfeQr" text="اختر المجموعة 6" />
+    <string id="UwJIMaRi" text="جودة المظللات" />
+    <string id="UwuYCgIU" text="تنبيه" />
+    <string id="v2me5eP1" text="التظليل الطرفي." />
+    <string id="V5ltCcw0" text="عال (125)" />
+    <string id="v8GIxASM" text="V-Sync" />
+    <string id="VasVb9DK" text="جهز سلاحك أو بدله بالتالي." />
+    <string id="VdGuZAoK" text="إخفاء واجهة المستخدم." />
+    <string id="Ve99pCSo" text="محاكاة الأقمشة" />
+    <string id="VE9TavSl" text="يضبط جودة الملصقات." />
+    <string id="Vea6bRUO" text="تفعيل عناصر الواجهة التي تعرض ضرر اللاعبين وخسائرهم في أسفل منتصف الشاشة." />
+    <string id="vJ41v8zh" text="عتامة رايات الجنود الحلفاء" />
+    <string id="vJDxgaOZ" text="تختلف إصدارات هذه الوحدات البرمجية:" />
+    <string id="VLxclitg" text="سجل الدردشة" />
+    <string id="vN8ClsDX" text="يضبط معدل إطارات محاكاة الفيزياء الديناميكية. القيمة الأعلى تتطلب موارد معالج أكثر لكنها تمنح محاكاة فيزيائية أنعم." />
+    <string id="vOanWRQi" text="اختيار الأمر 1." />
+    <string id="vOVdr24b" text="اختيار الأمر 4." />
+    <string id="vT3yIxmO" text="Numpad 4" />
+    <string id="vvKU6wTA" text="صوت التعليق." />
+    <string id="vXvmeGhm" text="نوع الظلال" />
+    <string id="VzSerzva" text="Right Shift" />
+    <string id="W3NRW1d4" text="اختر تخطيط الأوامر (أي فئات الأوامر ومفاتيحها){newline}الافتراضي: تخطيط الأوامر الافتراضي.{newline}القديم: تخطيط الأوامر المستخدم في الإصدارات السابقة من اللعبة." />
+    <string id="w4l8xA2Q" text="الخريطة يسارا" />
+    <string id="waNCurZY" text="يفعل ضبابية الحركة." />
+    <string id="wb84GjZw" text="ترشيح الظلال" />
+    <string id="WBVMg0bd" text="يحدد تقنية ترشيح الخامات. القيمة الأعلى تعني خامات أكثر تفصيلا وحدة." />
+    <string id="wg5YeO4k" text="خريطة الحملة" />
+    <string id="wGa1SUop" text="تجهيز الغرض الموجود في خانتك الثانية." />
+    <string id="whn4v32E" text="يضبط دقة الظلال." />
+    <string id="WiBlu6mE" text="اختيار الأمر 9" />
+    <string id="wJWICbOg" text="لغة اللعبة المفضلة لديك." />
+    <string id="WldVAZhy" text="يحدد مستوى تفاصيل نماذج الشخصيات." />
+    <string id="WMmGH9yp" text="إبعاد الكاميرا عن خريطة الحملة." />
+    <string id="WOubRnjm" text="الإبلاغ عن الخبرة" />
+    <string id="WP4bYHK2" text="تصويتات" />
+    <string id="WP6GEbYa" text="إبقاء أصوات اللعبة حين تفقد التركيز." />
+    <string id="WVpVmbzC" text="هذه الوحدات البرمجية جديدة في اللعبة:" />
+    <string id="WvwLb4KA" text="تبديل التحكم في المنجنيق" />
+    <string id="wWDHH5FK" text="عمق الميدان" />
+    <string id="Wx3dk7g1" text="أمر الطاقم بالتجديف أو الانطلاق." />
+    <string id="WyI6xHlc" text="أتريد العودة إلى القائمة الرئيسية الآن؟ (ستفقد تقدمك الحالي!)" />
+    <string id="wYicqUa9" text="زمن عادي" />
+    <string id="X1nFnomy" text="متوسط (400)" />
+    <string id="X2CbgcZ9" text="حسب اتجاه النظر" />
+    <string id="x7kYOUfi" text="المؤثرات" />
+    <string id="XCB1SGxZ" text="بدء اختبار الأداء" />
+    <string id="xikMYwty" text="دي إل إس إس - الأداء الفائق" />
+    <string id="xJpOH8DU" text="فتح الموسوعة" />
+    <string id="XldS0fkN" text="تغيير وضع تتبع الكاميرا" />
+    <string id="xlxTJuJ9" text="اختيار الجميع." />
+    <string id="xMoqTFkZ" text="حسب عكس اتجاه النظر" />
+    <string id="XnhBdHnS" text="محيطي" />
+    <string id="xNprkuJl" text="إلقاء السلاح" />
+    <string id="xnulLUFX" text="احفظ لعبتك سريعا باختصار." />
+    <string id="XrUGC7H4" text="Backspace" />
+    <string id="XtiGbj0W" text="إظهار المؤشر" />
+    <string id="xuOz73hl" text="اختر إن كانت الدماء تظهر في المعارك." />
+    <string id="xZ84ujuu" text="عدد الأصوات التي يمكن تشغيلها في آن واحد. القيم الأدنى تخفض استهلاك المعالج، والأعلى تمنح أجواء أفضل." />
+    <string id="y7dx24ih" text="تدوير الكاميرا مع تغيير اتجاهك على الحصان في منظور الشخص الأول." />
+    <string id="YAHs7wBa" text="اختيار الأمر 8" />
+    <string id="YBJlSRuV" text="يضبط جودة انعكاسات فضاء الشاشة. القيمة الأعلى تعني انعكاسات أكثر تفصيلا." />
+    <string id="YDccwh2x" text="الصوت العام" />
+    <string id="yDr2HCFR" text="التحويل إلى وضع الرؤية الدائرية الكاملة حول شخصيتك." />
+    <string id="yfMN8wWN" text="متباين 4X" />
+    <string id="Yg2jHH1M" text="Numpad /" />
+    <string id="YirOUaIV" text="إنقاص تركيز الكاميرا." />
+    <string id="yLCSTuBw" text="يضبط دقة اللعبة. الدقة الأعلى تتطلب بطاقة عرض أقوى." />
+    <string id="Yn8bh0qT" text="تجهيز الترس التالي" />
+    <string id="yruQv3th" text="3 موجات" />
+    <string id="YT6ljA5V" text="الخريطة للأمام" />
+    <string id="YTXLLaEN" text="مرتفع" />
+    <string id="yV64UCaW" text="تقريب" />
+    <string id="yZvw7EQb" text="انعكاسات فضاء الشاشة" />
+    <string id="z5Kbb4pC" text="DLSS متوازن" />
+    <string id="z6ezjlkX" text="Shift" />
+    <string id="z7QqUGlm" text="تبديل التجديف/الانطلاق بحرية" />
+    <string id="z8XjxODK" text="التحويل إلى الاستعمال البديل للسلاح: التحام أو رمي، بيد واحدة أو بيدين." />
+    <string id="ZaaPPemL" text="اختيار الأمر 8" />
+    <string id="ZeIsxhk4" text="يحدد تقنية ترشيح الظلال." />
+    <string id="Zgs47DHB" text="Caps Lock" />
+    <string id="ZIKuUbUG" text="يحدد عدد محاكاة الأجساد المتهاوية في آن واحد." />
+    <string id="ZKg3DqbQ" text="يحدد درجة عتامة الرايات الظاهرة فوق الجنود الحلفاء." />
+    <string id="ZlcrmFvl" text="التبويب التالي" />
+    <string id="znSZmZvV" text="الخريطة يمينا" />
+    <string id="Zo2ngsUk" text="توليد الوجه" />
+    <string id="ZoDugJHP" text="اختيار المجموعة السابقة" />
+    <string id="zofULNb8" text="تجهيز السلاح الثانوي" />
+    <string id="ZOUxmamu" text="اضبط حساسية حركة المؤشر والتحكم في الكاميرا." />
+    <string id="ZP1tLaa1" text="Numpad 9" />
+    <string id="ZtDJrNz9" text="حبيبات" />
+    <string id="ZtxvyzjY" text="قنوات الصوت" />
+    <string id="ZUGXXsGj" text="عدد موجات التعزيزات" />
+    <string id="zvD48rVQ" text="حفظ سريع" />
+    <string id="ZvjfAm7H" text="تعذر إنشاء بيانات الحفظ. لا توجد مساحة كافية." />
+    <string id="ZVLr4CMO" text="زر الفأرة الجانبي الأول" />
+    <string id="ZvtKqPt3" text="مزدوج يسار: انعطاف يسارا" />
+    <string id="zwL5NFAr" text="Insert" />
+    <string id="ZX8TLWzd" text="تقنية دي إل إس إس غير متاحة لهذا النظام." />
+    <string id="zxMOqlhs" text="هجوم" />
+    <string id="zXUB15lX" text="FPS المستهدف للدقة المتغيرة" />
+    <string id="zyR3jbj2" text="كاميرا أسرع" />
+    <string id="zzonsjpL" text="عال (512)" />
+  </strings>
+</base>

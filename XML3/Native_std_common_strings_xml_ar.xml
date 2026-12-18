@@ -1,0 +1,1867 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="028iCb8B" text="جيثيا" />
+    <string id="02c5bQSM" text="تجاهل" />
+    <string id="03mPaWum" text="المملكة" />
+    <string id="05w8Tl7n" text="سهوب" />
+    <string id="08aYzc2F" text="شيخ القرية" />
+    <string id="09gOOa0h" text="جوال" />
+    <string id="0a6Vz7wi" text="صدرية جلدية" />
+    <string id="0B27RrYJ" text="باتانيا" />
+    <string id="0cQ3jk43" text="زيت الحيتان{@Plural}براميل من زيت الحيتان{\@}" />
+    <string id="0CQgia2a" text="كولهارن" />
+    <string id="0cZmKO76" text="تعد المدينة المعروفة اليوم باسم شاراس، بحسب الرواية المتوارثة، أولى مستعمرات الكالراديين على شواطئ قارتهم الجديدة. وفي ذروة مجد الإمبراطورية، حين انتقلت العاصمة شمالا إلى بارافينوس، بقيت شاراسيا مركزا رئيسيا للملاحة والتجارة، فيما شيد أرستقراطيو الإمبراطورية منازلهم الصيفية على الشواطئ الدافئة للخليج المجاور، وجابوا بقوارب اللهو حول جزره. ولما جاء الفلانديون سقطت شاراس في قبضة آل دي كورتين القساة، وصارت ثروتها وقودا لمطامعهم." />
+    <string id="0DMM0agr" text="نفوذ الرماة" />
+    <string id="0e17RZrZ" text="قوس فولاذي" />
+    <string id="0hHaefoK" text="ديفا" />
+    <string id="0HTNYQz2" text="تبديل" />
+    <string id="0oGz5rVx" text="الشرف" />
+    <string id="0OrIliBh" text="خنزير بري" />
+    <string id="0rBsbw1T" text="بلا أثر" />
+    <string id="0SpLcthg" text="هراوة جبلية مسننة" />
+    <string id="0SsLGsXk" text="رداء طويل مبطن" />
+    <string id="0xC75dN6" text="فرقة عدوة" />
+    <string id="0XEaaoah" text="روزازيا" />
+    <string id="11KckWau" text="ميتارا" />
+    <string id="1bdDdwub" text="خوذة أنفية فوق زرد" />
+    <string id="1Bm1Wk1v" text="المشاة" />
+    <string id="1BXuUR3s" text="غامبيسون طويل للمشاة" />
+    <string id="1cKxsHSh" text="بينتون" />
+    <string id="1CPdu9K0" text="حجر" />
+    <string id="1cYka5tR" text="معطف فرو بلا أكمام" />
+    <string id="1GpTOIqU" text="خوذة قدرية فوق قلنسوة مبطنة" />
+    <string id="1ImuW3My" text="كانت قياز يوما جمهورية تجارية تهيمن على التجارة بين المحيط الغربي والبحر البيراسي، وكان أهلها يتكلمون اللسان الكاني الذي يكاد ينقرض اليوم، وهو قريب من النحساوي. لكن هيمنة الإمبراطورية خنقت تجارتها رويدا، واستولى على الحكم فيها مرتزقة من النحسة. وظلت تخضع للإمبراطورية حينا بعد حين، أما اليوم فهي من أثمن ممتلكات بني حليان، إحدى كبرى عشائر سلطنة الأسراي." />
+    <string id="1IpNoNL4" text="انطلاق" />
+    <string id="1JlzQIXE" text="معطل" />
+    <string id="1jqxlEkT" text="توابل{@Plural}أكياس توابل{\@}" />
+    <string id="1r0tDsrR" text="هجوم!" />
+    <string id="1sbJQR4H" text="النهابون" />
+    <string id="1sJcKkVP" text="حراسة" />
+    <string id="1zFYpSSY" text="قلنسوة فولاذية مزخرفة مهدبة بواقيات للخدين" />
+    <string id="20moIxs1" text="خوذة قدرية فوق قلنسوة" />
+    <string id="22a9fyiQ" text="الأب" />
+    <string id="275LD0Gh" text="عامل متجر" />
+    <string id="2AcfBbCR" text="سترة عسكرية" />
+    <string id="2awf1tei" text="ضريبة" />
+    <string id="2Bh8DS8S" text="سيغا" />
+    <string id="2bHoiaoe" text="ضرر أكبر ضد الجنود الراكبين" />
+    <string id="2cSOn9qb" text="غامبيسون فوق درع زرد" />
+    <string id="2fYYfHUI" text="مارتيرا" />
+    <string id="2g2FhKb5" text="وداعا." />
+    <string id="2I2uKJlw" text="الرحمة" />
+    <string id="2iDtlgM0" text="خوذة أمير حرب مغلقة" />
+    <string id="2m1kWsao" text="خوذة جلدية مرصعة فوق جلد رقيق" />
+    <string id="2MdVVkVL" text="قبعة قدرية فوق قلنسوة مبطنة" />
+    <string id="2N0ZP2GB" text="خوذة بعمامة وقلنسوة" />
+    <string id="2NR2E663" text="بستان نخيل" />
+    <string id="2OJEyP0d" text="داسيس" />
+    <string id="2OqAomZy" text="أوراغور" />
+    <string id="2oy7atk6" text="لوندانا" />
+    <string id="2qisE5ys" text="خوذة قدرية فوق قبعة مبطنة" />
+    <string id="2wclahIJ" text="الرمي" />
+    <string id="2XEbqNQz" text="قفازات إمبراطورية مزخرفة" />
+    <string id="2YYRyrOO" text="انصراف..." />
+    <string id="2ZarUUbw" text="{KILLERPLAYERNAME} قتل {KILLEDPLAYERNAME}!" />
+    <string id="2zcrC0h1" text="اللعب" />
+    <string id="35IHscBa" text="العدو" />
+    <string id="3aOIY6wl" text="منجم ملح" />
+    <string id="3bqwOJ8z" text="قبعة فرو مقلوبة" />
+    <string id="3CpNUnVl" text="إلغاء" />
+    <string id="3DV3GoHb" text="طاقية مدببة بزرد" />
+    <string id="3eb3ZyiU" text="قوس فاخر" />
+    <string id="3Gb7tKgJ" text="{LEFT} و{RIGHT}" />
+    <string id="3iq3rOh8" text="خوذة قدرية فوق قلنسوة تسليح" />
+    <string id="3lauB1HH" text="صدرية صفائحية برونزية فوق غامبيسون" />
+    <string id="3o9AO00M" text="الخادم ممتلئ." />
+    <string id="3PzgpFGq" text="محايد" />
+    <string id="3RBVn5yi" text="زوروس" />
+    <string id="3sRdGQou" text="انصراف" />
+    <string id="3syV6ymi" text="كليل" />
+    <string id="3UxfT9Bu" text="قبعة جلدية ملفوفة" />
+    <string id="3VosbFR0" text="بطل فلاندي" />
+    <string id="3Y5dudW9" text="ألدا" />
+    <string id="3Yax10rQ" text="لعل في تلك الأساطير شيئا من الحق، فقد أحسنت صنعا لنفسي، وجعلت سيدي ثريا جدا. يقضي القانون الإمبراطوري الآن بأنه لا يجوز للرجال أن يقتلوا في الساحة، لكن أحدا لا يتطفل على ما يجري في مجالس لهو الأثرياء الخاصة، ولا بد أن أكثر من عشرين من رفاقي العبيد قد ذاقوا نصلي في صدورهم." />
+    <string id="3Z91Nxbf" text="خوذة شبكية بجلد" />
+    <string id="45kZUyjh" text="الزيتون{@Plural}براميل من الزيتون{\@}" />
+    <string id="46orXtt0" text="ثياب الغابات" />
+    <string id="4AfHO0BA" text="درع فرو مرصع بلا أكمام" />
+    <string id="4B2i8oxo" text="معطف بحزام مرايا" />
+    <string id="4BfbPgkY" text="قلنسوة أنفية فوق قبعة مبطنة" />
+    <string id="4C4WiTb2" text="فارياغ" />
+    <string id="4cHMe6H2" text="قميص زرد مزخرف" />
+    <string id="4cU98rkg" text="الصهر" />
+    <string id="4Dd2xgPm" text="الوزن" />
+    <string id="4eOHPops" text="درع حرشفي خشن" />
+    <string id="4gOGGbeQ" text="معركة مخصصة" />
+    <string id="4HcrY0S2" text="قفازات جلدية بحواف من الفرو" />
+    <string id="4IuXGSdc" text="متانة الأسوار" />
+    <string id="4kvKQuXM" text="جلود{@Plural}أحمال جلود{\@}" />
+    <string id="4KYF5iCd" text="سترة جلدية مطبقة" />
+    <string id="4lEEqyCg" text="جاكوريوس" />
+    <string id="4MwHbMFs" text="كارفيد" />
+    <string id="4n6n3KL7" text="غطاء رأس صحراوي" />
+    <string id="4pqIsPhp" text="معطف قصير مبطن" />
+    <string id="4PrfimcK" text="الوسام" />
+    <string id="4Skg9QhO" text="منجنيق ثقالي" />
+    <string id="4UNOQQRa" text="المدينة التي يعرفها الخوزايت باسم أكالات، أي «القلعة البيضاء»، بناها الباديشاه هوشتار المرهوب في إحدى محاولاته المتكررة لغزو ديفسيغ. ولعقود ظلت الشعلة المقدسة المتقدة فوق قلعتها رمزا لسيادته على القبائل هنا. لكن مملكة الباديشاه، شأنها شأن الإمبراطورية، صارت في موقف الدفاع وانكفأت شرقا. واليوم ترفرف رايات الخان من ذيول الخيل في مكانها." />
+    <string id="4wdgiTta" text="منجل" />
+    <string id="4YfjgtO2" text="التبرع بالجنود" />
+    <string id="4YTJJaTG" text="سيف منحن ثقيل" />
+    <string id="4YxbZlbi" text="أحذية ملفوفة" />
+    <string id="51EcVnzd" text="خوذة بقناع فوق قلنسوة مربوطة" />
+    <string id="564PHXk3" text="عدة جلدية مزخرفة" />
+    <string id="5ac8Boz1" text="ألواح{@Plural}أحمال ألواح{\@}" />
+    <string id="5c4cHL9Z" text="تاج المعركة الخوزايتي" />
+    <string id="5DSafcSC" text="كونانه" />
+    <string id="5EiKEdi5" text="دوريون" />
+    <string id="5eTb2xr7" text="سانيون" />
+    <string id="5j6mIuu1" text="ماذا؟ لا أفهم." />
+    <string id="5k4dxUEJ" text="الجنود" />
+    <string id="5LpufKs7" text="اتبعوني" />
+    <string id="5MH4xtlD" text="غونار" />
+    <string id="5n4rWI9T" text="خوذة مسننة بقناع للوجه" />
+    <string id="5nEh20ju" text="فاسيلوبس" />
+    <string id="5rj7xQE4" text="قوس" />
+    <string id="5siAbi69" text="مو توريري" />
+    <string id="5sMBbn7y" text="جار الحساب" />
+    <string id="5SpYVtie" text="روتاي حصن جبلي بالايكي قديم يقبع في ظل صخرة البازلت العظيمة لجبل إريثريس، وكان يعرف قديما باسم روتاش. سقط في يد الإمبراطورية بعد لاغيتا بقليل. فلما سمع زعيم البالايكيين هنا بما حل بجاره، ذبح دزينة من مواطني الإمبراطورية الذين كانوا في حمايته. فقاد القائد سارابيوس، غريب الأطوار طويل الشعر، الحملة التأديبية التي استولت على روتاش وأحرقتها حتى سوتها بالأرض. ويروى أنه قال بعدها: «لاغيتا أخذناها غدرا ولكن بقليل من الدماء. وروتاش أخذناها بشرف، وبدماء غزيرة. وكلتاهما ستذكران وصمة على اسمنا. فالمنتصر يحمل اللوم دائما، لكنه يحتفظ بالذهب»." />
+    <string id="5tbWdY1j" text="الصورة" />
+    <string id="5Unqsx3N" text="تأكيد" />
+    <string id="5VzWRMTn" text="أرتيميندروس" />
+    <string id="5Xoilj6r" text="صيحة" />
+    <string id="5yFy4U4i" text="مورينون" />
+    <string id="66Mzk0NZ" text="أجمة" />
+    <string id="6bx9IhpD" text="الترقيات" />
+    <string id="6CMYwYai" text="عباءة مسودة" />
+    <string id="6Db7aDbF" text="سهام القذافة" />
+    <string id="6Dk7LClc" text="عمامة فاخرة فوق خوذة" />
+    <string id="6fA31IxF" text="صدرية زرد ثقيلة" />
+    <string id="6GSXsdeX" text="السرعة" />
+    <string id="6hwZwODh" text="نصل رمحي" />
+    <string id="6LMiTKZz" text="لامينون" />
+    <string id="6n44BIll" text="طاقية مدببة فوق قلنسوة مربوطة" />
+    <string id="6nQR7yYF" text="ابدأ" />
+    <string id="6vtmYjTW" text="يولانا" />
+    <string id="6wZUG0ev" text="البوابة" />
+    <string id="6XxiMU52" text="صدرية جلدية فوق زرد" />
+    <string id="79ElOr2x" text="تاجر خيول" />
+    <string id="7b8Cwogx" text="أكيتون" />
+    <string id="7D3jvAfS" text="قبعة جلد" />
+    <string id="7dAy51ln" text="قلنسوة حديد فوق قلنسوة" />
+    <string id="7EAEIUIY" text="زرد حلقي ثقيل" />
+    <string id="7HbspP6x" text="درع حرشفي مزخرف للفيالق" />
+    <string id="7k9izAvC" text="سكولدربرودا" />
+    <string id="7LmUe8fQ" text="مينافليون" />
+    <string id="7MkoLtWC" text="فأس" />
+    <string id="7Q8ufo5X" text="سفن" />
+    <string id="7qySRF2T" text="البنق" />
+    <string id="7UkzXWTQ" text="أوساريوس" />
+    <string id="7XTkTi9B" text="{PLAYER_LITTLE_SISTER.NAME} هي الأخت الصغرى ل{PLAYER.LINK}." />
+    <string id="7Xynf4IA" text="درع اليدين" />
+    <string id="7yaDnyKb" text="لا يوجد أثر إضافي للميزات." />
+    <string id="7zCPG8TR" text="خطاف" />
+    <string id="8ba4tpRU" text="جوال" />
+    <string id="8dDNWHR4" text="الملاذ" />
+    <string id="8hDoWBIa" text="قميص عامي" />
+    <string id="8HMyTKF6" text="الفلانديون" />
+    <string id="8nNLS96w" text="ترس بيضوي مقوى" />
+    <string id="8nObGQqW" text="رومفايا" />
+    <string id="8OIwHZF1" text="مخبأ" />
+    <string id="8OkPHu4f" text="لا" />
+    <string id="8SNS2wF9" text="عمامة" />
+    <string id="8tHbqjmB" text="قلنسوة فرو مدببة" />
+    <string id="8uBew3nD" text="واقيات ساعد مرصعة" />
+    <string id="8UBfIenN" text="عادي" />
+    <string id="8ZNOgT8Z" text="{BONUS_AMOUNT}% ضرر التحام لجنود تشكيلتك." />
+    <string id="915frsPd" text="كورينا" />
+    <string id="927d3urB" text="ترس بيضوي خشبي" />
+    <string id="9aboazgu" text="صف" />
+    <string id="9aehD627" text="سترة فاخرة" />
+    <string id="9BENgwRK" text="خوذة قدرية فوق قماش" />
+    <string id="9cDw6vPF" text="كادومينوس" />
+    <string id="9cHyHQ7a" text="جزمة صفائحية" />
+    <string id="9CnRKZOb" text="لقي {KILLEDPLAYERNAME} حتفه!" />
+    <string id="9Eyd2qGo" text="جزمة شمواه مقواة" />
+    <string id="9FgxK9se" text="خوذة طويلة" />
+    <string id="9jSxo790" text="واقعي" />
+    <string id="9pgOGq7X" text="السجل" />
+    <string id="9RZLSV3E" text="{BONUS_AMOUNT}% ضرر لجنود الالتحام في تشكيلتك ضد الفرسان." />
+    <string id="9sokmYMZ" text="بادموس" />
+    <string id="9TGLirQf" text="دائرة" />
+    <string id="9xyXdX4I" text="ثاروس" />
+    <string id="9ZyXl25X" text="ثانية" />
+    <string id="a0MVffcN" text="زقاق" />
+    <string id="a1BGHdaU" text="لفائف ذراع واقية" />
+    <string id="A1zFbFta" text="ترس طائري مسطح مقوى" />
+    <string id="a2ajWcI3" text="فيريا" />
+    <string id="A38xbjqm" text="اشتباك" />
+    <string id="a3Vc59WV" text="تقليل ضرر الهجمات القريبة الواقع" />
+    <string id="A6llHL9s" text="قوس طويل سهلي" />
+    <string id="a6qaFH7L" text="هيرينا" />
+    <string id="A8MJWbhf" text="خوذة بقناع فوق قماش مبطن" />
+    <string id="a8ycVmwU" text="برديش" />
+    <string id="AAqB4QxB" text="بورتو" />
+    <string id="AB1mV5Pg" text="خوذة قدرية فوق قلنسوة مربوطة" />
+    <string id="abbALYlp" text="البالستا" />
+    <string id="abCBBVaU" text="روموند" />
+    <string id="AbEh2y8o" text="احفظ واخرج" />
+    <string id="AccBcEIt" text="زوانا" />
+    <string id="aClquusd" text="عدد الجنود" />
+    <string id="acp2IcMs" text="كروتور" />
+    <string id="AdafHtud" text="خوذة مدببة فوق قلنسوة زرد" />
+    <string id="ADJBbfbQ" text="الفراء{@Plural}رزم من الفراء{\@}" />
+    <string id="AdK4Ilzw" text="شاليا" />
+    <string id="Ae9L1a9g" text="مرزبة" />
+    <string id="aeLgc0cU" text="أكثون" />
+    <string id="aeouhelq" text="نعم" />
+    <string id="aezwJGvY" text="شينون" />
+    <string id="aGbTPme1" text="منجل" />
+    <string id="agn93v7y" text="يوريغ" />
+    <string id="agqzAXa9" text="خوذة بقناع فوق غطاء رأس مبطن" />
+    <string id="ahiBhAqU" text="الدرع" />
+    <string id="Ai7qIb9I" text="ترس مكواة صغير" />
+    <string id="aIkffnN6" text="الشخصيات" />
+    <string id="ajKnHI1s" text="التقاط صورة" />
+    <string id="AK0lNDmN" text="تاج حرب مرصع مريش" />
+    <string id="alMmQrhK" text="معنويات الفرقة" />
+    <string id="ALWqXMiP" text="نعم، أنا متأكد." />
+    <string id="AmBEgOyq" text="فهمت..." />
+    <string id="AmbKQ7LT" text="نقل" />
+    <string id="anHqaNK0" text="ملكة" />
+    <string id="AobNdBBU" text="حشوات رخيصة" />
+    <string id="aOn6pa0D" text="«سارغوت» اسم شائع للتلال والرؤوس البحرية والجزر وسائر المواقع المنيعة في غرب كالراديا. ويدل على معسكر محصن لقبيلة الماسا، وهي قبيلة حليفة للفلانديين شاركتهم غزوهم. ومع أن الماسا رحلوا، فإن إقامتهم كانت في الغالب من الهول على الناحية بحيث بقي الاسم بعد رحيلهم بزمن طويل. أما سارغوت هذه فقد أسست في الحقيقة على أنقاض مدينة إمبراطورية، استوطنها الفلانديون من جديد، فطمست ذكرى الجماعة التي سبقتها." />
+    <string id="aoPbMKwB" text="خوذة شبانغنهلم بريش فوق زرد" />
+    <string id="aOwcs7Un" text="خوذة مستديرة فوق جلد" />
+    <string id="AP9bKYTb" text="تبديل المؤشر" />
+    <string id="aQeOcLX4" text="تاج برونزي ثنائي الشعب" />
+    <string id="aQN4Dlx2" text="أكتون ثقيل" />
+    <string id="ArbBALwc" text="خوذة فارس بواقي وجه برونزي" />
+    <string id="ArPvuBYK" text="عمامة منسوجة" />
+    <string id="aseraifaction" text="الأسراي" />
+    <string id="aseraimembers" text="الأسراي" />
+    <string id="aSNUtnbH" text="تيمون" />
+    <string id="at4MdVBJ" text="فاثد" />
+    <string id="aVGSZhCN" text="ترس بافيز" />
+    <string id="Avy8Gua1" text="ميزات" />
+    <string id="Awc23bFS" text="السلاب" />
+    <string id="awQrcrt2" text="فخار{@Plural}صناديق فخار{\@}" />
+    <string id="axaK9y6E" text="خوذة فارس مغلقة" />
+    <string id="Axe5FkET" text="تاليسون" />
+    <string id="aXjlMBiE" text="برج الحصار" />
+    <string id="ay0tHozl" text="أجل؟ ومن تكون أنت إذن؟" />
+    <string id="aYLCCpS4" text="خوذة أمير حرب شمالية مغلقة" />
+    <string id="aYoIrpe0" text="سراويل زرد مربوطة" />
+    <string id="Ayrvf5yp" text="قتل" />
+    <string id="aZxHIra4" text="الشهرة" />
+    <string id="b1pqUQju" text="قلنسوة مقطعة فوق قماش مبطن" />
+    <string id="b2aRoXsb" text="تيسا" />
+    <string id="b2d9BYxT" text="سفانا" />
+    <string id="b2EDkbhD" text="واقيات ذراع ملفوفة" />
+    <string id="B41vvGuo" text="مفتاح خاطئ" />
+    <string id="b4lDDcli" text="العائلة" />
+    <string id="B8p6E8GJ" text="طبر" />
+    <string id="BAaS5Dkc" text="تطبيق" />
+    <string id="BANC61K5" text="الشخصية السابقة" />
+    <string id="BavVxSoC" text="ثياب ملونة رخيصة" />
+    <string id="BbhGL8XT" text="صدرية بريغاندين" />
+    <string id="bC5aMfG0" text="القرى" />
+    <string id="BC7n6qxk" text="اللاعب" />
+    <string id="BCy1KpvR" text="لاكاليون" />
+    <string id="bDfKz5SZ" text="مقلاع" />
+    <string id="bDMmX9YI" text="لويخان" />
+    <string id="bdpjqoGe" text="قلنسوة مقطعة فوق زرد" />
+    <string id="beg6guIH" text="عباءة جلد ذئب" />
+    <string id="beMSPAOG" text="خوذة جلدية مرصعة فوق عصابة رأس" />
+    <string id="bF7HmNGQ" text="خانية الخوزايت" />
+    <string id="bfQLwMUp" text="عشائر" />
+    <string id="bgjiFSHZ" text="الباتانيون" />
+    <string id="bHbR5Mgy" text="لوسيس" />
+    <string id="BhiOmgst" text="تحت الحصار" />
+    <string id="bHTdXTwC" text="ألاري" />
+    <string id="bHx8jaeI" text="محارب" />
+    <string id="bih4MD9a" text="قائمة الإيقاف" />
+    <string id="bIiBytSB" text="رماة" />
+    <string id="bjJkW9dO" text="الملف الشخصي" />
+    <string id="bKBa7ahF" text="رداء بسيط طويل" />
+    <string id="BKeTUf9V" text="تحريك الكاميرا" />
+    <string id="bkysJj7F" text="سلاح حصار" />
+    <string id="Bl72Ribb" text="أكتاف جلدية مبطنة" />
+    <string id="BlidMNGT" text="العلاقة" />
+    <string id="bLXleed8" text="شخصية اللاعب" />
+    <string id="bmHAYBwX" text="كاتيلا" />
+    <string id="BNnLbOkN" text="أدينيا" />
+    <string id="bNnQt4jN" text="حداد" />
+    <string id="BNuZ6nvd" text="دانيريا" />
+    <string id="BPPG2XF7" text="مزرعة قمح" />
+    <string id="bpYLTRTL" text="النورد" />
+    <string id="bQKbW8Tx" text="ثاسينا" />
+    <string id="BrjpmaJH" text="الهزائم" />
+    <string id="BryUh6yQ" text="قلنسوة فولاذ" />
+    <string id="bsabIdYm" text="فأس بيدين" />
+    <string id="Bt82dbKu" text="سعة السطح" />
+    <string id="btoJTO9G" text="فأس الغزاة" />
+    <string id="bTUGfbH5" text="غامبيسون خشن" />
+    <string id="bubcrmTC" text="خوذة بواقية أنف فوق قماش مبطن" />
+    <string id="bV75iwKa" text="حفظ" />
+    <string id="bVAPtfVG" text="شامبوي" />
+    <string id="BVNCWAai" text="إيكاراند" />
+    <string id="bVzkrtUc" text="بوجيو" />
+    <string id="bWb245zO" text="فوليوس" />
+    <string id="bxa4JHlU" text="واقيات ساعد جلدية مرصعة" />
+    <string id="bXJLb0BE" text="هجين" />
+    <string id="bY9U7w1Q" text="سيف" />
+    <string id="ByxdPJzA" text="قبعة فرو بواقيات للأذنين" />
+    <string id="bz5lXkHS" text="معطف قصير مبطن بلا أكمام" />
+    <string id="bz7Glmsm" text="مهارات" />
+    <string id="bzr6vtXi" text="مينافليون ثقيل" />
+    <string id="c2pdihCB" text="القوافل" />
+    <string id="C4n1rgBC" text="سيجا" />
+    <string id="C4qjBqLO" text="الستورجيون" />
+    <string id="c7UNJSNi" text="كتفيات جلدية منسوجة" />
+    <string id="C8bVbM65" text="سترة بصدرية جلدية" />
+    <string id="CAO0bycV" text="سترة ثقيلة" />
+    <string id="captainasleader" text="القائد" />
+    <string id="cbnvgVhH" text="غاز" />
+    <string id="CBUdkmIw" text="قفطان ملون" />
+    <string id="CbxLZdVg" text="ليكوس" />
+    <string id="cBZ6OlKW" text="مزراق" />
+    <string id="CcWpkREW" text="قميص زرد ثقيل بحزام عريض" />
+    <string id="cDetN1Ao" text="ترس تدريب طائري مرتجل" />
+    <string id="cdmrCQfC" text="هوروناغ" />
+    <string id="cEhDJAQp" text="غامبيسون مشاة بتنورة" />
+    <string id="CePmep0z" text="صياد جائر" />
+    <string id="Ch5NpCd0" text="ضرر رمي أكبر" />
+    <string id="CH9ZYhWk" text="سهل جدا (-50% ضرر)" />
+    <string id="CIDdPt1I" text="صفائح برونزية فوق زرد" />
+    <string id="cjH1WFwy" text="قلنسوة بحافة فرو" />
+    <string id="cjhhuTZD" text="درع صفائح من الجلد المعالج" />
+    <string id="cL1lO5iP" text="إرغيون" />
+    <string id="CLTk2CMs" text="غامبيسون للمشاة بأحزمة" />
+    <string id="CLYcnUra" text="درع صدري جلدي بحزام" />
+    <string id="cMdtLfGB" text="أردية بشراشيب" />
+    <string id="cOgmdp9e" text="رفض" />
+    <string id="Cp7dI87a" text="الطليعة" />
+    <string id="cPbHqGrI" text="طرد اللاعب" />
+    <string id="CPI0wkaZ" text="قوس ونشاب جوزي" />
+    <string id="CS4unEGi" text="بيثاغ" />
+    <string id="CsjtWt1g" text="صاحب الحانة" />
+    <string id="CtJPuRDa" text="معطف جلدي مبطن" />
+    <string id="CTtjSwRb" text="ظهرا" />
+    <string id="customgamemapname" text="الخريطة" />
+    <string id="customgametitle" text="الخريطة" />
+    <string id="CvVJyKYA" text="ثيليا" />
+    <string id="cZIhxH9e" text="باكاريوس" />
+    <string id="cZNA5Z6l" text="التشكيل {NUMBER}" />
+    <string id="cZzfNlxd" text="خريف" />
+    <string id="d0kbtGYn" text="لا تملك ما يكفي من الذهب." />
+    <string id="D0SX1cFQ" text="أسد" />
+    <string id="D33fIGQe" text="لا عليك." />
+    <string id="D358wBWJ" text="صفائح ثقيلة فوق قميص زرد" />
+    <string id="D6sMSANW" text="أمالغون" />
+    <string id="d8D98oFG" text="ميليدير" />
+    <string id="d8DrtmwP" text="خوذة بقناع فوق غطاء رأس زرد" />
+    <string id="D9JrTpwU" text="جزمة معقوفة" />
+    <string id="dacwWKE2" text="ترس طائري بال" />
+    <string id="DbavaIis" text="خوذة أنفية حديد فوق زرد" />
+    <string id="DbERaPfF" text="سرعة السفر" />
+    <string id="Dc4ia4m9" text="قبعة مبطنة" />
+    <string id="DeWp2GjP" text="كاسر التروس" />
+    <string id="Dj64aJKQ" text="منجل" />
+    <string id="DJA4aQ8n" text="محاولة اقتحام" />
+    <string id="DKqLY1aJ" text="تجهيز" />
+    <string id="dlBFVkDj" text="بشأن المهمة التي كلفتني بها..." />
+    <string id="DM6luo3c" text="متابعة" />
+    <string id="DoiwC1Qa" text="سراويل زرد" />
+    <string id="DOYS7dmq" text="واقيات ساعد جلدية بأحزمة" />
+    <string id="dPb2Vph3" text="سيخبرني مخبروني متى أعلنت تأييدك..." />
+    <string id="dPQGxmJ7" text="قفازات زرد مقواة" />
+    <string id="DszSWnc3" text="وقت النهار" />
+    <string id="DU9SofaW" text="قطع" />
+    <string id="dVekhkIU" text="معطف فرو فوق سترة" />
+    <string id="DvGueBrU" text="كتان{@Plural}لفائف كتان{\@}" />
+    <string id="dwFZFQ6V" text="ليسيكا" />
+    <string id="dWr3nuBq" text="ترس طائري مقوى بحافة حديدية" />
+    <string id="DwzrsJxS" text="جامانيس" />
+    <string id="DXczLzml" text="الحالة" />
+    <string id="dxlkHhw5" text="الانتصارات" />
+    <string id="Dxmq32qW" text="انقضاض" />
+    <string id="e0iDOkUq" text="غوسوكان" />
+    <string id="e0KdfaNe" text="حفظ باسم" />
+    <string id="e139gKZc" text="العودة إلى اللعبة" />
+    <string id="E1OwmQFb" text="رجوع" />
+    <string id="E31IJyqs" text="تجنيد الجنود" />
+    <string id="E3rYg96K" text="هذا هو موضع الاعتزال." />
+    <string id="e4lKZhgv" text="سواعد جلدية مربوطة بخشونة" />
+    <string id="E4WhEvu7" text="سوثيريس" />
+    <string id="e6csp4ha" text="لصوص السهوب" />
+    <string id="eALf5d30" text="شكرا!" />
+    <string id="eb0nLx5E" text="سلطنة الأسراي" />
+    <string id="Eb7Lgq10" text="كانت أوستيكان ميناء إمبراطوريا صغيرا صار ملاذا لبحارة المحيطات الشمالية. وكان كثير منهم قراصنة بارعين، استأجرتهم فصائل الإمبراطورية للإغارة على خصومها في الحروب الأهلية المتقطعة التي عصفت بالإمبراطورية في أواخر عهدها. بل إن بعض أوائل الفلانديين الذين بلغوا شواطئ كالراديا استقروا في أزقة هذه المدينة الخلفية، ولا شك أنهم بعثوا إلى ذويهم يخبرونهم بالثروات التي تنتظر من يغزو هذه البلاد غزوا جادا." />
+    <string id="ebbyLN2i" text="المدن" />
+    <string id="ebHdQfbX" text="خوذة شبانغنهلم بقماش مبطن" />
+    <string id="ebUrBmHK" text="السعر" />
+    <string id="ebUwP3Q3" text="لا تتدخل." />
+    <string id="ecUwABe2" text="صحراء" />
+    <string id="ECxiXTbF" text="موثق الحرفيين" />
+    <string id="eEf7hE4r" text="تفرق" />
+    <string id="EezWSI6v" text="درع مرتزقة محصن" />
+    <string id="efW2XbK8" text="خوذة الأمير" />
+    <string id="EGatdCLg" text="ألينا" />
+    <string id="egCbjHDT" text="سمنون" />
+    <string id="EHalkcEU" text="موركون" />
+    <string id="eIws123Z" text="درع ساق" />
+    <string id="EJZLzhJk" text="تقوم سانيوبا على ممر منخفض يقود من وادي نيفيس شمالا إلى بحيرة أوفثيس. وكانت شعوب البالايك القديمة في هذه الناحية، كحال الباتانيين، تعد البحيرات مواضع مقدسة، ويقال إن أوفثيس بالذات بوابة إلى عالم آخر. وصخب سانيوبا وضجيجها، وهي من كبرى مراكز التجارة في داخل كالراديا، يقفان على طرف نقيض من المياه المظلمة الصامتة تحتها." />
+    <string id="ekcBrNN1" text="إيرين" />
+    <string id="ELsDFwAD" text="النبيذ{@Plural}جرار من النبيذ{\@}" />
+    <string id="eMbuGGus" text="اختر الجنود الذين سيظهرون في التشكيل." />
+    <string id="empirefaction" text="الإمبراطورية" />
+    <string id="EmVbbIUc" text="عودة" />
+    <string id="eN1eFdhF" text="حزام جلدي مزخرف فوق حراشف" />
+    <string id="eob9goyW" text=" و" />
+    <string id="EOplBvKz" text="خوذة إمبراطورية بريش" />
+    <string id="epQYhd1A" text="لا يمكن التحدث إلى هذا البطل الآن" />
+    <string id="erlrhK2a" text="درع حراشف أمير الحرب" />
+    <string id="ErnykQEH" text="المنتجات" />
+    <string id="es0Y3Bxc" text="انضمام" />
+    <string id="Ew11a1Tx" text="منجنيق" />
+    <string id="Ew69yN84" text="يوثيس" />
+    <string id="eWf7bFGo" text="درع فرو بحزام" />
+    <string id="EWR2MNeM" text="خوذة بواقي الأنف بزرد" />
+    <string id="ewrkbwI9" text="زيتون" />
+    <string id="ewSpZ10R" text="قلنسوة مبطنة خشنة" />
+    <string id="exitMenuOption" text="خروج" />
+    <string id="ExjMoUiT" text="خشب صلب{@Plural}جذوع خشب صلب{\@}" />
+    <string id="EXLY9mEb" text="ترس مستدير كبير مقوى" />
+    <string id="EZ19JOGj" text="منزل {MENTOR.NAME}" />
+    <string id="F13aYbuk" text="لافاليوس" />
+    <string id="f3hTGKIP" text="غاريتوبس" />
+    <string id="F4xD8gjJ" text="فرانشيسكا" />
+    <string id="F7JGCr9s" text="تحريك" />
+    <string id="f7vOVQb7" text="الصيف" />
+    <string id="F9HQABfN" text="ترس مربع من الخوص مقوى" />
+    <string id="F9HxO1iS" text="ليس معك أي رجال." />
+    <string id="FAPHmzxQ" text="ثوب" />
+    <string id="fAxjyMt5" text="الليل" />
+    <string id="Fb7PrJuc" text="جزمة بشرائح" />
+    <string id="fBAf3OWb" text="تاج معركة صحراوي مزخرف" />
+    <string id="FClEZIkT" text="سوفوس" />
+    <string id="FDEIHpIN" text="درع بريغاندين بمرايا" />
+    <string id="femalebeggar" text="متسولة" />
+    <string id="femalechild" text="طفلة" />
+    <string id="femaleinfant" text="رضيعة" />
+    <string id="femaleteenager" text="مراهقة" />
+    <string id="fEQAPJ2e" text="{KEY} استعمال" />
+    <string id="FF3dQKc1" text="نيثور" />
+    <string id="ffjTMejn" text="إحصاءات" />
+    <string id="fGFMqlGz" text="الجنس" />
+    <string id="fGmpS0Dr" text="غاندارينا" />
+    <string id="FhOkxlXJ" text="ناب الفظ{@Plural}أحمال من أنياب الفظ{\@}" />
+    <string id="FjwRsf1C" text="فلانديا" />
+    <string id="fk42FxCE" text="رداء مطبق" />
+    <string id="FKe05WtJ" text="قتلى" />
+    <string id="FkhJz0po" text="الموقع" />
+    <string id="FktkkUMK" text="ترس مستدير فولاذي" />
+    <string id="FLa5OuyK" text="جوال" />
+    <string id="FLBYsvxp" text="سيف طويل" />
+    <string id="flctCQUT" text="يا لك من شهم! أرجو أن يأتي يوم أكون فيه قادرا على رد الجميل." />
+    <string id="FLrdHzSf" text="عناة" />
+    <string id="fM9E7frB" text="الأداء" />
+    <string id="fMSYE6Ii" text="افتراضي" />
+    <string id="FoSTFipC" text="رفع الكتم عن {PLAYER_NAME}." />
+    <string id="fOUsLdZR" text="مرعى" />
+    <string id="FOx5vZSJ" text="جلد دب مدرع" />
+    <string id="Fp68NbYO" text="الممالك" />
+    <string id="fpdXZ0fl" text="التجنيد" />
+    <string id="fptsl0Qn" text="تنورة فوق جلد مصفح" />
+    <string id="frBQ9mbP" text="الإمبراطورية الجنوبية" />
+    <string id="frwBm3Oh" text="عمامة قماشية" />
+    <string id="FsDZC8Yl" text="خوذة كاملة فوق قلنسوة زرد" />
+    <string id="ftM2TjQ5" text="تراجع" />
+    <string id="fUmehyHq" text="سواعد جلدية منسوجة" />
+    <string id="FUT6eXfw" text="فايا" />
+    <string id="FvYhaE3z" text="الراية" />
+    <string id="fwbD1Jqo" text="شراء" />
+    <string id="FWFDkjBk" text="خوذة أنفية فوق قلنسوة" />
+    <string id="FwIgakj8" text="ساعد {DEFENDER}." />
+    <string id="fwxHsC1h" text="غامبيسون قصير فوق سترة" />
+    <string id="FxnFBhrF" text="ترس طائري للفرسان" />
+    <string id="G0AWk1rX" text="سلم" />
+    <string id="g0l7W5xQ" text="زيادة سرعة حركة المطايا في تشكيلك بنسبة {BONUS_AMOUNT}%." />
+    <string id="g51zVsKU" text="قفازات زرد" />
+    <string id="g5BPd0Oc" text="قلنسوة قماش" />
+    <string id="G7AEWZ6c" text="ترس بيضوي مزخرف" />
+    <string id="G8FQ2exX" text="قفازات مقواة بالصفائح" />
+    <string id="g9VIbA9s" text="رقيب" />
+    <string id="GChIoZdd" text="تهيمن أسكار على المجرى الأوسط لنهر دامار، وهو يتلوى بين جروف منحدر جرجرة. وقد ظلت هذه الناحية مكتظة بالسكان آلاف السنين، لكن النهر لا يهدأ، ففي كل بضعة قرون يطغى على ضفتيه ويمحو ما قام قبله. وهذه العاصمة الإقليمية الأحدث كانت معسكرا إمبراطوريا إبان أبعد توغل للإمبراطورية في النحسة قبل قرون عدة، ثم استولت عليها قبائل الأسراي بعد انسحاب الفيالق." />
+    <string id="GD4aQgl7" text="أغنام{@Plural}رؤوس غنم{\@}" />
+    <string id="GeJobcre" text="سينور" />
+    <string id="gENb9SSW" text="المساء" />
+    <string id="Gepa1szA" text="كان أبي تاجرا. ولما مات ترك لأبنائه ميراثا يسيرا، ذهب أكثره إلى إخوتي. فمضوا شرقا إلى بلاد الباديشاه، وتركوني أرعى مصالحنا في كالراديا. وكنت أعلم أنني إن أردت أن أخلف أبي في مكانه، وأن يعاملني التجار الآخرون معاملة الند، فلا بد أن أجني مالا كثيرا في زمن قصير، وإلا أزاحوني عن السوق بمناكبهم." />
+    <string id="gFtu0j4T" text="سهام" />
+    <string id="GghHAbIT" text="بلطة" />
+    <string id="gHnfFi1s" text="متقاعد" />
+    <string id="GJhRw7qb" text="إيسوس" />
+    <string id="GkvX7z6Y" text="التنين" />
+    <string id="GM3tAYMr" text="القيام بعمل عدائي" />
+    <string id="GmcgoiGy" text="التجارة" />
+    <string id="GmU1to3Y" text="الإحصاءات" />
+    <string id="GNdVXMue" text="وشاح" />
+    <string id="GPESFoWD" text="منجنيق" />
+    <string id="gsVtO9A7" text="ميليشيا" />
+    <string id="GTaxqBcv" text="درع المساعدين" />
+    <string id="Gu0Wxxul" text="{BONUS_AMOUNT}% عقوبة دقة لجنود الرمي في تشكيلتك." />
+    <string id="guardnoun" text="حراسة" />
+    <string id="gUTqDROO" text="وشاح رأس مغلق" />
+    <string id="GWaJ7Ksq" text="يوكولوس" />
+    <string id="GXmDq2KR" text="رأس دب" />
+    <string id="gYit4RTe" text="إيوخور" />
+    <string id="GzgUzrFY" text="قميص زرد" />
+    <string id="GzICf27a" text="تدوير" />
+    <string id="GZxFIeiJ" text="المهنة" />
+    <string id="H1emUb6k" text="العمر:" />
+    <string id="h3yEHb4U" text="ساعد {ATTACKER}." />
+    <string id="H5tiRTya" text="تدريب" />
+    <string id="h60wQVVX" text="رمح طويل" />
+    <string id="h6UXvU3B" text="قلنسوة أنفية فوق قلنسوة" />
+    <string id="h9PP7EWc" text="قبعة بواقية رقبة" />
+    <string id="haax8kMa" text="رمح طويل" />
+    <string id="hab2DsOW" text="تنورة جبلية فوق سروال مربع" />
+    <string id="HBaSQlSJ" text="قلنسوة برونزية مهدبة بواقيات للخدين" />
+    <string id="hchDYAKL" text="رامح" />
+    <string id="HCXHcBzT" text="ماتيس" />
+    <string id="hE8s9bpP" text="ترس مستدير مقوس" />
+    <string id="hELN8VXv" text="رداء ممزق" />
+    <string id="HfuAdGQX" text="ديستور" />
+    <string id="HH7LDwlK" text="تبديل التسريع" />
+    <string id="hHHEW1HN" text="الشرفات" />
+    <string id="hIFazIcK" text="فليكن!" />
+    <string id="HiSzYWeh" text="جعة{@Plural}براميل جعة{\@}" />
+    <string id="HjqcmY6X" text="حظر" />
+    <string id="HkfY3Ds5" text="درع البدن" />
+    <string id="HKRGEXqy" text="زرد الجوال" />
+    <string id="HkwJao2z" text="قلنسوة فولاذية مهدبة بواقيات للخدين" />
+    <string id="HMFb1gaq" text="مساواتي" />
+    <string id="hNwjpCVP" text="لباد{@Plural}لفائف لباد{\@}" />
+    <string id="ho5EndaV" text="قرار" />
+    <string id="hometab" text="Home" />
+    <string id="HP1GzM8l" text="قدر النار" />
+    <string id="hR6Zo6pD" text="أوليغارشي" />
+    <string id="hRHPPQQP" text="عصابة رأس ملفوفة" />
+    <string id="HSlPLC4m" text="إيرا" />
+    <string id="HThruy9f" text="السعة الاحتياطية" />
+    <string id="hTzTMLsf" text="مدى الرؤية" />
+    <string id="hunterhorse" text="الصياد" />
+    <string id="hvcyO1P4" text="مملكة النوردفيغ" />
+    <string id="HVJ9ax8Z" text="رداء السهوب" />
+    <string id="HvjviTTW" text="قلنسوة فولاذية بواقيات للخدين" />
+    <string id="hVZo7xdk" text="القلاع" />
+    <string id="hwnp9abW" text="ملك" />
+    <string id="hXB6gvD2" text="قميص صفائح من الجلد المعالج" />
+    <string id="hXijcZyp" text="معطف قصير خشن" />
+    <string id="hxMpRxSX" text="مدنية" />
+    <string id="HXNb6Cqz" text="قفطان فاخر بحزام خصر" />
+    <string id="hy7mIh48" text="فيدار" />
+    <string id="hYgmzZJX" text="الدنانير" />
+    <string id="i0ELqRca" text="إنقاذ" />
+    <string id="I0vRCZ7U" text="سواعد حرشفية للقائد" />
+    <string id="I4bu7cLr" text="تجنيد" />
+    <string id="I6OJtaMT" text="أبدا" />
+    <string id="IagYTD5O" text="الازدهار" />
+    <string id="iaUQ9lt9" text="إنغالثر" />
+    <string id="iAWzr8Q0" text="جلد مشرط فوق زرد" />
+    <string id="iBk2wbn3" text="تشكيل" />
+    <string id="ICsecuVv" text="قطع أكتاف من الجلد المدبوغ" />
+    <string id="iD0ePqi7" text="سواعد جلدية بأزرار" />
+    <string id="iDxygnVF" text="جيروثيون" />
+    <string id="IE1KbkaH" text="سعة الحمولة" />
+    <string id="IFqtwpb0" text="حامل حربة" />
+    <string id="IGazuB9B" text="خوذة زرد بواقي الأنف" />
+    <string id="IgSZcCW0" text="كاريث" />
+    <string id="IHKXNP9H" text="سيد البطولة" />
+    <string id="IIMWPVhU" text="يقال إن مدينة هبيار الداخلية بنيت على أنقاض نزل صيد فاخر شيده الملك ثوران، المنحل القاسي، الذي قتله الأب الأكبر أسيرا ثأرا لاستعباد أهله. ولعل هذه الذكرى تفسر نظرة بني قلد إلى الدنيا، وهم قوم أشداء متقشفون يمسكون بالقلعة اليوم ويمقتون كل لهو. لكن عبير الياسمين الذي تحمله نسائم الليل هنا يخفي في طياته غواية. فهنا لقي البطل نمر حتفه، إذ ضبط في مخدع عذراء من بني قلد، فعلق في قفص وسط السوق حتى هلك." />
+    <string id="IJjrSbiV" text="قوس منحن" />
+    <string id="iJXH3841" text="مفكك" />
+    <string id="IK2IPJi1" text="ملح{@Plural}أكياس ملح{\@}" />
+    <string id="iLcfZ71B" text="الإقناع" />
+    <string id="iLD5Lkto" text="منجنيق ناري" />
+    <string id="ILnr9eCQ" text="الباب مقفل!" />
+    <string id="InGwtrWt" text="خروج" />
+    <string id="inKr3PbA" text="جيوش" />
+    <string id="iOYRpw24" text="راتاغوست" />
+    <string id="iPx4jep6" text="التعرض" />
+    <string id="iqaRjMhe" text="جزمة مسودة" />
+    <string id="ISCtxKub" text="خوذة غزاة البحر بنظارات" />
+    <string id="ISQ0cdOc" text="خوذة ثقيلة بواقي الأنف فوق زرد" />
+    <string id="iSQTtNUD" text="لا يملك هذا الفصيل هذا النوع من الجنود." />
+    <string id="Ita1lG33" text="ترس طائري مكسو بالجلد" />
+    <string id="Itv3fgJm" text="حبوب{@Plural}أحمال حبوب{\@}" />
+    <string id="IU63oxWD" text="جيمينون" />
+    <string id="IuWu5Bu7" text="الكرم" />
+    <string id="iVataLxL" text="شرائط جلدية فوق رداء مبطن" />
+    <string id="IX3kafcb" text="خوذة قدرية مسننة فوق زرد" />
+    <string id="iXA5SttU" text="مستنقع" />
+    <string id="ixqTFMVA" text="محارب خيال" />
+    <string id="IXwOaa98" text="حجم الفرقة" />
+    <string id="iYCR3xuQ" text="إمارة ستورجيا" />
+    <string id="J00AF9Qv" text="جزمة جلدية منسوجة" />
+    <string id="J1nh9YiN" text="أتيلون" />
+    <string id="j1pFE61w" text="درع قماشي من الغابات" />
+    <string id="J2gvnexb" text="العصر" />
+    <string id="j2IVY6G6" text="درع جلد بدائي" />
+    <string id="J3YHMkL3" text="قفازات مبطنة" />
+    <string id="j4F7tTzy" text="العشيرة" />
+    <string id="J4YgK18g" text="فالكس طويل" />
+    <string id="j9Weia10" text="سهل" />
+    <string id="jaaQijQs" text="العمر" />
+    <string id="jakLnIQv" text="خوذة حراشف خشنة" />
+    <string id="JbTCDDb0" text="سهم نشاب" />
+    <string id="JbV0WoO7" text="درع حرشفي جنوبي من صنع حاذق" />
+    <string id="JBVAeXx3" text="مذراة" />
+    <string id="JCdVJYnQ" text="سترة خفيفة" />
+    <string id="JceqNdWx" text="تفويض القيادة معطل" />
+    <string id="Jd0Kq9lD" text="الترس" />
+    <string id="Jfe53wbr" text="التبديل إلى {PROVIDER_NAME}" />
+    <string id="JFVseSa3" text="أوروس" />
+    <string id="JhLPgr5x" text="جندة" />
+    <string id="Jhshwa48" text="غامبيسون مرقع" />
+    <string id="Jif1C3X3" text="لاريا" />
+    <string id="jimBaHvz" text="درع جلدي مقوى" />
+    <string id="jIwjYOVj" text="لفائف ذراع رثة" />
+    <string id="JJiKk4ow" text="اختر اسم عائلتك:" />
+    <string id="JjLQ2VdT" text="قلنسوة أنفية فوق قلنسوة مبطنة" />
+    <string id="JKRQ8RDA" text="قماش مبطن بشرائط" />
+    <string id="jKWJpIES" text="{JOIN_ENCOUNTER_TEXT}. تقرر أن..." />
+    <string id="jlgjLDo7" text="الحامية" />
+    <string id="Jm2uZiwV" text="ليست مروناث، «فرس المخاضة»، قرب أي نهر. لكن شعراء باتانيا لا يحبون شيئا كحبهم لاسم مكان متنافر تحاك حوله أسطورة. وفي هذه الحال، فإن البطل أوخلايغان، الذي تنبأت النبوءة بأن يهزم أبناء غلانيس السبعة في سبع مبارزات قرب سبع مخاضات، لقي آخر أعدائه هنا. فنحر حصانه وعبر سيل الدم الذي تدفق منه، فهزم آخر أعدائه وتحققت النبوءة." />
+    <string id="Jm3AiUo3" text="عباءة بسيطة" />
+    <string id="joN8ZeJ6" text="قبيعة دولابية" />
+    <string id="jpBpwgAs" text="المستوطنات" />
+    <string id="JPimShCw" text="نمط اللعب" />
+    <string id="JuwBb2Yg" text="مشتت" />
+    <string id="JvhvtKsT" text="خوذة مدببة فوق زرد" />
+    <string id="jvOYgHOe" text="مخصص" />
+    <string id="jx8ohENz" text="صانع دروع" />
+    <string id="JXyxj1J5" text="الوحدات" />
+    <string id="jZYUdkXF" text="جائع" />
+    <string id="k07wzat8" text="لست مستعدا بعد." />
+    <string id="k0nSlwe9" text="فاصل الحفظ التلقائي" />
+    <string id="k1E9DuKi" text="تحديد الكل" />
+    <string id="K1UFTirG" text="قوس ونشاب خفيف" />
+    <string id="k1Xr4rKn" text="دروجينيك" />
+    <string id="k3LajvfJ" text="محرر الراية" />
+    <string id="k4kivaf5" text="قلنسوة فولاذية بواقية أنف" />
+    <string id="K6GYskvJ" text="الثقافة:" />
+    <string id="k71X3WNK" text="رداء فوق قميص زرد" />
+    <string id="kalMphFt" text="السعة الهيكلية" />
+    <string id="kaR27kWL" text="وشاح جبلي طويل" />
+    <string id="KASD0tnO" text="المهاجم" />
+    <string id="katzUyMI" text="جورون" />
+    <string id="KBq7aQRa" text="ليك" />
+    <string id="kCMGJl1W" text="الجسر" />
+    <string id="KdbHrcQx" text="سترة قصيرة" />
+    <string id="kfNW01y5" text="تينوبس" />
+    <string id="kftE5nvv" text="درع الخيل" />
+    <string id="Kgnm0FkE" text="أحذية جلدية" />
+    <string id="KiJd6Xik" text="الحركة" />
+    <string id="KjzJjj5n" text="إيرونيس" />
+    <string id="kkUQObZn" text="لصوص الصحراء" />
+    <string id="KKWEkA4P" text="جلد دب خشن" />
+    <string id="klGEDUmw" text="زيادة الضرر على تروس الأعداء لجنود تشكيلك بنسبة {BONUS_AMOUNT}%." />
+    <string id="kLvWPxIK" text="السعة الكلية" />
+    <string id="kmdjRAoG" text="قلنسوة قماش مربوطة" />
+    <string id="kNQMkh3j" text="(غير معين حاليا)" />
+    <string id="kNxD2oer" text="شراع لاتيني" />
+    <string id="koX9okuG" text="لا شيء" />
+    <string id="KoyU5yeY" text="قلنسوة برونزية مزخرفة مهدبة بواقيات للخدين" />
+    <string id="Kqt8RHh7" text="الحدادة" />
+    <string id="Kr8b1bxY" text="صدرية زرد للمشاة" />
+    <string id="KsBoNHW5" text="كالاتيلد" />
+    <string id="KTegaNPW" text="قوس طويل" />
+    <string id="KUEHAD4U" text="المهام" />
+    <string id="KVG0Tzaa" text="درع مرايا مقوى" />
+    <string id="KwbnODoT" text="بريغاندين فوق قميص زرد" />
+    <string id="kwW6v202" text="التوجه إلى موضع الرمي" />
+    <string id="kx7q8ybD" text="درع الذراعين" />
+    <string id="KxH4VVU3" text="استفزاز" />
+    <string id="KxUgSAKi" text="الماشية" />
+    <string id="Ky03jg94" text="قتال" />
+    <string id="l5JDrvbW" text="سترة مربعة" />
+    <string id="l5PPS5lG" text="زرد مشاة فوق جلد" />
+    <string id="l69aXkKH" text="مذراة دفع" />
+    <string id="L7wn49Uz" text="الدبلوماسية" />
+    <string id="l91l1TJo" text="عمامة ملونة" />
+    <string id="L9weGfoX" text="ساليا" />
+    <string id="labbKop6" text="زيادة ضرر الهجمات البعيدة لجنود تشكيلك بنسبة {BONUS_AMOUNT}%." />
+    <string id="lAWwcO6b" text="مملكة فلانديا" />
+    <string id="lB4UF1GT" text="سترة طويلة" />
+    <string id="Lbm7asY3" text="ترس مكواة طويل" />
+    <string id="lBn2pSBL" text="الأعضاء" />
+    <string id="LBNzsqyb" text="الإقطاعيات" />
+    <string id="lbVB6KPl" text="قلنسوة" />
+    <string id="lC5xsoSh" text="غير محدود" />
+    <string id="lD1sl2XC" text="كامنون" />
+    <string id="LE9mRhSs" text="هيسبيديا" />
+    <string id="lEHjxPTs" text="حليف" />
+    <string id="lEHtUGed" text="ديوكوسوس" />
+    <string id="LgftnHPs" text="صدرية جلدية منسوجة" />
+    <string id="lgvtLEDA" text="ميلخيا" />
+    <string id="lIJ1EVBh" text="قفازات جلدية" />
+    <string id="LMo6MaQS" text="درع صفائحي للكاتافراكت" />
+    <string id="LmTqrE8x" text="أسطولك غير راس في هذه المستوطنة." />
+    <string id="LmwhFv5p" text="اللحم{@Plural}أحمال من اللحم{\@}" />
+    <string id="LMWiJi6V" text="فيرينتوس" />
+    <string id="LNNXiPyV" text="حارس زعيم العصابة" />
+    <string id="LOPavWRp" text="أحذية بأحزمة" />
+    <string id="LP7yYoGQ" text="كاريبوس" />
+    <string id="LqA9uBH9" text="طاقية مدببة فوق لفافة قماش" />
+    <string id="LqPJY4s9" text="تقوم مدينة أرغورون حيث يلتقي نهر نيفيس البارد البطيء ببحيرة لاكونيس. كانت هذه يوما أرض اللاكونيين، الذين رأوا في الإمبراطورية حاميا من شعوب البالايك الأشد ميلا إلى الحرب. فرحبوا بالمستوطنين الإمبراطوريين وصاهروهم، وانضم زعماؤهم إلى مجلس الشيوخ، فاندثرت لغتهم القديمة وعاداتهم." />
+    <string id="lr2UaD9m" text="معركة بحرية" />
+    <string id="LRbGXEw2" text="خوذة زرد بواقي الأنف مزخرفة بالريش" />
+    <string id="LsZEdD2z" text="أسوار" />
+    <string id="LTOaBiw3" text="أفعى" />
+    <string id="lULBZ714" text="زيت{@Plural}جرار زيت{\@}" />
+    <string id="luoXhz19" text="صدرية صفائح ثقيلة" />
+    <string id="lVtoBMhp" text="عباءة مربعة" />
+    <string id="LvwUsZ9p" text="جاهز خلال {DAYS} {?DAYS &gt; 1}أيام{?}يوم{\?}" />
+    <string id="LWHIVshb" text="فسحة" />
+    <string id="lwxOPEPx" text="غلاديوس" />
+    <string id="lZ93DOrn" text="معطف مبطن بلا أكمام" />
+    <string id="lZZOQsxc" text="سرج فرسان خشن" />
+    <string id="M0n609ut" text="قطع أكتاف من الزرد" />
+    <string id="M2wvaObX" text="سباثا" />
+    <string id="m3Nv9rt2" text="خوذة الرحل بريشة" />
+    <string id="m6uSOtE4" text="لا تملك ما يكفي من المال." />
+    <string id="m9ZgghCo" text="أباغاي" />
+    <string id="MaBSSg7I" text="كبش الحصار" />
+    <string id="MaetSSa1" text="تحتاج إلى الميزة «{PERK}» لتجعل هذه الفرقة تنضم إليك." />
+    <string id="malebeggar" text="متسولة" />
+    <string id="malechild" text="طفلة" />
+    <string id="maleinfant" text="رضيعة" />
+    <string id="maleteenager" text="مراهقة" />
+    <string id="malethug" text="بلطجي" />
+    <string id="MamotK0a" text="واقيات ساعد مبطنة" />
+    <string id="mAxXKaXp" text="استعادة" />
+    <string id="mbRvqDhY" text="فاشوركي" />
+    <string id="mbT1uNPa" text="خنجر" />
+    <string id="mBVCyRY5" text="زرد فيلقي مزخرف" />
+    <string id="MChutiV6" text="خوذة قدرية فوق قماش" />
+    <string id="MciIqod6" text="رمح الفرسان" />
+    <string id="mfeM775z" text="ساطور" />
+    <string id="MH9Pi3ao" text="اتجاه المواجهة" />
+    <string id="MI2007pj" text="سهل (-25% ضرر)" />
+    <string id="MkBPRCuF" text="عقوبة أقل لدقة الرمي" />
+    <string id="mkoMUmLh" text="صدرية من الخيش" />
+    <string id="MKT5IzWm" text="رداء سميك الأكمام" />
+    <string id="mlJKNbbn" text="قلنسوة جلد" />
+    <string id="mMU3H6HZ" text="الحلبة" />
+    <string id="MnmUBlbL" text="ترس صغير" />
+    <string id="mOa9CX13" text="قطاع طرق الجبال" />
+    <string id="mountnoun" text="مطية" />
+    <string id="MQ8LCvCE" text="سترة قماش معقودة" />
+    <string id="MqCH7R4A" text="الأمن" />
+    <string id="mRGIxvYh" text="قلنسوة أنفية فوق قلنسوة زرد" />
+    <string id="MRktqZwu" text="تركيز المهارة" />
+    <string id="MT4b8H9h" text="مجهول" />
+    <string id="MTB2BunA" text="زرد جبلي مقوى فوق قماش مربع" />
+    <string id="mTsEaNKb" text="عباءة فرو" />
+    <string id="mU5CY4bz" text="خوذة هوسكارل مغلقة" />
+    <string id="mueocuFG" text="إظهار المؤشرات" />
+    <string id="muu5cofb" text="مدني" />
+    <string id="mvTueU1y" text="واقيات ساعد جلدية مصفحة" />
+    <string id="MW8rlyfL" text="مرمي" />
+    <string id="MxmOWsHj" text="الموسوعة" />
+    <string id="n1A47HcZ" text="خوذة حامل الرمح النبيل" />
+    <string id="n2FdWOtE" text="أدرم" />
+    <string id="n3cjEB0X" text="أدوات{@Plural}أحمال أدوات{\@}" />
+    <string id="N6QTvjMf" text="الأسرى" />
+    <string id="n7c7tnx9" text="خوذة أمير الحرب بواقية أنف" />
+    <string id="n9WMUuSp" text="سميت إبيكروتيا، «القاهرة لكل شيء»، تيمنا بالعبقري العسكري الطويل الشعر الغريب الأطوار سارابيوس، الذي سحق جيشا باتانيا وانتزع للإمبراطورية الأراضي الواقعة غرب بحيرة لاكونيس. وكثيرا ما كانت أبراجها المطلة على نهر ميرون أول ما يقع عليه بصر الشماليين من تلك القوة المهيبة الرهيبة الرابضة في جنوبهم." />
+    <string id="NaMPa4ML" text="استبدادي" />
+    <string id="NBAGX54b" text="أفيغوس" />
+    <string id="NbpcDXtJ" text="منجنيق" />
+    <string id="ndfDy5B8" text="لفافة رأس مربوطة" />
+    <string id="NeWvHjCw" text="قذافة نارية" />
+    <string id="NF627oiX" text="الإمبراطورية الشمالية" />
+    <string id="NFIYqaab" text="تقع إياكيس في شق من منحدر جرجرة، حيث يمكن حبس مياه أمطار الصحراء العنيفة القصيرة واستعمالها في الري. وقبل أجيال كانت موقعا متقدما مستقلا للإمبراطورية يعرف باسم ياخيوس، تهيمن عليه عشيرة كاراسيوس. لكنهم قبل خمسين عاما قرؤوا نذر أفول السيادة الإمبراطورية في أراضي الجنوب، فشرعوا يصاهرون قبائل النحسة. واليوم يعرفون باسم القرز، ويتخذون مقاعدهم في مجالس السلطنة كأي أسرة أخرى من الأسراي." />
+    <string id="NiBDR9ld" text="خوذة برونزية مزخرفة بواقيات للخدين" />
+    <string id="NLKmdNbt" text="بحث" />
+    <string id="NM5f1Q6I" text="أريادا" />
+    <string id="nMfxbc0Y" text="زيادة سرعة حركة المطايا" />
+    <string id="NOchnEwX" text="غزيد" />
+    <string id="nOMT0Cw6" text="تقليل صدمة المعنويات" />
+    <string id="NqarFr4P" text="الخيارات" />
+    <string id="nqWulUTP" text="زيادة سرعة حركة المشاة في تشكيلك بنسبة {BONUS_AMOUNT}%." />
+    <string id="nSoJkeBI" text="سيتاكيا" />
+    <string id="NSSsxBHV" text="عشوائي" />
+    <string id="NT5fwUuJ" text="عبور" />
+    <string id="NTaol1uQ" text="زرد حلقي" />
+    <string id="NUHzapSv" text="سترة قنب طويلة" />
+    <string id="NUmDuEqI" text="عدة ركوب إمبراطورية" />
+    <string id="Nv0eZmGL" text="قلنسوة فولاذ أنفية" />
+    <string id="nVDW6NNE" text="قلنسوة جلدية مبطنة" />
+    <string id="nVhc43US" text="الحارس" />
+    <string id="NVKwvl1G" text="الغراب" />
+    <string id="nWbp3o3H" text="الربيع" />
+    <string id="nwqUFaU8" text="الشتاء" />
+    <string id="NXOOJs2X" text="باتريس" />
+    <string id="NzMX0s21" text="أنا مستعد." />
+    <string id="O2oBC9sH" text="ضرر اندفاع أكبر" />
+    <string id="O37kzdXO" text="عدة خفيفة" />
+    <string id="O3dhjtOS" text="درع الرأس" />
+    <string id="O75XlydW" text="أركور" />
+    <string id="O8TpGSDA" text="مخمل{@Plural}لفائف مخمل{\@}" />
+    <string id="oAoTaAWg" text="الأول" />
+    <string id="oBbiVeKE" text="الصحة" />
+    <string id="ODQmOrIw" text="فريق العمل" />
+    <string id="oEJnxsQ1" text="لفائف الذراع" />
+    <string id="oEvhhNNR" text="جزمة فرسان جلدية" />
+    <string id="oH8iFEv7" text="جزمة مدينة مطوية" />
+    <string id="oHaWR73d" text="موافق" />
+    <string id="OhEQUMk0" text="ترس مكواة عريض" />
+    <string id="oibdTnXP" text="المناورة" />
+    <string id="OJIRIm4j" text="سترة قماش بسيطة" />
+    <string id="oJKXjRJ3" text="درع حراشف المرتفعات فوق قماش" />
+    <string id="OKUTPdaa" text="المستوى" />
+    <string id="olamAwhb" text="خوذة بواقية أنف فوق عمامة قماشية" />
+    <string id="OLkncAaD" text="خوذة زرد مغلقة بنظارات" />
+    <string id="OM9achAa" text="ترس طائري بلوطي مقوى" />
+    <string id="omLMiX89" text="جلد مخيط فوق زرد" />
+    <string id="ONaWEKSy" text="خوذة بواقي الأنف فوق جلد" />
+    <string id="Oo0baNaq" text="جزمة خشنة معقودة" />
+    <string id="opVqBNLh" text="التأثير" />
+    <string id="OpYdqPWs" text="قلنسوة زرد مفتوحة" />
+    <string id="oQSZ0XgP" text="سترة سميكة مزخرفة" />
+    <string id="OrEgjXZ1" text="كوفية خشنة النسج" />
+    <string id="ORFrCYSn" text="{BONUS_AMOUNT}% ضرر من هجمات الالتحام على جنود تشكيلتك." />
+    <string id="oUz16Nav" text="إعادة الدرس" />
+    <string id="OVcoYxj1" text="اسم الخادم" />
+    <string id="OvlG2Vu1" text="بريغاندين خشن" />
+    <string id="OwqFpPwa" text="فلاتر" />
+    <string id="Oy5dH7gZ" text="إيليا" />
+    <string id="oZrVNUOk" text="خطأ" />
+    <string id="p0hcyZdp" text="زينون" />
+    <string id="p0JFbL7G" text="تقليل ضرر الهجمات البعيدة الواقع" />
+    <string id="P3IWytsr" text="التشكيلة فارغة حاليا" />
+    <string id="P3rMg4uZ" text="جانب اللاعب" />
+    <string id="p6NIgRpk" text="قلنسوة جلد خشن" />
+    <string id="p6QNVu8p" text="أسطول" />
+    <string id="P7iNhhPl" text="توريادوس" />
+    <string id="P8GrNSkF" text="طاقية مقطعة فوق قلنسوة زرد" />
+    <string id="p9cQARqf" text="درع زرد النبلاء" />
+    <string id="pa3E7810" text="تجهيزات الحصار" />
+    <string id="PbJAOKKZ" text="سرعة أكبر لحركة الجنود" />
+    <string id="pbp0GQdO" text="حظر اللاعب" />
+    <string id="pBUc2pL8" text="غزاة البحر" />
+    <string id="pCBkH35Q" text="دانوس" />
+    <string id="pcy8IXDf" text="{?RULER.GENDER}الملكة{?}الملك{\?} {RULER.NAME}" />
+    <string id="PDdh1sBj" text="الاسم" />
+    <string id="pEaYQqG9" text="ترس مربع من الخوص" />
+    <string id="PeozdF9h" text="معطف من الجلد المدبوغ مخيط" />
+    <string id="pgbC8UkU" text="التمرد" />
+    <string id="pgXuyHxH" text="ميزات القائد" />
+    <string id="PHkC8Gia" text="بيع" />
+    <string id="PiHpR4QL" text="بيد واحدة" />
+    <string id="PjO7oY16" text="ستورجيا" />
+    <string id="PJyFY05L" text="إبحار" />
+    <string id="pKf56MdS" text="باغاي" />
+    <string id="Pkw17hO0" text="سرعة القتال" />
+    <string id="PL5SG9hI" text="درع حرشفي جلدي" />
+    <string id="playgame" text="العب" />
+    <string id="PLtQdf23" text="قفازات مبطنة مقواة" />
+    <string id="plx8kkxa" text="بيليكوس" />
+    <string id="PnfGEvfu" text="كانتيريون" />
+    <string id="PNZmPprx" text="سيف بيدين" />
+    <string id="pq0w8kry" text="أوراخوس" />
+    <string id="PR4IqkTW" text="تيميون" />
+    <string id="pRbKbPK3" text="فادريوس" />
+    <string id="PSN8IaIg" text="التروس" />
+    <string id="psynaDsM" text="الاتجاه" />
+    <string id="PtfbqMeg" text="بريغاندين فوق زرد" />
+    <string id="PTKyNh2O" text="زرد الفيالق" />
+    <string id="PUjDWe5j" text="الثقافة" />
+    <string id="PuRfbiW3" text="إردوراند" />
+    <string id="PVgSGCYK" text="خوذة أنفية فوق قلنسوة زرد" />
+    <string id="pVkchhqX" text="فقد {VICTIM.NAME}." />
+    <string id="Pya9aCTd" text="إلثيلد" />
+    <string id="PyeZ22FL" text="قلنسوة برونزية بواقيات للخدين" />
+    <string id="pzfbPbWW" text="صخرة" />
+    <string id="q186AQHt" text="فادون" />
+    <string id="q1z4FQub" text="سرج جمل" />
+    <string id="q2Y2DHiA" text="رماة الخيل" />
+    <string id="Q50hfNjW" text="قلنسوة جلد رقيق" />
+    <string id="Q8gbZIiM" text="معركة مخصصة بحرية" />
+    <string id="qaDIU0XC" text="مملكة الباتانيين العليا" />
+    <string id="qaKGuHSt" text="حزام جلدي مزخرف ببطانة" />
+    <string id="QAYngoNQ" text="شخصية العدو" />
+    <string id="QaysED62" text="سترة بقماش ملفوف" />
+    <string id="QbfOXJas" text="معطف مبطن للراجلين" />
+    <string id="QBPrRdQJ" text="الجراح" />
+    <string id="qc0P0b2r" text="خوذة بنظارة فوق زرد" />
+    <string id="qcaaJLhx" text="عقد الارتزاق" />
+    <string id="Qd0tQLpA" text="درع جلدي مرصع" />
+    <string id="qdMP2qWG" text="تقويات زرد للكتفين" />
+    <string id="qeKskdiY" text="تابلوت" />
+    <string id="QEp8t8u0" text="(يتولاه حاليا {COMPANION.LINK})" />
+    <string id="qFL0VxZX" text="قلنسوة مربوطة" />
+    <string id="qfzkMuLj" text="حرفي" />
+    <string id="QGaIYQpg" text="سمك{@Plural}براميل سمك{\@}" />
+    <string id="QGIAbglw" text="أوبرون" />
+    <string id="qH5VV8In" text="سترة جلدية قروية" />
+    <string id="qILO0HdK" text="ثياب مبطنة ملفوفة بلا أكمام" />
+    <string id="QIrR9NhL" text="قرار حكيم." />
+    <string id="qiTtJyHE" text="غالا" />
+    <string id="QjJAbaoT" text="أبيس" />
+    <string id="QJq4VAU7" text="ميسوي" />
+    <string id="QLcP8bIs" text="منجل حرب" />
+    <string id="QlvnKQbc" text="درع حراشف مرتفعات فوق درع زرد" />
+    <string id="QndVFTbx" text="نزع" />
+    <string id="qnxJYAs7" text="الفرقة" />
+    <string id="qo8hwDNU" text="درع فرو خشن" />
+    <string id="QOWyEJrm" text="لا تملك ما يكفي من الدنانير." />
+    <string id="QPoA6vvx" text="الدخل" />
+    <string id="qqW5n5Ox" text="ميلوس" />
+    <string id="qRqnrtdX" text="المالك" />
+    <string id="qSi4DlT4" text="طعام" />
+    <string id="qsVRoGUv" text="وشاح رأس مفتوح" />
+    <string id="qtII2HbK" text="الثروة" />
+    <string id="QTr6UDAa" text="توقف" />
+    <string id="qtwYBHIn" text="توموند" />
+    <string id="QuNcB0dA" text="حسنا، أقبل." />
+    <string id="QvfUqzpF" text="مينا" />
+    <string id="qVj5NqrL" text="خوذة كاملة فوق قلنسوة مبطنة" />
+    <string id="QVlyuUu6" text="اختر السفينة" />
+    <string id="QWqvGa1P" text="البقر{@Plural}رؤوس من البقر{\@}" />
+    <string id="QxzcuhmA" text="جلد نمر" />
+    <string id="Qywm0F8B" text="غطاء رأس زرد ببطانة خوذة" />
+    <string id="QyXwJXIV" text="أندراسا" />
+    <string id="QzAvlan7" text="رداء مبطن قصير" />
+    <string id="r07M9xbT" text="قوس ونشاب ثقيل" />
+    <string id="R45H8quo" text="توغا" />
+    <string id="R4Gqskgq" text="النصر" />
+    <string id="R5kLv5kg" text="أنا ممن يسمونهم «البالايين». والبالائية لغة لم يعد ينطق بها أحد إلا نفر من الشيوخ. حتى اسم «بالائي» نفسه لفظ إمبراطوري. نحن قوم نسوا من يكونون." />
+    <string id="R6YJsK89" text="تقع جاكولان في الأطراف الجنوبية الدافئة من ساحل بيسكا، بين تلال متموجة تشتهر بأشجار الزيتون. كانت يوما منتجعا أثيرا لدى الأرستقراطية الإمبراطورية التي كانت تطارد الخنازير البرية بين غابات البلوط. ويعرف فلاحو هذه الناحية الأحرار بأفكارهم المارقة عن المألوف، وما «أخوية الغابات» إلا أحدث حلقة في سلسلة من التمردات التي اندلعت هنا، وربما أعانتها أحيانا أرستقراطية تراها أداة تضرب بها البيوت الفلاندية المنافسة." />
+    <string id="R9DiQfax" text="معركة" />
+    <string id="rA3KybBX" text="إيثيريا" />
+    <string id="raD9MK3O" text="الصعوبة" />
+    <string id="RamV6yLM" text="للقائمة الرئيسية" />
+    <string id="rbz1Bwbv" text="المتاع" />
+    <string id="RDbqA36B" text="قلنسوة برونزية مضلعة مزخرفة بواقيات خدين" />
+    <string id="RddFH0BA" text="ترس مستدير كبير بحافة حديدية" />
+    <string id="RDDq3etN" text="أسغوثا" />
+    <string id="reoVAtrE" text="كاتب عدل تجاري" />
+    <string id="RF7uVEGp" text="رمح خيزران" />
+    <string id="rF7Xm7C0" text="ترس سخان ثقيل" />
+    <string id="rFbAjSWM" text="غوريغوس" />
+    <string id="rg7OuWS2" text="المناورة" />
+    <string id="rGuYLmez" text="أسكيرون" />
+    <string id="rGXdJybe" text="تقع مدينة بوروس قرب الشواطئ الشمالية لبحر بيراسيا. وتلال هذه الأنحاء الدافئة المتموجة ملائمة لتربية الأغنام والخيول. ويشتهر رعاتها بالكبرياء والعنف، غير أن نبلاء عشيرة ليونيبارديس الذين يحكمون هذه الأرض يحرصون على احترام استقلالهم. وسرقة الماشية وثارات الدم شائعة هنا، ويقال إن آل ليونيبارديس لا يتدخلون أبدا ما لم يدعهم الطرفان كلاهما، فإذا تدخلوا أطاع الجميع حكمهم." />
+    <string id="rHcVKSbA" text="منجم حديد" />
+    <string id="rHEi6aVz" text="تعيينه قائدا" />
+    <string id="Rhfp7ath" text="خوذة مدببة فوق غطاء رأس مربوط" />
+    <string id="RHXdqjQY" text="إيلينا" />
+    <string id="RN6zHak0" text="اللاعب" />
+    <string id="RoKwj5XN" text="تشاغون" />
+    <string id="rQge8OSi" text="ساحة التدريب" />
+    <string id="rQp1JolW" text="إدارة الأسطول" />
+    <string id="Rr1cy5Sk" text="الواجهة المائية" />
+    <string id="rRhypEZV" text="يحدد الضرر الذي تتلقاه شخصيتك." />
+    <string id="rSEXAMUx" text="خوذة فيلقية" />
+    <string id="RssJTUpL" text="هائج" />
+    <string id="rTFaZCdY" text="غابة" />
+    <string id="rTPnyeJ3" text="جدار الدروع" />
+    <string id="rUvnbDi2" text="إنكوريون" />
+    <string id="RvKwdXWs" text="القائد" />
+    <string id="RVPidk5a" text="النفوذ" />
+    <string id="Rvr1bcu8" text="التالي" />
+    <string id="rVUhYuvE" text="سوتيريوس" />
+    <string id="rX8oGVvV" text="كان للزعيم البالائي في أميتاتيس صيت مشؤوم على نحو خاص؛ طاغية يذبح الأبرياء استرضاء لآلهة العالم السفلي، طامعا أن تهبه الخلود. ولم يكن بد من أن يصطدم بالإمبراطورية، وفي أثناء الحصار هز زلزال أسواره فتهاوت، ونفذ منها الجنود الإمبراطوريون إلى المدينة. ومات في النهب الذي أعقب ذلك أكثر ممن قتلهم الطاغية في حياته كلها، لكنها الحرب، وصارت تلك الخاتمة، التي نسبت إلى غضب السماء، مادة ثابتة في الدعاية الإمبراطورية وهي توسع موطئ قدمها في تلك الناحية." />
+    <string id="RXDyumYz" text="حزام جلدي بعباءة" />
+    <string id="RYJdU43V" text="الذهب لا يكفي" />
+    <string id="RyorjCXF" text="غالون" />
+    <string id="S1SUK8zk" text="خوذة قدرية فوق قلنسوة زرد" />
+    <string id="S1XL4KJh" text="معطف سميك فاخر" />
+    <string id="s31DnnAf" text="الضرر" />
+    <string id="S9htzkbe" text="قبعة تاجر" />
+    <string id="s9oED1IR" text="مناوش" />
+    <string id="sAbjtZbB" text="لصوص الغابات" />
+    <string id="sAml91Z3" text="بريغاندين فاخر" />
+    <string id="Sb1MKbvP" text="الخيول ودواب الحمل" />
+    <string id="sbbNL1qF" text="كتفيات حراشف مقواة" />
+    <string id="sDFb1PRI" text="نورتوس" />
+    <string id="Settlements.Settlement.name.castle_A1" text="قلعة توبيليس" />
+    <string id="Settlements.Settlement.name.castle_A2" text="قلعة ساحل" />
+    <string id="Settlements.Settlement.name.castle_A3" text="قلعة عين باليق" />
+    <string id="Settlements.Settlement.name.castle_A4" text="قلعة مديني" />
+    <string id="Settlements.Settlement.name.castle_A5" text="قلعة جماية" />
+    <string id="Settlements.Settlement.name.castle_A6" text="قلعة شبال زمر" />
+    <string id="Settlements.Settlement.name.castle_A7" text="قلعة عقبة" />
+    <string id="Settlements.Settlement.name.castle_A8" text="قلعة تمنوح" />
+    <string id="Settlements.Settlement.name.castle_A9" text="قلعة بريحال" />
+    <string id="Settlements.Settlement.name.castle_B1" text="قلعة آب كومر" />
+    <string id="Settlements.Settlement.name.castle_B2" text="قلعة لانوك هين" />
+    <string id="Settlements.Settlement.name.castle_B3" text="قلعة درويمور" />
+    <string id="Settlements.Settlement.name.castle_B4" text="قلعة بندرايك" />
+    <string id="Settlements.Settlement.name.castle_B5" text="قلعة ريمتويل" />
+    <string id="Settlements.Settlement.name.castle_B6" text="قلعة فلينتولغ" />
+    <string id="Settlements.Settlement.name.castle_B7" text="قلعة أستر" />
+    <string id="Settlements.Settlement.name.castle_B8" text="قلعة أوثيلايم" />
+    <string id="Settlements.Settlement.name.castle_EN1" text="قلعة فاراغوس" />
+    <string id="Settlements.Settlement.name.castle_EN2" text="قلعة لوخانا" />
+    <string id="Settlements.Settlement.name.castle_EN3" text="قلعة ريسوس" />
+    <string id="Settlements.Settlement.name.castle_EN4" text="قلعة غاوس" />
+    <string id="Settlements.Settlement.name.castle_EN5" text="قلعة أتريون" />
+    <string id="Settlements.Settlement.name.castle_EN6" text="قلعة أتاكونيا" />
+    <string id="Settlements.Settlement.name.castle_EN7" text="قلعة إبينوسا" />
+    <string id="Settlements.Settlement.name.castle_EN8" text="قلعة سيراتوس" />
+    <string id="Settlements.Settlement.name.castle_EN9" text="قلعة ميكالوفيا" />
+    <string id="Settlements.Settlement.name.castle_ES1" text="قلعة أودريسا" />
+    <string id="Settlements.Settlement.name.castle_ES2" text="قلعة كورينيا" />
+    <string id="Settlements.Settlement.name.castle_ES3" text="قلعة ميليون" />
+    <string id="Settlements.Settlement.name.castle_ES4" text="قلعة لافينيا" />
+    <string id="Settlements.Settlement.name.castle_ES5" text="قلعة مورينيا" />
+    <string id="Settlements.Settlement.name.castle_ES6" text="قلعة سيستاديم" />
+    <string id="Settlements.Settlement.name.castle_ES7" text="قلعة جوغوريس" />
+    <string id="Settlements.Settlement.name.castle_ES8" text="قلعة خانوبسيس" />
+    <string id="Settlements.Settlement.name.castle_EW1" text="قلعة غارونتور" />
+    <string id="Settlements.Settlement.name.castle_EW2" text="قلعة ثوريوس" />
+    <string id="Settlements.Settlement.name.castle_EW3" text="قلعة أونيكا" />
+    <string id="Settlements.Settlement.name.castle_EW4" text="قلعة ثراكتوراي" />
+    <string id="Settlements.Settlement.name.castle_EW5" text="قلعة فيرون" />
+    <string id="Settlements.Settlement.name.castle_EW6" text="قلعة هيرتوغيا" />
+    <string id="Settlements.Settlement.name.castle_EW7" text="قلعة أوريستوكوريس" />
+    <string id="Settlements.Settlement.name.castle_EW8" text="قلعة غيرسيغوس" />
+    <string id="Settlements.Settlement.name.castle_K1" text="قلعة أوسيك" />
+    <string id="Settlements.Settlement.name.castle_K2" text="قلعة أكيسر" />
+    <string id="Settlements.Settlement.name.castle_K3" text="قلعة هاككون" />
+    <string id="Settlements.Settlement.name.castle_K4" text="قلعة تيبيس" />
+    <string id="Settlements.Settlement.name.castle_K5" text="قلعة خيملي" />
+    <string id="Settlements.Settlement.name.castle_K6" text="قلعة دينار" />
+    <string id="Settlements.Settlement.name.castle_K7" text="قلعة سيميرا" />
+    <string id="Settlements.Settlement.name.castle_K8" text="قلعة إرزنور" />
+    <string id="Settlements.Settlement.name.castle_K9" text="قلعة قيصر" />
+    <string id="Settlements.Settlement.name.castle_S1" text="قلعة أوستوكول" />
+    <string id="Settlements.Settlement.name.castle_S2" text="قلعة مازهادان" />
+    <string id="Settlements.Settlement.name.castle_S3" text="قلعة نيفيانسك" />
+    <string id="Settlements.Settlement.name.castle_S4" text="قلعة كرانيروغ" />
+    <string id="Settlements.Settlement.name.castle_S5" text="قلعة أوف" />
+    <string id="Settlements.Settlement.name.castle_S6" text="قلعة تاكور" />
+    <string id="Settlements.Settlement.name.castle_S7" text="قلعة أوريكسكالا" />
+    <string id="Settlements.Settlement.name.castle_S8" text="قلعة فلاديف" />
+    <string id="Settlements.Settlement.name.castle_V1" text="قلعة أوسانك" />
+    <string id="Settlements.Settlement.name.castle_V2" text="قلعة هونغارد" />
+    <string id="Settlements.Settlement.name.castle_V3" text="قلعة درابان" />
+    <string id="Settlements.Settlement.name.castle_V4" text="قلعة أورمانفارد" />
+    <string id="Settlements.Settlement.name.castle_V5" text="قلعة تيربي" />
+    <string id="Settlements.Settlement.name.castle_V6" text="قلعة كاليوس" />
+    <string id="Settlements.Settlement.name.castle_V7" text="قلعة تاليفيل" />
+    <string id="Settlements.Settlement.name.castle_V8" text="قلعة فيريكساند" />
+    <string id="Settlements.Settlement.name.castle_village_A1_1" text="توبيليس" />
+    <string id="Settlements.Settlement.name.castle_village_A1_2" text="فناب" />
+    <string id="Settlements.Settlement.name.castle_village_A2_1" text="ساحل" />
+    <string id="Settlements.Settlement.name.castle_village_A2_2" text="أسميط" />
+    <string id="Settlements.Settlement.name.castle_village_A3_1" text="عين باليق" />
+    <string id="Settlements.Settlement.name.castle_village_A3_2" text="دير هوى" />
+    <string id="Settlements.Settlement.name.castle_village_A4_1" text="مديني" />
+    <string id="Settlements.Settlement.name.castle_village_A4_2" text="قدنار" />
+    <string id="Settlements.Settlement.name.castle_village_A5_1" text="جماية" />
+    <string id="Settlements.Settlement.name.castle_village_A5_2" text="هناب" />
+    <string id="Settlements.Settlement.name.castle_village_A6_1" text="شبال زمر" />
+    <string id="Settlements.Settlement.name.castle_village_A6_2" text="لاميسا" />
+    <string id="Settlements.Settlement.name.castle_village_A7_1" text="عقبة" />
+    <string id="Settlements.Settlement.name.castle_village_A7_2" text="بنقاز" />
+    <string id="Settlements.Settlement.name.castle_village_A8_1" text="تمنوح" />
+    <string id="Settlements.Settlement.name.castle_village_A8_2" text="كوقا" />
+    <string id="Settlements.Settlement.name.castle_village_A9_1" text="بريحال" />
+    <string id="Settlements.Settlement.name.castle_village_A9_2" text="وادار" />
+    <string id="Settlements.Settlement.name.castle_village_B1_1" text="آب كومر" />
+    <string id="Settlements.Settlement.name.castle_village_B1_2" text="إنفيث" />
+    <string id="Settlements.Settlement.name.castle_village_B2_1" text="لانوك هين" />
+    <string id="Settlements.Settlement.name.castle_village_B2_2" text="كانتريك" />
+    <string id="Settlements.Settlement.name.castle_village_B3_1" text="درويمور" />
+    <string id="Settlements.Settlement.name.castle_village_B3_2" text="تور ميلينا" />
+    <string id="Settlements.Settlement.name.castle_village_B4_1" text="بندرايك" />
+    <string id="Settlements.Settlement.name.castle_village_B4_2" text="ليندورن" />
+    <string id="Settlements.Settlement.name.castle_village_B5_1" text="ريمتويل" />
+    <string id="Settlements.Settlement.name.castle_village_B5_2" text="كلايغ بان" />
+    <string id="Settlements.Settlement.name.castle_village_B6_1" text="فلينتولغ" />
+    <string id="Settlements.Settlement.name.castle_village_B6_2" text="غلينتور" />
+    <string id="Settlements.Settlement.name.castle_village_B7_1" text="أستر" />
+    <string id="Settlements.Settlement.name.castle_village_B7_2" text="إملاغ" />
+    <string id="Settlements.Settlement.name.castle_village_B8_1" text="أوثيلايم" />
+    <string id="Settlements.Settlement.name.castle_village_B8_2" text="شيورداس" />
+    <string id="Settlements.Settlement.name.castle_village_EN1_1" text="فاراغوس" />
+    <string id="Settlements.Settlement.name.castle_village_EN1_2" text="أيوريا" />
+    <string id="Settlements.Settlement.name.castle_village_EN2_1" text="لوخانا" />
+    <string id="Settlements.Settlement.name.castle_village_EN2_2" text="نورتانيسا" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_1" text="ريسوس" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_2" text="ديوباليس" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_1" text="غاوس" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_2" text="ثيميس" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_1" text="أتريون" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_2" text="ماسانغارا" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_1" text="أتاكونيا" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_2" text="بوتاميس" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_1" text="إبينوسا" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_2" text="بونس" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_1" text="سيراتوس" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_2" text="تيميموس" />
+    <string id="Settlements.Settlement.name.castle_village_EN9_1" text="ميكالوفيا" />
+    <string id="Settlements.Settlement.name.castle_village_EN9_2" text="أغالمون" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_1" text="أودريسا" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_2" text="كايرا" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_1" text="كورينيا" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_2" text="ميتاخيا" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_1" text="ميليون" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_2" text="ساغولينا" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_1" text="لافينيا" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_2" text="إيثيميسا" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_1" text="مورينيا" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_2" text="أتفينيا" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_1" text="سيستاديم" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_2" text="أميكون" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_1" text="جوغوريس" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_2" text="يونليكا" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_1" text="خانوبسيس" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_2" text="بوبسيا" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_1" text="غارونتور" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_2" text="ليسيا" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_1" text="ثوريوس" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_2" text="بيرغوم" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_1" text="أونيكا" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_2" text="تاركوتيس" />
+    <string id="Settlements.Settlement.name.castle_village_EW4_1" text="ثراكتوراي" />
+    <string id="Settlements.Settlement.name.castle_village_EW4_2" text="غاماردان" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_1" text="فيرون" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_2" text="غوليرين" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_1" text="هيرتوغيا" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_2" text="نيديون" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_1" text="أوريستوكوريس" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_2" text="إلفانيا" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_1" text="غيرسيغوس" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_2" text="فاثيا" />
+    <string id="Settlements.Settlement.name.castle_village_K1_1" text="أوسيك" />
+    <string id="Settlements.Settlement.name.castle_village_K1_2" text="إسمي" />
+    <string id="Settlements.Settlement.name.castle_village_K2_1" text="أكيسر" />
+    <string id="Settlements.Settlement.name.castle_village_K2_2" text="كامشار" />
+    <string id="Settlements.Settlement.name.castle_village_K3_1" text="هاككون" />
+    <string id="Settlements.Settlement.name.castle_village_K3_2" text="كيراز" />
+    <string id="Settlements.Settlement.name.castle_village_K4_1" text="تيبيس" />
+    <string id="Settlements.Settlement.name.castle_village_K4_2" text="كورولوك" />
+    <string id="Settlements.Settlement.name.castle_village_K5_1" text="خيملي" />
+    <string id="Settlements.Settlement.name.castle_village_K5_2" text="أومروتوك" />
+    <string id="Settlements.Settlement.name.castle_village_K6_1" text="دينار" />
+    <string id="Settlements.Settlement.name.castle_village_K6_2" text="كاراهالي" />
+    <string id="Settlements.Settlement.name.castle_village_K7_1" text="سيميرا" />
+    <string id="Settlements.Settlement.name.castle_village_K8_1" text="إرزنور" />
+    <string id="Settlements.Settlement.name.castle_village_K8_2" text="غيريدن" />
+    <string id="Settlements.Settlement.name.castle_village_K9_1" text="قيصر" />
+    <string id="Settlements.Settlement.name.castle_village_K9_2" text="بايام" />
+    <string id="Settlements.Settlement.name.castle_village_S1_1" text="أوستوكول" />
+    <string id="Settlements.Settlement.name.castle_village_S1_2" text="جيميان" />
+    <string id="Settlements.Settlement.name.castle_village_S2_1" text="مازهادان" />
+    <string id="Settlements.Settlement.name.castle_village_S2_2" text="فورين" />
+    <string id="Settlements.Settlement.name.castle_village_S3_1" text="نيفيانسك" />
+    <string id="Settlements.Settlement.name.castle_village_S3_2" text="دنين" />
+    <string id="Settlements.Settlement.name.castle_village_S4_1" text="كرانيروغ" />
+    <string id="Settlements.Settlement.name.castle_village_S4_2" text="إسميلكورغ" />
+    <string id="Settlements.Settlement.name.castle_village_S5_1" text="أوف" />
+    <string id="Settlements.Settlement.name.castle_village_S5_2" text="فيرخ" />
+    <string id="Settlements.Settlement.name.castle_village_S6_1" text="تاكور" />
+    <string id="Settlements.Settlement.name.castle_village_S6_2" text="دفوروستا" />
+    <string id="Settlements.Settlement.name.castle_village_S7_1" text="أوريكسكالا" />
+    <string id="Settlements.Settlement.name.castle_village_S7_2" text="ألوف" />
+    <string id="Settlements.Settlement.name.castle_village_S8_1" text="فلاديف" />
+    <string id="Settlements.Settlement.name.castle_village_S8_2" text="غلافستروم" />
+    <string id="Settlements.Settlement.name.castle_village_V1_1" text="أوسانك" />
+    <string id="Settlements.Settlement.name.castle_village_V2_1" text="هونغارد" />
+    <string id="Settlements.Settlement.name.castle_village_V2_2" text="فيرتون" />
+    <string id="Settlements.Settlement.name.castle_village_V3_1" text="درابان" />
+    <string id="Settlements.Settlement.name.castle_village_V3_2" text="فالانبي" />
+    <string id="Settlements.Settlement.name.castle_village_V4_1" text="أورمانفارد" />
+    <string id="Settlements.Settlement.name.castle_village_V5_1" text="تيربي" />
+    <string id="Settlements.Settlement.name.castle_village_V5_2" text="سيرينداك" />
+    <string id="Settlements.Settlement.name.castle_village_V6_1" text="كاليوس" />
+    <string id="Settlements.Settlement.name.castle_village_V6_2" text="ديريات" />
+    <string id="Settlements.Settlement.name.castle_village_V7_1" text="تاليفيل" />
+    <string id="Settlements.Settlement.name.castle_village_V7_2" text="روديتان" />
+    <string id="Settlements.Settlement.name.castle_village_V8_1" text="فيريكساند" />
+    <string id="Settlements.Settlement.name.castle_village_V8_2" text="مارين" />
+    <string id="Settlements.Settlement.name.hideout_desert_1" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_10" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_11" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_12" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_13" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_14" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_15" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_16" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_17" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_18" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_19" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_2" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_20" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_3" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_4" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_5" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_6" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_7" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_8" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_desert_9" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_1" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_10" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_11" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_12" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_13" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_14" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_15" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_16" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_17" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_18" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_19" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_2" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_3" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_4" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_5" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_6" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_7" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_8" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_forest_9" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_1" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_10" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_11" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_12" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_13" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_14" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_15" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_16" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_17" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_18" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_19" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_2" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_20" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_3" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_4" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_5" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_6" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_7" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_8" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_mountain_9" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_1" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_10" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_11" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_12" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_13" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_14" text="مخبأ الساحل" />
+    <string id="Settlements.Settlement.name.hideout_seaside_15" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_16" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_17" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_18" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_19" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_2" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_20" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_3" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_4" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_5" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_6" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_7" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_8" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_seaside_9" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_1" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_10" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_11" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_12" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_13" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_14" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_15" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_16" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_17" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_18" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_19" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_2" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_20" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_3" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_4" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_5" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_6" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_7" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_8" text="مخبأ" />
+    <string id="Settlements.Settlement.name.hideout_steppe_9" text="مخبأ" />
+    <string id="Settlements.Settlement.name.town_A1" text="قياز" />
+    <string id="Settlements.Settlement.name.town_A2" text="حصن فلق" />
+    <string id="Settlements.Settlement.name.town_A3" text="إياكيس" />
+    <string id="Settlements.Settlement.name.town_A4" text="رازح" />
+    <string id="Settlements.Settlement.name.town_A5" text="هبيار" />
+    <string id="Settlements.Settlement.name.town_A6" text="صنالة" />
+    <string id="Settlements.Settlement.name.town_A7" text="عسكر" />
+    <string id="Settlements.Settlement.name.town_A8" text="قصيرة" />
+    <string id="Settlements.Settlement.name.town_B1" text="مارونات" />
+    <string id="Settlements.Settlement.name.town_B2" text="دانغلانيس" />
+    <string id="Settlements.Settlement.name.town_B3" text="كار بانسيث" />
+    <string id="Settlements.Settlement.name.town_B4" text="شونون" />
+    <string id="Settlements.Settlement.name.town_B5" text="بين كانوك" />
+    <string id="Settlements.Settlement.name.town_EN1" text="إبيكروتيا" />
+    <string id="Settlements.Settlement.name.town_EN2" text="دياثما" />
+    <string id="Settlements.Settlement.name.town_EN3" text="سانيوبا" />
+    <string id="Settlements.Settlement.name.town_EN4" text="أرغورون" />
+    <string id="Settlements.Settlement.name.town_EN5" text="ميزيا" />
+    <string id="Settlements.Settlement.name.town_EN6" text="أمبريلا" />
+    <string id="Settlements.Settlement.name.town_ES1" text="دانوستيكا" />
+    <string id="Settlements.Settlement.name.town_ES2" text="فوستروم" />
+    <string id="Settlements.Settlement.name.town_ES3" text="بوروس" />
+    <string id="Settlements.Settlement.name.town_ES4" text="ليكارون" />
+    <string id="Settlements.Settlement.name.town_ES5" text="أونيرا" />
+    <string id="Settlements.Settlement.name.town_ES6" text="فيكاون" />
+    <string id="Settlements.Settlement.name.town_ES7" text="سيرونيا" />
+    <string id="Settlements.Settlement.name.town_EW1" text="لاغيتا" />
+    <string id="Settlements.Settlement.name.town_EW2" text="زيونيكا" />
+    <string id="Settlements.Settlement.name.town_EW3" text="جالماريس" />
+    <string id="Settlements.Settlement.name.town_EW4" text="أورتيسيا" />
+    <string id="Settlements.Settlement.name.town_EW5" text="أميتاتيس" />
+    <string id="Settlements.Settlement.name.town_EW6" text="روتاي" />
+    <string id="Settlements.Settlement.name.town_K1" text="بالتاخاند" />
+    <string id="Settlements.Settlement.name.town_K2" text="أكالات" />
+    <string id="Settlements.Settlement.name.town_K3" text="ماكب" />
+    <string id="Settlements.Settlement.name.town_K4" text="أورتونغارد" />
+    <string id="Settlements.Settlement.name.town_K5" text="تشايكاند" />
+    <string id="Settlements.Settlement.name.town_K6" text="أودوخ" />
+    <string id="Settlements.Settlement.name.town_S1" text="فارتشيغ" />
+    <string id="Settlements.Settlement.name.town_S2" text="بالغارد" />
+    <string id="Settlements.Settlement.name.town_S3" text="أومور" />
+    <string id="Settlements.Settlement.name.town_S4" text="فارنوفابول" />
+    <string id="Settlements.Settlement.name.town_S5" text="تيال" />
+    <string id="Settlements.Settlement.name.town_S6" text="سيبير" />
+    <string id="Settlements.Settlement.name.town_S7" text="ريفيل" />
+    <string id="Settlements.Settlement.name.town_V1" text="سارغوت" />
+    <string id="Settlements.Settlement.name.town_V2" text="قاعة أوكس" />
+    <string id="Settlements.Settlement.name.town_V3" text="برافيند" />
+    <string id="Settlements.Settlement.name.town_V5" text="غاليند" />
+    <string id="Settlements.Settlement.name.town_V6" text="جاكولان" />
+    <string id="Settlements.Settlement.name.town_V7" text="شاراس" />
+    <string id="Settlements.Settlement.name.town_V8" text="أوستيكان" />
+    <string id="Settlements.Settlement.name.town_V9" text="روفالت" />
+    <string id="Settlements.Settlement.name.village_A1_1" text="طاشبة" />
+    <string id="Settlements.Settlement.name.village_A1_2" text="باق" />
+    <string id="Settlements.Settlement.name.village_A1_4" text="هبلة" />
+    <string id="Settlements.Settlement.name.village_A2_2" text="أبو خيه" />
+    <string id="Settlements.Settlement.name.village_A2_3" text="حقة" />
+    <string id="Settlements.Settlement.name.village_A3_1" text="أبا" />
+    <string id="Settlements.Settlement.name.village_A3_3" text="بئر سيف" />
+    <string id="Settlements.Settlement.name.village_A4_1" text="قبلب" />
+    <string id="Settlements.Settlement.name.village_A4_2" text="مسوم" />
+    <string id="Settlements.Settlement.name.village_A4_4" text="دوقة" />
+    <string id="Settlements.Settlement.name.village_A5_1" text="محلول" />
+    <string id="Settlements.Settlement.name.village_A5_2" text="لواس" />
+    <string id="Settlements.Settlement.name.village_A5_3" text="والطاس" />
+    <string id="Settlements.Settlement.name.village_A6_1" text="مجايط" />
+    <string id="Settlements.Settlement.name.village_A6_2" text="حموشوات" />
+    <string id="Settlements.Settlement.name.village_A6_3" text="جحاسم" />
+    <string id="Settlements.Settlement.name.village_A6_4" text="نهلان" />
+    <string id="Settlements.Settlement.name.village_A7_2" text="بيت هاتف" />
+    <string id="Settlements.Settlement.name.village_A7_3" text="مبواز" />
+    <string id="Settlements.Settlement.name.village_A7_4" text="زلم" />
+    <string id="Settlements.Settlement.name.village_A8_1" text="عزبة نحول" />
+    <string id="Settlements.Settlement.name.village_A8_2" text="أبغان" />
+    <string id="Settlements.Settlement.name.village_B1_1" text="دالمينغوس" />
+    <string id="Settlements.Settlement.name.village_B1_2" text="إيبيريث" />
+    <string id="Settlements.Settlement.name.village_B1_3" text="بيغلوموار" />
+    <string id="Settlements.Settlement.name.village_B1_4" text="آث كافال" />
+    <string id="Settlements.Settlement.name.village_B2_1" text="ديانتوغمايل" />
+    <string id="Settlements.Settlement.name.village_B2_2" text="غلينليثريغ" />
+    <string id="Settlements.Settlement.name.village_B2_3" text="موريهيغ" />
+    <string id="Settlements.Settlement.name.village_B3_1" text="بوغ بيث" />
+    <string id="Settlements.Settlement.name.village_B3_2" text="غيونات نال" />
+    <string id="Settlements.Settlement.name.village_B3_3" text="تور لياد" />
+    <string id="Settlements.Settlement.name.village_B4_1" text="برين غلاس" />
+    <string id="Settlements.Settlement.name.village_B4_2" text="أندورن" />
+    <string id="Settlements.Settlement.name.village_B4_3" text="ماغ أربا" />
+    <string id="Settlements.Settlement.name.village_B4_4" text="سوينرين" />
+    <string id="Settlements.Settlement.name.village_B5_1" text="دورن" />
+    <string id="Settlements.Settlement.name.village_B5_2" text="غاينسيث" />
+    <string id="Settlements.Settlement.name.village_B5_3" text="فينون إتير" />
+    <string id="Settlements.Settlement.name.village_EN1_1" text="ماراثيا" />
+    <string id="Settlements.Settlement.name.village_EN1_2" text="ستاثيموس" />
+    <string id="Settlements.Settlement.name.village_EN1_3" text="غيموس" />
+    <string id="Settlements.Settlement.name.village_EN2_1" text="ألوسيا" />
+    <string id="Settlements.Settlement.name.village_EN2_2" text="جيراكوس" />
+    <string id="Settlements.Settlement.name.village_EN3_1" text="إينويسا" />
+    <string id="Settlements.Settlement.name.village_EN3_3" text="كريوس" />
+    <string id="Settlements.Settlement.name.village_EN4_2" text="ألاتيس" />
+    <string id="Settlements.Settlement.name.village_EN4_4" text="هيتانيا" />
+    <string id="Settlements.Settlement.name.village_EN5_1" text="فيالوس" />
+    <string id="Settlements.Settlement.name.village_EN5_2" text="أورثرا" />
+    <string id="Settlements.Settlement.name.village_EN5_4" text="ساماثا" />
+    <string id="Settlements.Settlement.name.village_EN6_1" text="أفاسينتون" />
+    <string id="Settlements.Settlement.name.village_EN6_2" text="بورياغورا" />
+    <string id="Settlements.Settlement.name.village_ES1_2" text="بوليسيا" />
+    <string id="Settlements.Settlement.name.village_ES1_3" text="تيغريسوس" />
+    <string id="Settlements.Settlement.name.village_ES1_4" text="إيريبولوس" />
+    <string id="Settlements.Settlement.name.village_ES2_2" text="غوركوريس" />
+    <string id="Settlements.Settlement.name.village_ES2_3" text="أفاليبس" />
+    <string id="Settlements.Settlement.name.village_ES2_4" text="أليسيون" />
+    <string id="Settlements.Settlement.name.village_ES3_1" text="كانوروس" />
+    <string id="Settlements.Settlement.name.village_ES3_2" text="تيفيا" />
+    <string id="Settlements.Settlement.name.village_ES3_3" text="زيستيا" />
+    <string id="Settlements.Settlement.name.village_ES4_1" text="ساغورا" />
+    <string id="Settlements.Settlement.name.village_ES4_3" text="كانتيريون" />
+    <string id="Settlements.Settlement.name.village_ES5_1" text="لانثاس" />
+    <string id="Settlements.Settlement.name.village_ES5_2" text="لارتوسيس" />
+    <string id="Settlements.Settlement.name.village_ES5_3" text="باراسيمنوس" />
+    <string id="Settlements.Settlement.name.village_ES6_1" text="سالدانيس" />
+    <string id="Settlements.Settlement.name.village_ES6_2" text="سبوتيا" />
+    <string id="Settlements.Settlement.name.village_ES7_1" text="بسوتاي" />
+    <string id="Settlements.Settlement.name.village_ES7_2" text="فارغورنيس" />
+    <string id="Settlements.Settlement.name.village_EW1_1" text="بريميسوس" />
+    <string id="Settlements.Settlement.name.village_EW1_2" text="مونتوس" />
+    <string id="Settlements.Settlement.name.village_EW2_2" text="نيوكوريس" />
+    <string id="Settlements.Settlement.name.village_EW2_3" text="ألساسوس" />
+    <string id="Settlements.Settlement.name.village_EW2_4" text="زيوكوريس" />
+    <string id="Settlements.Settlement.name.village_EW3_2" text="إيغوسكا" />
+    <string id="Settlements.Settlement.name.village_EW3_3" text="دراديوس" />
+    <string id="Settlements.Settlement.name.village_EW4_1" text="أربوتيس" />
+    <string id="Settlements.Settlement.name.village_EW4_3" text="فينيلا" />
+    <string id="Settlements.Settlement.name.village_EW4_4" text="غارينغوليا" />
+    <string id="Settlements.Settlement.name.village_EW5_1" text="إليبا" />
+    <string id="Settlements.Settlement.name.village_EW5_2" text="فاسوس" />
+    <string id="Settlements.Settlement.name.village_EW6_1" text="كارفينيون" />
+    <string id="Settlements.Settlement.name.village_EW6_3" text="ثيرسينيون" />
+    <string id="Settlements.Settlement.name.village_EW6_4" text="ليبلينيون" />
+    <string id="Settlements.Settlement.name.village_K1_1" text="فيسنار" />
+    <string id="Settlements.Settlement.name.village_K1_2" text="أولان" />
+    <string id="Settlements.Settlement.name.village_K1_4" text="أساليغ" />
+    <string id="Settlements.Settlement.name.village_K2_1" text="كاراكالات" />
+    <string id="Settlements.Settlement.name.village_K3_1" text="شابيشته" />
+    <string id="Settlements.Settlement.name.village_K3_2" text="هانيخي" />
+    <string id="Settlements.Settlement.name.village_K3_3" text="مازن" />
+    <string id="Settlements.Settlement.name.village_K4_2" text="رانسام" />
+    <string id="Settlements.Settlement.name.village_K4_3" text="ميفانجان" />
+    <string id="Settlements.Settlement.name.village_K4_4" text="أورونجان" />
+    <string id="Settlements.Settlement.name.village_K5_2" text="أوخوتان" />
+    <string id="Settlements.Settlement.name.village_K5_3" text="إسبانتار" />
+    <string id="Settlements.Settlement.name.village_K5_4" text="باباستان" />
+    <string id="Settlements.Settlement.name.village_K6_1" text="كاراهان" />
+    <string id="Settlements.Settlement.name.village_K6_2" text="نوتيوك" />
+    <string id="Settlements.Settlement.name.village_K6_3" text="دانارا" />
+    <string id="Settlements.Settlement.name.village_S1_1" text="رودوباس" />
+    <string id="Settlements.Settlement.name.village_S1_3" text="كارغريف" />
+    <string id="Settlements.Settlement.name.village_S2_1" text="سافنا" />
+    <string id="Settlements.Settlement.name.village_S2_2" text="مارابروت" />
+    <string id="Settlements.Settlement.name.village_S3_1" text="تشورنوباس" />
+    <string id="Settlements.Settlement.name.village_S3_2" text="سكورين" />
+    <string id="Settlements.Settlement.name.village_S4_1" text="بورتشوفاغوركا" />
+    <string id="Settlements.Settlement.name.village_S4_3" text="أومكاني" />
+    <string id="Settlements.Settlement.name.village_S4_4" text="يانغوتوم" />
+    <string id="Settlements.Settlement.name.village_S5_1" text="فيسيبروت" />
+    <string id="Settlements.Settlement.name.village_S5_2" text="بوكيتس" />
+    <string id="Settlements.Settlement.name.village_S6_1" text="كفول" />
+    <string id="Settlements.Settlement.name.village_S6_2" text="راداكميد" />
+    <string id="Settlements.Settlement.name.village_S6_3" text="أليبات" />
+    <string id="Settlements.Settlement.name.village_S7_1" text="كورسياس" />
+    <string id="Settlements.Settlement.name.village_S7_2" text="كاربور" />
+    <string id="Settlements.Settlement.name.village_V1_1" text="كاليوك" />
+    <string id="Settlements.Settlement.name.village_V2_1" text="ماريفين" />
+    <string id="Settlements.Settlement.name.village_V2_2" text="أوريتان" />
+    <string id="Settlements.Settlement.name.village_V2_3" text="فريجيان" />
+    <string id="Settlements.Settlement.name.village_V3_2" text="رولوند" />
+    <string id="Settlements.Settlement.name.village_V3_3" text="لارناك" />
+    <string id="Settlements.Settlement.name.village_V3_4" text="باليسونت" />
+    <string id="Settlements.Settlement.name.village_V5_1" text="فوربيك" />
+    <string id="Settlements.Settlement.name.village_V5_2" text="ميروك" />
+    <string id="Settlements.Settlement.name.village_V5_3" text="نوغرينت" />
+    <string id="Settlements.Settlement.name.village_V6_1" text="أرومانك" />
+    <string id="Settlements.Settlement.name.village_V6_2" text="موت" />
+    <string id="Settlements.Settlement.name.village_V6_3" text="ألورستان" />
+    <string id="Settlements.Settlement.name.village_V6_4" text="تشورناد" />
+    <string id="Settlements.Settlement.name.village_V7_1" text="سافينث" />
+    <string id="Settlements.Settlement.name.village_V7_2" text="فيسين" />
+    <string id="Settlements.Settlement.name.village_V8_1" text="هورسغير" />
+    <string id="Settlements.Settlement.name.village_V8_2" text="كانانك" />
+    <string id="Settlements.Settlement.name.village_V8_3" text="رمينتال" />
+    <string id="Settlements.Settlement.name.village_V9_1" text="ألانتاس" />
+    <string id="Settlements.Settlement.name.village_V9_2" text="هاليسفوست" />
+    <string id="Settlements.Settlement.text.castle_village_A1_1" text="تقع توبيليس على خليج شاراس الذي يسميه الأسراي «شاريز». يخرج القرويون هنا للصيد بين الجزر القريبة من الساحل طلبا للتونة والسردين وسمك القرش." />
+    <string id="Settlements.Settlement.text.castle_village_A4_1" text="تقع مديني في الأراضي المنخفضة بين بحر اليشم وجرف جرجارة. يزرع القرويون النخيل على الساحل في بساتين تسقيها الآبار والسدود الصغيرة المقامة في الوديان، تحبس السيول المنحدرة من الجروف في موسم المطر القصير." />
+    <string id="Settlements.Settlement.text.castle_village_ES7_1" text="تقع جوغوريس على الشواطئ الغربية المنبسطة لبحيرة تانايسيس. كانت هذه الأرض في الأصل موطنا لقبائل رحالة، ولم تدخلها الزراعة إلا حديثا. وقد بذل المستوطنون الإمبراطوريون جهودا حثيثة لغرس شجيرات التوت هنا لتربية دود القز، وهو بضاعة مربحة في هذه الناحية." />
+    <string id="Settlements.Settlement.text.castle_village_V6_1" text="تقع كاليوس في السهل الساحلي الضبابي جنوب خليج فارتشيغ. يتكلم قرويوها خليطا من الألسن الفلاندية والستورجية والباتانية، ويزرعون الكتان في أراضيها المنخفضة." />
+    <string id="Settlements.Settlement.text.village_A1_1" text="تقع طاشبة على الأطراف الغربية لبحر اليشم. يغامر الصيادون في مياهه المحمية، الهادئة الوادعة معظم أيام السنة، طلبا للتونة والسردين." />
+    <string id="Settlements.Settlement.text.village_A2_1" text="تقع لاميسا وسط سهول مفتوحة وبقع من غابات السنط الجافة على الشواطئ الشرقية لبحر اليشم. وفي مراعي هذه الناحية ترعى بعض أنفس خيول الأسراي." />
+    <string id="Settlements.Settlement.text.village_A3_3" text="تتحلق بئر سيف حول مجموعة من الآبار والبرك في جرف جرجارة. يحفر القرويون حتى طبقة المياه الجوفية الضحلة ليستخرجوا الطين ويبيعوه لخزافي النحاسة." />
+    <string id="Settlements.Settlement.text.village_A4_3" text="تقع كوقا عند سفح سلسلة من التلال المنخفضة شرق بحر اليشم، حيث تفسح صحارى الأسراي المجال لسهوب صحراوية تتناثر فيها أشجار السنط والشجيرات. يحفر القرويون هنا الآبار ليسقوا بساتين نخيلهم." />
+    <string id="Settlements.Settlement.text.village_A4_4" text="دوقة قرية صيد على بحر اليشم. يبحر القرويون في الفلوكات لصيد الفرخ الذي يبلغ طول بعضه أحيانا قامة رجل، وهم يتوجسون من تماسيح المياه المالحة التي تسكن الخلجان والمستنقعات المحلية وتنازعهم صيدهم." />
+    <string id="Settlements.Settlement.text.village_A6_2" text="تقع حموشوات على مجرى نهر دمر الأدنى، قبيل مصبه في بحر اليشم. وما يخلفه النهر من طمي خصب يجعل هذه الناحية من أخصب بقاع ديار الأسراي." />
+    <string id="Settlements.Settlement.text.village_A6_3" text="تقع جحاسم على الشاطئ الجنوبي للبحر الذي يسميه الأسراي «بحر اليشم». تزخر مياهه الدافئة بالتونة والبونيت والسردين وغيرها من الأسماك." />
+    <string id="Settlements.Settlement.text.village_A7_1" text="تقع وادار في الوديان الصخرية عند الحافة الداخلية لجرف جرجارة، قبل أن يفسح المجال لسهول الحصى الجرداء والكثبان. وهنا تفرغ السحب القادمة من بحر اليشم آخر ما تحمله من ماء في الربيع والشتاء، فتنبت الأرض من الكلأ ما يكفي بالكاد لتربية الخيل." />
+    <string id="Settlements.Settlement.text.village_A7_3" text="تطل مبواز على نهر دمر وهو يتلوى بين الهضاب المنبسطة لجرف جرجارة. يزرع القرويون القمح وغيره من المحاصيل في طمي سهل الفيضان." />
+    <string id="Settlements.Settlement.text.village_A8_2" text="تقع أبغان عند بحيرة شاطئية صغيرة على الشواطئ الجنوبية لبحر اليشم. يصطاد القرويون هنا التونة والسردين والبونيت والقرش." />
+    <string id="Settlements.Settlement.text.village_B2_2" text="تقع غلينليثريغ، «وادي الجدول الزلق»، في مرتفعات أوتشاليون الشمالية. جل قروييها حطابون يمدون مدينتي دانغلانيس وكار بانسيث الحصينتين القريبتين بالخشب." />
+    <string id="Settlements.Settlement.text.village_B2_5" text="تقع ليندورن على التلال الخضراء شمال «لين تيوال»، البحيرة المظلمة، وغربها. والمزارع المحيطة بها مبذورة بالقمح والشعير." />
+    <string id="Settlements.Settlement.text.village_B4_3" text="تقع ماغ أربا على رواب معشوشبة تطل على «لين تيوال»، البحيرة المظلمة. وقد زرع القرويون الكتان في الوهاد الموحلة بين التلال." />
+    <string id="Settlements.Settlement.text.village_EN1_3" text="غيموس قرية صيد هادئة في خليج دياثما، في أقصى غرب بحيرة لاكونيس. يصطاد قرويوها سمك الكراكي من مياه الخليج العميقة." />
+    <string id="Settlements.Settlement.text.village_EN2_3" text="تقع ماسانغارا على ضفاف نهر نيفيس، وهو نهر بارد بطيء الجريان يصب في بحيرة لاكونيس. تربى الماشية هنا في أراض كانت غابات مستنقعية، ثم جففت وصارت مروجا." />
+    <string id="Settlements.Settlement.text.village_EN4_2" text="تقع ألاتيس عند الطرف الجنوبي المنبسط لبحيرة لاكونيس، في أراضي دلتا منخفضة شكلها نهر نيفيس. ومياه البحيرة هنا ضحلة جدا وموحلة، تعج بسمك موسى وجراد الماء، أما سمك السلمون المرقط فيصاد في أعالي نهر نيفيس." />
+    <string id="Settlements.Settlement.text.village_ES7_2" text="فارغورنيس قرية صيد على بحيرة تانايسيس. وقد يعثر أحيانا في مياه البحيرة على سمك كراكي هائل الحجم، إلى جانب الفرخ والبريم الأكثر شيوعا." />
+    <string id="Settlements.Settlement.text.village_ES7_3" text="تقع يونليكا على الشواطئ الغربية لبحيرة تانايسيس. وهذه الأرض المنخفضة طيبة لزراعة الكتان." />
+    <string id="Settlements.Settlement.text.village_K2_4" text="تقع كيراز في حوض عند الطرف الجنوبي لهضبة ديفسيغ. وظلت هذه الأرض حتى عهد قريب في قبضة الرحل، وما زال أهلها يكسبون رزقهم من رعي الأغنام." />
+    <string id="Settlements.Settlement.text.village_K6_1" text="تقع كاراهان في سفوح «كوهي روهيني»، جبال الفجر. يشتري القرويون هنا الخيول من القبائل الرحالة ويربون بعضها بأنفسهم، فصارت هذه القرية موردا لكثير من الجياد التي تمتطيها جيوش الخوزايت." />
+    <string id="Settlements.Settlement.text.village_S4_1" text="تقع بورتشوفاغوركا على ربوة صغيرة عند الشواطئ الشمالية الشديدة الانحدار لبحيرة لاكونيس. تعتمد القرية أساسا على الصيد، فتنتشل من مياه البحيرة الفرخ والبريم والسلمون، وأحيانا سمك الحفش والكراكي الكبير." />
+    <string id="Settlements.Settlement.text.village_V3_1" text="تطل فالانبي على مصب نهر تراند. يربي ملاك الأرض المحليون الخيول في حظائر استصلحوها من مستنقعات ضفة النهر." />
+    <string id="Settlements.Settlement.text.village_V3_3" text="تقع لارناك على تلال وادعة في وادي تراند الأدنى. يزرع القرويون الجاودار والشعير والقمح ليبيعوها لسكان برافيند القريبة الجياع." />
+    <string id="Settlements.Settlement.text.village_V6_3" text="تقع ألورستان على مصطبة تطل على البحر عند سفح تلال بيسكا. وجنوب الديار الفلاندية الدافئ ملائم لزراعة الزيتون." />
+    <string id="Settlements.Settlement.text.village_V8_1" text="هورسغير، كما تقول الأسطورة، هي الموضع الذي نزل فيه المحارب هورسا إلى البر وغرس رمحه في الشاطئ. وتشتهر اليوم بخيولها التي ترعى في المنحدرات الساحلية الصخرية المرقطة بزهر الربيع والنرجس البري." />
+    <string id="SFybYZNK" text="مينغوس" />
+    <string id="shipcaptain" text="القائد" />
+    <string id="ShipDraftTypeDeep" text="عميق" />
+    <string id="ShipDraftTypeShallow" text="ضحل" />
+    <string id="shL0WElC" text="فرقة {TROOP.NAME}{.o}" />
+    <string id="siegeevent" text="حصار" />
+    <string id="sJ1R62Tn" text="خوذة بريشة" />
+    <string id="skirmishOrder" text="مناوشة" />
+    <string id="sKnYLPkn" text="ملك" />
+    <string id="smHA8Apa" text="قلنسوة الرحل المزخرفة" />
+    <string id="smKogclC" text="سترة من الخيش" />
+    <string id="sO8Zh3ZH" text="الإنجازات معطلة بسبب استخدام الغش." />
+    <string id="SoTUisL3" text="ديلتيسوس" />
+    <string id="sPmQz21k" text="العدو" />
+    <string id="sqdzHOPe" text="الصنف" />
+    <string id="squareOrder" text="مربع" />
+    <string id="squareSail" text="مربع" />
+    <string id="SrfYbg3x" text="القائد" />
+    <string id="SRncaw79" text="أوريوس" />
+    <string id="sSJSTe5p" text="فرقة اللاعب" />
+    <string id="SSLUHH6j" text="نفوذ المشاة" />
+    <string id="SUnaVliN" text="تقع تشايكاند عند مستنقعات القصب على حافة بحيرة تانايسيس. في السنين التي كان فيها الشرق محمية إمبراطورية، كانت القوارب المثقلة بالجلود والصوف والملح تجوب مياه البحيرة الساكنة ذهابا وإيابا، وتعود محملة بالحرير والفضة الإمبراطوريين. ومع قدوم الخوزايت وما تلاه من حروب توقفت التجارة المائية، غير أن تشايكاند ما زالت مركزا تجاريا كبيرا وقاعدة عسكرية، وهي إقطاعية عشيرة أوركهونايت الحاكمة. ومن سرادقات قصره يستطيع الخان أن يرنو عبر البحيرة إلى الخطوط الضبابية لتلال قد يرعى فيها خيوله يوما ما." />
+    <string id="Svtb9MQv" text="مبارزة" />
+    <string id="SvYpE52J" text="سترة مطرزة بالفرو" />
+    <string id="SW3lkPHe" text="بشت ملون" />
+    <string id="sYFaoW7G" text="نوردي" />
+    <string id="SyklU5aP" text="معلومات" />
+    <string id="SYvBTD0p" text="خوذة كاملة فوق عمامة قماشية" />
+    <string id="SYYOSOoa" text="جاهز" />
+    <string id="sZLd6VHi" text="خوزايتي" />
+    <string id="Szuxa9Bs" text="جزمة رثة" />
+    <string id="t1OpnZph" text="جيريموس" />
+    <string id="t2Oh6uty" text="رسالة الترحيب" />
+    <string id="T2POVRtg" text="درع مساعد بأحزمة" />
+    <string id="t3tq0eoW" text="الفرق" />
+    <string id="t68bkisr" text="مطرقة" />
+    <string id="t78atYqH" text="سلاح بيدين" />
+    <string id="T79exjaP" text="تقليل الضرر الواقع على الترس" />
+    <string id="TAnabTdy" text="الدقة" />
+    <string id="TbQ9w13e" text="فياراد" />
+    <string id="TCQQRQgI" text="ترتيب المعركة" />
+    <string id="tCTzsaIu" text="موينسر" />
+    <string id="tE1VwKTZ" text="فأس رمي" />
+    <string id="TeIcf3Cd" text="صفائح ثقيلة فوق درع زرد" />
+    <string id="tewykKdc" text="التحكم باتجاه الصد" />
+    <string id="TFT2Xapz" text="خوذة مدببة فوق قماش مبطن" />
+    <string id="tG1Q8r2u" text="درع صفائح حامل الرمح" />
+    <string id="TGYJUUn0" text="تابع." />
+    <string id="Th8q8wC2" text="غنائم" />
+    <string id="thbcgVVO" text="تاجر" />
+    <string id="tHtt3HCn" text="بريندور" />
+    <string id="TI3fS2xN" text="لكل مملكة مدينة يسخر الناس من أهلها لسذاجتهم الريفية، وكانت تلك المدينة عند الإمبراطورية هي جالماريس. فهي من أوائل المستعمرات الإمبراطورية التي أقيمت في البر الداخلي لبحر بيراسيا، واتخذتها الإمبراطورية قاعدة لإخضاع القبائل البالائية الغربية. وكانت بارافينوس تقبل راضية ما ترسله إليها حاميتها من غنائم وعبيد، لكنها كانت تتهامس ساخرة من أهلها من وراء ظهورهم. وتغير ذلك حين دبر القائد الجالماري كارسوس انقلابا عسكريا؛ فلما طلب منه أحد الشيوخ مرتبكا، وقد أعيته لكنته الثقيلة، أن يعيد قراءة مرسوم، استل سيفه وقال: «أتفهم هذا؟»" />
+    <string id="TiJOjUi5" text="فالاوس" />
+    <string id="tiTTWhpW" text="قميص جلدي مبطن" />
+    <string id="TlP31w8l" text="منجنيق خفيف" />
+    <string id="tMLH04n4" text="قبعة قدرية فوق قلنسوة زرد" />
+    <string id="tMwsE9IR" text="جزمة جلدية بأحزمة" />
+    <string id="Toj0vayQ" text="مونتشوغ" />
+    <string id="toQLHG6x" text="بسالة" />
+    <string id="townPatrol" text="دورية" />
+    <string id="Tp7zXWGa" text="خوذة أنفية فوق قلنسوة مبطنة" />
+    <string id="TPoK3GSj" text="المتشردون" />
+    <string id="tpQLvMSM" text="خوذة بواقية أنف فوق زرد" />
+    <string id="tQOPRBFg" text="بحث..." />
+    <string id="trainingPatrolParties" text="التدريب" />
+    <string id="tTLvo8sM" text="رتبة العشيرة" />
+    <string id="tTuaiLS6" text="ميريتور" />
+    <string id="TTWL7RLe" text="قوس ونشاب" />
+    <string id="tVyuxl8e" text="أردية رثة" />
+    <string id="twCIejxn" text="المضيف" />
+    <string id="tWDyWroN" text="أمنون" />
+    <string id="tWfAPrPa" text="جزمة فرسان زرد" />
+    <string id="TwuAVsCn" text="قلنسوة فرو" />
+    <string id="TxAYmCjr" text="خوذة بواقية أنف وجلد" />
+    <string id="tXbRb3QO" text="درع فرو مرصع" />
+    <string id="tYmOCuuQ" text="خوذة مستديرة فوق زرد" />
+    <string id="tzQxtv27" text="خطأ غير معروف." />
+    <string id="u12ocP9f" text="اضغط '{EXTEND_KEY}' مطولا للمزيد." />
+    <string id="u1lTJoPO" text="نيموس" />
+    <string id="u1Pkt4HC" text="الغزاة" />
+    <string id="U4n0uSlg" text="وشاح رأس مشدود" />
+    <string id="U7er3V9s" text="أغراض" />
+    <string id="u8j8nN5U" text="مواجهة العدو" />
+    <string id="U8QfF3Gw" text="سترة صوفية طويلة" />
+    <string id="Ua6CNLBZ" text="قرية" />
+    <string id="UaN2lfwi" text="صانع الأسلحة" />
+    <string id="UB4sqrWx" text="الأم" />
+    <string id="UbZL2BJQ" text="الصحة" />
+    <string id="UC2XfY7V" text="قلنسوة قماش" />
+    <string id="uCyAnus4" text="زوستيوس" />
+    <string id="uCyQNvq1" text="سكاين" />
+    <string id="ud6rhXbn" text="موستيروس" />
+    <string id="uDlnsFIF" text="أوريك" />
+    <string id="uducgNbf" text="تشاغان" />
+    <string id="uEcbnd5D" text="ترس مستدير" />
+    <string id="uEeLvYXT" text="اضغط '{MODIFIER_KEY}' + '{CLICK_KEY}' للتفاوض." />
+    <string id="uEPRE33m" text="سواعد مربوطة خشنة" />
+    <string id="ufnnUxKb" text="جلد{@Plural}صناديق جلد{\@}" />
+    <string id="ugJfuabA" text="رامي خيل" />
+    <string id="uGM8DWrm" text="مطية" />
+    <string id="Uh057UUb" text="بولوك" />
+    <string id="UHDv0qer" text="متمرد" />
+    <string id="UHvEEEBb" text="تقع سيرونيا على الشواطئ الشرقية لبحيرة تانايسيس. كانت هذه المدينة يوما مضرب المثل في الترف والانحلال؛ فهي مركز صناعة الحرير في الإمبراطورية ومستودع البضائع المتدفقة مما كان يعرف ب«ما وراء تانايسيس»، أي الممتلكات والمحميات الإمبراطورية خلف البحيرة العظيمة. لكن قدوم الخوزايت انتزع ما وراء تانايسيس من قبضة الإمبراطورية، فاضطرت عائلات الشيوخ في سيرونيا إلى تعلم فنون الحرب من جديد، فنفضت الغبار عن دروعها المذهبة القديمة وشحذت سيوفها المرصعة بالجواهر لتقود أتباعها في وجه محاربي أوركهون." />
+    <string id="UI0q8rWw" text="الماشية" />
+    <string id="UjERCi2F" text="هذه الميزة معطلة." />
+    <string id="UjL7jVYF" text="معنويات" />
+    <string id="uLjRHv9p" text="ناديا" />
+    <string id="uLpnmNkZ" text="قلنسوة جلدية" />
+    <string id="Umb8XsZH" text="طعن" />
+    <string id="un7poy9x" text="معاينة" />
+    <string id="unaWKloT" text="زيادة ضرر الالتحام" />
+    <string id="uO4dxCl8" text="ميناء صنالة هو البوابة التي تدفق منها قمح دمر الأدنى ليطعم عالما جائعا. وكثيرا ما كانت غاية زحوف الإمبراطورية المتكررة جنوب بحر بيراسيا انتزاع هذه الغنيمة الاستراتيجية. ومع أن الفيالق أرغمت على التقهقر منذ زمن بعيد، ما زالت صنالة من أكثر مدن كالراديا اختلاطا بالأجناس، تعج بتجار من شتى البلاد يتنافسون على أبخس أسعار الجملة." />
+    <string id="UoHZGyZa" text="خوذة بواقية وجه" />
+    <string id="UPaP0B2L" text="ألكيلا" />
+    <string id="UqDNAZqM" text="إيقاف الانتظار" />
+    <string id="uQgNPJnc" text="إدارة الجنود" />
+    <string id="uqO6e6vN" text="ترس طائري" />
+    <string id="urUwa4bf" text="نهاب" />
+    <string id="uTFjknE2" text="أندروس" />
+    <string id="uUGAMReu" text="جزمة مدينة أنيقة" />
+    <string id="UvIsHvrt" text="نهر" />
+    <string id="uvjOVy5P" text="ميت" />
+    <string id="UvOa4elc" text="قلنسوة خضراء" />
+    <string id="uW38UtSH" text="إيوبيتور" />
+    <string id="Uzsnek6O" text="التجنيد التلقائي" />
+    <string id="uZYqmBST" text="درع مسود" />
+    <string id="V1QLbhRl" text="سورا" />
+    <string id="v48N6h1t" text="حرفيو المدن" />
+    <string id="v4THTk5O" text="قفطان بحزام جلدي" />
+    <string id="v5dpjybs" text="المكافأة" />
+    <string id="V8BXjyYq" text="معطل أثناء التثبيت." />
+    <string id="vAKB54zO" text="أروى" />
+    <string id="VaqBBaQu" text="سترة قصيرة مطرزة بالفرو" />
+    <string id="VbAHQ1BS" text="معطف فرو طويل" />
+    <string id="VbeHEAsa" text="انسحاب" />
+    <string id="vBkrw5VV" text="عشوائي" />
+    <string id="VbL6GFmy" text="زبدة{@Plural}براميل زبدة{\@}" />
+    <string id="vbPBXiPC" text="سترة فاخرة" />
+    <string id="VcbEaV7T" text="خوذة قدرية فوق قماش مبطن" />
+    <string id="vCywYDmp" text="درع مبطن خفيف" />
+    <string id="VDMkVMxt" text="قفازات زرد ثقيلة" />
+    <string id="vEsKYrFR" text="ألدريك" />
+    <string id="VG9ng2n2" text="شانديون" />
+    <string id="vgBRa2BE" text="بوراكليس" />
+    <string id="vGF5S2hE" text="لوحة الصدارة" />
+    <string id="VhbasI9J" text="كاستور" />
+    <string id="VI4gQt8Q" text="صولجان" />
+    <string id="vimhFdZp" text="خوذة ثقيلة بواقية أنف فوق جلد" />
+    <string id="ViYdZUbQ" text="حل الجيش" />
+    <string id="vJOWy1QF" text="الخوزايت" />
+    <string id="VKFTub9a" text="صقر" />
+    <string id="VklN5Wm6" text="وضع التصوير" />
+    <string id="VkRIefyW" text="درع حراشف فاخر" />
+    <string id="vl2tgsKa" text="أوركهون" />
+    <string id="vLjgcdgB" text="ثلج" />
+    <string id="vmMqs3Ck" text="نبيل" />
+    <string id="VN4ctHIU" text="شراء المنتجات" />
+    <string id="vNbhkiTB" text="ثيرسيف" />
+    <string id="vOgACpuD" text="الرفاق" />
+    <string id="VQSdhQE3" text="درع حراشف ثقيل فوق قميص زرد" />
+    <string id="Vqu67a3b" text="حرير خام{@Plural}لفائف حرير{\@}" />
+    <string id="vsavMoLZ" text="قلنسوة مقطعة فوق قماش مبطن" />
+    <string id="VSMpadvq" text="درع فرو" />
+    <string id="vvabqi2w" text="قافلة" />
+    <string id="Vxt0xTvV" text="مافيا" />
+    <string id="VylHwqVq" text="قلنسوة مقطعة فوق غطاء رأس مربوط" />
+    <string id="VYmHTbTY" text="خوذة أمير الحرب فوق زرد" />
+    <string id="VzhbUL60" text="فينديليا" />
+    <string id="W0agPHes" text="عقوبة معنويات بنسبة {BONUS_AMOUNT}% بسبب الخسائر على الجنود في تشكيلك." />
+    <string id="W1uwgvAQ" text="أريون" />
+    <string id="W2WXkiAh" text="سمسار الفدية" />
+    <string id="W4iKIM2s" text="ترس صغير" />
+    <string id="w4RuDABQ" text="درع صفائح" />
+    <string id="W58TN2g5" text="سترة فارياغية" />
+    <string id="W73My5KO" text="الموت" />
+    <string id="w8Yzf0F0" text="مدمر" />
+    <string id="w9m11T1y" text="الخريطة" />
+    <string id="WahziEXA" text="جزمة جلدية ملفوفة" />
+    <string id="wBfGpcCO" text="قبعة قدرية فوق قماش مبطن" />
+    <string id="wbJzSg3X" text="أولبيسوس" />
+    <string id="wbLqHvjE" text="زيروسيكا" />
+    <string id="wE7RWmIF" text="معطف جلد خنزير" />
+    <string id="wEfZyccm" text="خوذة كاملة فوق قلنسوة" />
+    <string id="wEmx6fZi" text="البدن" />
+    <string id="wErSpkjy" text="ما زلت أعمل على ذلك." />
+    <string id="WEUSMkCp" text="رماية الخيالة" />
+    <string id="WfAuSpJq" text="إيوتوس" />
+    <string id="Wg2P3acK" text="منجنيق ناري" />
+    <string id="wG582fzT" text="قلنسوة فوق قلنسوة مبطنة" />
+    <string id="WH7EGGIg" text="حلاق" />
+    <string id="WhUoF9Mw" text="التراجع" />
+    <string id="whvMZZba" text="واقيات ساعد مبطنة محمية" />
+    <string id="WiNRdfsm" text="تم" />
+    <string id="WJWoYZjN" text="قيادة السفينة" />
+    <string id="wKMo2CUP" text="شيدت دياثما، مدينة «القضاء الإلهي»، على يد قائد إمبراطوري فوق أنقاض معبد درياتي يطل على بحيرة لاكونيس. كانت آخر معاقل الدرياتيين، أقصى الشعوب البالائية شمالا، الذين ثاروا على الإمبراطورية فغلبوا. وتقول الأسطورة إنهم دفعوا إلى ضحضاح البحيرة، فقاتلوا حتى خارت قواهم وابتلعتهم المياه المخضبة بالدماء." />
+    <string id="wKucIANJ" text="معطف جلدي فوق قماش" />
+    <string id="WLJOnehi" text="سترة سميكة مقواة" />
+    <string id="wltdyF2j" text="قوس صيد" />
+    <string id="WMqHlEvb" text="قلنسوة مقطعة فوق غطاء رأس زرد" />
+    <string id="wNUcqcJP" text="اسم العشيرة" />
+    <string id="wQbfWNZO" text="فشلت المهمة!" />
+    <string id="WQCAanal" text="آه، الأيام الخوالي. ولا ريب أنهم كانوا في تلك الأيام يتحسرون على أيام أقدم منها. سمعت ما يكفي." />
+    <string id="wQY1oqdK" text="قلنسوة فولاذية مضلعة مزخرفة بواقيات خدين" />
+    <string id="WrAMfIG1" text="فينوريا" />
+    <string id="wrbea2oa" text="سهام نشاب" />
+    <string id="WrwO8xsN" text="كتفيات جلدية مخيطة" />
+    <string id="WSk5Sibs" text="جبن{@Plural}براميل جبن{\@}" />
+    <string id="WsmZzaOq" text="رتل" />
+    <string id="WTCIOhvV" text="نقار" />
+    <string id="WtEoXblx" text="فارس" />
+    <string id="WTePYMNF" text="زاراكليس" />
+    <string id="WUArer5A" text="غطاء رأس مبطن مفتوح" />
+    <string id="wubDWOlh" text="اختر ملفا" />
+    <string id="WvDZMmaj" text="خوذة الرحل" />
+    <string id="WVkc4UgX" text="تابع." />
+    <string id="WVqaRKUm" text="صوف{@Plural}أحمال صوف{\@}" />
+    <string id="wWqavjat" text="درع مبطن طويل خفيف" />
+    <string id="WXAaWZVf" text="السابق" />
+    <string id="wXCM8BnW" text="طاقم" />
+    <string id="WYFDXE82" text="ترس مستدير كبير" />
+    <string id="WYytQbvS" text="خوذة كاملة فوق قلنسوة" />
+    <string id="WzcY3WMe" text="ضبط الكاميرا" />
+    <string id="x04UGQDn" text="الزنزانة" />
+    <string id="x1kf94SW" text="خوذة مضلعة" />
+    <string id="X1Wn0sBa" text="خوذة جلدية مرصعة فوق حراشف خشنة" />
+    <string id="X21PahQn" text="ميناكليس" />
+    <string id="X3gcUz7C" text="الصباح" />
+    <string id="X3KYysuv" text="راقصة" />
+    <string id="x3lcf2Do" text="صدرية صفائح فاخرة فوق جلد" />
+    <string id="X3MsaG39" text="شونون، شونون الحزينة، لها تاريخ قاتم كمياه «لين تيوال». هنا وقفت ألغانا الحسناء على رأس البرج تنوح على موت حبيبها غوراوان، حتى غلب الحزن أرواح العالم الآخر نفسها، فأذنت لطيفه أن يصعد عبر البحيرة يوما وليلة ليواسيها. وفي الأزمنة المتأخرة كثيرا ما عاث المغيرون الستورجيون في هذه الأرض خرابا، وغير بعيد من هنا تقع الغابة التي اختفى فيها الملك أيريل، فمهد ذلك الطريق لصعود كالادوغ." />
+    <string id="x5vn4FPi" text="دعي لاعب إلى فرقتك." />
+    <string id="X7Xp9xGe" text="تيرثا" />
+    <string id="xa7KRSCy" text="صدرية جلدية مخيطة" />
+    <string id="xC3kCGte" text="ذيول" />
+    <string id="XCz81XYm" text="مدخلات" />
+    <string id="XDAQgjpH" text="سيمير" />
+    <string id="xebFLnH2" text="الصوت" />
+    <string id="XEVFUaFj" text="المدافع" />
+    <string id="XgjXfmM1" text="حارس السجن" />
+    <string id="xgO3cCgR" text="مثقل بالأحمال" />
+    <string id="XGX6DbFL" text="قفازات صفائح معدنية" />
+    <string id="XGytILlt" text="ذخيرة عنقودية" />
+    <string id="XH9f3yOX" text="صدرية فرو فوق سترة" />
+    <string id="xILeUbY3" text="لوحة الإدارة" />
+    <string id="XiwTesky" text="قفطان حرير" />
+    <string id="xj0MgUO0" text="جريمة" />
+    <string id="XjMsnpgS" text="تولاغ" />
+    <string id="xjrRbZ3U" text="افعل ما يجب عليك." />
+    <string id="XjT8S4ng" text="قرب {SETTLEMENT_NAME}" />
+    <string id="XkL1Re8b" text="معطف جلدي مرصع" />
+    <string id="XKxeaF0I" text="داليدوس" />
+    <string id="XMTD2clw" text="رويه" />
+    <string id="xnDWqYKW" text="الصياد" />
+    <string id="Xnngcfg9" text="سين" />
+    <string id="xnoAJwoy" text="خوذة كاملة فوق قماش مبطن" />
+    <string id="XNQPPIaA" text="غامبيسون مشاة فوق سترة جلدية" />
+    <string id="xODbCO6k" text="قوس مركب" />
+    <string id="XqcD0WEu" text="أستا" />
+    <string id="xQUi0F0k" text="معطف مخطط" />
+    <string id="Xrb43Fv4" text="سواعد برونزية" />
+    <string id="XrsKuPT5" text="قلنسوة مسودة" />
+    <string id="Xs2Ffm4I" text="هشان" />
+    <string id="XseYJYka" text="إدارة" />
+    <string id="xsu6bPTv" text="كتان{@Plural}أكياس كتان{\@}" />
+    <string id="xTv4tCbZ" text="اسمعوني جميعا!!" />
+    <string id="xTzDM5XE" text="الموسم" />
+    <string id="XU9WgcIO" text="درع شامواه مقوى" />
+    <string id="XuwQvSDo" text="خوذة حديدية مستديرة فوق زرد" />
+    <string id="xVSOKf0p" text="شارا" />
+    <string id="xVZVYNan" text="لا تملك ما يكفي من {GOLD_ICON}." />
+    <string id="xXSFaGW8" text="تسريح" />
+    <string id="XZxIpCQH" text="فوريس" />
+    <string id="y1YTxkmn" text="حزام الكتف" />
+    <string id="y3CwqUDR" text="قميص زرد المرتفعات" />
+    <string id="y3oIzUEp" text="سترة بحشوات كتف" />
+    <string id="Y94H6XnK" text="قبول" />
+    <string id="Y9egTJg0" text="التغير اليومي" />
+    <string id="YAWCkOYa" text="الآثار حديثة، ورأيت دخانا في الأفق. لا يمكنهم التحرك بسرعة ما داموا ينهبون ويغيرون. لا، أنا واثق تماما أننا سننقذ الصغار... أو نموت دون ذلك." />
+    <string id="yAZC6F7P" text="إكسوريوس" />
+    <string id="YBGCXSEx" text="ديبانا" />
+    <string id="yCEMiKjB" text="اختر {SELECTION}" />
+    <string id="yCzuXN3O" text="صلاحية الإبحار" />
+    <string id="YDibTDob" text="خوذة متوجة من المرتفعات" />
+    <string id="yDykmlS7" text="توغا مربعة" />
+    <string id="YDYnuBmC" text="جماعي" />
+    <string id="YERtiSUn" text="تنتصب دانغلانيس، «صخرة غلانيس»، على جرف شاهق يطل على «لين تيوال»، بركة الظلام في قلب الديار الباتانية. سميت باسم ملكة غابرة تزعم الأسطورة أنها تزوجت تباعا خمسة من ملوك باتانيا العظام، تمنح كلا منهم السيادة. وهي مركز الطقوس التي تقوم عليها الملكية الباتانية، ومع أن ملوك باتانيا العظام لم يحكموا جميعا من هنا، فكلهم يتلهف إلى امتلاكها." />
+    <string id="yfa7tpbK" text="الكل" />
+    <string id="yG3YUySN" text="الإمبراطورية الغربية" />
+    <string id="ygfhbfr0" text="خوذة مسننة" />
+    <string id="ygJkPxyc" text="تقع مدينة أودوخ عند سفح «كوهي روهيني»، جبال الفجر. وهي من أنأى مدن ديفسيغ، ويقال إنها كانت مقام الملك أهاك، الطاغية الأسطوري الذي كانت الأفاعي تنبثق من كتفيه. وما زالت جبال كوهي روهيني إلى اليوم مقرونة بالسحر الأسود والأسرار، مما يبقي الغرباء بعيدا عنها. وقد سقطت المدينة إبان الفتح الخوزايتي في يد عشيرة هارفيت، التي صاهرت أهل الجبال، فهي تجل أعرافهم وتشاركهم طقوسهم وتكتم أسرارهم." />
+    <string id="YGQ6UXCo" text="قوس صيد جبلي" />
+    <string id="Yh7Dorsr" text="حزام جلدي مخطط" />
+    <string id="YJaNtktT" text="جند الكل" />
+    <string id="YK3nXtoM" text="أصدقاء" />
+    <string id="YLbBHN0Z" text="تمثال المقدمة" />
+    <string id="yMi4ijgI" text="قلنسوة الرحل المبطنة" />
+    <string id="YNkPy4ta" text="مباراة عشائر" />
+    <string id="YNm9vaHw" text="استوطن بالتاخاند، «قلعة الفأس»، الإيلتانلار، أبناء عمومة الخوزايت من سكان الجبال. وقبل قرون نزل بكواتهم إلى السهول وشيدوا هنا الحصن الذي يحرس معابر إيلتان، شبكة البحيرات والأنهار التي تفصل الديار الستورجية عن مملكة الخوزايت. حمتهم شتاءات قارسة من بطش الإمبراطورية، غير أن ريحا مهما بلغت حدتها لم تكن لتوقف فرسان الخان أوركهون، الذي أرغم هذه المدينة قبل 40 عاما على الخضوع للخانية." />
+    <string id="yNMrF2QF" text="أنت جريح" />
+    <string id="yNSLGTYc" text="إرتا" />
+    <string id="YO0x7ZAo" text="الولاء" />
+    <string id="YQd9C8u2" text="خوذة قدرية فوق قلنسوة مبطنة" />
+    <string id="YqhOxb1Z" text="خوذة صفائح بريشة" />
+    <string id="yQTBY9ie" text="مجوهرات{@Plural}قطع مجوهرات{\@}" />
+    <string id="yQtzabbe" text="إغلاق" />
+    <string id="yS7PvrTD" text="موافق" />
+    <string id="yTWOMSmv" text="سترة قنب" />
+    <string id="YUoydtNS" text="يانا" />
+    <string id="YVGtcLHF" text="فرسان" />
+    <string id="Yvk8a2tb" text="خفة القدم" />
+    <string id="Z2xgnrDa" text="ضرر انقضاض بنسبة {BONUS_AMOUNT}% للجنود الخيالة في تشكيلك." />
+    <string id="Z54ZrDG9" text="إلى اللقاء إذن." />
+    <string id="Z6Ak3H6G" text="جريد" />
+    <string id="z6eTba5h" text="خوذة أنفية ثقيلة فوق قماش" />
+    <string id="z6RMWTaA" text="خادمة الحانة" />
+    <string id="z7oMeRl3" text="صدرية بريغاندين سميكة" />
+    <string id="Z8ntYx0Y" text="حقل كتان" />
+    <string id="ZAGUIKOn" text="استولت الإمبراطورية على لاغيتا بعمل غادر سارت به الركبان. فقد قتل مرتزق إمبراطوري مارق الزعيم البالائي الذي استأجره، واستولى على القلعة، ودعا المستوطنين الإمبراطوريين إليها، ثم أوصى بالمدينة للإمبراطورية. تبرأ مجلس الشيوخ من فعلته، لكنه قبل الوصية. والناحية اليوم مصبوغة بالصبغة الكالرادية تماما، غير أن الباتانيين في الشمال لم ينسوا، فكلما تحدث مبعوث إمبراطوري عن قداسة المعاهدات والعهود، تبادلوا الإيماء وقالوا: «لاغيتا»." />
+    <string id="zatDiaEI" text="تفويض القيادة مفعل" />
+    <string id="zAvb7WKe" text="قلنسوة مقطعة فوق غطاء رأس مبطن" />
+    <string id="zBRB0P5M" text="خوذة مزخرفة مغلقة بنظارة" />
+    <string id="zbsajPMp" text="فولج" />
+    <string id="ZbsGBv10" text="خنزير" />
+    <string id="zCQaPTOK" text="مرتزق" />
+    <string id="zcTOL3gI" text="غير مؤهل لهذا الدور." />
+    <string id="zEoHYEUS" text="الانتظار هنا بعض الوقت" />
+    <string id="ZeU1fvdz" text="كومة عنقودية" />
+    <string id="zfCoeglY" text="موسيقي" />
+    <string id="ZFETxZKP" text="كوفية بعصابة حريرية" />
+    <string id="ZFlIT1tH" text="غانيمينوس" />
+    <string id="zfUhnG7y" text="ثيميستيوس" />
+    <string id="ZFwKlHIJ" text="قوس طويل غابي" />
+    <string id="zGXZJFOb" text="صفائح بتنورة حراشف" />
+    <string id="zInIqBD0" text="أرينيكوس" />
+    <string id="ZixS1b4u" text="لست قائد هذه المعركة." />
+    <string id="ZkaaXxeB" text="إيسفان" />
+    <string id="zLdXCpne" text="السوق" />
+    <string id="Zm4a2xsf" text="سالوسيوس" />
+    <string id="zMMqgxb1" text="النوع" />
+    <string id="ZmQx4gT3" text="أوليخور" />
+    <string id="znKxunbQ" text="الشخصية التالية" />
+    <string id="ZqTFQeai" text="سترة جلدية" />
+    <string id="zQv3w264" text="نصف قلنسوة مبطنة" />
+    <string id="ZRDoABz9" text="خوذة مبطنة بالفرو بريشة" />
+    <string id="ZSA1mySL" text="بجعة" />
+    <string id="ZtxWTS9V" text="كرم عنب" />
+    <string id="ZV1bKLUn" text="خوذة قدرية بجلد" />
+    <string id="ZvMcHde3" text="معول" />
+    <string id="Zwb65ufG" text="طين{@Plural}أحمال طين{\@}" />
+    <string id="zWoj91XY" text="باغ تشال" />
+    <string id="zxMOqlhs" text="هجوم" />
+    <string id="zxZH2WbD" text="زيمينا" />
+    <string id="zZ2G7uIO" text="خوذة قدرية فوق زرد" />
+  </strings>
+</base>

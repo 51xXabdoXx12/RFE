@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0H1Pg2RF" text="غير قيمة ضرر الرمي على الحلفاء." />
+    <string id="0jMXI0qT" text="ثقافة الفريق المدافع في المباراة التالية." />
+    <string id="0WDSCBNa" text="لا يدعم الخادم التبديل التلقائي بين المعارك." />
+    <string id="2WOGNYG4" text="لم تضف خرائط متاحة لنمط اللعب" />
+    <string id="3HgzxHqT" text="غير قيمة ضرر الالتحام على الحلفاء." />
+    <string id="3MiLBVAH" text="السماح باستخدام جنود الرماة في المباراة." />
+    <string id="5V30jDb7" text="أدنى نتيجة مطلوبة للفوز بالمبارزات." />
+    <string id="5VIbo2Cb" text="تعذر إنشاء أي اتصال بخادم الردهة. تحقق من اتصالك بالإنترنت وأعد المحاولة." />
+    <string id="6yTHziN5" text="السماح برماة الخيل" />
+    <string id="8D8KuKxk" text="طبق كل التغييرات وابدأ مهمة جديدة." />
+    <string id="9k0H0xu0" text="المهلة الزمنية للجولة" />
+    <string id="9zJaIpIZ" text="اختر لاعبين لرفع الكتم عنهم." />
+    <string id="aJGlM29l" text="اختر لاعبا لحظره." />
+    <string id="aNMmlya4" text="ستغلق المهمة خلال {REMAINING_SECONDS_TO_SHUT_DOWN_MISSION} ثانية!" />
+    <string id="ApQhQe6u" text="المهلة الزمنية للجولة في المباراة التالية." />
+    <string id="AVDDCWhv" text="إنهاء الإحماء" />
+    <string id="b5HkM0tT" text="لم يحسم" />
+    <string id="BN1Pmhho" text="عثر نظام المطابقة على معركة!" />
+    <string id="CeERJpan" text="ثقافة المدافع" />
+    <string id="cS0Hafjl" text="لا يملك اللاعب صلاحية الوصول إلى اللعب الجماعي." />
+    <string id="daq8AjgZ" text="غير قيمة ضرر الالتحام المرتد على الحلفاء." />
+    <string id="DdOgvhsV" text="طرد" />
+    <string id="DenCZPAg" text="غير قيمة عتبة توازن الفرق." />
+    <string id="EgTUzWUz" text="الاسم مطلوب!" />
+    <string id="FB9tHuWF" text="السماح باستخدام جنود المشاة في المباراة." />
+    <string id="H72xVNwz" text="السماح بالمشاة" />
+    <string id="hvQSOi79" text="آلي" />
+    <string id="HyG3eUFN" text="رفع الكتم" />
+    <string id="ih2t4B8E" text="غير قيمة ضرر الرمي المرتد على الحلفاء." />
+    <string id="iTZkSZXI" text="السماح باستخدام جنود الفرسان في المباراة." />
+    <string id="JISyGr4E" text="أدنى نتيجة للفوز بالمبارزة" />
+    <string id="jw2VQYeK" text="اختر لاعبا لحظره" />
+    <string id="ksq1IBh3" text="لا اتصال" />
+    <string id="lf1eQ0tB" text="مهلة الخريطة" />
+    <string id="ljHPjjmX" text="تعذرت دعوة اللاعب إلى المباراة" />
+    <string id="lVfmVHbz" text="فشل الدخول" />
+    <string id="lZxxVl17" text="اختر لاعبا لطرده." />
+    <string id="MbXatV1Q" text="انقطع الاتصال" />
+    <string id="MrEhLbht" text="ما زال البحث عن معركة جاريا..." />
+    <string id="nboyCQpj" text="السماح بالفرسان" />
+    <string id="ndCjGgEj" text="العدد الكلي للجولات في المباراة التالية." />
+    <string id="NkDBzEzd" text="رفع كتم اللاعبين" />
+    <string id="ok1CD7dH" text="الخريطة التالية." />
+    <string id="oPOa77dI" text="سجل الخروج من المنصة" />
+    <string id="P8dk4qSf" text="السماح باستخدام جنود رماة الخيل في المباراة." />
+    <string id="PfnS8HUd" text="نمط المباراة غير صالح!" />
+    <string id="pzudHx88" text="ضرر الرمي على الحلفاء" />
+    <string id="Q6HPNb6Q" text="اضبط مؤقت الإحماء على 30 ثانية كحد أقصى." />
+    <string id="qMJsMUtO" text="اختر لاعبين لكتمهم." />
+    <string id="QvxOnnZg" text="كتم اللاعبين" />
+    <string id="RENeJbg5" text="الحد الأقصى لعدد اللاعبين في المباراة التالية." />
+    <string id="RKNTl0Tn" text="اختر لاعبا لطرده" />
+    <string id="S5Ayobba" text="المهلة الزمنية للإحماء في المباراة التالية." />
+    <string id="SfJgnzdq" text="كتم" />
+    <string id="sGDo0mxT" text="ثقافة المهاجم" />
+    <string id="TcBcNdSE" text="آثار فورية" />
+    <string id="tzcK3R0v" text="الحد الأقصى لعدد اللاعبين" />
+    <string id="ueFrMu6i" text="نمط اللعب التالي." />
+    <string id="uNrXwGzr" text="لا يسمح لفرقتك الحالية إلا بمباريات التدريب. يجب أن يكون كل الأعضاء من العشيرة نفسها لخوض مباراة عشائر." />
+    <string id="v1DiZaoK" text="غير رسالة الترحيب في الخادم." />
+    <string id="VpQZquwB" text="ضرر الالتحام على الحلفاء" />
+    <string id="VwveHldM" text="عدد الجولات" />
+    <string id="wFlbhObU" text="السماح بالرماة" />
+    <string id="wLTiwbBt" text="ضرر الالتحام المرتد على الحلفاء" />
+    <string id="wsOUaxf4" text="ثقافة الفريق المهاجم في المباراة التالية." />
+    <string id="xa8i1dM1" text="خيارات المهمة" />
+    <string id="xgps8dXU" text="المهلة الزمنية في المباراة التالية." />
+    <string id="XwZTiF8l" text="المهلة الزمنية للإحماء" />
+    <string id="YdnTEREg" text="عتبة توازن الفرق" />
+    <string id="Za3U3MY4" text="الإجراءات" />
+    <string id="ZYw87dlh" text="ضرر الرمي المرتد على الحلفاء" />
+  </strings>
+</base>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1gC25EMb" text="واجهوا هذا الاتجاه" />
+    <string id="bUh0x6rA" text="المحرر" />
+    <string id="Ema5Vd6o" text="مترجلون" />
+    <string id="itoYrj8d" text="الرمي بحرية" />
+    <string id="LWVwNcRA" text="اتجاه المواجهة" />
+    <string id="qWzBa3KT" text="مواجهة العدو" />
+    <string id="ubTGIdcv" text="راكبون" />
+    <string id="vbAZwibd" text="التحرك إلى الموضع" />
+    <string id="VyI0rimN" text="إمساك الرمي" />
+    <string id="YbpzLHzk" text="خروج" />
+  </strings>
+</base>

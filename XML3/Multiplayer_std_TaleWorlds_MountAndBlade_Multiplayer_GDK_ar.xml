@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="7G7lu7az" text="تعذر إرسال الدعوات." />
+    <string id="AMC6QRxz" text="في فرقة اللاعب بالفعل." />
+    <string id="bjhBPJDF" text="أخفقت الدعوة!" />
+    <string id="BLw3AJjM" text="لا يوجد أصدقاء متاحون للدعوة." />
+    <string id="oZ326SFY" text="تعذر الانضمام." />
+    <string id="tak1GATd" text="لست في مباراة جارية." />
+    <string id="vIonllGr" text="عدم تطابق الردهة" />
+    <string id="WJSbJHbn" text="فشل الانضمام" />
+    <string id="wX4iXK22" text="تعذر الانضمام إلى جلسة الردهة، اللاعب ليس في الحالة الصحيحة." />
+    <string id="x9YcKgLf" text="تعذر عرض قائمة الأصدقاء." />
+    <string id="XlPML483" text="اختر لاعبا لدعوته" />
+  </strings>
+</base>

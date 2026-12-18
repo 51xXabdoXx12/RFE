@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="5bbkOm7r" text="الخريطة موجودة مسبقا في «{MAP_PATH}»، احذف هذا المجلد أولا إن أردت تنزيلها من جديد" />
+    <string id="5ZkdGgnQ" text="تعذر جلب قائمة خرائط «{HOST_ADDRESS}»" />
+    <string id="7DKw0JRu" text="أخفق التنزيل" />
+    <string id="977S9OkT" text="تحديد الكل" />
+    <string id="a9HJ7K6I" text="تنزيل" />
+    <string id="adg8E1oP" text="جار التنزيل..." />
+    <string id="DluuLzfU" text="«{MAP_NAME}» موجودة مسبقا، أتحذف وتستبدل؟ هذا الإجراء لا رجعة فيه." />
+    <string id="dOoPRBjm" text="إلغاء التحديد" />
+    <string id="E8bDYaJq" text="الخريطة موجودة في {MAP_PATH}" />
+    <string id="ebuelCXT" text="فتح لوحة التنزيل" />
+    <string id="fy9RJLYf" text="(قيد اللعب حاليا)" />
+    <string id="GkwbPV4s" text="الخرائط المتاحة ل«{SERVER_NAME}»" />
+    <string id="iRossEAk" text="تعذر إبلاغ محرك اللعبة بالمشهد الجديد «{SCENE_NAME}»" />
+    <string id="lTiacca1" text="أخفق تنزيل ملف الخريطة «{MAP_NAME}»" />
+    <string id="maLeU9XO" text="قد لا تطابق الخريطة الملعوبة على الخادم نسختك المحلية." />
+    <string id="oaNqdada" text="أخفق حفظ مشهد الخريطة «{MAP_NAME}»" />
+    <string id="qhrPpmhu" text="اكتمل التنزيل" />
+    <string id="qMfaQ3fz" text="{DOWNLOADED_COUNT} من {TOTAL_COUNT}" />
+    <string id="Urgon7l2" text="نزلت «{MAP_NAME}»، لكن وحدة أخرى تملك مشهدا بالاسم نفسه. لتلعب المشهد الجديد، أعد تشغيل اللعبة دون تلك الوحدة أو ذلك المشهد." />
+    <string id="vLSXeRnK" text="لوحة التنزيل" />
+    <string id="wdxXylLz" text="نزلت الخريطة «{MAP_NAME}» بنجاح." />
+    <string id="zifpttFx" text="نزلت {MAP_COUNT} خرائط بنجاح." />
+  </strings>
+</base>

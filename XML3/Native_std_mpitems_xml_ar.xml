@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="07OrsbVH" text="نشابة قوية" />
+    <string id="0h7l0uK3" text="قوس سهوب فاخر" />
+    <string id="0LoGEHxz" text="زرد رأس صحراوي" />
+    <string id="0PSC0Vkf" text="خوذة بواقي عينين فوق الجلد" />
+    <string id="0Pxq8UqX" text="عباءة المرتفعات" />
+    <string id="0rzKQbWy" text="نصف تدريع سهوبي" />
+    <string id="1A57qBlx" text="رمح باتاني طويل" />
+    <string id="1aotLA6v" text="حربة المرتفعات" />
+    <string id="1iS91QJH" text="سيف باتاني بيدين" />
+    <string id="1jX7yxSW" text="قميص زرد الحرس" />
+    <string id="1LHNLYqc" text="سيف معقوف ثقيل" />
+    <string id="1pjTjmHR" text="رمح تجريبي" />
+    <string id="1tABvwsL" text="باراميريون طويل" />
+    <string id="1X2X0Qe4" text="حصان بربري" />
+    <string id="1yvsiaZ6" text="هراوة باتانية ثقيلة" />
+    <string id="1yzNGUJH" text="فأس إمبراطورية" />
+    <string id="2BlJHSeu" text="درع جلدية إمبراطورية" />
+    <string id="2FwUtU6h" text="فأس رمي ستورجية" />
+    <string id="2iaLi16f" text="خوذة جلدية من المرتفعات" />
+    <string id="2KHcAWiq" text="كوفية بعصابة قماش" />
+    <string id="2PN7ddKx" text="الرمح العظيم" />
+    <string id="2Q0m5CG0" text="عدة قماش صحراوية" />
+    <string id="2u4RneKh" text="سترة شمالية بحزام" />
+    <string id="2w09rN4S" text="درع برونزية صفيحية ثقيلة فوق الزرد" />
+    <string id="2xvB6XQP" text="حصان سهوبي صلب" />
+    <string id="3aPKkyd2" text="سيف فلاندي قصير" />
+    <string id="3c3uqW3d" text="سيف باتاني قصير" />
+    <string id="3qF14kaR" text="عباءة بكتفيات" />
+    <string id="3WdXljdt" text="نحاسان صلب" />
+    <string id="3Wzhxkn1" text="خوذة قدر" />
+    <string id="3XSuOAYT" text="قوس طقسوس طويل" />
+    <string id="42KNket2" text="حذاء المرتفعات" />
+    <string id="4a99jSHC" text="واقيات كتف جلدية سهوبية" />
+    <string id="4aFPp5hj" text="ترس بيضوي خفيف" />
+    <string id="4iqTIpAs" text="خوذة نبيل بفراء" />
+    <string id="4OT8Re4a" text="عدة حصان صحراوية عادية" />
+    <string id="4Q4JVfuT" text="جلد دب" />
+    <string id="4xUR2kAj" text="هراوة إمبراطورية ثقيلة" />
+    <string id="5bEHZ2z1" text="خوذة إمبراطورية بواقي عينين" />
+    <string id="5DVBFbLV" text="سيف النبلاء العظيم" />
+    <string id="5YGP047h" text="باراميريون" />
+    <string id="607BAdXw" text="رمح غربي طويل" />
+    <string id="6eO6QDoE" text="رمح فارس ستورجي ثقيل" />
+    <string id="73U5RElj" text="قبعة فرو" />
+    <string id="7566s7pt" text="زرد المشاة فوق جلد مقلم" />
+    <string id="7jemQg2V" text="سهم شائك ثقيل" />
+    <string id="7R8r1WvR" text="فأس ثنائية تجريبية" />
+    <string id="7rhZlXdO" text="قوس صيد طويل" />
+    <string id="7zIWNagP" text="إلد ثقيل" />
+    <string id="84gnexLb" text="حصان صحراوي" />
+    <string id="8bH8n3Aq" text="ترس مثلثي طويل خفيف" />
+    <string id="8DnJls9z" text="واقيات ساعد جلدية سهوبية" />
+    <string id="8dvj7xik" text="سيف ستورجي" />
+    <string id="8frVbv2b" text="واقيات كتف صفيحية شمالية" />
+    <string id="8nuXQ9F9" text="معطف فرو" />
+    <string id="8oKVhtth" text="درع بريغاندين مشبكة" />
+    <string id="8qwg1gr3" text="ترس طائري قديم للفرسان" />
+    <string id="8Sy6nZPs" text="حصان حرب سهوبي" />
+    <string id="9aVMFixc" text="رمح ستورجي طويل" />
+    <string id="9GCPcCss" text="قوس صيد سريع" />
+    <string id="9NW9y1ll" text="دبوس تجريبي" />
+    <string id="9rXUVscR" text="لثام" />
+    <string id="9XhksMzN" text="رمح غربي" />
+    <string id="a3vHlztg" text="قفازات بشرائط مصفحة" />
+    <string id="a4hyzv3f" text="تربان" />
+    <string id="abGJeb3q" text="درع ستورجية صفيحية" />
+    <string id="acufJvyn" text="مينافليون طويل" />
+    <string id="aDEjwU8L" text="فأس شق الحطب" />
+    <string id="aDeVl2EL" text="حربة رمي ستورجية" />
+    <string id="aGvBKCG8" text="رأس الذئب" />
+    <string id="aGxtOTB8" text="فأس المرتفعات" />
+    <string id="AHel76R6" text="هراوة خوزايتية ثقيلة" />
+    <string id="aHQCG5Tn" text="تدريع زردي" />
+    <string id="AIu3kKvz" text="حصان ركوب" />
+    <string id="ajifXc8I" text="بلومباتا" />
+    <string id="AJjEnCGN" text="درع حرشفية" />
+    <string id="aKIqpIf0" text="قوس سهوب قصير سريع" />
+    <string id="aMB36bbl" text="رمح مشاة ستورجي طويل" />
+    <string id="AO5LPmQf" text="كونتوس ثقيل" />
+    <string id="aR1Tl119" text="حذاء الفرسان" />
+    <string id="arabgbEK" text="سيف فرسان باتاني" />
+    <string id="aT7w4Npp" text="هراوة باتانية مسننة" />
+    <string id="AWlrtbep" text="حربة صيد سمك شمالية" />
+    <string id="b0pyML1S" text="رمح ستورجي" />
+    <string id="b5dkMbBp" text="رمح ستورجي قصير" />
+    <string id="bAidg8fV" text="قميص زرد الحرس المزخرف" />
+    <string id="bAXuK5eG" text="درع أسراي صفيحية" />
+    <string id="bcnknjPD" text="هراوة باتانية" />
+    <string id="BDGbu59Q" text="حصان جاكولاني" />
+    <string id="bdgTtBDq" text="هراوة حديدية بيدين" />
+    <string id="bkg0kWHH" text="هراوة مشاة خوزايتية" />
+    <string id="BLeQnEKZ" text="حذاء جلدي" />
+    <string id="BlTREYCY" text="خوذة لورد محصنة" />
+    <string id="bOPllY2F" text="سيف فرسان ستورجي" />
+    <string id="brmba4ca" text="مزراق خفيف" />
+    <string id="Bruzcqbm" text="غلايف ثقيل" />
+    <string id="BwOZwFxm" text="حربة أسراي" />
+    <string id="bYmKOh4p" text="رمح تجريبي" />
+    <string id="bYxnCJjq" text="سترة المشاة المحشوة" />
+    <string id="bZ0aUz2b" text="هراوة أسراي ثقيلة" />
+    <string id="bzCoIgk7" text="منجل حربي" />
+    <string id="bzrVXGAl" text="خوذة مقطعية برونزية مريشة فوق الجلد" />
+    <string id="bZSQpada" text="فأس إمبراطورية ثقيلة" />
+    <string id="C077yplu" text="ترس خوزايتي مزخرف" />
+    <string id="c1a5Pt8j" text="خوذة برونزية بواقي أنف فوق الزرد" />
+    <string id="c6dK068V" text="رمح خوزايتي طويل" />
+    <string id="cCaHNMwf" text="لفائف ساق من المرتفعات" />
+    <string id="CEk1LX84" text="رمح ستورجي طويل" />
+    <string id="cEUqPott" text="رمح أسراي طويل" />
+    <string id="CgG2aRyh" text="نصف تدريع حرشفي" />
+    <string id="CJCatm7j" text="ترس طائري خفيف من البلوط" />
+    <string id="cjHygHb0" text="خوذة قبعية مسننة فوق الحشو" />
+    <string id="courserhorse" text="كورسر" />
+    <string id="cQMDVJnE" text="فأس حرب إمبراطورية" />
+    <string id="Csfcw8G7" text="جلد رث" />
+    <string id="CtzzoSBc" text="فأس سكولدرن قصيرة بيدين" />
+    <string id="CuZ2eWxn" text="سيف باتاني هجين" />
+    <string id="cVYVpeBS" text="خوذة الغزاة فوق الزرد" />
+    <string id="Cw5N7rK6" text="جواد حرب" />
+    <string id="cwC8Jp99" text="فرو كتف من المرتفعات" />
+    <string id="CXnhFf1t" text="واقيات ساعد جلدية معززة" />
+    <string id="CyJiWngO" text="واقيات كتف برونزية حرشفية" />
+    <string id="dK4f8ArH" text="رمح إمبراطوري" />
+    <string id="DnhVJl4d" text="رداء صحراوي طويل" />
+    <string id="dS4zm0UT" text="جلد مسمر فوق سترة محشوة" />
+    <string id="DScCbmoS" text="واقيات ساعد نبلاء باتانيا" />
+    <string id="DxRrAuRo" text="رمح باتاني" />
+    <string id="DyXDcO36" text="درع زرد أسراي مزخرفة" />
+    <string id="e0SDWwmU" text="درع سهوبية متينة" />
+    <string id="Eb106Xg8" text="سيف ستورجي قصير" />
+    <string id="eDMDUUfw" text="زرد أسراي" />
+    <string id="eEMgc7yU" text="ترس باتاني كبير معزز" />
+    <string id="Ejx5lXjk" text="المطارد الستورجي" />
+    <string id="EOz0edW4" text="خوذة سهوبية" />
+    <string id="EPehLvzV" text="مزراق إمبراطوري" />
+    <string id="EpkGO9qE" text="مذراة معدنية" />
+    <string id="eQBDt5Wk" text="مهر التلال" />
+    <string id="eso5zk60" text="خوذة لورد أسراي" />
+    <string id="eTKxlDl1" text="حذاء زعيم حرب المرتفعات" />
+    <string id="FexNLsO5" text="مزاريق إمبراطورية" />
+    <string id="FHakBPXw" text="درع زرد" />
+    <string id="FmN4ryxu" text="سيف عظيم" />
+    <string id="FyXM8Iob" text="واقي كتف قماشي صحراوي" />
+    <string id="Gbfot0SN" text="هراوة فرسان أسراي" />
+    <string id="GEHTam8H" text="ترس الكشاف الباتاني" />
+    <string id="GFKPrrb8" text="خوذة نبيل أسراي" />
+    <string id="gfvG04SP" text="واقي كتف جلدي صحراوي" />
+    <string id="gKhpLiyg" text="تدريع من الزرد والصفائح" />
+    <string id="Goloz0Vm" text="حصنفري" />
+    <string id="gTptIfxY" text="قلنسوة صحراوية" />
+    <string id="GTWUtUFj" text="عدة حصان زردية" />
+    <string id="gXbmGrGL" text="حذاء إمبراطوري مزخرف" />
+    <string id="gXu0brD7" text="فأس فلاندية" />
+    <string id="H41qKfaL" text="خوذة نبيل من المرتفعات بريشة" />
+    <string id="h5IlkYck" text="معطف ثقيل" />
+    <string id="h5kfaD4v" text="حصان صدام" />
+    <string id="hCBCLp0e" text="نصف تدريع من الزرد والصفائح" />
+    <string id="HEsETRqw" text="ترس طائري معزز للفرسان" />
+    <string id="hF11nBki" text="سيف فرسان فلاندي" />
+    <string id="HFIsOSHl" text="فأس الغزاة بيدين" />
+    <string id="hj563EZr" text="ترس مستدير مسمر" />
+    <string id="HKPCngu0" text="فأس الغزاة للفرسان" />
+    <string id="Hm7D4Z6v" text="تدريع شمالي بالحلقات" />
+    <string id="hTRaPvRa" text="حذاء جلدي من المرتفعات" />
+    <string id="Hy4uQ7d5" text="هراوة فرسان فلاندية" />
+    <string id="I1faIdpc" text="المشاجر" />
+    <string id="I1ZBVhON" text="واقيات كتف سهوبية مسمرة" />
+    <string id="I2yl5DWj" text="سهم خوزايتي ثقيل" />
+    <string id="I8zNQS7i" text="فأس سكولدرن بيدين" />
+    <string id="Ia7K4egV" text="خوذة لوردية" />
+    <string id="iauvbwL3" text="قوس الحارس" />
+    <string id="IbrLksih" text="فأس شرقية خفيفة" />
+    <string id="igAT9Eqb" text="صدام سهوبي" />
+    <string id="IH9GsYzv" text="سروال فضفاض" />
+    <string id="ihN5JZ9h" text="خوذة بواقي الأنف فوق جلد" />
+    <string id="IKhu13vZ" text="ترس مستدير خفيف" />
+    <string id="ilLE877K" text="سرج فرو سهوبي" />
+    <string id="iNJr5HOM" text="حربة مخرزية" />
+    <string id="inquCxkd" text="رمح أسراي" />
+    <string id="inr9Mt1i" text="رمح خوزايتي" />
+    <string id="INWSxn7C" text="واقيات كتف برونزية صفيحية" />
+    <string id="inYBaDwu" text="خوذة مقطعية حديدية مريشة فوق الزرد" />
+    <string id="IOt4KTHs" text="فرس الوسط" />
+    <string id="iPfZpGHK" text="ترس بيضوي ثقيل" />
+    <string id="IPp2QGwE" text="منجل" />
+    <string id="Is7j0Ir8" text="سيف نبلاء باتاني بيدين" />
+    <string id="isuBaIqQ" text="ترس طائري بحافة حديدية" />
+    <string id="it3sDnGw" text="ترس ستورجي مستدير" />
+    <string id="ITKKkoXI" text="فأس الغزاة الثقيلة" />
+    <string id="IuD9SaQM" text="ثوب خيش" />
+    <string id="IWv37ncp" text="عدة حصان شمالية خفيفة" />
+    <string id="J4fgemze" text="رمح ستورجي" />
+    <string id="ja2rER65" text="رمح تجريبي" />
+    <string id="jEHLd5gm" text="قلج" />
+    <string id="JfPqJbK6" text="صدام أسرع" />
+    <string id="jhgVsWKr" text="حصان تيال" />
+    <string id="jjHpXY4d" text="قلنسوة فرو" />
+    <string id="JkLoAelJ" text="واقيات كتف زردية" />
+    <string id="jm9CnURw" text="سهم مخرزي ثقيل" />
+    <string id="joroqAbR" text="فليسا" />
+    <string id="Jt0Mcn4D" text="درع همجية" />
+    <string id="JW1mE68R" text="رداء صحراوي مطبق" />
+    <string id="jy1VQ7Yg" text="هراوة فرسان خوزايتية" />
+    <string id="KD4pxN2C" text="سيف نبيل أسراي" />
+    <string id="KIxX6dH2" text="فرو خشن فوق الزرد" />
+    <string id="kOV5t7Yx" text="حصان دانوستيكي" />
+    <string id="KpyTaAwL" text="خوذة نبيل مصفحة من المرتفعات" />
+    <string id="L0aYVd65" text="سترة العامة" />
+    <string id="l2j9CAQn" text="سيف هجين" />
+    <string id="l2pEOHk6" text="فأس أسراي" />
+    <string id="Ldqb9oAF" text="واقيات كتف زعيم حرب المرتفعات" />
+    <string id="LI3rc6S2" text="فأس رمي أسراي" />
+    <string id="lPeLZge5" text="سروال فضفاض مدرع" />
+    <string id="lspv3mUE" text="تدريع سهوبي مسمر" />
+    <string id="Lt8nT1hb" text="واقيات كتف صفيحية" />
+    <string id="LwxELoZL" text="عدة حصان نصف حرشفية من المرتفعات" />
+    <string id="lxDZyKbU" text="رمح فارس أسراي ثقيل" />
+    <string id="LyaWykYa" text="خوذة نبيل بواقي رقبة" />
+    <string id="Mbf8qAxs" text="فأس طويلة بيدين" />
+    <string id="mDHMOUdx" text="ترس خوص للمشاة" />
+    <string id="mFM5jUuF" text="رمح مشاة خوزايتي طويل" />
+    <string id="MS1gaKXk" text="فأس رمي باتانية" />
+    <string id="ms4AKynl" text="حذاء مصفح" />
+    <string id="mStaaxFF" text="واقي كتف صحراوي بالحلقات" />
+    <string id="MUdwS6jH" text="حصان تيال أصلب" />
+    <string id="mVAaWp5U" text="صدام إمبراطوري" />
+    <string id="mXQsNAmZ" text="سهم مخرزي" />
+    <string id="n21mBbbR" text="منجل حربي" />
+    <string id="nbjUGjaZ" text="ترس فرسان ستورجي" />
+    <string id="newiAaR9" text="خوذة مزخرفة بواقي عينين" />
+    <string id="nhoDWrVf" text="سيف ثنائي تجريبي" />
+    <string id="Nk7bQUWJ" text="سيف أسراي بيدين" />
+    <string id="NKZ0P4aU" text="رمح فارس فلاندي طويل" />
+    <string id="nmLZEjYg" text="دبوس ثنائي تجريبي" />
+    <string id="Np2OoVNd" text="هراوة ستورجية خفيفة" />
+    <string id="nPSYRs2Q" text="حربة تجريبية" />
+    <string id="NSo8tGhT" text="رمح فارس باتاني" />
+    <string id="nTjEUF9z" text="ترس مستدير كبير خشن" />
+    <string id="NTPmtaaN" text="معطف أحمر فوق الزرد" />
+    <string id="O4agNHhn" text="حصان بربري رشيق" />
+    <string id="OdsXaOjG" text="سهم خوزايتي" />
+    <string id="OEbGMbG2" text="عدة حصان حرشفية من المرتفعات" />
+    <string id="oeE1E3FJ" text="سيف فلاندي هجين" />
+    <string id="OeKwbpM7" text="حصان ركوب سهوبي" />
+    <string id="OGqTKRVm" text="رمح خيزران" />
+    <string id="OL1oJ9j5" text="مهر الوديان" />
+    <string id="OnpIGPEG" text="ترس برونزي باتاني كبير" />
+    <string id="oppGd4nH" text="ترس خوزايتي مستدير" />
+    <string id="OuD7PfvY" text="قوس إمبراطوري منحن" />
+    <string id="Oyeu738O" text="خوذة لورد شمالية" />
+    <string id="p2gPB04v" text="واقي كتف جلدي سهوبي" />
+    <string id="PF7sPCYq" text="حراب" />
+    <string id="PPpvY6BZ" text="ترس فرسان خوزايتي" />
+    <string id="pTtFr5Iw" text="منجل فلاندي عسكري" />
+    <string id="PxVFJaEM" text="خوذة مصفحة متوجة" />
+    <string id="pyupZxJK" text="كونتوس" />
+    <string id="PZPphq6H" text="حصان حرب سهوبي" />
+    <string id="Q2F2uqRE" text="عباءة فلاندية بواقي كتف" />
+    <string id="QcCC59DA" text="واقيات كتف بشرائط مسمرة" />
+    <string id="QCOWP3E9" text="خوذة غزاة السهوب" />
+    <string id="qEcDWNci" text="سهم شائك" />
+    <string id="qFV7uqVW" text="رمح قصير" />
+    <string id="qT6jIu3v" text="تنورة فرو مع سترة" />
+    <string id="QtuZSbG9" text="خوذة مقطعية مريشة فوق غطاء زردي" />
+    <string id="QUGDr6Te" text="سيف معقوف" />
+    <string id="QVGL3eB0" text="خوذة صحراوية مكشوفة" />
+    <string id="radJHwRW" text="ترس طائري ثقيل للفرسان" />
+    <string id="RGwcnlmQ" text="فأس حطاب بيدين" />
+    <string id="RIswqnuJ" text="خوذة بواقي عينين" />
+    <string id="RJ8CcdJn" text="قوس سهوب قصير" />
+    <string id="rLFdje27" text="رمح خوزايتي قصير" />
+    <string id="RmUJJelp" text="زرد الحرس" />
+    <string id="rq5FMLVI" text="قوس البدو القصير" />
+    <string id="RTIzskq1" text="خوذة لندمان فوق زرد كامل" />
+    <string id="RtlqkbZ9" text="فأس تجريبية" />
+    <string id="RVkS0Mt3" text="سيف نبيل باتاني" />
+    <string id="rysPCUOp" text="خوذة شمالية" />
+    <string id="rzhIJ8Yh" text="قلنسوة الحاج" />
+    <string id="s03kaATW" text="رمح خوزايتي" />
+    <string id="SGa04hNj" text="رمح فارس فلاندي ثقيل" />
+    <string id="SIdCIRfG" text="كتفيات حرشفية نحاسية" />
+    <string id="spcj3XIw" text="كوفية ملفوفة" />
+    <string id="SRZzySbP" text="حذاء غابات المرتفعات" />
+    <string id="SUKemgo6" text="رمح فرسان باتاني" />
+    <string id="SZmyhMO2" text="ترس فرسان باتاني" />
+    <string id="sZsOeSQ4" text="مينافليون الفرسان" />
+    <string id="t1HEYuSD" text="درقة مربوطة" />
+    <string id="TB6NGI82" text="ترس خوزايتي قبلي" />
+    <string id="tEimkEsU" text="قوس شمالي قصير" />
+    <string id="TfDFlmpb" text="درع فرو كريهة" />
+    <string id="TGpFbISX" text="خوذة جلدية مسمرة" />
+    <string id="tiSffNik" text="خوذة مقطعية مريشة بصفائح حديدية فوق الجلد" />
+    <string id="Tj1Zb47Q" text="حذاء جلدي سهوبي" />
+    <string id="TjoKgbV6" text="خوذة مغلقة بواقي عينين" />
+    <string id="tKODIU0F" text="واقيات كتف جلدية صفيحية" />
+    <string id="TmJubG8W" text="عباءة باتانية بحمالة كتف" />
+    <string id="TV02bZ4t" text="ترس طائري بال للفرسان" />
+    <string id="TziEtAIK" text="زرد فلاندي" />
+    <string id="u2QRZy2x" text="سيف تجريبي" />
+    <string id="UCvfcokJ" text="مجرفة" />
+    <string id="uF4IqQIK" text="كاسكارا" />
+    <string id="UG8aeEQH" text="حصان حرب إمبراطوري" />
+    <string id="UHcXARc6" text="إلد" />
+    <string id="UHItyOQY" text="جلد سهوبي مسمر" />
+    <string id="ujB7Eq9S" text="هراوة أسراي" />
+    <string id="UkR3F9lV" text="سيف نبيل فلاندي" />
+    <string id="Ur3Q4U5x" text="عباءة مربعات ثقيلة" />
+    <string id="uvmmBd41" text="ترس صحراوي مستدير مربوط" />
+    <string id="uwkGsgxJ" text="رمح رمي خوزايتي" />
+    <string id="UxTD6XGA" text="وشاح ملفوف" />
+    <string id="uxVG86DF" text="رمح خوزايتي طويل" />
+    <string id="v1CIJWs1" text="مزراق المرتفعات" />
+    <string id="v23z53yg" text="خوذة بواقي أنف" />
+    <string id="v3lIxLvX" text="بيلوم" />
+    <string id="vAQJvloo" text="سباثا طويلة" />
+    <string id="Vdi0vZV7" text="عباءة المرتفعات" />
+    <string id="veB9S1OI" text="مهر وديان رشيق" />
+    <string id="VEufDIXI" text="رمح فارس غربي" />
+    <string id="vh1x8VWw" text="هراوة إمبراطورية" />
+    <string id="VIVfoHRj" text="رمح رمي دردار" />
+    <string id="vmJLhccb" text="خوذة مزخرفة" />
+    <string id="VTMc9pMS" text="سيف باتاني طويل" />
+    <string id="vw9qbiER" text="عدة سهوبية" />
+    <string id="vwVFF1XJ" text="جزمة فرو جبلية" />
+    <string id="WbjNNE8Z" text="زرد الفيان المعزز من المرتفعات" />
+    <string id="wD3Yuvfc" text="جلد سهوبي مخيط" />
+    <string id="wg8wXRLp" text="رمح مشاة باتاني طويل" />
+    <string id="WiPJqTXv" text="خوذة صحراوية مغلقة" />
+    <string id="Wo5RbJia" text="عباءة غابات المرتفعات" />
+    <string id="WOzcBg62" text="حربة صيد سمك شمالية معززة" />
+    <string id="wrM9Km0n" text="عدة حصان من المرتفعات" />
+    <string id="WsUvpBwM" text="قوس قصير سريع" />
+    <string id="wwAFqJE3" text="سيف التسليح" />
+    <string id="WXjQNIJW" text="خوذة صحراوية بلفاف فضفاض" />
+    <string id="WyxIVvhe" text="ترس أسراي بيضوي" />
+    <string id="xb2tMFSz" text="قوس قصير" />
+    <string id="XcWJyWlF" text="هراوة فلاندية" />
+    <string id="XiI81DUa" text="قوس قبلي طويل" />
+    <string id="xl5MgK49" text="خوذة الفرسان الثقال الستورجية" />
+    <string id="xn5CfwON" text="واقيات كتف محشوة للمحاربين" />
+    <string id="XOC81pVz" text="خوذة صحراوية مغلقة بزرد" />
+    <string id="xS7m37o7" text="قلنسوة مدببة فوق الزرد" />
+    <string id="xW2NPgay" text="منجل شرقي" />
+    <string id="xYC1bkr7" text="ترس ستورجي طائري" />
+    <string id="XzoyPCvS" text="حربة خوزايتية" />
+    <string id="y3RNBGtv" text="هراوة فرسان إمبراطورية" />
+    <string id="Y7wtGUKA" text="حربة رمي ستورجية ثقيلة" />
+    <string id="y9uMjAKT" text="كتفيات شامواه معززة" />
+    <string id="y9uZrJv2" text="خوذة زعيم حرب ستورجي" />
+    <string id="YAYhozbN" text="حصان سهوبي" />
+    <string id="YEUFtX4G" text="كتفية الذئب" />
+    <string id="yf3zokFF" text="رمح فرسان غربي" />
+    <string id="YHWqNIYu" text="حربة رمي باتانية" />
+    <string id="ykCJ3hDB" text="واقي رقبة مسمر" />
+    <string id="Yms2FQ7g" text="تدريع بنصف زرد" />
+    <string id="yPeC0Vgs" text="نحاسان" />
+    <string id="yQqsd0bh" text="نشابة إمبراطورية" />
+    <string id="ys3kQM0R" text="درع إمبراطورية صفيحية" />
+    <string id="YUWhHQmz" text="خوذة مقطعية مريشة بصفائح حديدية" />
+    <string id="YxglkaXU" text="صدرية بيضاء فوق قميص زرد طويل" />
+    <string id="z8d2uyY1" text="خوذة مقطعة فوق زرد مربوط" />
+    <string id="Z9RlnXrD" text="تنورة فرو" />
+    <string id="ZFde57gC" text="سرج خشن من المرتفعات" />
+    <string id="ZJweh5Oh" text="فأس هجينة" />
+    <string id="zKJtr0MV" text="حصان ماكبي" />
+    <string id="zmEnxUpL" text="تدريع إمبراطوري حرشفي" />
+    <string id="zNoDVcHg" text="خبّاب" />
+    <string id="Zo7jJbQj" text="خوذة صحراوية بزرد" />
+    <string id="ZOa7p47T" text="حذاء معقوف بأشرطة" />
+    <string id="ztgczd7L" text="رمح فرسان خوزايتي" />
+    <string id="ZzzUQjna" text="فأس النبلاء" />
+  </strings>
+</base>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0gi1kEIR" text="القائد: 25 فوزا" />
+    <string id="16hLiz40" text="مختبر بيتا" />
+    <string id="1aW0gpRa" text="القائد: 2.5 ألف فوز" />
+    <string id="1CxYPryo" text="منحت هذه الشارة للاعبين الذين فازوا في 50 مباراة خلال الاختبار التجريبي" />
+    <string id="1lj8RujG" text="حقق 2000 انتصار في مباريات القائد." />
+    <string id="1M6atKQR" text="حقق 5 انتصارات في المناوشة." />
+    <string id="1WljM7iN" text="القائد: 90 ألف قتيل" />
+    <string id="21oH4CWa" text="صياد الأخطاء" />
+    <string id="2ams0Tby" text="العب الطور الجماعي لبانرلورد مدة 200 ساعة." />
+    <string id="2haJ4Hcv" text="القائد: 50 ألف قتيل" />
+    <string id="2hwRwqeu" text="اقتل 40000 خصم في مباريات المناوشة." />
+    <string id="2mQSbg16" text="العب الطور الجماعي لبانرلورد مدة 400 ساعة." />
+    <string id="2NKXox6B" text="المناوشة: 5 آلاف قتيل" />
+    <string id="2UVIakHk" text="اقتل 10 خصوم في مباريات القائد." />
+    <string id="2Ys7hehK" text="انتصارات المناوشة" />
+    <string id="3fbcEJlU" text="حقق 4000 انتصار في مباريات المناوشة." />
+    <string id="3vVJJAln" text="حقق 5 انتصارات في وضع القائد." />
+    <string id="3Vx61ntF" text="القائد: 10 آلاف فوز" />
+    <string id="4a2bJT7g" text="مستوى 10" />
+    <string id="4EblujXW" text="قتلى وضع القائد" />
+    <string id="4engYxiH" text="اقتل 7000 خصم في مباريات المناوشة." />
+    <string id="5IANKz8a" text="مختبر ألفا" />
+    <string id="5KI42gNH" text="القائد: 3 آلاف فوز" />
+    <string id="5mEy2fT0" text="ابلغ المستوى 10 في الطور الجماعي." />
+    <string id="5yl9MDz7" text="مستوى 200" />
+    <string id="5ZwXUBV5" text="منحت هذه الشارة للاعبين الذين فازوا في 500 مباراة خلال الوصول المبكر." />
+    <string id="63MQh5P9" text="المناوشة: 25 قتيلا" />
+    <string id="6daSmmbC" text="15 ساعة" />
+    <string id="6OKCtPMg" text="العب الطور الجماعي لبانرلورد مدة 150 ساعة." />
+    <string id="6rRGEebP" text="اقتل 20000 خصم في مباريات القائد." />
+    <string id="7eyjmmLa" text="العب الطور الجماعي لبانرلورد مدة 500 ساعة." />
+    <string id="7rXPCdGp" text="العب الطور الجماعي لبانرلورد مدة 800 ساعة." />
+    <string id="7UyKTkzI" text="القائد: 750 فوزا" />
+    <string id="7zyLOgK9" text="القائد: 5 آلاف فوز" />
+    <string id="82GOu9Xn" text="القائد: 40 ألف قتيل" />
+    <string id="8lWsAP8q" text="القائد: 100 فوز" />
+    <string id="8P5dVaj5" text="حقق انتصارا في مباراة مناوشة." />
+    <string id="8WIu29TL" text="المناوشة: 500 قتيل" />
+    <string id="9C9Nbgbt" text="VIP" />
+    <string id="9DtujqB6" text="حقق 1500 انتصار في مباريات المناوشة." />
+    <string id="a7e4pv1A" text="10 ساعات" />
+    <string id="aCbpaHAc" text="حقق 25 فوزا في وضع القائد." />
+    <string id="agDGvi5z" text="العب الطور الجماعي في بانرلورد مدة 5 ساعات." />
+    <string id="aljK4VFt" text="المناوشة: 20000 قتيل" />
+    <string id="AMghdgij" text="المناوشة: 100 فوز" />
+    <string id="aNsV4LOg" text="مشارك EA" />
+    <string id="ARada0oZ" text="القائد: ألف فوز" />
+    <string id="arups4VQ" text="اقتل 60000 عدو في وضع القائد." />
+    <string id="aRVBEYdZ" text="اقتل 50 عدوا في وضع القائد." />
+    <string id="ASi0dL8J" text="العب الطور الجماعي لبانرلورد مدة 20 ساعة." />
+    <string id="aubhe8Hk" text="مطور في تيل وورلدز" />
+    <string id="aUBWXr77" text="حقق 10 انتصارات في المناوشة." />
+    <string id="AuEL61vN" text="حقق 50 انتصارا في مباريات القائد." />
+    <string id="aUmbvAcr" text="اقتل 10000 عدو في وضع القائد." />
+    <string id="auw7QI1b" text="اقتل 250 عدوا في وضع القائد." />
+    <string id="aVCDFNDK" text="المناوشة: 10 انتصارات" />
+    <string id="B1OKU7jn" text="اقتل 6000 خصم في مباريات المناوشة." />
+    <string id="b239bdHe" text="القائد: 100 قتيل" />
+    <string id="b2m42VgN" text="المناوشة: 2000 فوز" />
+    <string id="BCWVcO6k" text="منحت هذه الشارة للاعبين الذين شاركوا في الاختبار التجريبي للطور الجماعي." />
+    <string id="bFZBeN2j" text="منحت هذه الشارة للاعب صاحب أكبر عدد من القتلى في وضع القائد خلال معرض غيمزكوم 2020." />
+    <string id="bGOprieT" text="150 ساعة" />
+    <string id="bi4l3xYa" text="اقتل 9000 عدو في المناوشة." />
+    <string id="biOsjq1w" text="المناوشة: 40000 قتيل" />
+    <string id="bKmVrmzG" text="منحت هذه الشارة للاعبين الذين فازوا في 100 مباراة في الاختبار التجريبي" />
+    <string id="bNEEElAA" text="قتل فردي" />
+    <string id="BPo3gNAv" text="المناوشة: 5 قتلى" />
+    <string id="bRoQydvY" text="القائد: 80000 قتيل" />
+    <string id="btxP1EMZ" text="250 ساعة" />
+    <string id="c66LlHlQ" text="منحت هذه الشارة للاعب صاحب أكبر عدد من القتلى في وضع المناوشة خلال معرض غيمزكوم 2020." />
+    <string id="cahoCHJ9" text="المناوشة: 7000 قتيل" />
+    <string id="CAu8v3YN" text="المناوشة: 2.5 ألف فوز" />
+    <string id="Cbf52UqN" text="منحت هذه الشارة للاعبين الذين فازوا في 50 مباراة خلال الوصول المبكر." />
+    <string id="cDUVLNma" text="القائد: 500000 قتيل" />
+    <string id="cHRnWvHg" text="اقتل 1000 عدو في المناوشة." />
+    <string id="CibcLbAf" text="حقق 9000 انتصار في مباريات القائد." />
+    <string id="CiGbxwdG" text="100 ساعة" />
+    <string id="CJXW1DOs" text="حقق 4000 انتصار في مباريات القائد." />
+    <string id="cl2YSg5u" text="اقتل 2500 عدو في وضع القائد." />
+    <string id="CLNUZhQv" text="حقق 2500 انتصار في مباريات القائد." />
+    <string id="CNuW2VPr" text="900 ساعة" />
+    <string id="CRzmSbSm" text="اقتل 500 خصم في مباريات القائد." />
+    <string id="DgG681uF" text="المناوشة: ألف فوز" />
+    <string id="DgKnDhbf" text="العب الطور الجماعي لبانرلورد مدة 50 ساعة." />
+    <string id="dJdhMfBq" text="اقتل 30000 عدو في المناوشة." />
+    <string id="DKAH6hMC" text="EA: 20 فوزا" />
+    <string id="DNCJX1Eb" text="القائد: 500 قتيل" />
+    <string id="DSUsREnx" text="اقتل 25 عدوا في المناوشة." />
+    <string id="dSWtiVLz" text="منحت هذه الشارة لأفراد المجتمع الذين أسهموا في اللعبة وفي مجتمعها." />
+    <string id="DWb2zRsZ" text="بيتا: 100 فوز" />
+    <string id="dYBrZKyV" text="حقق 7000 فوز في المناوشة." />
+    <string id="E2ru1TH4" text="القائد: 2.5 ألف قتيل" />
+    <string id="edlBQoLd" text="اقتل 50000 عدو في المناوشة." />
+    <string id="EihCSkXJ" text="المناوشة: 8 آلاف فوز" />
+    <string id="ekDx9ObU" text="بطل وضع القائد في غيمزكوم 2020" />
+    <string id="ekqHONPb" text="القائد: 4000 فوز" />
+    <string id="eOZbwBg8" text="القائد: 20000 قتيل" />
+    <string id="erM9uNiZ" text="منحت هذه الشارة للاعبين الذين قتلوا صيادي بشر آخرين." />
+    <string id="ESevd38t" text="5 ساعات" />
+    <string id="ESOkYFiD" text="منحت هذه الشارة للاعبين الذين فازوا في 750 مباراة خلال الوصول المبكر." />
+    <string id="f8xQElFP" text="المناوشة: 750 فوزا" />
+    <string id="fAaorpa8" text="EA: 50 فوزا" />
+    <string id="FDvwGjni" text="بيتا: 50 فوزا" />
+    <string id="Fiy8XXGT" text="حقق 500 انتصار في مباريات المناوشة." />
+    <string id="FKZ3dYik" text="حقق 6000 انتصار في مباريات المناوشة." />
+    <string id="FPyc4kOa" text="حقق 1000 انتصار في مباريات المناوشة." />
+    <string id="FQQbLMZx" text="اقتل 100 خصم في مباريات القائد." />
+    <string id="FXGZg2Tx" text="ساعة" />
+    <string id="g4BnT9UP" text="قتلى الفرقة" />
+    <string id="GjJgUYoG" text="المناوشة: 100 قتيل" />
+    <string id="GKAzN0h7" text="اقتل 40000 خصم في مباريات القائد." />
+    <string id="glHYOfzF" text="بلوغ المستوى 50 جماعيا." />
+    <string id="GMXL5wfG" text="75 ساعة" />
+    <string id="gNiQcEa9" text="منحت هذه الشارة لأفراد المجتمع الذين أعانونا إعانة كبيرة في كشف الأخطاء والمشكلات التي واجهناها خلال مرحلتي الاختبار الأولي والتجريبي للعب الجماعي." />
+    <string id="Gp504aSx" text="ابلغ المستوى 150 في الطور الجماعي." />
+    <string id="GpTkaemG" text="اقتل 200000 خصم في مباريات القائد." />
+    <string id="Gs3jlkbX" text="اقتل 5000 خصم في مباريات المناوشة." />
+    <string id="GTmPMoYe" text="موظف في تيل وورلدز" />
+    <string id="GTrS1paG" text="اقتل 25 خصما في مباريات القائد." />
+    <string id="gWfIlSn5" text="القائد: 6000 فوز" />
+    <string id="H1ayK1dU" text="القائد: 50 قتيلا" />
+    <string id="H4Zlsiu1" text="بيتا: 250 فوزا" />
+    <string id="H7Zorkna" text="يستخدم لوحة المشرف بالخوادم الرسمية." />
+    <string id="HDuvb5gA" text="القائد: 5 انتصارات" />
+    <string id="hfv9Irc4" text="حقق 750 فوزا في وضع القائد." />
+    <string id="hiby7k7b" text="المناوشة: 500 فوز" />
+    <string id="hLBLn7Ex" text="حقق 9000 فوز في المناوشة." />
+    <string id="HObaeaBL" text="العب الطور الجماعي لبانرلورد مدة 15 ساعة." />
+    <string id="hV8mjFzg" text="حقق 100 فوز في وضع القائد." />
+    <string id="i5c6dD5U" text="500 ساعة" />
+    <string id="iaej5Z8Z" text="حقق 750 فوزا في المناوشة." />
+    <string id="IcPNgbtl" text="منحت هذه الشارة للاعبين الذين فازوا في 100 مباراة خلال الوصول المبكر." />
+    <string id="iGTJ4aQq" text="EA: 250 فوزا" />
+    <string id="IgvgHsKr" text="المناوشة: 4 آلاف فوز" />
+    <string id="IhSV1upf" text="حامل شارة صائد الرجال" />
+    <string id="iJz6blun" text="العب الطور الجماعي في بانرلورد مدة 300 ساعة." />
+    <string id="ikd2TZyJ" text="800 ساعة" />
+    <string id="IskvXSLp" text="المناوشة: 250 فوزا" />
+    <string id="ITT8aMtp" text="50 ساعة" />
+    <string id="j7bQmC5H" text="الانتصارات" />
+    <string id="Jd5biabt" text="25 ساعة" />
+    <string id="Jebj20yv" text="القائد: 10 انتصارات" />
+    <string id="JLj2CCGA" text="القائد: 10 آلاف قتيل" />
+    <string id="jneqTrQz" text="النفير إلى السلاح - غيمزكوم 2020" />
+    <string id="jqbTUIwm" text="بطل وضع المناوشة في غيمزكوم 2020" />
+    <string id="jtBNkpp9" text="منحت هذه الشارة للاعبين الذين فازوا في 5 مباريات خلال فعاليات غيمزكوم 2020." />
+    <string id="jYb8lg8w" text="العب الطور الجماعي في بانرلورد مدة 700 ساعة." />
+    <string id="JZpZrzs2" text="مستوى 100" />
+    <string id="K4wDSlNy" text="حقق 250 فوزا في المناوشة." />
+    <string id="KcPkbnu2" text="بيتا: 20 فوزا" />
+    <string id="KDP7b4j4" text="اقتل 500000 خصم في مباريات القائد." />
+    <string id="ke6inj1m" text="حقق 500 فوز في وضع القائد." />
+    <string id="KLcbS5z4" text="اقتل 8000 خصم في مباريات المناوشة." />
+    <string id="KQgQNPpT" text="القائد: 7 آلاف فوز" />
+    <string id="Krxm3Cez" text="اقتل 2000 خصم في مباريات المناوشة." />
+    <string id="kw6AUzv1" text="اقتل 70000 عدو في وضع القائد." />
+    <string id="l6EKgnEm" text="العب الطور الجماعي في بانرلورد أكثر من 1000 ساعة." />
+    <string id="lboBYXsb" text="المناوشة: 4000 قتيل" />
+    <string id="lFBFO2JE" text="المناوشة: 6000 فوز" />
+    <string id="lLgpdKmz" text="المناوشة: 8000 قتيل" />
+    <string id="LoKo54kV" text="اقتل 400000 عدو في وضع القائد." />
+    <string id="LUMEtToo" text="700 ساعة" />
+    <string id="lvNAopwh" text="المناوشة: 9000 فوز" />
+    <string id="lymXO8Db" text="المناوشة: 5 انتصارات" />
+    <string id="M5IubkYP" text="المناوشة: 50 فوزا" />
+    <string id="m7aASoPW" text="المناوشة: 6000 قتيل" />
+    <string id="mddRd5Qe" text="المناوشة: 250 قتيلا" />
+    <string id="MDp4BIa8" text="المناوشة: 30000 قتيل" />
+    <string id="medMGVme" text="منحت هذه الشارة للاعبين الذين فازوا في 250 مباراة في الوصول المبكر." />
+    <string id="N39iqvud" text="مستوى 150" />
+    <string id="NASCMzSY" text="+1000 ساعة" />
+    <string id="natgsOuM" text="القائد: 250 فوزا" />
+    <string id="nELaOwh9" text="القائد: 10 قتلى" />
+    <string id="ngtErswq" text="حقق 1500 فوز في وضع القائد." />
+    <string id="nnXbWJBo" text="اقتل 50000 عدو في وضع القائد." />
+    <string id="npUvlnJr" text="صياد البشر" />
+    <string id="nVwxkgin" text="المناوشة: 7000 فوز" />
+    <string id="NY7XxwgU" text="القائد: 8000 فوز" />
+    <string id="NZGkLSJ8" text="مستوى 50" />
+    <string id="O29z0Yv7" text="اقتل 30000 عدو في وضع القائد." />
+    <string id="OasvPXuW" text="منحت هذه الشارة للاعبين الذين فازوا في 20 مباراة في الوصول المبكر." />
+    <string id="OGsa2aC1" text="منحت هذه الشارة للاعبين الذين شاركوا في الوصول المبكر." />
+    <string id="oI8cKePA" text="اقتل عدوا في المناوشة." />
+    <string id="oJHTNWlw" text="حقق 8000 فوز في وضع القائد." />
+    <string id="OUfaVmEN" text="200 ساعة" />
+    <string id="OUSbYfU4" text="مشرف خادم رسمي" />
+    <string id="oxLBMh0W" text="قتلى المناوشة" />
+    <string id="oZSZ3cJc" text="اقتل 300000 عدو في وضع القائد." />
+    <string id="pYaOSh9v" text="حقق 6000 فوز في وضع القائد." />
+    <string id="PyYkJMHf" text="القائد: 50 فوزا" />
+    <string id="qAYRvltr" text="المناوشة: 10000 فوز" />
+    <string id="qDKlHRMy" text="حقق 5000 فوز في وضع القائد." />
+    <string id="qLpxrsFX" text="منحت هذه الشارة للاعبين الذين شاركوا في الاختبار الأولي للعب الجماعي." />
+    <string id="qrmZPjtc" text="صل إلى المستوى 200 في اللعب الجماعي." />
+    <string id="QtbKJGBi" text="اقتل 20000 عدو في المناوشة." />
+    <string id="qvYJuD83" text="EA: 100 فوز" />
+    <string id="qy3LQq8J" text="المناوشة: 50000 قتيل" />
+    <string id="RMfCrI9a" text="العب بانرلورد جماعيا ساعة." />
+    <string id="RNef1ThS" text="اقتل 50 عدوا في المناوشة." />
+    <string id="RqmF2yD2" text="المناوشة: 50 قتيلا" />
+    <string id="rXuZXrwG" text="المناوشة: 10 قتلى" />
+    <string id="s3HTqoLB" text="بلوغ المستوى 250 جماعيا." />
+    <string id="SbtOuQAF" text="اقتل 100000 عدو في وضع القائد." />
+    <string id="sfnOdmPN" text="القائد: 30000 قتيل" />
+    <string id="SGWo5GWx" text="المناوشة: 25 فوزا" />
+    <string id="sHkmKS9r" text="القائد: 25 قتيلا" />
+    <string id="SHwXtSCs" text="اقتل 90000 عدو في وضع القائد." />
+    <string id="sli6QNV6" text="منحت هذه الشارة للاعبين الذين فازوا في 250 مباراة في الاختبار التجريبي." />
+    <string id="SMhnlsai" text="المناوشة: 3000 قتيل" />
+    <string id="sQBjQ148" text="مستوى 250" />
+    <string id="SQn9Bnbu" text="اقتل 80000 عدو في وضع القائد." />
+    <string id="SR2gLFGN" text="20 ساعة" />
+    <string id="SR3hy9Sv" text="افز مرة في وضع القائد." />
+    <string id="StGMCKHX" text="حقق 3000 فوز في وضع القائد." />
+    <string id="SXEkSfKt" text="العب الطور الجماعي في بانرلورد مدة 100 ساعة." />
+    <string id="SYCjLBXY" text="القائد: 9000 فوز" />
+    <string id="t1b3PE6O" text="القائد: 5000 قتيل" />
+    <string id="t7BAQ0Ej" text="اقتل 10000 عدو في المناوشة." />
+    <string id="tAjuoucm" text="العب الطور الجماعي في بانرلورد مدة 600 ساعة." />
+    <string id="TEqD7Agb" text="حقق 3000 فوز في المناوشة." />
+    <string id="tgCzP4m8" text="العب الطور الجماعي في بانرلورد مدة 25 ساعة." />
+    <string id="tI5cj3Qz" text="منحت هذه الشارة للاعبين الذين فازوا في 20 مباراة في الاختبار التجريبي" />
+    <string id="tiMGuZKv" text="القائد: 60000 قتيل" />
+    <string id="Tj6uWbbm" text="حقق 10000 فوز في وضع القائد." />
+    <string id="TN4rdjoD" text="المناوشة: قتيل واحد" />
+    <string id="TRaCgBRE" text="حقق 50 فوزا في المناوشة." />
+    <string id="trfNdMJ5" text="المناوشة: 3000 فوز" />
+    <string id="TROmMtTq" text="حقق 7000 فوز في وضع القائد." />
+    <string id="TSItnVKH" text="حقق 8000 فوز في المناوشة." />
+    <string id="u8vsd2TF" text="المناوشة: 10000 قتيل" />
+    <string id="uC8NaJMZ" text="القائد: 250 قتيلا" />
+    <string id="uiAjbK8D" text="حقق 1000 فوز في وضع القائد." />
+    <string id="uiecQRF7" text="اقتل 10 أعداء في المناوشة." />
+    <string id="uNLRgURt" text="اقتل 100 عدو في المناوشة." />
+    <string id="UvZpq86E" text="العب الطور الجماعي في بانرلورد مدة 250 ساعة." />
+    <string id="uYaabiLM" text="القائد: 300000 قتيل" />
+    <string id="VcG2HM7g" text="القائد: 1000 قتيل" />
+    <string id="vdXMKLg8" text="المناوشة: 5000 فوز" />
+    <string id="veWtR387" text="حقق 100 فوز في المناوشة." />
+    <string id="ViPUN3eO" text="حقق 250 فوزا في وضع القائد." />
+    <string id="VjE8hOGO" text="القائد: 70000 قتيل" />
+    <string id="vjybRGkC" text="اقتل 1000 عدو في وضع القائد." />
+    <string id="vmbD5mr9" text="حقق 25 فوزا في المناوشة." />
+    <string id="VqBh2CW4" text="صل إلى المستوى 100 في اللعب الجماعي." />
+    <string id="vWq3LN3z" text="حقق 10000 فوز في المناوشة." />
+    <string id="wDeUhwkp" text="المناوشة: 2000 قتيل" />
+    <string id="WHoubQ0Q" text="القائد: 1500 فوز" />
+    <string id="WneNcpTy" text="اقتل 5000 عدو في وضع القائد." />
+    <string id="wqsDfPwv" text="المناوشة: 1000 قتيل" />
+    <string id="WS26SCJ9" text="اقتل 4000 عدو في المناوشة." />
+    <string id="wVCeT3Pn" text="300 ساعة" />
+    <string id="x2IKk7Hc" text="اقتل 3000 عدو في المناوشة." />
+    <string id="x4hdxNCf" text="400 ساعة" />
+    <string id="X5hIe3U8" text="العب الطور الجماعي في بانرلورد مدة 75 ساعة." />
+    <string id="Xaf1klxr" text="اقتل 5 أعداء في المناوشة." />
+    <string id="xdrjQzQV" text="حقق 5000 فوز في المناوشة." />
+    <string id="Xe6PwUSW" text="المناوشة: 1500 فوز" />
+    <string id="XmoZWHY3" text="اقتل 250 عدوا في المناوشة." />
+    <string id="xVCpomC8" text="القائد: فوز واحد" />
+    <string id="Xws44eDL" text="EA: 500 فوز" />
+    <string id="y1V6h76s" text="اقتل 500 عدو في المناوشة." />
+    <string id="y8Qucwo8" text="المناوشة: فوز واحد" />
+    <string id="yC2vtQdg" text="حقق 2500 فوز في المناوشة." />
+    <string id="Ycm1tFco" text="القائد: 100000 قتيل" />
+    <string id="yQMOACqA" text="القائد: 400000 قتيل" />
+    <string id="YxGlexPJ" text="انتصارات وضع القائد" />
+    <string id="Z6c8GjOG" text="العب الطور الجماعي في بانرلورد مدة 10 ساعات." />
+    <string id="zaNLw3BW" text="القائد: 200000 قتيل" />
+    <string id="zIZ6mnra" text="ساعات اللعب" />
+    <string id="ZLnOfWuV" text="حقق 10 انتصارات في وضع القائد." />
+    <string id="zmLPZrnv" text="المناوشة: 9000 قتيل" />
+    <string id="ZodCgSL5" text="EA: 750 فوزا" />
+    <string id="ZOnqe9Ju" text="600 ساعة" />
+    <string id="ZPmlRivY" text="حقق 2000 فوز في المناوشة." />
+    <string id="zqJpbh3x" text="القائد: 2000 فوز" />
+    <string id="Zu1g7sv7" text="العب الطور الجماعي في بانرلورد مدة 900 ساعة." />
+    <string id="ZUJiO0qO" text="القائد: 500 فوز" />
+  </strings>
+</base>

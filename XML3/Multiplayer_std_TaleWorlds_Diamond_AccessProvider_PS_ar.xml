@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="8BV4hDK6" text="يلزم تحديث برمجيات النظام." />
+    <string id="g56TVkLF" text="لا يحق لك اللعب الجماعي. يرجى مراجعة إعدادات تقييد المحتوى." />
+    <string id="i0QuqXWk" text="المستخدم غير موجود." />
+    <string id="kS9dxNIk" text="أخفقت خدمة المنصة." />
+    <string id="oe39dfge" text="أخفق الاتصال بالشبكة." />
+    <string id="PQbtrqBl" text="يلزم تحديث اللعبة." />
+    <string id="rYbxXReN" text="خرج المستخدم." />
+    <string id="Udt1Ua7r" text="تعذر التحقق من تحديثات اللعبة." />
+  </strings>
+</base>

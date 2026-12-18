@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="8qg72H8Z" text="محارب قبلي" />
+    <string id="afhXdjBU" text="بدوي" />
+    <string id="brigandmptroop" text="قاطع طريق" />
+    <string id="CAYZDsAj" text="جندي فيلق" />
+    <string id="coursercavalryman" text="كورسر" />
+    <string id="Dq1sCO1y" text="نشّاب" />
+    <string id="eFWJjaBC" text="شخصية اللعب الجماعي" />
+    <string id="eIk6jaOG" text="مشاة الرماح" />
+    <string id="eM1qFKNs" text="قناص" />
+    <string id="eU0uANvZ" text="رام راكب" />
+    <string id="fS5BIf3J" text="المحلّف" />
+    <string id="ft6QaIms" text="كاتافراكت" />
+    <string id="g9VIbA9s" text="رقيب" />
+    <string id="gLlheMwd" text="مجند فلاح" />
+    <string id="gytrdYMU" text="مملوك" />
+    <string id="HCzbW0hE" text="محارب عشيرة" />
+    <string id="huntertroop" text="الصياد" />
+    <string id="ieiqOaZp" text="رام" />
+    <string id="j5I7tYSd" text="فيان" />
+    <string id="lar4lfKR" text="حارس الخان" />
+    <string id="LLKreyq7" text="متوحش" />
+    <string id="My0a4Miq" text="فولجي" />
+    <string id="naBbiK9v" text="رعاع" />
+    <string id="NJRUb0C1" text="حارس القصر" />
+    <string id="recruitTroopType" text="مجند" />
+    <string id="steppebowtroop" text="قوس سهوب" />
+    <string id="TNQaD5p2" text="رماة الميليشيا" />
+    <string id="veterantroop" text="مخضرم" />
+    <string id="XeXJAB6a" text="مشاة المينافليون" />
+    <string id="yDiWi6SO" text="همجي" />
+  </strings>
+</base>

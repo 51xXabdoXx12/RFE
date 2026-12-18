@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0MDEP0jy" text="لا يمكنك دعوة نفسك" />
+    <string id="0XY1VKVB" text="فرقتك غير مؤهلة لمباريات العشائر." />
+    <string id="1CO3GGEk" text="المعرف قصير جدا." />
+    <string id="2BtJYizu" text="يجب أن تكون في فرقة لتنفيذ هذا الإجراء." />
+    <string id="2KsbeJHa" text="حدثت تفضيل شعارك بنجاح" />
+    <string id="3cWg0cWt" text="تعذر الاتصال بالخادم." />
+    <string id="3lNHtNWa" text="نزعت رتبة الضابط عن {ARG1}." />
+    <string id="3NwGpJwe" text="قبل طلب الصداقة." />
+    <string id="3NxaSDgg" text="لست ضابطا." />
+    <string id="4HQNKMUZ" text="لا تملك العنصر التجميلي المحدد." />
+    <string id="4lNl8zS2" text="لا يمكنك ترشيح أحد للفرقة بصفتك قائدها." />
+    <string id="4XDu4Qcd" text="وحده قائد الفرقة يستطيع طرد اللاعبين منها." />
+    <string id="4YuWC1Jg" text="حددت أنماط لعب معطلة." />
+    <string id="63X8LERm" text="لم تصل نتيجة تسجيل الدخول من الخادم." />
+    <string id="6cMSAe2Z" text="تعذر الإبلاغ عن اللاعب. لم يعثر عليه." />
+    <string id="7cEXe02I" text="رفض {ARG1} دعوة العشيرة." />
+    <string id="8UmHXSnO" text="ميزة العشائر غير متاحة لهذا اللاعب." />
+    <string id="96e2tZea" text="لا يمكنك استخدام عدة عناصر تجميلية تغير العنصر نفسه" />
+    <string id="9kzik0vP" text="رشح {ARG1} لفرقتك." />
+    <string id="9TxM5UQS" text="تعذر تحديث الوسام المعروض." />
+    <string id="a1RXhy6A" text="لم تعد دعوتك إلى الفرقة صالحة." />
+    <string id="AAnoAhox" text="تعذر تغيير نمط اللعب المحدد" />
+    <string id="aId8kA8r" text="النص المدخل يتجاوز الحد المسموح." />
+    <string id="AIgw3aFG" text="تعذر الانضمام إلى طابور المعركة لأن بعض اللاعبين محظورون من المطابقة." />
+    <string id="Ajw0d4dW" text="كلمة المرور خاطئة." />
+    <string id="APQ0kNVj" text="وسم العشيرة غير صالح." />
+    <string id="ASgVFGs1" text="رفض طلب صداقتك." />
+    <string id="b72mIrOl" text="يجب أن تكون في فرقة لتأسيس عشيرة." />
+    <string id="ba4CJpja" text="اللاعب في عشيرة بالفعل." />
+    <string id="baHOuMTb" text="أضيف الإعلان بنجاح." />
+    <string id="bB5p8KpK" text="شعار العشيرة غير صالح." />
+    <string id="bFSVAiel" text="حدث معرف بانرلورد الخاص بك بنجاح." />
+    <string id="bivF3RXY" text="لا يمكنك ترقية نفسك" />
+    <string id="bl2dNFmT" text="وسام غير صالح." />
+    <string id="bMLqfPRv" text="لست منتسبا إلى عشيرة." />
+    <string id="BpwNljJF" text="لا يجوز أن يحوي معرف بانرلورد ألفاظا نابية." />
+    <string id="bvWo9N6k" text="بلغت العشيرة الحد الأقصى من الضباط." />
+    <string id="BwBR7TJB" text="لم يبق أحد في فرقتك فحلت!" />
+    <string id="bzcI3ei2" text="لديك طلب معلق بالفعل ل{ARG1}." />
+    <string id="caMylVF7" text="تعذر الانضمام إلى طابور المعركة لعدم تحديد أي نمط لعب مفعل." />
+    <string id="cwF03dOR" text="لا يمكنك شراء عنصر تجميلي مجاني" />
+    <string id="CyeaniWe" text="أرسل طلب صداقة إلى {ARG1}." />
+    <string id="CyrOnYI2" text="لا تملك غنائم كافية." />
+    <string id="dabogDDj" text="أنتما صديقان بالفعل" />
+    <string id="DcbVwkit" text="{ARG1} في عشيرة بالفعل." />
+    <string id="dHlxVbMw" text="أنت في عشيرة بالفعل." />
+    <string id="DJFaYeWm" text="يجب أن تكون في الردهة لتنفيذ هذا الإجراء." />
+    <string id="DMPzhEK0" text="انقطع الاتصال بغرفة الدردشة: /{ARG1}" />
+    <string id="Dmz3JLyp" text="دعي اللاعب إلى العشيرة." />
+    <string id="dnKQbXIZ" text="تعذر الإبلاغ عن اللاعب: المباراة غير موجودة." />
+    <string id="DOkblbrz" text="رشح لاعب لفرقتك." />
+    <string id="Ds01FoSn" text="رفض {ARG1} طلب صداقتك." />
+    <string id="E2ILp86t" text="تعذر الانضمام إلى طابور المعركة لأن المنطقة غير متاحة." />
+    <string id="e9LrrgAH" text="الإعلان غير موجود." />
+    <string id="Ebp5T7vh" text="لا يمكنك العودة إلى مباراة تخليت عنها." />
+    <string id="emx7txM9" text="لا يملك ترقية الأعضاء إلا قائد الفرقة." />
+    <string id="eozBcVaB" text="لا يمكنك ترقية نفسك إلى ضابط في العشيرة." />
+    <string id="fD2SyeA7" text="لا يمكنك دعوة نفسك إلى الفرقة." />
+    <string id="FEeVGSO6" text="لا يستطيع زعيم العشيرة مغادرتها." />
+    <string id="FFPyGnZg" text="رقي {ARG1} إلى ضابط في العشيرة بنجاح." />
+    <string id="fQCaY3da" text="المعرف المدخل يحوي محارف غير صالحة." />
+    <string id="gAeQdLU5" text="أخفق الحصول على بيانات الوصول من المنصة" />
+    <string id="GIiGZOxP" text="تعذرت إضافة الصديق. أخفقت إعدادات الخصوصية." />
+    <string id="gQ8deZ17" text="{ARG1} غير متصل." />
+    <string id="h84jSMrT" text="أنت مكتوم حتى {ARG1}. السبب: {ARG2}" />
+    <string id="hav7yZyB" text="لم يدخل أي نص." />
+    <string id="hcJumPEg" text="{ARG1} في الفرقة بالفعل." />
+    <string id="hhUKkNR6" text="تملك العنصر التجميلي المحدد بالفعل" />
+    <string id="hqK9565f" text="نمط لعب غير صالح." />
+    <string id="HTFNfODt" text="لا يمكنك اختيار وسام لم تنله." />
+    <string id="i4MNr0bo" text="انقطع الاتصال بالردهة." />
+    <string id="iG72AMy8" text="غير نص المعلومات بنجاح." />
+    <string id="IRWReNWu" text="يجب أن تكون قائد فرقتك لتنفيذ هذا الإجراء." />
+    <string id="IWr2ZmWX" text="رقي {ARG1} إلى قائد الفرقة." />
+    <string id="J3dazru7" text="دعي {ARG1} إلى المباراة" />
+    <string id="jbaOH6qf" text="رقي {ARG1} إلى زعيم العشيرة بنجاح." />
+    <string id="JO37PkfW" text="خدمة منصتك غير مهيأة." />
+    <string id="K0mSh8Hw" text="لا تضم فرقتك عددا كافيا من اللاعبين لتأسيس عشيرة." />
+    <string id="KPMxDIgb" text="غيرت ثقافة العشيرة بنجاح." />
+    <string id="kuM16dg2" text="أبلغ عن {ARG1}." />
+    <string id="kVcDXjUx" text="جندي غير صالح" />
+    <string id="l1YfVXF3" text="لا يمكنك دعوة لاعب يستخدم تعديلات!" />
+    <string id="l6a9vI9z" text="وحده قائد الفرقة يستطيع دعوة لاعبين آخرين." />
+    <string id="lcq2bKRk" text="العودة للمعركة." />
+    <string id="M0Cgjgb0" text="أزيل {ARG1} من قائمة أصدقائك." />
+    <string id="M8x38ZZZ" text="اللاعب ليس من عشيرتك." />
+    <string id="mdH4S8Kx" text="يجب أن تكون في فرقة لترشح أحدا لها." />
+    <string id="MgGvnobq" text="الخريطة المحددة غير متاحة." />
+    <string id="MowSn4ch" text="لم يعثر على المباراة." />
+    <string id="mvQKpHXH" text="فرقتك ممتلئة." />
+    <string id="NaTaGiB1" text="تم بنجاح." />
+    <string id="ND2abg9k" text="أنت محظور من المطابقة لمدة {ARG1} ثانية." />
+    <string id="nlYK3i5a" text="اسم العشيرة غير صالح." />
+    <string id="Np8V0jcX" text="اللاعب مدعو بالفعل إلى عشيرة أخرى." />
+    <string id="nZlu3Moe" text="غادرت العشيرة." />
+    <string id="o76rZw0U" text="الخدمة غير متاحة في الوقت الحالي" />
+    <string id="OByu0fjQ" text="تعذر الانضمام إلى طابور المعركة لأن بعض لاعبي فرقتك ليسوا جاهزين." />
+    <string id="OfCk5NMA" text="فصيل العشيرة غير صالح." />
+    <string id="oFfMEy1S" text="لم يعثر على طلب الصداقة" />
+    <string id="P0aRStg4" text="تعذر الانضمام إلى طابور المعركة لأنك محظور من المطابقة." />
+    <string id="P3JTNI9P" text="لا يمكنك ترقية نفسك إلى زعيم العشيرة." />
+    <string id="Pn13ZKwI" text="حلت فرقتك!" />
+    <string id="PzUrwWnO" text="لست زعيم عشيرتك." />
+    <string id="qHGkxNWJ" text="شعار عشيرة غير صالح." />
+    <string id="R7z6X8bT" text="تعذر تحديث معرف بانرلورد." />
+    <string id="rfaIXasP" text="غير شعار العشيرة بنجاح." />
+    <string id="rI8gE2Qh" text="حذف الإعلان بنجاح." />
+    <string id="RKioOKi4" text="لا يجوز أن يكون معرف بانرلورد فارغا." />
+    <string id="rkxTEFGp" text="اللاعب غير متصل." />
+    <string id="ruC5qF1H" text="رفض طلب الصداقة." />
+    <string id="RuKlb0Li" text="المعرف طويل جدا." />
+    <string id="rwcA5RMK" text="لديك طلب معلق بالفعل لهذا اللاعب." />
+    <string id="S7Y5Suho" text="لا يمكنك ترشيح نفسك للفرقة." />
+    <string id="sa138Btz" text="يجب أن تكون بصدد إنشاء مباراة عشائر لتلغيها." />
+    <string id="shIV99LZ" text="وصلك طلب صداقة من {ARG1}." />
+    <string id="SIT1tREw" text="لا يمكنك إضافة نفسك صديقا" />
+    <string id="SsCPw38T" text="العنصر التجميلي المحدد غير موجود" />
+    <string id="SvHP9TXr" text="ليس كل اللاعبين جاهزين." />
+    <string id="SWZaqPx4" text="{ARG1} ليس في الردهة." />
+    <string id="T2Q35w3d" text="قبل {ARG1} دعوة العشيرة." />
+    <string id="T5gR6XCJ" text="المباراة المعدة لم تعد موجودة." />
+    <string id="t8K21Vmc" text="تعذر الإبلاغ عن اللاعب. الخادم غير رسمي." />
+    <string id="TaLNjfao" text="صرت أنت و{ARG1} صديقين." />
+    <string id="tam7tCdb" text="{ARG1} ليس من عشيرتك." />
+    <string id="tKlQbZaJ" text="أخرج {ARG1} من العشيرة." />
+    <string id="TuORvMMq" text="تركت دور الضابط." />
+    <string id="UcUqJcr9" text="لا يمكنك دعوة لاعب متصل إلى المباراة" />
+    <string id="uDbGN6fp" text="اللاعب ليس في الردهة." />
+    <string id="uJ7527FB" text="{ARG1} مدعو بالفعل إلى عشيرة أخرى." />
+    <string id="uqqqWl6f" text="الفرقة غير مؤهلة لمباراة العشائر." />
+    <string id="vd8dEfvZ" text="لا يمكنك إنشاء فرقة وأنت تستخدم تعديلات!" />
+    <string id="VdyJtjSG" text="{ARG1} ليس في فرقتك!" />
+    <string id="vfsaTZKg" text="دعي {ARG1} إلى فرقتك." />
+    <string id="vi3lFSBW" text="لا يسمح بفرق من {ARG1} لاعبين في طابور الفرق." />
+    <string id="w0FSTU2h" text="لا يمكنك اختيار وسام من مرتبة أدنى." />
+    <string id="wJsR1aGI" text="{ARG1} ليس عضوا في الفرقة." />
+    <string id="wNubP2BF" text="وحده قائد الفرقة يدخل الطابور." />
+    <string id="XgQQPZsn" text="لا يمكنك دعوة نفسك." />
+    <string id="xHqjCamt" text="تعذر الإبلاغ عن اللاعب. لم يعثر على المباراة." />
+    <string id="y0dKQ8pL" text="غير الإعلان بنجاح." />
+    <string id="Y7wWhSsO" text="لست عضوا ذا امتيازات في عشيرتك." />
+    <string id="YGfHWmNS" text="تعذر تغيير المنطقة" />
+    <string id="yQyozBBX" text="فرقتك غير مؤهلة لإنشاء مباراة عشائر." />
+    <string id="yR7avbUg" text="{ARG1} ليس ضابطا." />
+    <string id="yrCBeRMf" text="لا يمكنك تغيير قائد الفرقة أثناء تأسيس العشيرة." />
+    <string id="ysfEQO6c" text="لم يعثر على اللاعب" />
+    <string id="yvT1gK1g" text="أرسل طلب الصداقة." />
+    <string id="ZB6cxznt" text="دعي {ARG1} إلى العشيرة." />
+    <string id="zKK3LDbF" text="ألغي إنشاء المباراة المعدة مسبقا" />
+    <string id="zPvuvrBe" text="عين {ARG1} قائدا للفرقة." />
+  </strings>
+</base>

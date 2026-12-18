@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="1cnJtNTt" text="{KEY} سحب" />
+    <string id="1nKa4pQX" text="نزل باقي محتوى اللعبة." />
+    <string id="3PP01vFv" text="ابتعد عن ذلك السلاح." />
+    <string id="5oozsaIb" text="{KEY} فتح" />
+    <string id="5wx4BF5h" text="{KEY} تدوير" />
+    <string id="BFhMw4bl" text="نزل باقي محتوى اللعبة. أتريد العودة إلى القائمة الرئيسية؟" />
+    <string id="bNYm3K6b" text="{KEY} التقاط" />
+    <string id="bWi4aMO9" text="برميل سهام" />
+    <string id="CaSafuAH" text="اكتمل تنزيل المحتوى" />
+    <string id="DRNDtkP2" text="تفضيل الجنود من المراتب الأعلى" />
+    <string id="DWWa3aIb" text="تفضيل الجنود حاملي أسلحة الرمي" />
+    <string id="DzAkCzwd" text="مرتبة عالية" />
+    <string id="Ea3K1PVR" text="أسلحة الرمي" />
+    <string id="f83FU4X6" text="رماح طويلة" />
+    <string id="F9AQxCax" text="مذراة" />
+    <string id="FNLfNWH3" text="الفرسان ورماة الخيل" />
+    <string id="gAfbULHM" text="الكاميرا" />
+    <string id="gqQPSAQZ" text="{KEY} مغادرة" />
+    <string id="ibC4xPoo" text="{KEY} تلقيم الذخيرة" />
+    <string id="jfcceEoE" text="كومة {PILE_TYPE}" />
+    <string id="Jw0GMgzv" text="الدروع الثقيلة" />
+    <string id="K3Cr70PY" text="تفضيل الجنود حاملي الرماح الطويلة" />
+    <string id="kbNcm68J" text="{KEY} رفع" />
+    <string id="m9KoYCv5" text="التحكم" />
+    <string id="mBDj5uG5" text="المشاة والرماة" />
+    <string id="MdQJxiGz" text="{KEY} دفع" />
+    <string id="mUIew6a6" text="شبكة تسلق" />
+    <string id="MVOPbhNj" text="تفضيل الجنود حاملي التروس" />
+    <string id="Na81xuXn" text="{KEY} تسلح" />
+    <string id="Q1Ga032B" text="لا تفضيل لأي نوع من الجنود." />
+    <string id="qaPgbwZv" text="مرتبة منخفضة" />
+    <string id="rwZAZSvX" text="{KEY} تحريك" />
+    <string id="sRTd3RI5" text="الرسوم" />
+    <string id="TJj71hPO" text="{KEY} إغلاق" />
+    <string id="ush8OHIw" text="تفضيل الجنود ذوي الدروع الثقيلة" />
+    <string id="uZ6q4Qs2" text="المرئيات" />
+    <string id="v5EqMSlD" text="لا يمكنك تغيير تفضيل الساحة أثناء المبارزة." />
+    <string id="vDMe8SCV" text="تحجيم الدقة" />
+    <string id="w7Yrbi5t" text="غير محدد" />
+    <string id="WRMyiiYJ" text="الواجهة" />
+    <string id="wY1qP2qj" text="{KEY} اختيار" />
+    <string id="XvSRoOzM" text="لاعبون لعبت معهم مؤخرا" />
+    <string id="ybGIoUvT" text="براميل الذخيرة" />
+    <string id="ys9baYiQ" text="الحملة" />
+    <string id="zbpCRmuJ" text="تفضيل الجنود من المراتب الأدنى" />
+  </strings>
+</base>

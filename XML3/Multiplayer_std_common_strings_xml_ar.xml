@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="aGGq9lJT" text="تغيير الثقافة" />
+    <string id="dismissnotification" text="صرف" />
+    <string id="InUAmnX4" text="طردت بسبب إلحاق الضرر بالحلفاء" />
+    <string id="ivKntfNA" text="طلبت الانضمام من قبل، بانتظار رد الخادم" />
+    <string id="kwo09aDm" text="طبق وابدأ المهمة" />
+    <string id="TrY4VS1R" text="يرجى اختيار قيم صالحة للخيارات." />
+  </strings>
+</base>

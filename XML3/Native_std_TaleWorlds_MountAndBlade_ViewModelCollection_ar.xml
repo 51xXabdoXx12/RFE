@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0Itt3bZM" text="نسخة ملف ربط المفاتيح الحالي قديمة. أعيدت المفاتيح إلى إعداداتها الافتراضية." />
+    <string id="1hlaGzGI" text="النظر" />
+    <string id="1hnq3Kb1" text="أمتأكد أنك تريد إعادة تعيين كل الخصائص؟ ستضيع تغييراتك." />
+    <string id="2AGvFYk9" text="لبدء المهمة يجب أن تملك تشكيلة واحدة على الأقل من صنف {FORMATION_CLASS}." />
+    <string id="4gCU2ykB" text="استعادة المفاتيح الافتراضية" />
+    <string id="5Ixsvn3s" text="لوحة النتائج" />
+    <string id="61isYVW0" text="لم يعثر على اللاعب {USER_NAME}" />
+    <string id="6syoutpV" text="من {WHISPER_TARGET}" />
+    <string id="74PKmRWJ" text="قلب الشعر" />
+    <string id="76VR5o8h" text="يجب أن تنتظر {SECONDS} ثانية قبل إرسال رسالة أخرى." />
+    <string id="7jhe9cT9" text="يجب أن تملك تشكيلة أخرى على الأقل من هذا النوع لتغير نوع هذه التشكيلة." />
+    <string id="7XtICVeZ" text="مجال الرؤية" />
+    <string id="82LuSDnd" text="مؤشر سريع يسارا" />
+    <string id="9pCzjSTa" text="{PERCENTAGE}% من نوع الجنود" />
+    <string id="ADKHovtz" text="إعادة تعيين النشر" />
+    <string id="atUHbDeM" text="تدوير كاميرا الخريطة" />
+    <string id="b1DHZsaH" text="لا يمكنك إصدار الأوامر الآن." />
+    <string id="bIcFZT6L" text="نوع الحاجبين" />
+    <string id="bLPSaLNv" text="تحريك المؤشر سريعا يمينا" />
+    <string id="CCBcdzGa" text="سيعيد هذا كل خيارات هذه الفئة إلى حالاتها الافتراضية. لن تستطيع التراجع عن هذا الإجراء. {newline} {newline}أمتأكد؟" />
+    <string id="cDzWYQrz" text="إعادة الإعدادات الافتراضية؟" />
+    <string id="cLJdeUWz" text="الطول:" />
+    <string id="D0TbQm4r" text="مثغور" />
+    <string id="d1tCz15N" text="اضغط مطولا للرمي" />
+    <string id="d5SNB0HV" text="خذ {ITEM_NAME}" />
+    <string id="Dhb2N5JD" text="اضغط «{KEY}» للتنقل بين القنوات" />
+    <string id="DmaP2qaR" text="نوع البشرة" />
+    <string id="DQvGNQ0g" text="لا وحدات تحت إمرتك." />
+    <string id="DvnRkWQg" text="نقل الجنود إلى {FORMATION_INDEX}" />
+    <string id="eeJcVeQG" text="نهاية التركيز" />
+    <string id="eGuQKRhb" text="أنت تغادر المنطقة!" />
+    <string id="EUAKPHek" text="الإصدار:" />
+    <string id="f64QfbTO" text="«{KEY}» للإرسال" />
+    <string id="FRSGOfUJ" text="تبديل تضمين سجل القتال" />
+    <string id="FTXx0aRp" text="العب بصفة" />
+    <string id="G6hYIR5k" text="طبقة الصوت:" />
+    <string id="gamepadActionKeybind" text="الفعل" />
+    <string id="gamepadMapKeybind" text="الخريطة" />
+    <string id="gamevideo" text="الفيديو" />
+    <string id="gb2S2aRq" text="بدل {FIRST_KEY} و{SECOND_KEY}" />
+    <string id="GMhOZGnb" text="لا يمكنك إصدار الأوامر وأنت ميت." />
+    <string id="hdGay8xc" text="مؤشر الخريطة" />
+    <string id="HEEZhL90" text="اضغط للتجهيز" />
+    <string id="hiKTvBgF" text="أمتأكد أنك تريد التراجع عن التغييرات في هذا التبويب؟ ستضيع تغييراتك." />
+    <string id="i28Kjuay" text="تحريك الشخصية" />
+    <string id="i4Oo6aoM" text="جار تنزيل المحتوى..." />
+    <string id="j5pLIV91" text="بداية التركيز" />
+    <string id="J9V9YhkY" text="القائد راكب!" />
+    <string id="jS5rrX8M" text="لا تغييرات لتطبيقها." />
+    <string id="l2CNxPXG" text="نوع الأسنان" />
+    <string id="lCZMJt2k" text="تغيرت خيارات الفيديو" />
+    <string id="LlrlE199" text="ما زال بإمكانك نشر آلات الحصار.{newline}أتبدأ على أي حال؟" />
+    <string id="LW8QCm22" text="تنبيه" />
+    <string id="macpKFaG" text="الصوت" />
+    <string id="mPCrz4rs" text="تثبيت نسبة الجنود من التغيرات النسبية." />
+    <string id="nEpZvaEl" text="مؤشر سريع للأسفل" />
+    <string id="ngyMTaqr" text="تعيين جنديا بطلا" />
+    <string id="Npqlj5Ln" text="تراجع" />
+    <string id="NuMQvQxg" text="صيحات" />
+    <string id="ou5KJERr" text="«{KEY}» للإخفاء" />
+    <string id="oZc8oEAP" text="إعادة هذه الفئة إلى الافتراضي" />
+    <string id="peUP9ZZj" text="أمتأكد؟ أجريت بعض التغييرات وستضيع." />
+    <string id="photomodefocus" text="التركيز" />
+    <string id="pK4EyTZC" text="أتريد الإبقاء على هذه الإعدادات؟" />
+    <string id="qmNeO8FG" text="ربط المفاتيح" />
+    <string id="qXxpITdc" text="لون العين:" />
+    <string id="QZd3VSmO" text="أصدرنا للعبة حزمة التوسعة «أشرعة الحرب» التي تضم السفن والمعارك البحرية وغير ذلك الكثير. وهي متاحة على أحدث جيل من المنصات. وإضافة روابط صفحة المنتج على بعض المنصات تلزمنا أيضا بتحديث معلومات تصنيف هيئة تصنيف البرامج الترفيهية على النحو الآتي:" />
+    <string id="RVIKFCno" text="إعادة إلى الافتراضي" />
+    <string id="rx18kyZb" text="سجل القتال" />
+    <string id="Sbb8YcJM" text="إلغاء تحديد كل الأبطال المحددين" />
+    <string id="scnSXrYC" text="حملة الرايات" />
+    <string id="SfsnlbyK" text="طبقت التغييرات." />
+    <string id="SLY8z9fP" text="كل التشكيلات محددة!" />
+    <string id="SQpGQzTI" text="يد التحكم" />
+    <string id="suyl7WWa" text="لا راية مجهزة" />
+    <string id="TGpbi44D" text="التحكم بالشخصية" />
+    <string id="trPyg7mr" text="معنويات القتال" />
+    <string id="TxphX8Uk" text="النشر" />
+    <string id="U1rHNqOk" text="«{KEY}» للإلغاء" />
+    <string id="u78WUP9W" text="مؤشر سريع للأعلى" />
+    <string id="ufjypmaX" text="القائد غير راكب!" />
+    <string id="UhB1jlua" text="أصدرنا للعبة حزمة التوسعة «أشرعة الحرب» التي تضم السفن والمعارك البحرية وغير ذلك الكثير. وإضافة روابط صفحة المنتج على بعض المنصات تلزمنا أيضا بتحديث معلومات تصنيف هيئة تصنيف البرامج الترفيهية على النحو الآتي:" />
+    <string id="Uma907CV" text="أصدرنا للعبة حزمة التوسعة «أشرعة الحرب» التي تضم السفن والمعارك البحرية وغير ذلك الكثير. يمكنك استخدام الرابط في القائمة الرئيسية للانتقال إلى صفحة المتجر لمزيد من المعلومات وللحصول على حزمة التوسعة. وإضافة رابط صفحة المنتج تلزمنا أيضا بتحديث معلومات تصنيف هيئة تصنيف البرامج الترفيهية على النحو الآتي:" />
+    <string id="VIdtkghu" text="حدثت معلومات تصنيف هيئة تصنيف البرامج الترفيهية لتشمل العنصر التفاعلي:{newline}مشتريات داخل اللعبة" />
+    <string id="VyMD4iRV" text="جنود الأبطال" />
+    <string id="Wp6pM9ea" text="[{CURRENT_KEY}] مستخدم أيضا ل:{newline}{KEYS}" />
+    <string id="xbk1WAt6" text="اختيار" />
+    <string id="YjbNtFcw" text="سيعيد هذا كل المفاتيح إلى حالاتها الافتراضية. لن تستطيع التراجع عن هذا الإجراء. {newline} {newline}أمتأكد؟" />
+    <string id="YwbymaBc" text="تحديد كل الأبطال" />
+    <string id="zBld61ck" text="الوزن:" />
+    <string id="zjcZZgUY" text="أثر الراية" />
+  </strings>
+</base>

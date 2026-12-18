@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="uunRVBPN" text="ستيم لا يعمل." />
+    <string id="XSU8Bbbb" text="جلسة ستيم غير صالحة." />
+  </strings>
+</base>

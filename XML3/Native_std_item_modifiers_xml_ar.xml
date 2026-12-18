@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="3JaHZA3Y" text="كيس كبير من {ITEMNAME}" />
+    <string id="5yVgXqQr" text="{ITEMNAME} بال" />
+    <string id="85WO1MKG" text="{ITEMNAME} متقن الصنع" />
+    <string id="8Pd6fLoy" text="{ITEMNAME} متشظ" />
+    <string id="8Tal0XIj" text="{ITEMNAME} متقن" />
+    <string id="BA9c7gPb" text="{ITEMNAME} سميك" />
+    <string id="bAdxUq7s" text="{ITEMNAME} جيد" />
+    <string id="br0N6SSH" text="{ITEMNAME} متصدع" />
+    <string id="bWhJwHA1" text="{ITEMNAME} مرتخ" />
+    <string id="eb4miTUB" text="{ITEMNAME} معوج" />
+    <string id="fdgcpipH" text="{ITEMNAME} متوازن" />
+    <string id="geUpgQI5" text="{ITEMNAME} أعرج" />
+    <string id="l7QEpVwU" text="{ITEMNAME} صدئ" />
+    <string id="LmzHz4CG" text="{ITEMNAME} كليل" />
+    <string id="lRf4t9Qg" text="{ITEMNAME} أسطوري" />
+    <string id="Pbb94NdW" text="{ITEMNAME} ممزق" />
+    <string id="PobRGG9S" text="{ITEMNAME} منبعج" />
+    <string id="Q5HVyNWJ" text="{ITEMNAME} مفصل" />
+    <string id="TePk4BSJ" text="{ITEMNAME} مهترئ" />
+    <string id="VbxJPJGe" text="{ITEMNAME} مختل التوازن" />
+    <string id="w3jn7Ahz" text="{ITEMNAME} لوردي" />
+    <string id="WbaIorOh" text="{ITEMNAME} مضبوط" />
+    <string id="xeb1b5PQ" text="{ITEMNAME} فاخر" />
+    <string id="y3TvYqhG" text="{ITEMNAME} قديم" />
+    <string id="zPqPvf0o" text="{ITEMNAME} مشمع" />
+  </strings>
+</base>

@@ -1,0 +1,1738 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="02E0oSJm" text="مخالفة! كان خصمك يقاتل خارج ساحة المبارزة. {?OPPONENT_GENDER}لقد استبعد{?}لقد استبعدت{\?} من البطولة!" />
+    <string id="04GuLxE1" text="لا يمكنك تغيير قائد فرقتك أو حلها" />
+    <string id="07b4Wy0h" text="اختيار الفرسان" />
+    <string id="082FNWAD" text="خصال" />
+    <string id="09ooh9I3" text="تتقدم البيادق نحو خانة الخصم الأساسية، فإذا بلغت الخانة الأخيرة عادت أدراجها نحو خانتها الأساسية. ويمكن أسر بيادق العدو في الطريق." />
+    <string id="0amC7X1h" text="إعلان الحرب" />
+    <string id="0DiBS84d" text="رحيم" />
+    <string id="0g7MZCAK" text="دخل الورشة" />
+    <string id="0gbaYbbE" text="أسرى" />
+    <string id="0GZ19XHb" text="عدة" />
+    <string id="0hCHIcVk" text="مناوشة راكبة" />
+    <string id="0IjUokET" text="كم؟ كم من المال؟ أسرع." />
+    <string id="0j9JnMNB" text="أخذت {ITEM_NAME}." />
+    <string id="0JyRvjSF" text="خطتنا أن نشكل خطا دفاعيا." />
+    <string id="0LgxcCbL" text="الأمر {NUMBER}" />
+    <string id="0mDkVTWn" text="الأبطال" />
+    <string id="0qCbsOif" text="مسدس" />
+    <string id="0RkO7oHP" text="قائد" />
+    <string id="0rsySqR6" text="في {DAY_OF_YEAR} من عام {YEAR}، بلغك نبأ مؤامرة تحاك في الظلال لتجمع أعداء الإمبراطورية في حلف واحد." />
+    <string id="0T3bP5r6" text="{DAY} {?PLURAL_DAYS}أيام{?}يوم{\?}" />
+    <string id="0V4jIIju" text="في الطريق إلى {SETTLEMENT_NAME} لمحاصرتها." />
+    <string id="0zNzaDGq" text="نصل" />
+    <string id="0zz1iDMY" text="زعيم قبيلة" />
+    <string id="11aiaODt" text="عتاد القدمين" />
+    <string id="13q8IRfZ" text="أختي {REFERING_HERO.LINK}" />
+    <string id="1AcoIQVl" text="بلغت {SETTLEMENT} لتغير عليها. وقد تجمع بعض أهلها لمقاومتك. الإغارة على هذه القرية ستشعل حربا مع {KINGDOM}." />
+    <string id="1asbVsat" text="يتم الأسر بمحاصرة بيدق الخصم من الجانبين ببيادقك.{newline}ويمكن أسر البيادق أيضا بحصرها عند الخانة الوسطى. وهذا يسري على اللاعبين كليهما." />
+    <string id="1BSSOa8a" text="درع فائق" />
+    <string id="1cd6u0qn" text="افتحوا البوابات واخرجوا للقتال!" />
+    <string id="1dLZLQsY" text="التبرع للجنود{newline}لن تتمكن من التراجع عن هذا الإجراء." />
+    <string id="1E6hFc0r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يتصدون للعدو المتسلل خلف ظهورنا." />
+    <string id="1HPITLca" text="تجاوز الحد الأقصى لعدد الأسرى" />
+    <string id="1ICTi9xQ" text="المدافعون يخرجون لمهاجمة معسكر حصار {BESIEGER_LEADER.NAME}" />
+    <string id="1JOeifrz" text="التخفي" />
+    <string id="1KcIeYe2" text="يجب أن تكون في المكان نفسه الذي توجد فيه الشخصية لتتحدث إليها" />
+    <string id="1klXxZFS" text="أنا سيدة {TOWNS}." />
+    <string id="1Llb4gGw" text="الإنجاز" />
+    <string id="1m8zRjs8" text="في {DAY_OF_YEAR} من عام {YEAR}، انضمت {CLAN_NAME} إلى {KINGDOM_FORMALNAME}." />
+    <string id="1MStGeRa" text="الخصوم المهزومون: {BEATEN_OPPONENT_COUNT}" />
+    <string id="1o1TyPib" text="حد إضافي للرفاق" />
+    <string id="1PwQxaOu" text="يبدو أن التحضيرات جارية لإقامة بطولة" />
+    <string id="1pxLpZ4r" text="جار الحساب:" />
+    <string id="1wkANMRC" text="خطتنا أن نحاول الصمود في هذا الممر الضيق." />
+    <string id="1XE7yeaP" text="حين يكتسب هذا الأسير {CONFORMITY_AMOUNT} من الإذعان، يصبح أسير آخر متاحا للتجنيد." />
+    <string id="1XVvU23F" text="تعذر استخدام نص الحافظة مفتاحا لخصائص الجسد!" />
+    <string id="1z0rLrhs" text="أب" />
+    <string id="1Zq8mzzJ" text="حسنا إذن. لنر أي ذبابة تعثرت في شباكنا." />
+    <string id="21t7Ev03" text="لا يمكنك القيام بهذا الإجراء وأنت أسير." />
+    <string id="22FUKSQb" text="اكتسب {REQUIRED_XP_FOR_NEXT_LEVEL} نقطة خبرة في هذه المهارة باستعمالها لرفع مستواها" />
+    <string id="22tbyEYI" text="تلقيت {COUNT} {ITEM} من {PARTY_NAME}." />
+    <string id="24L5DoQt" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يدافعون عن المواقع الحيوية." />
+    <string id="25MeMNbP" text="الأيمن" />
+    <string id="29bsCzkn" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ينسحبون إلى بر الأمان." />
+    <string id="2a33tk2f" text="مشروع يومي" />
+    <string id="2Af5HRJU" text="وجهاء القرية" />
+    <string id="2AhTA1ba" text="جنودنا يتراجعون إلى القلعة." />
+    <string id="2aXJEgag" text="القوة: {ARMY_STRENGTH}" />
+    <string id="2CfPklXG" text="اسم الجيش" />
+    <string id="2CgZVkDj" text="أرخون" />
+    <string id="2ER5aj0R" text="حجارة المقلاع" />
+    <string id="2EzfAklA" text="أعطيت {COUNT} {ITEM} إلى {HERO.NAME}." />
+    <string id="2gpFPuZZ" text="قاس" />
+    <string id="2Ja8KYVg" text="هجومي" />
+    <string id="2JnLh6F0" text="مخادع" />
+    <string id="2Jr3zWQz" text="الخيول وعدة الخيل" />
+    <string id="2Mic7nhz" text="لا أحد في فرقتك يملك من مهارة {SKILL} ما يكفي لإتمام الطلب." />
+    <string id="2noOKM5N" text="مستوطنة مرتبطة تجاريا" />
+    <string id="2qjkY4yu" text="اتفاقية تجارية" />
+    <string id="2RFda5ph" text="تلقيت {GOLD_AMOUNT}{GOLD_ICON} مكافأة." />
+    <string id="2RIyK1bp" text="الأسلحة" />
+    <string id="2Sal30D2" text="+{BONUS_AMOUNT} زيادة في نفوذ المالك" />
+    <string id="2u3dRUlE" text="{SETTLEMENT_NAME} (ضريبة)" />
+    <string id="2UCptBFi" text="الستورجيون" />
+    <string id="2W2l9Kym" text="مكافأة ميزة القائد الأسمى" />
+    <string id="2X1rBrdC" text="{DAY_VALUE} ي {HOUR_VALUE} س" />
+    <string id="300TAI7u" text="بيع الكل" />
+    <string id="32v8ryKV" text="+{BONUS_AMOUNT} منجنيق عند بدء الحصار" />
+    <string id="33ghdWWi" text="سياسات أخرى" />
+    <string id="33hHRM8r" text="دور الخصم" />
+    <string id="36hbMBhb" text="في {DAY_OF_YEAR} من عام {YEAR}، دمرت {FORMAL_NAME}. ولن تحقق قدرها في {?PLAYER_WANTS_RESTORE}إحياء{?}تدمير{\?} الإمبراطورية كما كنت تأمل." />
+    <string id="3cTKRX1M" text="لم ير من قبل" />
+    <string id="3Ds5ARHL" text="تاجر" />
+    <string id="3E0ZXV7j" text="نتيجة القرار" />
+    <string id="3EGllWkd" text="إمبراطوري شمالي" />
+    <string id="3fAm8FaM" text="ليكن ذلك... كما يقول أبي: لا تستحق الرحلة اسمها إن لم تقتل فيها أحدا." />
+    <string id="3FUaZk5A" text="سيدتي" />
+    <string id="3gkb0YCn" text="انسحب الآن أو تول قيادة قواتك!" />
+    <string id="3IGjY8RG" text="المناوشة بحرية" />
+    <string id="3IpiWM7H" text="لص" />
+    <string id="3JE8EGH1" text="لا يمكن إعدام البطل الآن" />
+    <string id="3jSl2v41" text="+{BONUS_AMOUNT} خبرة إضافية لجنود الحامية يوميا" />
+    <string id="3KD1KqHp" text="برج الحصار (المستوى 2)" />
+    <string id="3l8HsbHK" text="هه. أحسنت الاختيار. عد من هذا الطريق ونتاجر مجددا." />
+    <string id="3lZchBXQ" text="{ISSUE_NAME}: أخفق جنودك في تسوية الأمر." />
+    <string id="3o6FDRsq" text="مدن محتلة" />
+    <string id="3Oit0vGb" text="إن تابعت فستبقى الفرقة بلا قائد طوال {TRAVEL_DURATION} ريثما يسافر أفراد عشيرتك، ولن تستطيع الانضمام إلى أي جيش حتى يصل قائدها الجديد.{?DOES_LEADER_NEED_GOLD}{newline}{newline}وسيكلفك ذلك أيضا {PARTY_COST}{GOLD_ICON}.{newline}{newline}{?} {\?}أأنت متأكد؟" />
+    <string id="3p7zHOgX" text="أغراض" />
+    <string id="3qFPyJtB" text="ينتظر في {SETTLEMENT_NAME}." />
+    <string id="3sWa2Hmt" text="ابني {REFERING_HERO.LINK}" />
+    <string id="3TXGG01D" text="أحسنت الاختيار يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. رجالي يعرفون كيف يفون بكلمتهم ويستحقون أجرهم." />
+    <string id="3uR8wLko" text="مولانا {REFERING_HERO.LINK}" />
+    <string id="3vT6TQmF" text="{PLAYER.LINK}، أنت في {CLASS_NAME} {SIDE_STRING}." />
+    <string id="3W3b0IBR" text="جنود" />
+    <string id="3wS4uOvU" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يناوشون من الخلف." />
+    <string id="3xeuA9VP" text="+{TROOP_AMOUNT} {?ISPLURAL}جنود{?}جندي{\?} إلى المستوطنة" />
+    <string id="3xIv2cP9" text="الزم المرتفع" />
+    <string id="3XsOeE2v" text="{?PAY_OR_GET}ستحصل على{?}ستدفع{\?} {TRADE_AMOUNT}{GOLD_ICON}" />
+    <string id="3ZRTekjS" text="قفاز" />
+    <string id="4AQmS4iA" text="+{BONUS_AMOUNT} زيادة في سعة الحامية" />
+    <string id="4bq2mUf1" text="مؤهل لتأسيس مملكة" />
+    <string id="4BQaqqzg" text="الأمن:" />
+    <string id="4H1nDlBO" text="الأجر الأسبوعي" />
+    <string id="4Hdcxk0a" text="عدواني" />
+    <string id="4jLW7hag" text="التسريح من الجيش" />
+    <string id="4jqjk2BM" text="الأجر اليومي" />
+    <string id="4kKxsVzZ" text="استولي على زقاقك {.%}{ALLEY_NAME}{.%} في {TOWN}." />
+    <string id="4KXvyxrK" text="مستوطنة مرتبطة" />
+    <string id="4l3BLxBC" text="الرمي من برج الحصار" />
+    <string id="4M8h8ufy" text="لا يستعمل بيدين" />
+    <string id="4ml9Bx6i" text="ميزة جماعية" />
+    <string id="4mMXsVGb" text="مضيف ألعاب الحانة" />
+    <string id="4nv6LzDp" text="بندقية" />
+    <string id="4okzoXIw" text="رفيق" />
+    <string id="4ol7MhA5" text="الأعداء يحاصرونك، لكن رجالك ليسوا في حال تسمح لهم بالقتال." />
+    <string id="4qaunexe" text="زيادة معدل زيارات القوافل." />
+    <string id="4QAwbFcQ" text="مخبأ قريب" />
+    <string id="4RIMHAHW" text="يقبض رجالك على بعض الفتية القريبين مجندين رغم أنوفهم، لكن آخرين يحملون السلاح. إن أصررت فسيقع قتال." />
+    <string id="4rRsmX8i" text="حسن. أحيانا يكون جز صوف الخراف خيرا من أكلها." />
+    <string id="4tdVrFtU" text="الحادي والثلاثون" />
+    <string id="4U6x48yQ" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يقودون المعركة." />
+    <string id="4WD0kJSR" text="أرر... خير لك ألا تعبث بنا." />
+    <string id="4wYguFLZ" text="جار الحل" />
+    <string id="4Y5T7wp1" text="لا يمكن طرد أفراد الأسرة من العشيرة." />
+    <string id="4ytmLxOy" text="حامل" />
+    <string id="59hbrhfY" text="خبرة الجندي" />
+    <string id="59PSpyu8" text="المستوطنة المرتبطة: {SETTLEMENT_LINK}" />
+    <string id="5a4cY5az" text="لا يمكنك القيام بهذا الإجراء وأنت في حصار." />
+    <string id="5aElrlUt" text="أجور المرتزقة" />
+    <string id="5bqmaciE" text="{ARMY_MEMBER} في الجيش" />
+    <string id="5cGXHF1a" text="اليوم" />
+    <string id="5CYdyMzj" text="المتبقي" />
+    <string id="5DBDy2si" text="حاصرت الأعداء." />
+    <string id="5eH0lCEO" text="تعطيل خطوة الدرس الحالية" />
+    <string id="5IOct2ob" text="متطلبات الطلب" />
+    <string id="5jVYwNCQ" text="أجور غير مدفوعة" />
+    <string id="5k4dxUEJ" text="الجنود" />
+    <string id="5kS1qjZL" text="ثمة قرار معلق بالفعل بشأن هذه المستوطنة." />
+    <string id="5lDYh7wJ" text="أقمت حاجزا في وجه خصمك، لكن ما تبقى لديك من بيادق أقل. لقد خسرت اللعبة!" />
+    <string id="5lT70YJY" text="في {DAY_OF_YEAR} من عام {YEAR}، سمعت شائعات عن حلف سري يعقد بين الفصائل الإمبراطورية المتناحرة لتوحيد قواها في وجه أعداء الإمبراطورية." />
+    <string id="5pGjYBFn" text="الجزية المقبوضة" />
+    <string id="5QN7SFNW" text="III" />
+    <string id="5S1zPgTm" text="إمبراطوري" />
+    <string id="5SQaiYXi" text="مخالفة! ممنوع ضرب حصان خصمك. لقد استبعدت من البطولة!" />
+    <string id="5T7nyzda" text="يسرني سماع ذلك. فالقتل عمل يجلب العطش لنا أيضا." />
+    <string id="5U70lB7k" text="اضغط {KEY} للاختباء" />
+    <string id="5UpDD9eS" text="العاشر" />
+    <string id="5WJbtDqp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يناوشون خلف الحلفاء." />
+    <string id="5WWbQRQ5" text="يفوز اللاعب إن عجز خصمه عن القيام بأي قفزة أخرى (أسر)." />
+    <string id="5X9Sq4T4" text="{NUM} لورد" />
+    <string id="5XFDdsHf" text="التنحي عن القيادة" />
+    <string id="5ZPp8btH" text="قبل عرض المقايضة!" />
+    <string id="640qFpJ8" text="{DAY} {?PLURAL_DAYS}أيام{?}يوم{\?} و{HOUR} {?PLURAL_HOURS}ساعات{?}ساعة{\?}" />
+    <string id="65QqsaKe" text="أنت في الجانب الخطأ!" />
+    <string id="6b1RXicd" text="كبش هدم محسن" />
+    <string id="6bex2HUl" text="مع أن أكثر الناس يبدون قادرين على تدبر أمورهم، فإن كثيرين منهم غاضبون، وتسمع بعض المارة يتمتمون بأن صبرهم قد نفد. تشعر بأن شيئا ما يختمر." />
+    <string id="6DZx6jTA" text="أسرى قابلون للتجنيد" />
+    <string id="6e82kCVB" text="رمح بقبضة منخفضة" />
+    <string id="6G5RFyr1" text="دعم الملك" />
+    <string id="6GmsZ7AG" text="أعطيت {COUNT} {ITEM} إلى {PARTY_NAME}." />
+    <string id="6GSXsdeX" text="السرعة" />
+    <string id="6gvDrbe7" text="نفقات التجنيد" />
+    <string id="6Jx6qbZn" text="الدفاع عن الأسوار{?IS_GENERAL_SIDE}{?} في الجانب {SIDE_STRING}{\?}" />
+    <string id="6kqK0kUn" text="لا حاجة للبقاء في موقع الدفاع. سيروا دوريات في المنطقة." />
+    <string id="6OZycZbc" text="لا يوجد في العشيرة أبطال متاحون لقيادة الفرقة الجديدة." />
+    <string id="6pNrNj93" text="سور" />
+    <string id="6RDRxvaC" text="الطعن قد يسقط الفرسان" />
+    <string id="6S5JjlP2" text="احتماء" />
+    <string id="6SFktFH3" text="درع متوسط" />
+    <string id="6UUymZhL" text="الإمبراطورية" />
+    <string id="6UVm8RYL" text="أصبح {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} حرا الآن." />
+    <string id="6Xl9F8Oa" text="متاجر المدينة" />
+    <string id="6XYG7bux" text="ستنفق {AMOUNT}{INFLUENCE_ICON}" />
+    <string id="6zOIgE8t" text="لا يستطيع المرتزقة اقتراح اتفاقيات تجارية." />
+    <string id="72Rasm5f" text="لا نملك شيئا، لا فضة ولا بضائع." />
+    <string id="7663BDwd" text="الحاميات ({CURRENT})" />
+    <string id="77aNVVE0" text="مكافأة الشهرة" />
+    <string id="77SdNt8C" text="أقام خصمك حاجزا في وجهك، وما تبقى لديك من بيادق أقل. لقد خسرت اللعبة!" />
+    <string id="78tadO8u" text="القفل يبقي {TRANSFERABLE} في متاعك عند استعمال نقل كل الأغراض" />
+    <string id="79cOhac4" text="هذا يكفي، في الوقت الحاضر على الأقل. سافر بأمان، وأرجو أن أراك ثانية." />
+    <string id="7a3aryUB" text="حيوان" />
+    <string id="7acrOvmJ" text="أسلحة الرمي 1" />
+    <string id="7AOOQ5iB" text="رغم الشدة لا تسمع إلا قليلا من التذمر، ويبدو أن الناس يثقون بحكامهم في قيادتهم عبر المحنة." />
+    <string id="7b60SOvI" text="في {DAY_OF_YEAR} من عام {YEAR}، توج {KING_NAME} بلقب {TITLE_NAME}." />
+    <string id="7chepLLh" text="تدمير أسلحة الحصار{?IS_GENERAL_SIDE}{?} في الجانب {SIDE_STRING}{\?}" />
+    <string id="7cMUohRm" text="قد المعارك المحاكاة. انتصر في المعارك رغم صعوبة الظروف. وافلت من المواجهات بالتضحية ببعض الجنود إن لزم الأمر." />
+    <string id="7cnb2iEb" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يناوشون." />
+    <string id="7EnFh9e5" text="الموقع: {LOCATION}" />
+    <string id="7EVjgrFW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يناوشون في صفوف متفرقة." />
+    <string id="7fjOwwVH" text="بالتأكيد، سأعطيك نصيحة. تحدثت إلى بعض التجار فقالوا إنهم اشتروا للتو بعض {.%}{ITEM_NAME}{.%} من {SETTLEMENT} بسعر {BUY_COST}{GOLD_ICON} وباعوه في {DESTINATION} بسعر {SELL_COST}{GOLD_ICON}." />
+    <string id="7h6cXdW7" text="مهندس" />
+    <string id="7hj7Kaoz" text="إجمالي الدخل" />
+    <string id="7IqpjCDY" text="إعدام أسير سيسيء إلى سمعتك ويضعف علاقتك بفصيل الأسير أو عشيرته.{newline}لن تتمكن من التراجع عن هذا الإجراء.{newline}أمتأكد أنك تريد إعدام هذه الشخصية؟" />
+    <string id="7j4fQHg7" text="معركة في الغابة{newline}{newline}• يحصل المشاة على أفضلية طفيفة.{newline}• يعاني الرماة من عقوبة متوسطة.{newline}• يعاني الفرسان من عقوبة كبيرة.{newline}• يعاني رماة الخيل من عقوبة شديدة." />
+    <string id="7JpAR59k" text="يستعمل لحمل البضائع" />
+    <string id="7llkDelg" text="قرارات المملكة" />
+    <string id="7mRN2br0" text="أسندت قيادة التشكيل إلى {HERO_NAME}." />
+    <string id="7MSuWxaY" text="بلغ {CHILD.NAME} سن {CHILD.AGE}، و{?CHILD.GENDER}هي تحتاج{?}هو يحتاج{\?} إلى توجيهك." />
+    <string id="7MWaMaez" text="هذا كل ما لدينا: {ITEM_LIST}. خذوها، لكن دعونا نعيش." />
+    <string id="7oJ9gIeT" text="لا يملك التاجر ما يكفي من المال." />
+    <string id="7pAZatbz" text="{?RULER.GENDER}الإمبراطورة{?}الإمبراطور{\?} {RULER.NAME}" />
+    <string id="7sUhWG0E" text="ضرر الطعن:" />
+    <string id="7sZMMYbe" text="فصيل ثانوي" />
+    <string id="7t1daAel" text="قرار خاطئ يا صديقي." />
+    <string id="7UNcl2xi" text="لا يمكن تجنيد الأسير" />
+    <string id="7uzvI8e8" text="نفقات ميزانية المملكة" />
+    <string id="7vdgxtwo" text="IV" />
+    <string id="7vrdpDFK" text="&lt;b&gt;منجنيق&lt;/b&gt;{NEWLINE}يقذف الصخور عن بعد بقوة الحبال الملتوية.{NEWLINE}فعال بالقدر نفسه ضد الأسوار وآلات حصار العدو ومشغليها." />
+    <string id="7W79uw0y" text="الافتراضي" />
+    <string id="7Wcnipag" text="الرابع عشر" />
+    <string id="7WFFCVMa" text="خاص" />
+    <string id="7xFRFV0P" text="شكلوا حلقة دفاعية." />
+    <string id="7Ywub9bC" text="المدافعون ما زالوا متمسكين بالحصن." />
+    <string id="7zaMwF08" text="بينما كنت تغير على {SETTLEMENT}، جاءت {PARTY} لنجدة القرية. فقررت أن..." />
+    <string id="7zUWqY3O" text="يسار" />
+    <string id="80hwCw7B" text="-{BONUS_AMOUNT_PERCENT}% انخفاض في الميليشيا أثناء التمرد" />
+    <string id="83Yt9rbK" text="مخترق" />
+    <string id="87qtKk4K" text="جولة الحراسة" />
+    <string id="87vr9BHq" text="يقود زقاقا في {SETTLEMENT_NAME}" />
+    <string id="88kOYf0b" text="رجال" />
+    <string id="893hzVCQ" text="&lt;b&gt;منجنيق ناري&lt;/b&gt;{NEWLINE}يقذف جرارا مملوءة بالنار الإغريقية، فيجمع إلى قوة المنجنيق الفتاكة أصلا قوة النار." />
+    <string id="8apwrVjc" text="فرقة عشيرة إضافية" />
+    <string id="8B7V0qdT" text="لقد خسرت المعركة!" />
+    <string id="8bSHlWBL" text="لا توجد بطولة في هذه المدينة حاليا." />
+    <string id="8c8NDpAd" text="اكتسب {HERO.NAME} خصلة {TRAIT_NAME}." />
+    <string id="8cY08v3s" text="القرية متوسطة الثراء. البشر والبهائم على السواء يبدون حسني التغذية، والقرويون منشغلون بأعمال الموسم." />
+    <string id="8fLMcFFG" text="في {DAY_OF_YEAR} من عام {YEAR}، نشرت راية التنين وأعلنت أن مهمتك {?PLAYER_WANTS_RESTORE}إحياء{?}هزيمة{\?} الإمبراطورية." />
+    <string id="8geYNpC9" text="ضرر القذائف {THRUST_DAMAGE_TYPE}:" />
+    <string id="8Gh3Waa3" text="زوجة" />
+    <string id="8iLzK3Y4" text="دخل القوافل والفرق" />
+    <string id="8iONwXCz" text="الثاني والعشرون" />
+    <string id="8J7ABQhb" text="مطية نبيلة" />
+    <string id="8Jb61k7G" text="(+{GAIN_AMOUNT} تماسك)" />
+    <string id="8kVhiTmu" text="الرتبة التالية:" />
+    <string id="8l8xEu64" text="شراء وتجهيز" />
+    <string id="8mBT44QK" text="نبيل من {FACTION_INFORMAL_NAME}" />
+    <string id="8oaVYIlk" text="أنت خارج {SETTLEMENT_NAME}. لا يمكنك الدخول لأن القلعة ملك للعدو." />
+    <string id="8Rkxc5jE" text="لا طعام" />
+    <string id="8rzcgCO5" text="ترتيب" />
+    <string id="8ucLajpU" text="فأس بيد واحدة" />
+    <string id="8UFjXbbW" text="الالتفاف{?IS_GENERAL_SIDE}{?} من الجانب {SIDE_STRING}{\?}" />
+    <string id="923438xA" text="أحسنت يا {PLAYER.LINK}، أحسنت. أسقطت ما لا يقل عن {OPPONENT_COUNT} من الخصوم، وكنت محبوب الجمهور لجسارتك. وبالطبع نلت جائزة مالية قدرها {PRIZE}{GOLD_ICON}." />
+    <string id="929Lxhde" text="ستخسر {INFLUENCE_COST} من النفوذ إن تخليت عن الجيش." />
+    <string id="92M0Pb5T" text="كشاف" />
+    <string id="984Ink0j" text="سهم" />
+    <string id="9B5kxWb8" text="الفرقة الأخرى تجاوزت حد جنودها.{newline}سيحتفظون بجنودهم مؤقتا، لكنهم بعد مدة سيهجرون فرقتهم سريعا.{newline}أأنت متأكد؟" />
+    <string id="9Bm06EEJ" text="تسمع ثناء كثيرا على حكمة الحكام الذين بلغوا بالبلاد هذا الازدهار." />
+    <string id="9C0J0ZkT" text="ارموا من خلف غطاء المشاة." />
+    <string id="9dcQ2VZv" text="خطتنا أن نشكل حلقة دفاعية حول جنود الرمي." />
+    <string id="9ECleB7I" text="بارز خصمك راجلا لتظفر بالنصر!" />
+    <string id="9EgIraI1" text="السياسات" />
+    <string id="9esIWdDC" text="يؤسفني أننا سنجعل منك عبرة إذن. ولا تتعب نفسك بطلب الرحمة." />
+    <string id="9FhdRKWu" text="سكين رمي" />
+    <string id="9gNjg4P0" text="لن يحفظ هذا لعبتك وسيعيدك إلى القائمة الرئيسية. أمتأكد أنك تريد الخروج؟" />
+    <string id="9HoyvtfR" text="مطولا [{KEY_NAME}] لنقل ×5" />
+    <string id="9iycVtyV" text="معدل التعلم: × {COUNT}" />
+    <string id="9Lhd2zVW" text="في {DAY_OF_YEAR} من عام {YEAR}، عثرت على القطعة الثالثة من راية التنين. أنت الآن مستعد لنشرها من جديد." />
+    <string id="9PLNQrWw" text="لا تسمع إلا قليلا من الشكوى، ويبدو أن الناس يثقون بالسلطات." />
+    <string id="9pwIt4aa" text="شمع{@Plural}أحمال شمع{\@}" />
+    <string id="9yffPYUl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ينقضون." />
+    <string id="9zpZRkYz" text="تعجيل المشروع يضيف +{BOOST} إلى البناء ويكلف {COST} دينارا في اليوم." />
+    <string id="A0sT86A3" text="لم تحدد حرب" />
+    <string id="a0TiMLJ4" text="القائمة الرئيسية" />
+    <string id="a0YMy8E5" text="يلزم {REQUIRED_ITEM} للتطوير." />
+    <string id="a10WGnBr" text="مخالفة! لا قتال خارج المبارزة بالرماح. لقد استبعدت!" />
+    <string id="a15eUf3B" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تقاتل العدو داخل الأسوار." />
+    <string id="A2OUHE2S" text="+{BONUS_AMOUNT} منجنيق عند بدء الحصار" />
+    <string id="a3hmB91k" text="ابن آلات الحصار وشغلها، واستخدمها بنجاح في الحصارات هجوما أو دفاعا." />
+    <string id="A3T5z4Mv" text="دفاعي" />
+    <string id="a3uKkLez" text="{LORD.LINK} في الميدان قرب {SETTLEMENT_NAME}" />
+    <string id="a47CpGXN" text="مستويات القوة" />
+    <string id="a5j1v7tM" text="بلغنا ما حل بغيرنا ممن رفضوا الانضمام إلى قضيتك. لا رغبة لنا في أن نلقى مصيرهم، ولا قدرة لنا على قتالك. سنحمل ألوانك من الآن حتى يحين وقت لا يرضيك فيه ذلك." />
+    <string id="a6D6Ga2F" text="مدى السلاح: " />
+    <string id="a6FfHHVg" text="تأثيرات المباني" />
+    <string id="A6rK2YLJ" text="{?BONUS_AMOUNT == 1}فرقة دورية خفيفة{?}{?BONUS_AMOUNT == 2}فرقة دورية متوسطة{?}فرقة دورية قوية{\?}{\?}" />
+    <string id="A7dcz7Yr" text="أسلحة الالتحام 2" />
+    <string id="a8zwLVKj" text="القوة" />
+    <string id="aa5tNRb9" text="احتمال النجاح الباهر" />
+    <string id="AagJ9cSL" text="لا أعلم أين {?ASKED_LORD.GENDER}هي{?}هو{\?}." />
+    <string id="aaQtzfjL" text="أحسنت يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. أبق المال والخمر يتدفقان علينا، ولن يبقى في كالراديا عدو تخشاه." />
+    <string id="aayrvLOX" text="امض في سبيلك. رحلة آمنة." />
+    <string id="aBgnQ1MO" text="تعيين حاكم" />
+    <string id="aBssWwIu" text="إن مضيت في هذا، فسيصبح {GOVERNOR.NAME} الحاكم الجديد ل{SETTLEMENT_NAME}. أمتأكد أنت؟" />
+    <string id="abV5bff6" text="أسرت بيدقا." />
+    <string id="acbkKbT0" text="ينبغي أن نفعل شيئا مختلفا." />
+    <string id="aCkzVUCR" text="الصحة: " />
+    <string id="aCP5ZBbp" text="العلاقة:" />
+    <string id="ADJQa8am" text="لا يستطيع المرتزقة دعم عشائر أخرى." />
+    <string id="adtqbbGU" text="المسافة إلى قائد الجيش" />
+    <string id="aebVkHyA" text="أتتخلى عن القتال؟" />
+    <string id="aECQrlkM" text="دمروا آلات حصار العدو!" />
+    <string id="aepux62p" text="لا يمكنك ضم مستوطنة قبل البت في قرار ملكيتها." />
+    <string id="AewK9qME" text="دخل المستوطنات" />
+    <string id="af4G3RYV" text=" (معركة)" />
+    <string id="agIbuP9a" text="ها! يا لها من كدمة تحملها! لكن لا تقلق، فكل امرئ يهزم شر هزيمة بين حين وآخر. المهم أن تنهض، وتنفض عنك الغبار، وتواصل القتال. هكذا يفعل الأبطال." />
+    <string id="agkgu85j" text="وصلت إلى {SETTLEMENT} لتضرب عليها الحصار." />
+    <string id="aGNfjmsz" text="&lt;b&gt;السلم&lt;/b&gt;" />
+    <string id="aGSMGMfn" text="الرحمة:" />
+    <string id="agYpWI9u" text="احتمال النجاح" />
+    <string id="aH4KnzBu" text="حذر" />
+    <string id="AhcKMabs" text="القرى المغار عليها" />
+    <string id="aHKwty74" text="إلغاء الإجراء" />
+    <string id="aHu7bgbx" text="في {DAY_OF_YEAR}، {YEAR}، بلغ {HERO_NAME} سن الرشد." />
+    <string id="AI2Spvw0" text="اختيار" />
+    <string id="AIh1Ik4A" text="الإمبراطورية الكالرادية" />
+    <string id="aiX4b5kS" text="المهام المنجزة" />
+    <string id="AIYWSAyK" text="اجن الأرباح من التجارة. سير القوافل." />
+    <string id="aJoNj6JX" text="قاتل بسلاح قصير بيدين." />
+    <string id="aJXhsjmT" text="تحياتي أيها المسافر. إن لم تشأ أن تترك عظامك في الرمال تنهشها بنات آوى، فأعطنا ما نريد." />
+    <string id="ajZTZoXQ" text="صولجان بيدين" />
+    <string id="AkgIYqHT" text="سلطانة" />
+    <string id="AkUpgiBl" text="رتبة {TIER_LEVEL}" />
+    <string id="alEG3BOa" text="ارتفعت علاقتك مع {CLAN_LEADER} بمقدار {MAGNITUDE} إلى {VALUE}." />
+    <string id="AMhvD9om" text="قائد الجيش" />
+    <string id="anrHk7ea" text="{PARTY} يقود الهجوم على العدو، وستنضم {?ARMY_COMMANDER_GENDER}إليها{?}إليه{\?} بجنودك." />
+    <string id="aNSAaHk9" text="باغ تشال لعبة بين الخراف (الأبيض) والذئاب (الأسود).{newline}للذئاب أربعة بيادق تبدأ من زوايا الرقعة الأربع. وفي كل دور يوضع خروف على الرقعة، ويتحرك ذئب أو يأسر، حتى توضع الخراف كلها على الرقعة.{newline}وبعد أن توضع الخراف كلها، يصير بوسعها هي الأخرى التحرك على الرقعة." />
+    <string id="aOvxxLZ8" text="تنوع الطعام" />
+    <string id="Aph8CcKO" text="نقاط السمات الحرة: يمكنك استعمال هذه النقاط لرفع السمات. ستنال سمة حرة واحدة مع كل {ATTRIBUTE_EVERY_LEVEL} مستويات ترتقيها." />
+    <string id="aqCj9dhC" text="لا حاجة إلى البقاء في موضع الدفاع. حاصروا مستوطناتهم!" />
+    <string id="AqHr4nRR" text="الرابع" />
+    <string id="aR4e8B2A" text="2" />
+    <string id="archers" text="رماة" />
+    <string id="arfabNbu" text="في {DAY_OF_YEAR}، {YEAR}، لقي {NAME} حتفه في المعركة." />
+    <string id="arHXmqqc" text="بك" />
+    <string id="ARQY0vAz" text="لا يمكنك إدارة الجيش أثناء مواجهة" />
+    <string id="arWaVMpe" text="علينا أن نضرب بقوة وندمر آلات حصارهم." />
+    <string id="aS3xHcD4" text="الابن" />
+    <string id="asHzEWnG" text="سنصبغ الرمال بدمك إذن." />
+    <string id="AT5aTROe" text="السابع" />
+    <string id="AtFv5RMW" text="مدفوعات الجزية" />
+    <string id="ATsEQh7m" text="{SEASON} {?SEASON_IS_PLURAL}فصول{?}فصل{\?}" />
+    <string id="AtulqwTG" text="تغيير قائد الفرقة" />
+    <string id="AUDv8sEt" text="مسألة قائمة" />
+    <string id="aUNYlvbN" text="وصلت إلى {SETTLEMENT} للإغارة عليها، فاجتمع بعض الأهالي لمقاومتك." />
+    <string id="AUOio5Tu" text="المهام اليومية" />
+    <string id="AVQUGwTg" text="المدينة متوسطة الثراء." />
+    <string id="aVxmM2h1" text="قلاع محتلة" />
+    <string id="AWW0T6xR" text="تتحرك القطعة أفقيا أو عموديا، خانة واحدة في كل مرة.{newline}لا يجوز إعادة القطعة إلى الخانة التي جاءت منها في الدور السابق.{newline}إن عجز لاعب عن الحركة، جاز له أن يزيل إحدى قطع خصمه ثم يتحرك." />
+    <string id="aY2SKxqG" text="أغيروا على قراهم!" />
+    <string id="b0Mv6mZy" text="استعيدوا موقع القلعة!" />
+    <string id="b0yJ9JsW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تقتحم الأسوار." />
+    <string id="b1c0Sh4A" text="الحادي والعشرون" />
+    <string id="B1j4F6i7" text="{?DAY_IS_PLURAL}أيام{?}يوم{\?}" />
+    <string id="b1Ra7gHa" text="أسلحة الرمي 2" />
+    <string id="b1vtY2yU" text="المتوقع" />
+    <string id="b5DWVsOZ" text="قتل {HERO.NAME} في المعركة." />
+    <string id="B5J6DbpG" text="الأيام المتبقية بالطعام: {REMAINING_DAYS}{newline}{newline}مجموع الطعام: {TOTAL_FOOD_AMOUNT}{newline}الاستهلاك اليومي: {DAILY_FOOD_CONSUMPTION}" />
+    <string id="b5t34yLX" text="عدة الخيل" />
+    <string id="b6biU4f1" text="إنشاء فرقة جديدة" />
+    <string id="b778BvfW" text="هذا الغرض أغلى من المعدل بنسبة {PERCENTAGE}%" />
+    <string id="b7aDfCR9" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تدافع." />
+    <string id="b7bWCXbk" text="هيا انطلقي الآن أيتها النعجة الصغيرة، واحذري قطعان الذئاب الأخرى هناك." />
+    <string id="b7U3Gvuu" text="يقول بعض القرويين الغاضبين إنهم لبوا مطالبك مؤخرا. يبدو أنك ستخوض قتالا إن مضيت في هذا." />
+    <string id="baFazbmR" text="حديد{@Plural}أحمال خام حديد{\@}" />
+    <string id="baHmYsx3" text="سلاح بيدين" />
+    <string id="bAHNQGAw" text="حلفاؤنا بحاجة إلى العون. فكوا الحصار!" />
+    <string id="baIUUw1c" text="أنفق من نفوذك الخاص لزيادة نفوذ العشيرة المختارة" />
+    <string id="bARwyXXZ" text="الجنود القابلون للتطوير" />
+    <string id="Basxo8Hv" text="+{BONUS_AMOUNT_PERCENT}% خفض في أجور الحامية" />
+    <string id="bB4602W2" text="ضرر الطعن {THRUST_DAMAGE_TYPE}: " />
+    <string id="bBXGPgwe" text="ابنتي {REFERING_HERO.LINK}" />
+    <string id="BbYFboh2" text="{RULER.NAME} {?RULER.GENDER}البيغوم{?}البيك{\?}" />
+    <string id="bcmlu1ml" text="{?ASKED_LORD.GENDER}هي{?}هو{\?} أسير لدى {PRISON_PARTY_LEADER.LINK}." />
+    <string id="bcR8D3x2" text="نفقات {A0}" />
+    <string id="BD8Mi02a" text="{ASKED_LORD.LINK} طريد حاليا." />
+    <string id="BdFaNDom" text="هذا البطل زعيم زقاق بالفعل." />
+    <string id="bdFJgWp3" text="راية المدافعين" />
+    <string id="bdJtVxQp" text="{?PAY_OR_GET}ستكسب{?}ستخسر{\?} {TRADE_AMOUNT}{INFLUENCE_ICON}" />
+    <string id="bdQBpUba" text="ما أكرمك، إذ لم تردنا إلى ديارنا خاليي الوفاض." />
+    <string id="bdvTPbLB" text="للانقضاض" />
+    <string id="BE1scex6" text="أرباح الورش اليومية" />
+    <string id="bF38BIoe" text="مقدار الحزمة: " />
+    <string id="bFpLKvcS" text="خان" />
+    <string id="BFSWJKHI" text="اقتراح طرد هذه العشيرة من المملكة ({SUPPORT})" />
+    <string id="BftxIurV" text="عليك أن تبت في قرار {DECISION_NAME}." />
+    <string id="bg6x6Hbv" text="خوذة" />
+    <string id="Bg83jhCR" text="من الجلي أن المدينة تمر بأوقات عصيبة. يبدو الناس هزالى من سوء التغذية، والمباني مهملة." />
+    <string id="bg8co4he" text="ذبح{newline}لن تتمكن من التراجع عن هذا الإجراء." />
+    <string id="bh2v8n4K" text="ثياب{@Plural}أحمال من الثياب{\@}" />
+    <string id="bh9U2fsZ" text="زوج الابنة" />
+    <string id="BhGlPxqx" text="لا يمكنك حل إلا الفرق المتنقلة" />
+    <string id="BhiOmgst" text="تحت الحصار" />
+    <string id="bigbrother" text="الأخ" />
+    <string id="bigsister" text="الأخت" />
+    <string id="BixmxJPX" text="سيميل تابعوك أكثر إلى شن أعمال هجومية على هذا العدو كالغارات والحصارات." />
+    <string id="bJ5SzaXp" text="جريح" />
+    <string id="bjxBjKH2" text="سيدتي" />
+    <string id="BkB9aOhw" text="لا يمكن فتح نافذة الراية الآن!" />
+    <string id="BKFcRo7f" text="الحفيد" />
+    <string id="Bl7UdJup" text="ابن الأخ" />
+    <string id="bLWyjOdS" text="درع الجسد: " />
+    <string id="Bm4yZBWb" text="أنت سجين في {SETTLEMENT_NAME}." />
+    <string id="bMjtFIba" text="وصلت في اللحظة الأخيرة! {PLAYER.LINK}، لك مني أعمق الشكر!" />
+    <string id="BMQ5SHOH" text="عتاد الخيل 1" />
+    <string id="bmzBTQO5" text="قتال ساحلي في قرية{newline}{newline}• ينال الرماة أفضلية طفيفة عند الدفاع." />
+    <string id="bN8gqxtB" text="إنهاء المعركة" />
+    <string id="BNAHlS9P" text="أمتأكد؟ لن تستطيع التراجع عن هذا الإجراء." />
+    <string id="bNoCJyi9" text="شريف" />
+    <string id="bnzfTYbM" text="مطولا [{KEY_NAME}] لرمي ×5" />
+    <string id="bO5kjF3G" text="الشرف:" />
+    <string id="BObPGFCw" text="أخذ وتجهيز" />
+    <string id="bPCAdgLs" text="اختر التشكيل الذي ستقوده" />
+    <string id="BpQDdm8P" text="خبرة {CURRENTAMOUNT}/{TARGETAMOUNT}" />
+    <string id="BPVFAl7J" text="خطتنا أن نهجم بكامل قوتنا متمحورين حول المشاة." />
+    <string id="BPVmRxrA" text="عقد حلف مع {FACTION}" />
+    <string id="bPXvukDs" text="التحريك والأسر" />
+    <string id="bPzyoTEF" text="ستندم على هذا الجواب." />
+    <string id="BQDrheU6" text="قماش{@Plural}أحمال قماش{\@}" />
+    <string id="bricqeqC" text="اضغط مطولا [{KEY_NAME}] لنقل الكل" />
+    <string id="brQ42NE5" text="كيف تتعلم" />
+    <string id="BsdOl4He" text="مخالفة! أصاب خصمك حصانك. لقد {?OPPONENT_GENDER}استبعد{?}استبعدت{\?}!" />
+    <string id="BSmAtdWF" text="ارفعوا الحصار!" />
+    <string id="bTAkmho7" text="الخبرة المطلوبة للتطوير: {XP_AMOUNT}" />
+    <string id="Btglp7Ij" text="لا يمكنك طرد عشيرتك." />
+    <string id="btil6Rdb" text="ما الذي لدينا هنا؟ يبدو أن أرواح الجبال قد استجابت لدعائنا، ومنت علينا بصيد موفق." />
+    <string id="BtnJh0j4" text="في حرب" />
+    <string id="buQvCDbP" text="في طريقه إلى {SETTLEMENT_NAME} للدفاع عنها." />
+    <string id="BVaXBAr9" text="ارم النرد" />
+    <string id="bWcpv1ou" text="لم تختر مستوطنة" />
+    <string id="bWVG2s2h" text="لا يمكنك تحريك بيدق إلى الخانة الوسطى إلا إن كان بجواره بيدق للخصم.{newline}ويمكن تحريك أي بيدق بحرية خانة واحدة على طول الحافة الخارجية.{newline}والبيدق الذي في الخانة الوسطى يمكنه الانتقال إلى أي خانة متاحة." />
+    <string id="bWz3rWWq" text="ذبابة حكيمة. كم تدفع؟" />
+    <string id="bWzRXUbp" text="استدعاء فرد العشيرة" />
+    <string id="BX8RG4Dj" text="الرد" />
+    <string id="BxeU4zMb" text="توجد عشيرة أخرى بهذا الاسم." />
+    <string id="bXS5KHk8" text="فزت في المبارزة، فاشتد عزم جيشك بما أظهرته من بأس، وارتفعت معنويات فرقتك." />
+    <string id="BY5RMAoj" text="تلقيت {AMOUNT} من ضرر {DAMAGE_TYPE} من {ATTACKER_NAME} ({LOST_HP_PERCENTAGE}% من الصحة)." />
+    <string id="bYW2y7C8" text="ستنفق {AMOUNT}{INFLUENCE_ICON} لنقض القرار" />
+    <string id="bZJs2AQX" text="هذا مالنا: {MONEY}{GOLD_ICON}. وهذه بضاعتنا: {ITEM_LIST}. خذها فحسب ودعنا نعيش يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}." />
+    <string id="bzrOHiS8" text="يلعن الناس السلطات جهارا، كأنهم يشعرون أن لا شيء لديهم يخسرونه." />
+    <string id="C0llOApK" text="جيش {HERO}{.o}" />
+    <string id="c1Ag8YJS" text="لا يزال الباتانيون يذكرون الأيام الخوالي حين كانت الغابات تمتد عبر شمال كالراديا، ولم تكن الإمبراطورية ومدنها قد انتهكت حرمتها بعد. وما زال محاربوهم الأشداء أوفياء لتقاليدهم؛ يطلون وجوههم حين يمضون إلى القتال، وحتى نبلاؤهم يؤثرون القتال راجلين، يعملون الفؤوس العظيمة والسيوف ذات اليدين بفتك قاتل." />
+    <string id="c1g7MC9D" text="مكافأة الرتبة" />
+    <string id="c3cdHImi" text="أسر بيادق خصمك بمحاصرتها من الجانبين. وإن تحرك بيدق بنفسه إلى ما بين بيدقين للخصم، فلا يؤسر.{newline}في الصورتين الأوليين، تأسر البيادق السوداء البيادق البيضاء. وفي الأخيرتين، لا أسر." />
+    <string id="c4Pmtkle" text="المطايا والسروج" />
+    <string id="c6Ei8Fqh" text="تابع ل{FACTION_INFORMAL_NAME}" />
+    <string id="C6n2tZlQ" text="حليفي {REFERING_HERO.LINK}" />
+    <string id="c7bVbjD7" text="كما تشاء. من الآن فصاعدا، نقاتل في سبيلك." />
+    <string id="C9EDof32" text="لم يحدد جيش" />
+    <string id="caadBNhn" text="برج الحصار (المستوى 3)" />
+    <string id="caaxvMcY" text="قريب" />
+    <string id="CaeFx54J" text="النفوذ المكتسب: + {INFLUENCE} {INFLUENCE_ICON}" />
+    <string id="caFEBWSY" text="تغلب عليك خصمك. لقد خسرت." />
+    <string id="cAgI2lPn" text="حاكم {SETTLEMENT_NAME}" />
+    <string id="calculatinglevel3trait" text="جار الحساب" />
+    <string id="caPP57v9" text="نقل إلى الاحتياط" />
+    <string id="CaW72yB3" text="الكلفة الكلية" />
+    <string id="cBNSgpZN" text='ستكسب &lt;a style="IncreaseStyle" &gt;&lt;b&gt;{AMOUNT}&lt;/b&gt;&lt;/a&gt; من العلاقة مع {CLAN_NAME}' />
+    <string id="cBY2MxY0" text="أميرة" />
+    <string id="CcAG3D8Q" text="غير معين" />
+    <string id="ccUEYdrU" text="انضمام للجيش" />
+    <string id="cDjq52h2" text="رقيب" />
+    <string id="centerformation" text="الوسط" />
+    <string id="CgAGsR1P" text="التاسع والعشرون" />
+    <string id="chieftainfemale" text="زعيم قبيلة" />
+    <string id="ChmM5tjf" text="انتهت اللعبة بالتعادل!" />
+    <string id="cJmI2poS" text="معلومات" />
+    <string id="cjZqTaHm" text="لا تملك ما يكفي من النفوذ." />
+    <string id="CKGavOyA" text="قاتل بالرمح أو ما يشبهه من الأسلحة الطويلة، بيد واحدة أو بيدين." />
+    <string id="cKKYSB0z" text="خسرت {AMOUNT}{GOLD_ICON}." />
+    <string id="ckPhG1KV" text="القرى التابعة" />
+    <string id="CkwERBcS" text="ناوشوا خلف تشكيلة الحلفاء." />
+    <string id="cmn6qNoX" text="المناوشون" />
+    <string id="cMrROb6w" text="مهمة متاحة" />
+    <string id="cNaiQyva" text="السادس عشر" />
+    <string id="coastalPatrolPartyName" text="دورية {SETTLEMENT} الساحلية" />
+    <string id="CObuCGjA" text="عرض زواج من {CLAN_NAME}" />
+    <string id="CODsu5Ok" text="حملة جديدة" />
+    <string id="COhJ2HsU" text="سيحسم تلقائيا خلال {HOUR} ساعة." />
+    <string id="CoHPb7DL" text="خطتنا أن نسحقهم بفرساننا ونكنس البقية بهجوم لاحق." />
+    <string id="CP7ebY11" text="الضربات الجانبية تُسقط الفرسان" />
+    <string id="cpaUPZ4c" text="على من يعبر هذه الأرض مكس يدفعه لنا، فإن لم تمانع فسنستوفي حقنا من كيسك..." />
+    <string id="cqI6P8fr" text="الرمي من أسوار القلعة" />
+    <string id="cQWCp9F1" text="الأجر اليومي للفرقة" />
+    <string id="cr9fxFyS" text="مكافأة ضد الدروع" />
+    <string id="cRMgjRMP" text="حسن، حسن. أفضل بكثير صفقة صريحة على أن أنبش أحشاءك بعدها لأرى ما قد خبأته فيها." />
+    <string id="CRR7cYhJ" text="قيد البناء حاليا" />
+    <string id="cRwZI5o2" text="الأحداث الأخيرة" />
+    <string id="cSuNR48H" text="نفقات الورشة" />
+    <string id="CthDdsb6" text="الفائز" />
+    <string id="cThSwxbP" text="لا يمكن إعدام الأسرى من غير الأبطال" />
+    <string id="CVymZs3m" text="فرس حرب" />
+    <string id="cXnQaNfe" text="لا تأثير له في اتخاذ القرارات." />
+    <string id="CXUXk5ai" text="الإمبراطوريون" />
+    <string id="cyPGadJ6" text="نشر تلقائي" />
+    <string id="CzIslwx5" text="فكر في إلغاء هذه السياسة" />
+    <string id="CZqZGAVB" text="رفض عرض المقايضة!" />
+    <string id="D2KdSGGJ" text="أنت خارج {SETTLEMENT_NAME}، ولا يسمح لك بالدخول. في العادة تكون الطرق مقفرة حين تدنو من مدينة عدوة. لكنك هذه المرة تمر ببعض المتفرجين، بل تسمع هتافا بين حين وآخر. وتظن أن قلة من أهلها يدينون بالولاء ل{FACTION_INFORMAL_NAME}، وأن الميليشيا لن تحمل السلاح دفاعا عن المدينة على الأرجح." />
+    <string id="d4n8AuUh" text="الجنود الحلفاء يفرون. لقد خسرت المعركة." />
+    <string id="d4OPyxom" text="تجاوزت سعة المستودع." />
+    <string id="D5QlXOV0" text="الإخفاق الحرج والإخفاق التام في فرصة الإقناع" />
+    <string id="d68pZq4j" text="المهارة المطلوبة" />
+    <string id="D7KllIPI" text="المسائل" />
+    <string id="D7ooUTqV" text="سقطت أرضا!" />
+    <string id="D8Wjbw9K" text="أسرت، لكنني تمكنت من الفرار لاحقا" />
+    <string id="D9WJXQ9Z" text="رفض" />
+    <string id="da5WMfiJ" text="طرح مقترح بمنح هذه المستوطنة لشخص آخر ({SUPPORT})" />
+    <string id="dAfjqYKa" text="الذهب المكتسب من التجارة" />
+    <string id="DaMQ9c3T" text="معركة القرية{newline}{newline}• ينال المشاة أفضلية طفيفة.{newline}• ينال الرماة أفضلية طفيفة عند الدفاع.{newline}• يعاني الفرسان عقوبة متوسطة عند الدفاع." />
+    <string id="DaX6bsaD" text="{ENEMY_PARTY_NAME} يهاجم {CLAN_PARTY_NAME} قرب {SETTLEMENT_NAME}" />
+    <string id="dbdliaP3" text="زوجتي {REFERING_HERO.LINK}" />
+    <string id="dbRtrxYq" text="أطلق سراح {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} بعد المعركة." />
+    <string id="DBU4VaIl" text="فصيل اللصوص" />
+    <string id="dc24lBcV" text="أسلحة الالتحام 4" />
+    <string id="DCjEnXT8" text="اضغط مطولا [{KEY_NAME}] لتجنيد ×5" />
+    <string id="dcV0iOYB" text="اجمع جنودك واستعد للمعركة!" />
+    <string id="dd7Owiys" text="عقد الصلح مع {FACTION}" />
+    <string id="DdXZHifm" text="رفع {ATTRIBUTE_NAME} يسهل تعلم المهارات المرتبطة بها ويرفع حد تعلمها أيضا." />
+    <string id="debCJDAZ" text="لا يمكنك تنفيذ هذا الإجراء وأنت في مواجهة" />
+    <string id="depxBZNO" text="مكافأة مستوى مهارة القيادة" />
+    <string id="dfwCjiRx" text="ضريبة التجارة من {A0}" />
+    <string id="dgaf7Jpb" text="الإعداد" />
+    <string id="DGbSsANY" text="مات {HERO.NAME} من الشيخوخة." />
+    <string id="dGDYBpzz" text="إمبراطوري غربي" />
+    <string id="DGOgsMfx" text="أطلق سراح {PRISONER.NAME} بعد دفع {?PRISONER.GENDER}فديتها{?}فديته{\?}." />
+    <string id="DItheHi7" text="البقاء في الخلف احتياطا" />
+    <string id="DIuI1moW" text="زعيم العصابة" />
+    <string id="dJbaRaAD" text="أيام حتى نفاد الطعام" />
+    <string id="DJgeYv9X" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يتحركون إلى الاحتياط." />
+    <string id="DjoYTx2w" text="لا يستطيع المرتزقة حشد الجيوش" />
+    <string id="DkaNhxpg" text="أمتأكد أنك تريد التنازل عن الزعامة؟{?WILL_DESTROY}{newline}لا توجد عشائر أخرى تتولى الزعامة. ستدمر مملكتك.{?}{\?}" />
+    <string id="dKcvwi6V" text="عجبا، انظروا إلى هذا! من الأفضل أن تبدأ بإخراج بعض الفضة يا صاح، وإلا فسنضطر أنا ورجالي إلى تحطيم عظامك." />
+    <string id="dKXdN4BL" text="أنت تقود جيشا" />
+    <string id="dl6Dsu82" text="اضغط مطولا [{KEY_NAME}] لرمي الكل" />
+    <string id="DM6luo3c" text="متابعة" />
+    <string id="dMKyWmJ6" text="أنت محاصر بالأعداء." />
+    <string id="dO5tqXT8" text="الزوج السابق" />
+    <string id="DOaIBObZ" text="(تفعل الأعمال اليومية الافتراضية حين لا يكون هناك مشروع قيد البناء)" />
+    <string id="DOKG38dF" text="الدروس مفعلة" />
+    <string id="DPbv2cOo" text="إعادة الانتشار" />
+    <string id="dpPMuLa4" text="لا يمكن إنجاز أي طلبات." />
+    <string id="DqJG7bvh" text="تجاوز السعة" />
+    <string id="dQRdP9eQ" text="مواجهة" />
+    <string id="DRaJ7hoz" text="الفائز هو" />
+    <string id="Dtcv8XNu" text="&lt;b&gt;برج الحصار&lt;/b&gt;{NEWLINE}يستعمل لاعتلاء الأسوار. أفضل من السلالم وحدها" />
+    <string id="DTRwTvT4" text="رماة الخيل، ناوشوا!" />
+    <string id="DTWem4V1" text="هذه السلالة" />
+    <string id="DuFg1avZ" text="المستوى التالي: {NEXT_SKILL_POINTS}" />
+    <string id="Duoo5R2P" text="سيد الساحة" />
+    <string id="dxtuFW8b" text="خضت قتالا جيدا حقا، وأتيت بحركات بارعة. بعض الأخطاء، نعم، لكنك تبشر بخير لا ريب. وقد نلت جائزة قدرها {PRIZE}{GOLD_ICON} لإسقاطك {OPPONENT_COUNT} من الخصوم." />
+    <string id="DyarV8i7" text="يوجد بالفعل قرار مقترح بشأن هذه السياسة." />
+    <string id="dyLYsWPf" text="مكافأة ميزة الحضور المطمئن" />
+    <string id="dyY3hkH1" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تنقض على {?IS_PLURAL}تشكيلات معادية مختلفة{?}تشكيل معاد{\?}." />
+    <string id="Dzntsudy" text="ألحقت {AMOUNT} من ضرر {DAMAGE_TYPE} ب{VICTIM_NAME} ({LOST_HP_PERCENTAGE}% من الصحة)." />
+    <string id="E05lmb5n" text='علاقتك ب{HERO_NAME} &lt;a style="DecreaseStyle" &gt;&lt;b&gt;ستتراجع&lt;/b&gt;&lt;/a&gt;' />
+    <string id="E0lb2Z2r" text="في {DAY_OF_YEAR} من عام {YEAR}، نجحت المؤامرة على الإمبراطورية في توحيد أعدائها، إذ خرجت جيوش {FACTION_NAMES} إلى الميدان معا." />
+    <string id="e1tZ4kEY" text="الكل" />
+    <string id="E3BsEDav" text="العون المالي للفرق" />
+    <string id="e4OPfBqt" text="الامتناع" />
+    <string id="eAGeVRjI" text="تلقيت {GOLD_AMOUNT}{GOLD_ICON}." />
+    <string id="EAicirVE" text="الجسور" />
+    <string id="eaIQXj6O" text="نقاط السمات الحرة: {NUMBER}" />
+    <string id="ealIwlQH" text="يدافع عن {SETTLEMENT_NAME}" />
+    <string id="eavr4x8n" text="البناء:" />
+    <string id="EbB9y2zZ" text="إعلان الحرب" />
+    <string id="eDVvDS1i" text="القرويون" />
+    <string id="eEmbb1MR" text="الإنتاج" />
+    <string id="eHBvuPk6" text="السادس والعشرون" />
+    <string id="EHkzaZBi" text="بطولة {SETTLEMENT_NAME}" />
+    <string id="Ej0QNsY9" text="الخامس عشر" />
+    <string id="eJgaemO5" text="أرباح الرهانات: {BET} {GOLD_ICON}" />
+    <string id="ejhFyhyx" text="&lt;b&gt;برج الحصار&lt;/b&gt;&lt;br&gt;{NEWLINE}يرفع المهاجمين إلى علو السور نفسه، فيعادل الكفة أمام المدافعين." />
+    <string id="ekQP9052" text="معركة في السهوب{newline}{newline}• ينال الفرسان أفضلية كبيرة.{newline}• ينال رماة الخيل أفضلية كبيرة." />
+    <string id="EL7lZLXN" text="يمكنه الإطاحة أرضا" />
+    <string id="elhSbQfW" text="قريبي {REFERING_HERO.LINK}" />
+    <string id="EMCISbYJ" text="زي المعركة" />
+    <string id="empiremembers" text="الإمبراطورية" />
+    <string id="eMsA4Vk0" text="سيكبر حجم هذه الفرقة. الحجم المستهدف حاليا هو {TARGET_SIZE}" />
+    <string id="EMVLtu5L" text="نال {HERO.LINK} {?PLURAL}{GAINED_POINTS} نقاط مهارة{?}نقطة مهارة{\?} في {SKILL_NAME} وبلغ الآن {UPDATED_SKILL_LEVEL}." />
+    <string id="EMwe9lLZ" text="الخبرة: {CURRENT_SKILL_POINTS}" />
+    <string id="enhza8zr" text="الفصيل" />
+    <string id="eNQgzubm" text="قاتل راجلا، وتنقل على الخريطة راجلا." />
+    <string id="ENzvOHsA" text="{ASKED_LORD.LINK} في الميدان، و{?ASKED_LORD.GENDER}هي{?}هو{\?} على الأرجح قرب {SETTLEMENT_NAME} في الوقت الحالي." />
+    <string id="EOhmOITp" text="تتبع الأشياء المتعلقة بالمهمة" />
+    <string id="EPGDe5fG" text="وحدها الذئاب تستطيع الأسر، بالقفز فوق خروف إلى خانة متاحة خلفه. ويتبع الأسر أيضا الخطوط المرسومة على اللوح." />
+    <string id="eRqURgZY" text="الباتانيون" />
+    <string id="es0Y3Bxc" text="انضمام" />
+    <string id="esxNxipn" text="فرق متدنية المعنويات" />
+    <string id="eTyaQ1sG" text="استئناف الحملة" />
+    <string id="eu25AFfI" text="لا يمكن فتح المتاع الآن!" />
+    <string id="EuEJ08Dg" text="عدد جنود المدافعين الأصحاء" />
+    <string id="eufhFrnC" text="قرويو {VILLAGE_NAME}" />
+    <string id="EuGCNdHG" text="مغادرة المملكة" />
+    <string id="EUmwEtap" text="كان ذلك قتالا رائعا يا {PLAYER.LINK}. أسقطت {OPPONENT_COUNT} من خصومك. وبأداء كهذا تستحق جائزة بالطبع: {PRIZE}{GOLD_ICON}. حسن، أليس كذلك؟" />
+    <string id="eURzhtb0" text="يحتشد حول {PARTY_NAME}." />
+    <string id="EUzxzL9s" text="درع الرأس:" />
+    <string id="EV0av1mc" text="مكافأة مستوى القائد" />
+    <string id="evuR5kwf" text="يشاع أن {ITEM_NAME} يباع هنا بأرخص مما يباع في المدن الأخرى. فإن اشتريت منه هنا وحملته إلى {TOWN_NAME} حيث يجلب ثمنا أعلى، فقد تجني ربحا يقارب {PRICE_DIFF}{GOLD_ICON} عن كل قطعة." />
+    <string id="EvvMNX3A" text="يختار اللاعب البادئ قطعة من أربع لتزال عن اللوح.{newline}ثم يختار اللاعب الآخر إحدى قطعه المجاورة لتزال أيضا. وإن كانت قطعة اللاعب البادئ في الوسط، وجب على الآخر أن يزيل إحدى قطعتيه في الوسط كذلك.{newline}{newline}وتبدأ اللعبة الآن." />
+    <string id="EWa1R7bv" text="الأعداء" />
+    <string id="EWRoIdbA" text="اللصوص" />
+    <string id="exhusbandbrotherinlaw" text="شقيق الزوج السابق" />
+    <string id="exhusbandfatherinlaw" text="والد الزوج السابق" />
+    <string id="exhusbandmotherinlaw" text="والدة الزوج السابق" />
+    <string id="exhusbandsisterinlaw" text="شقيقة الزوج السابق" />
+    <string id="exitGameOption" text="خروج" />
+    <string id="exwifebrotherinlaw" text="شقيق الزوج السابق" />
+    <string id="exwifefatherinlaw" text="والد الزوج السابق" />
+    <string id="exwifemotherinlaw" text="والدة الزوج السابق" />
+    <string id="exwifesisterinlaw" text="شقيقة الزوج السابق" />
+    <string id="ey5OcaGI" text="لا يستخدم مع التروس" />
+    <string id="eyMU7X0e" text="أنت لورد ولك صوت. وسيصوت الحاكم في النهاية ويقضي في الأمر." />
+    <string id="EZLs7hLL" text="أنت! قف! أعطنا فضتك. لسنا نلعب." />
+    <string id="EzrK2tnA" text="لا يمكنك إدارة جيشك أثناء المعركة" />
+    <string id="F3U9AtmF" text="التاسع" />
+    <string id="F3UEOdTT" text="+{BONUS_AMOUNT_PERCENT}% زيادة في إنتاج القرى التابعة" />
+    <string id="F4RMyaR5" text="صادفت {PARTY}." />
+    <string id="F5UPr9jh" text="أخذ الكل" />
+    <string id="F6GhrriD" text="تأسيس مملكة" />
+    <string id="f6gSyvnC" text="ارم الأعداء بالقوس والسهام، وأصب رميات عسيرة من مسافات بعيدة." />
+    <string id="f6pjlKdz" text="أمس" />
+    <string id="f7t4saJu" text="القيمة" />
+    <string id="f7vOVQb7" text="الصيف" />
+    <string id="F8g1TzoX" text="أنت خارج {SETTLEMENT_NAME}. ترى راية {LORD.LINK} ترفرف فوق بوابة القلعة." />
+    <string id="Fa16r8MN" text="إعدام الأسير" />
+    <string id="Fa2nKXxI" text="الوالي" />
+    <string id="fAEvWw8z" text="تراجع المدافعون، وهم يستعدون لصمودهم الأخير داخل الحصن." />
+    <string id="fApjg2ae" text="الأسراي" />
+    <string id="faYiCHXK" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تتقدم إلى مدى الرمي." />
+    <string id="FbcC2loc" text="فقدت الوعي، ومنح خصمك النصر!" />
+    <string id="FC64p6ED" text="عدد جنود المهاجمين الأصحاء" />
+    <string id="fd35ahzV" text="&lt;b&gt;المقذاف الناري&lt;/b&gt;{NEWLINE}يطلق سهاما غمست رؤوسها في القار.{NEWLINE}تلحق ضررا ناريا بآلات حصار العدو والمنشآت الخشبية، فضلا عن فتكها بالجنود." />
+    <string id="FdTd3yIx" text="تعذر تطبيق التغييرات التي أجريتها. أتريد إعادة التعيين وتغيير الشاشة؟" />
+    <string id="FEFBObjR" text="وقع {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} في أسر {CAPTURER_LORD.LINK}." />
+    <string id="fEJQcb4U" text="تغير الولاء" />
+    <string id="fEu5S6Bd" text="المسافة" />
+    <string id="fEXuXAl1" text="معنويات الجيش : {ARMY_MORALE}{newline}{ARMY_MORALE_ITEMS}" />
+    <string id="FfVdGZsj" text="+{BONUS_AMOUNT} مكافأة لإنتاج الطعام" />
+    <string id="Fg9qCGUu" text="العنب{@Plural}أكياس من العنب{\@}" />
+    <string id="FjRiPhEI" text="فرقة منهزمة" />
+    <string id="FK45N68f" text="دخل تجارة {KINGDOM}" />
+    <string id="FLa5OuyK" text="جوال" />
+    <string id="FLrzc1uk" text="آه، يؤسفني أننا سنضطر إلى نحر عنقك إذن، من باب المبدأ طبعا. جزاء التعدي." />
+    <string id="fMh5KZfk" text="لا حاجة إلى بقائنا هنا. هيا بنا!" />
+    <string id="FmIIQEQD" text="مات {HERO.NAME}." />
+    <string id="fMmlUHyz" text="ضرر الضرب: " />
+    <string id="forgeverb" text="صنع" />
+    <string id="FpI5JMZq" text="أعيد تعيين المعاملات" />
+    <string id="fQ2RLaOa" text="لا تملك العشيرة أي إقطاعيات" />
+    <string id="fQAGU9GW" text="الكرم:" />
+    <string id="FqwHAxuM" text="رمح طويل بيدين" />
+    <string id="FRepQsmO" text="ستكون البطولة مبارزة فرسان." />
+    <string id="frt7AmX0" text="حامية {MAJOR_PARTY_LEADER}" />
+    <string id="fRu5Y4OT" text="أصبت وتركت ظنا أنني ميت" />
+    <string id="FRuzuVyO" text="لم تحدد عشيرة" />
+    <string id="FS78CuPs" text="المهارات المرتبطة بسمة ({ATTRIBUTE_NAME}) هي:" />
+    <string id="FSl1LFP6" text="نالت {CLAN} {AMOUNT_TO_ADD} من الشهرة. الشهرة الجديدة {NEW_RENOWN}." />
+    <string id="fTyJB9wd" text="الرابع والعشرون" />
+    <string id="fUNa6FAo" text="أثناء المعارك، يؤدي الضغط المطول على {MISSION_INDICATORS_KEY} إلى إظهار علامات على تشكيلات العدو والحلفاء." />
+    <string id="FuxkL78G" text="{YEAR} {?YEAR_IS_PLURAL}سنوات{?}سنة{\?}" />
+    <string id="FuYivUV1" text="في {DAY_OF_YEAR} من عام {YEAR}، أقسمت يمين الولاء ل{RULER.NAME}، آملا أن {?RULER.GENDER}تقود{?}يقود{\?} القتال {?PLAYER_WANTS_RESTORE}لإحياء{?}لهزيمة{\?} الإمبراطورية." />
+    <string id="fV2FfLWq" text="مكافأة +{BONUS_AMOUNT} على البناء يوميا" />
+    <string id="FVEvjlis" text="تجاوز حد حجم الفرقة" />
+    <string id="fveVnpbZ" text="قريب" />
+    <string id="FvO5B2bJ" text="{PRISONER_LORD.LINK} حر الآن." />
+    <string id="FwlZRESM" text="+{BONUS_AMOUNT} مكافأة للميليشيا" />
+    <string id="fWwYUOVs" text="سنقبل عطيتك." />
+    <string id="FxoVjLvl" text="التروس والرمي" />
+    <string id="FxPzcyLN" text="{SUPPORTERNAME} يدعم {CANDIDATENAME}" />
+    <string id="FZBqNCvd" text="لا أحد" />
+    <string id="g0gDsalr" text="مندفع" />
+    <string id="g1KLcfxT" text="القرية مزدهرة؛ فأكياس الحبوب المترعة والماشية الصحيحة والعربات المحملة تشهد بخير الحقول." />
+    <string id="G4XXubLg" text="أميرة" />
+    <string id="G5yvspkZ" text="لا يمكنك الانسحاب، المبارزة جارية!" />
+    <string id="g6J4Oe6z" text="يجب أن يتراوح اسم العشيرة بين {MIN} و{MAX} حرفا." />
+    <string id="g7zo28KR" text="صادفت {PARTY}. لا قبل لهم بقوتك الساحقة، فاستسلموا." />
+    <string id="G81m8VRd" text="تجاوزت حد قدرتك على الحمل.{newline}ستبطئ حركتك بشدة.{newline}أمتأكد؟" />
+    <string id="g8nrakuu" text="أسلحة الالتحام 1" />
+    <string id="G95mB3b3" text="لا يمكن فتح نافذة الشخصية الآن!" />
+    <string id="gA5fByM2" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تحاول استعادة {#IS_LEFT}{#}السور الأيمن{#}الأسوار من عدة جهات{\#}{?IS_MIDDLE}السور الأوسط{?}{\?}{?IS_RIGHT}السور الأيسر{?}{\?}." />
+    <string id="gamefinance" text="المالية" />
+    <string id="gAX49b7b" text="أقمت حاجزا في وجه خصمك، لكن ما تبقى لكما من البيادق متساو. انتهت اللعبة بالتعادل!" />
+    <string id="GAzaM1RC" text="يمكن ذبحه للحمه وجلده" />
+    <string id="GbbGlcMZ" text="يمكن للقطع أن تتحرك إلى أي خانة عموديا أو أفقيا، لكنها لا تقفز أبدا فوق قطع أخرى.{newline}لا يجوز للقطع أن تقف على الخانة المركزية أو تعبرها. وما إن يغادر الملك هذه الخانة حتى لا يعود قادرا على عبورها هو الآخر." />
+    <string id="gCaT2BTu" text="أطلق سراح {PRISONER.NAME} من الأسر إثر معاهدة صلح." />
+    <string id="gdi8TAMM" text="يبدأ رجالك بالنهب، لكن مزيدا من القرويين يحملون السلاح، ويبدو أنهم يستجمعون شجاعتهم للانقضاض." />
+    <string id="gdraqMso" text="أنت خارج {SETTLEMENT_NAME}، وغير مسموح لك بالدخول." />
+    <string id="gdUE1h39" text="النظر في توقيع اتفاقية تجارية ({SUPPORT})" />
+    <string id="GDugjWao" text="هاك {MONEY}{GOLD_ICON}. خذها ودعنا نمضي." />
+    <string id="gE7QFy6y" text="فر {PRISONER.NAME} من مكان {?PRISONER.GENDER}أسرها{?}أسره{\?}." />
+    <string id="geJQxzgB" text="فشلت المهمة: {QUEST_TITLE}" />
+    <string id="GfpRqcWN" text="اختيار الرماة" />
+    <string id="GfR7NY0n" text="معركة الحصار{newline}{newline}• ينال الرماة أفضلية كبرى عند الدفاع.{newline}• يعاني الفرسان عقوبة متوسطة عند الدفاع.{newline}• ينال رماة الخيل أفضلية كبرى عند الدفاع." />
+    <string id="ggMmjk31" text="باطل" />
+    <string id="ggpRTQQl" text="قائد الفرقة" />
+    <string id="ggrqoGnE" text="إنفاق {AMOUNT}" />
+    <string id="ggzCiYkk" text="يلزم {VALUE}{GOLD_ICON} للتطوير." />
+    <string id="GHdrCWpF" text="اضغط {CONSOLE_KEY_NAME} للإغلاق" />
+    <string id="giftverb" text="هدية" />
+    <string id="gj2HD7M3" text="لا تزال لديك فرصة للفوز. أتريد الانسحاب؟" />
+    <string id="Gj4R9uso" text="غير محدد" />
+    <string id="gjwlxZpg" text="مات {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} وهو أسير لدى {CAPTURER_FACTION}." />
+    <string id="gKbGZObs" text="كل المخزون" />
+    <string id="GKO2ogal" text="الفساد" />
+    <string id="GNGTllPc" text="لا يمكنك تنفيذ هذا الإجراء أثناء الإغارة على قرية" />
+    <string id="GNkrUdwb" text="لقد كان عونك موضع ترحيب كبير أيها الغريب. اسمي {CONVERSATION_CHARACTER.LINK}. أتأذن لي بمعرفة اسمك؟" />
+    <string id="GnWy8WAW" text="الولاء:" />
+    <string id="gNzXoCrq" text="امض أيتها الذبابة الصغيرة." />
+    <string id="goJ91547" text="وصلت تعزيزات العدو!" />
+    <string id="goodSupportDecision" text="تأييد جيد" />
+    <string id="GopVkA1q" text="طريد" />
+    <string id="gOSpzTrt" text="قف مكانك. هذا سطو." />
+    <string id="GPW3ku2Y" text="{?RULER.GENDER}الأميرة{?}الأمير{\?} {RULER.NAME}" />
+    <string id="gQCEJvmf" text="الابنة" />
+    <string id="GralaKWi" text="في {DAY_OF_YEAR} من عام {YEAR}، رزق {FATHER_NAME} و{MOTHER_NAME} بطفل." />
+    <string id="Gre2v55i" text="القوة: {POWER}" />
+    <string id="GRX8NjWI" text="الحجم" />
+    <string id="gSVaitFE" text="يغير على {SETTLEMENT_NAME}" />
+    <string id="gT5zJaD7" text="أفقدني العدو وعيي بضربة" />
+    <string id="gTlW1qOB" text="هذا الغرض أرخص من المعدل بنسبة {PERCENTAGE}%" />
+    <string id="GtY5rdK9" text="مدفوعات الاستنفار" />
+    <string id="GUBcQZ3J" text="امتثال الأسير الحالي" />
+    <string id="gXQ7WncX" text="نفقات الحامية والفرقة" />
+    <string id="gxsoJMb8" text="الصفري" />
+    <string id="gY8kkujq" text="انتهت المعركة! اضغط Tab للمغادرة... " />
+    <string id="GYhHacVk" text="نلت نقطة واحدة للإصابة!" />
+    <string id="GZKY51fB" text="لا يمكنك الانضمام إلى الجيوش خلال مدة المرور الآمن." />
+    <string id="gZmQvtxm" text="سقف الكبش" />
+    <string id="h03DZtbc" text="الخيل الثقيلة" />
+    <string id="H0o13D7a" text="المتاجر" />
+    <string id="H4rAiNlf" text="راهنت ب{BET_AMOUNT} على نفسك وفزت بالقتال. هاك مكافأتك {REWARD_AMOUNT}{GOLD_ICON}." />
+    <string id="H5AJpaIi" text="تجاوزت الفرقة الأخرى حد قدرتها على الحمل.{newline}ستبطئ حركتها بشدة.{newline}أمتأكد؟" />
+    <string id="h6AJXR2e" text="أمتأكد أنك تريد سحب فرقتك؟" />
+    <string id="h8Bcd7NE" text="انتخاب حاكم {FACTION}" />
+    <string id="hAgZBZP8" text="انسحاب" />
+    <string id="haRRjDmy" text="ستستخدم {TRADE_AMOUNT} {?IS_PLURAL}من الخيل{?}حصانا{\?} للتطوير." />
+    <string id="hbeUbpEA" text="أمتأكد أنك تريد الإلغاء؟" />
+    <string id="hbwor8e8" text="تلبية نداء الحرب" />
+    <string id="HcAV8x7p" text="عضو الفرقة" />
+    <string id="HD2wzAxz" text="الستورجيون أحفاد القبائل الغريبة في شمال كالراديا. ولما امتدت الإمبراطورية إلى غاباتهم الباردة، وجدوا سوقا رائجة لفراء حيوانات الغابة النفيس الذي اعتادوا صيده بالسهام والفخاخ. فصار زعماؤهم أمراء يتنافسون على الصدارة بعون مرتزقة النورد الذين هاجروا إلى ديارهم. وهم صيادون مهرة وجوالون، يقطعون المسافات البعيدة طلبا لفرص التجارة والنهب معا." />
+    <string id="hDktLs4a" text="لقد تصرفت بحكمة واحترام. يمكنك الذهاب." />
+    <string id="HdTVkcII" text="حسن علاقاتك بالناس. خالط النبلاء. أجر المقايضات." />
+    <string id="hdyQFP2Z" text="قتلك {MOUNT_NAME} شارد!" />
+    <string id="hE4XvvXv" text="الترتيب:" />
+    <string id="HEQ2zEei" text="تراجع" />
+    <string id="HEUDyfbG" text="سينضم {HERO.NAME} إلى {CLAN_NAME}" />
+    <string id="hEWuE0Ch" text="أنت القائد. ستتمكن من إصدار الأوامر إلى جميع التشكيلات أثناء المعركة." />
+    <string id="hfSW9FTN" text="أسلحة الرمي 5" />
+    <string id="hJypvWMR" text="تكرير" />
+    <string id="HKrCB1Pa" text="يخترق بالسحق" />
+    <string id="HkZ4E94O" text="كان اتحاد قبائل السهوب الخوزايتي يعيش حياة الترحال، لكنه استقر حديثا على التخوم الشرقية للإمبراطورية، ويتحول رويدا إلى مجتمع زراعي ذي مراكز حضرية دائمة. ومع ذلك ما زالوا يحتفظون بكثير من سمات حياتهم البدوية، ومنها ألفتهم للخيل. وهم سادة الرمي من على ظهور الخيل، يرمون ثم يعدون بعيدا عن متناول العدو." />
+    <string id="hL3JIQbd" text="قد هذا التشكيل إلى المعركة." />
+    <string id="Hlusn1gG" text="اسم العشيرة يحوي أحرفا غير صالحة." />
+    <string id="HmbvM9Na" text="أتريد تخطي المباراة الحالية؟" />
+    <string id="HMgrtLYa" text="خسر بطلك المبارزة. خارت عزائم جيشك لهذه الهزيمة، وتراجعت معنويات فرقتك." />
+    <string id="hMIjbLjt" text="سيدتي" />
+    <string id="hmlUJaDa" text="طاب لقاؤك حقا يا {PLAYER.LINK}. اسمي {CONVERSATION_CHARACTER.LINK}، وأنا مدين لك ما حييت. إن احتجت يوما إلى أي عون مني، فأخبرني فحسب..." />
+    <string id="HNBAw1uO" text="نالت {PARTY} {AMOUNT_TO_ADD} من الشهرة. الشهرة الجديدة ل{CLAN} هي {NEW_RENOWN}." />
+    <string id="HNqy4Ctc" text="لا يمكنك طرد رفيق يعمل على حل مسألة." />
+    <string id="hoebgN2u" text="إن مضيت في هذا، فسيبدأ أفراد العشيرة المختارون السفر، ولن يكونوا متاحين حتى يصلوا إلى {SETTLEMENT_NAME}. أمتأكد أنت؟" />
+    <string id="homesettlement" text="Home" />
+    <string id="HP9wMk1T" text="لا يمكن فتح شاشة الفرقة الآن!" />
+    <string id="HQgSPtK6" text="أمتأكد أنك تريد الخروج من اللعب الجماعي؟" />
+    <string id="hqIIEur1" text="صادفت {ARMY}." />
+    <string id="hroWCoqV" text="التأييد للإقرار" />
+    <string id="hSsS5xAa" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تنتظر وصول آلات الحصار الأخرى." />
+    <string id="husbandbrotherinlaw" text="شقيق الزوج" />
+    <string id="husbandfatherinlaw" text="والد الزوج" />
+    <string id="husbandmotherinlaw" text="والدة الزوج" />
+    <string id="husbandsisterinlaw" text="شقيقة الزوج" />
+    <string id="hVmamTJX" text="ارفع معنويات الفرقة بتنوع الطعام (أمين التموين). وحسن ازدهار المستوطنة وأنجز مشاريع البناء (الحاكم)." />
+    <string id="Hvw3uSNN" text="أطلق سراح {PRISONER.NAME} بعد أن هزم {?PRISONER.GENDER}آسروها{?}آسروه{\?} في المعركة." />
+    <string id="Hx47TGrA" text="صعب" />
+    <string id="HYVQKIhh" text="جيش المدافعين" />
+    <string id="HZ8ws4qX" text="خدمة المرتزقة" />
+    <string id="hzflo2kJ" text="أنقذت رقابنا مرة أخرى يا {PLAYER.LINK}! إنك حقا خير الأصدقاء." />
+    <string id="i0H8WLRx" text="لا يمكنك طرد عشيرة حاكمة." />
+    <string id="I2YhWaIt" text="السلع" />
+    <string id="i30TCtj2" text="متوقف" />
+    <string id="I3Vfk5mz" text="العشرون" />
+    <string id="I42QtISB" text="لا يمكن طرد البطل الرئيسي." />
+    <string id="I4BbOX46" text="أنت في جيش {ARMY_LEADER}{.o}." />
+    <string id="i4g81l3E" text="العلاقة: {NUM}" />
+    <string id="i5ROjI8K" text="في {DAY_OF_YEAR}، {YEAR}، عثرت على الأثر الذي ذكره تكتيوس." />
+    <string id="I8xMpWxO" text="جسور" />
+    <string id="IbGNaL0H" text="{HERO.LINK}   مستوى: {LEVEL}" />
+    <string id="IbkODMHV" text="اقتف الآثار واكشف المخابئ، واعبر الأراضي الوعرة. (الكشاف)" />
+    <string id="iBtZMoPG" text="أسر {CAPTOR_FACTION} {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK}." />
+    <string id="ibVjcb3a" text="أسر {CAPTURER_LORD.LINK} {PRISONER_LORD.LINK}." />
+    <string id="iBZc9RbE" text="لننتظر الجميع." />
+    <string id="IcgVKFxZ" text="الحاكم" />
+    <string id="iCirZbD8" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ترمي من أسوار القلعة." />
+    <string id="icmyseoo" text="مولاي" />
+    <string id="ID8wnSIi" text="هذا الإجراء غير مسموح به في المرحلة الحالية من القصة." />
+    <string id="IdYj8OJg" text="القبيعة" />
+    <string id="If65Vm9h" text="تربية الأطفال" />
+    <string id="IF7zS5ia" text="لقد تجاوزت حدك من الأسرى.{newline}ستحتفظ بأسراك مؤقتا، لكنهم سرعان ما سيفرون من فرقتك بعد حين، وستتباطأ حركتك كذلك.{newline}أمتأكد أنت؟" />
+    <string id="iffbWGBa" text="العمة" />
+    <string id="iFg5N7r3" text="سلاح بيد واحدة" />
+    <string id="ihVHfUFT" text="التشكيل" />
+    <string id="iIBqTcKx" text="يمكن للهجمات أن تطرح الخصوم أرضا" />
+    <string id="iisvVbDI" text="شراء الكل" />
+    <string id="ikgIt1df" text="+{BONUS_AMOUNT_PERCENT}% من دخل الضرائب يوميا من بيوت القرى التابعة" />
+    <string id="iKUXVaFf" text="كلفة النفوذ: {reg0}" />
+    <string id="iKzyJHiD" text="معذرة، لا أعرف أي نصائح تجارية مفيدة في الوقت الراهن." />
+    <string id="iLEhyGI8" text="الإمبراطورية الكالرادية في أفول. فحتى قبل الموت المريب للإمبراطور أرينيكوس، كانت المنافسات السياسية تمزق ذلك الملك الذي كان موحدا يوما. واليوم، تخوض تلك الفصائل حربا معلنة. غير أن الكالراديين صامدون؛ فدراستهم المنهجية لاستراتيجيات الدفاع، إذ تبطئ المدن المحصنة زحف الغزاة حتى تهب الجيوش الميدانية المتنقلة لنجدتها، تعينهم على صد جيرانهم." />
+    <string id="ilhkpKfp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تناوش على ظهور الخيل." />
+    <string id="ImJ4hdke" text="اقتراح سياسة جديدة" />
+    <string id="iNDKwJYJ" text="خبرة تطوير الجنود" />
+    <string id="iNriAkLl" text="يستخدم لزيادة السرعة" />
+    <string id="ioKVFDcQ" text="{?AND} {?}و{\?}{SENTENCE_3} " />
+    <string id="ioKwRFcj" text="النظر في عقد الصلح ({SUPPORT})" />
+    <string id="IoLK7Lec" text="الحجم الأصلي" />
+    <string id="iORENG5d" text="لا يستطيع المرتزقة اقتراح السياسات." />
+    <string id="IOtAJCVw" text="إجمالي النفوذ: {TOTAL_INFLUENCE}" />
+    <string id="IPjqLEdQ" text="قبل {DAY} أيام" />
+    <string id="IQ4bSdf5" text="زوجة الأخ" />
+    <string id="iQao7Ct6" text="الفرق الجائعة" />
+    <string id="iRo4meJR" text="لا يمكن فتح الموسوعة الآن!" />
+    <string id="ISz5bLEO" text="الثاني عشر" />
+    <string id="IT5vdmak" text="فر {PRISONER_LORD.LINK} من الأسر." />
+    <string id="itLpRUtF" text="لا تملك العشيرة أي خانات فرق شاغرة." />
+    <string id="ITTGMEUJ" text="تمر{@Plural}أكياس من التمر{\@}" />
+    <string id="itvLr7dL" text="التقاط" />
+    <string id="iUTXqFmm" text=" و{?VILLAGE_COUNT}القرى المجاورة{?}القرية المجاورة{\?}: {VILLAGE_NAMES}" />
+    <string id="IUxlDj4s" text="عشوائي للكل" />
+    <string id="iVEZrZzs" text="السير في الطليعة" />
+    <string id="IvrBQHRp" text="أسلحة الالتحام" />
+    <string id="IwpFM2CJ" text="ستكون البطولة سباقا للخيل." />
+    <string id="iyDOTnCS" text="أعطوهم ما أرادوا!" />
+    <string id="iyob7aH3" text="دافع عن موقعك" />
+    <string id="IZ2dzrbS" text="مشاة البحرية" />
+    <string id="IzDYSckc" text="القوافل ({CURRENT})" />
+    <string id="izKWEAbY" text="لا تملك العشيرة أي مداخيل إضافية" />
+    <string id="j160Sacs" text="بعد أن يكسب هؤلاء الجنود {XP_AMOUNT} خبرة، سيتاح جندي آخر للتطوير" />
+    <string id="j2OaZPQz" text="سيكسب جنودك {XP_AMOUNT} خبرة مقابل التبرع بالأسلحة أو الدروع أو كليهما، تبعا لميزاتك. ويمكنهم كسب {XP_DONATION_LIMIT} خبرة كحد أقصى." />
+    <string id="J3ACAwbt" text="أقام خصمك حاجزا في وجهك، لكن ما تبقى لك من البيادق أكثر. لقد فزت باللعبة!" />
+    <string id="J3L0MuEU" text="خسرت المعركة. اضغط {leave_key} لعرض النتائج." />
+    <string id="j46AltVv" text="الثامن والعشرون" />
+    <string id="j4IdJPkE" text="لا تلقيم على ظهر الخيل" />
+    <string id="J5961cx8" text="ستتباطأ حركتك تباطؤا شديدا. خذ حذرك." />
+    <string id="J7DnK8Kv" text="ليس هذا يوم حظك يا صاح. ما رأيك أن تسلمنا فضتك؟ سيكون من المؤسف حقا أن نضطر إلى نحر أحد." />
+    <string id="jAISxqxR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تدافع عن سلاح حصار." />
+    <string id="JbN0RwM2" text="خسرت {INFLUENCE} من النفوذ لتخليك عن الدفاع في حصار يمس مملكتك." />
+    <string id="jbQ3LYBl" text="إمبراطور" />
+    <string id="jCbYaCcg" text="طاب لقاؤك يا {PLAYER.LINK}. أنا {CONVERSATION_CHARACTER.LINK}. شكرا لعونك، وأرجو أن نلتقي ثانية." />
+    <string id="jd4ULLGr" text="المهام النشطة" />
+    <string id="JdNTRtpJ" text="حافظ على معنويات عالية في فرقتك، واحشد الجيوش وقدها، وطور جنودك." />
+    <string id="Jelvod71" text="الأسر" />
+    <string id="jfbrvp9f" text="معركة نهرية{newline}{newline}• تنال السفن الخفيفة أفضلية كبيرة.{newline}• تعاني السفن الثقيلة عقوبة كبيرة.{newline}" />
+    <string id="jfIbp2Hg" text="المتابعة: " />
+    <string id="jFL2rgkP" text="إنك تترك جنودا أو أسرى خلفك! أمتأكد أنت؟" />
+    <string id="JflqTj4T" text="متفرقات" />
+    <string id="JG2bgZMM" text="مناوشة أمام {AI_SIDE} {CLASS} الحليف" />
+    <string id="jGFEbaex" text="رمية النرد" />
+    <string id="JGk5MJkN" text="النقاط الحرة" />
+    <string id="Jh7sayJB" text="نسبة الفشل" />
+    <string id="JHBEwYGT" text="اشتراه أحد أهل المدينة" />
+    <string id="jhosdZaX" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تدافع عن المواقع الحيوية في القلعة." />
+    <string id="jiKRLWD4" text="إظهار في الموسوعة" />
+    <string id="jIZcOvMT" text="في {DAY_OF_YEAR}، {YEAR}، أعدم {NAME}." />
+    <string id="JkpSoFQ8" text="خسائر العدو" />
+    <string id="JKQjXH9M" text="السابع والعشرون" />
+    <string id="jL7XgaP3" text="أجور الفرقة الرئيسية" />
+    <string id="jM9KGCIa" text="{?RULER.GENDER}الأميرة{?}الأمير{\?} {RULER.NAME}" />
+    <string id="JnoB0RZ4" text="{?DYING_HERO.GENDER}أعدمها{?}أعدمه{\?}" />
+    <string id="jnTQbSsH" text="ترى الناس يحتشدون في القرية لمقاومتك. ماذا تريد أن تفعل؟" />
+    <string id="joICaqvo" text="غير معين" />
+    <string id="Jp6Wa29v" text="مكافأة الرتبة التالية" />
+    <string id="JP7LTAsa" text="حسنا! حسنا! والآن انصرف! اغرب عن وجهي!" />
+    <string id="jPwa1oOm" text="فضة{@Plural}أحمال من خام الفضة{\@}" />
+    <string id="JQarnWiz" text="لا تملك ما يكفي من المواد لهذا." />
+    <string id="jQGcUobB" text="مدني" />
+    <string id="JQOUUVct" text="إيقاف" />
+    <string id="JSokBXER" text="المشاة الثقيلة" />
+    <string id="jSXE0Gbj" text="القرويون هنا قلة مذعورة، سرعان ما يتفرقون ويفرون من أمامك. القرية تحت رحمتك." />
+    <string id="jtN3ayKE" text="الإنتاج الأساسي" />
+    <string id="JTyC3Xra" text="بخيل" />
+    <string id="Ju9ZiFT2" text="أسلحة الالتحام 5" />
+    <string id="jvexRWHX" text="أسر {CAPTURER_LORD.LINK} من {CAPTURER_FACTION_LINK} {PRISONER_LORD.LINK}." />
+    <string id="Jw4oiIM4" text="في {DAY_OF_YEAR}، {YEAR}، مسح {KING_NAME} {?IS_KING_MALE}إمبراطورا{?}إمبراطورة{\?} على كالراديا" />
+    <string id="jxatfzXh" text="في {DAY_OF_YEAR}، {YEAR}، مات {NAME} ميتة طبيعية." />
+    <string id="K0mlQblA" text="الاستهلاك اليومي للطعام في الجيش" />
+    <string id="K0XVOalL" text="الرهان الحالي" />
+    <string id="k2AeDE6w" text="تأييد الملك" />
+    <string id="K2G3XJwZ" text="متهور" />
+    <string id="k6tT1vIg" text="انتهت المبارزة بالرماح، وقد تغلب عليك خصمك هذا اليوم..." />
+    <string id="k7ig2JvK" text="بارون" />
+    <string id="k8ocninL" text="قف هناك، على رسلك. لقد وهبتنا السماء العظيمة الأزلية هذه الأراضي، ولا يعبر أحد من هنا دون إذننا." />
+    <string id="k8PxNh7x" text="الدرع 5" />
+    <string id="k8QpbFnj" text="الرداء" />
+    <string id="k9OYeP9y" text="انقر للإغلاق" />
+    <string id="ka7vAxgo" text="انقضوا على {AI_SIDE} {CLASS} العدو" />
+    <string id="KafFddmO" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تتولى حماية القائد." />
+    <string id="KawqKhwh" text="الدروع الثقيلة" />
+    <string id="KC5AZohd" text="تحياتي أيها المسافر، ومرحبا بك في غابتنا. سنضطر إلى جباية رسم صغير منك." />
+    <string id="KcQiDE6b" text="يمكن بيعه في {SETTLEMENT_NAME} مقابل: {SELL_PRICE}" />
+    <string id="kd5mMCJJ" text="مكافأة +{BONUS_AMOUNT} على الأمن يوميا" />
+    <string id="kdV0tx9K" text="مرحبا أيها المسافر. أرجو أنك جلبت كيسك. نحن، كما ترى، ما قد تسميه لصوصا، وأخشى أننا لا نستطيع أن ندعك تمر دون أن تدفع لنا شيئا من المال." />
+    <string id="kDV7wCtI" text="يكتمل خلال: {PREPARATION_TIME}" />
+    <string id="kftE5nvv" text="درع الخيل" />
+    <string id="KGH8rjOP" text="في طريقه للإغارة على {SETTLEMENT_NAME}." />
+    <string id="KGHlXL8H" text="فليكن، سنطهر هذه الأرض بدمك." />
+    <string id="KGjFnVsR" text="المفاهيم" />
+    <string id="kgqCVvIb" text="أخي {REFERING_HERO.LINK}" />
+    <string id="kHC5EjDJ" text="مكافأة المدينة" />
+    <string id="kHC5EjEJ" text="مكافأة الفصيل الثانوي" />
+    <string id="Khr5yETv" text="الأسراي هم سكان صحراء النحاسة، خليط من البدو الرحل وفلاحي الواحات المستقرين. اشتهروا بالفروسية وبإلمامهم بعلوم بلدان شتى، ولا سيما الطب، وقد نالوا ذلك من إقامتهم على بعض أربح طرق التجارة في القارة. وكل عشيرة منهم شديدة الاعتزاز بنسبها، كثيرا ما تحسد الأخرى، لكنهم إذا وحدهم زعيم ذو هيبة صاروا قوة عظمى في الجنوب." />
+    <string id="ki2dWlxO" text="لا يستطيع المرتزقة اقتراح التحالفات." />
+    <string id="KiVCv1Bx" text="يحاصر {SETTLEMENT_NAME}" />
+    <string id="KJDqOGEU" text="خطتنا أن ننسحب في تشكيل منتظم لنقاتل في يوم آخر." />
+    <string id="KkaVpLXd" text="النظر في سن هذه السياسة" />
+    <string id="KkwLUO3o" text="السادس" />
+    <string id="klZnvb15" text="الشخصية" />
+    <string id="kM1Y8XT0" text="لن يخيب ظنك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. لن تجد محاربين خيرا منا في كالراديا كلها." />
+    <string id="kMAD20Ny" text="أنت خارج {SETTLEMENT_NAME}. لا يمكنك الدخول لأن القلعة للعدو. في العادة، حين تقترب من مدينة معادية تجد الطرق مقفرة. لكنك هذه المرة تمر ببعض المتفرجين، بل تسمع هتافا بين حين وآخر. وتظن أن قلة من السكان يدينون بالولاء ل{FACTION_INFORMAL_NAME}، وأن الميليشيا لن تحمل السلاح على الأرجح دفاعا عن القلعة." />
+    <string id="KOwCdwEU" text="الأم" />
+    <string id="KQQaoouG" text="(منتهية)" />
+    <string id="kRKYHQ6V" text="حين تحط كومة على خانتها الأصلية تماما، تعود جميع بيادق اللاعب المسيطر على الكومة إلى يده، ويمكنه استخدامها من جديد. أما بيادق اللاعب الآخر فتخرج من اللعبة." />
+    <string id="krmvzGaV" text="طريقة اللعب" />
+    <string id="kROTif9h" text="مداخيل نداء الحرب" />
+    <string id="kRraos2Z" text="لقد أثرت المتاعب في أرضي... ولم يرق لي ذلك." />
+    <string id="krtuDr9P" text="عالم مفتوح جديد" />
+    <string id="KSaxvbs9" text="على الخريطة" />
+    <string id="ksDGaGIi" text="التاسع عشر" />
+    <string id="ktFeXrXl" text="لا يمكنك القيام بأي حركة. تخطي الدور." />
+    <string id="KTGG9EgL" text="رحلة آمنة! ولا تدع أحدا يسلبك سوانا!" />
+    <string id="KTUcgvMZ" text="ستتجاوز حد الجنود، وقد يضر هذا بمعنويات فرقتك." />
+    <string id="kUBvVY89" text="معركة عبور النهر{newline}{newline}• ينال المشاة أفضلية طفيفة.{newline}• ينال الرماة أفضلية صغيرة عند الدفاع.{newline}• يعاني الفرسان عقوبة طفيفة عند الدفاع." />
+    <string id="kuLjsNgz" text="وجيه ريفي" />
+    <string id="KuParOzQ" text="اضغط مطولا [{KEY_NAME}] لتجنيد الكل" />
+    <string id="kVuucX4o" text="الثالث عشر" />
+    <string id="kvykuTJS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تهاجم أسلحة الحصار." />
+    <string id="Kw7awUCK" text="متوازن" />
+    <string id="KWXEMsHC" text="{LORD.LINK} في {SETTLEMENT_NAME}" />
+    <string id="kX8svveF" text="كلفة هذا الغرض قريبة من سعره المعتاد" />
+    <string id="kx8ZfaST" text="حسنا إذن. كم تساوي حياتك عندك؟" />
+    <string id="kXno6ZuU" text="انتهت المعركة..." />
+    <string id="kyiibFu2" text="لقد ربحت المعركة!" />
+    <string id="kZ7gLqMz" text="إن فعل التجنيد التلقائي، فستجند الحامية جنودا من الأعيان في وسط المدينة والقرى المجاورة، ويدفع مالك المستوطنة التكاليف." />
+    <string id="KZAQHSa2" text="غير أن هذا الازدهار لا ينال منه الجميع بالقسط نفسه بلا ريب؛ فالناس يبدون غاضبين، ولا ينقطعون عن الشكوى من النازحين الجدد من الأرياف، ومن غلاء الأسعار، ومن الذين يجنون من الربح أكثر من غيرهم." />
+    <string id="L1Q4AysI" text="الربح" />
+    <string id="L3EE8bmx" text="لا أحد في فرقتك يملك ما يكفي من مهارة {SKILL} لإنجاز هذا الطلب. (يلزم {AMOUNT} إضافية)" />
+    <string id="l4pRw7pO" text="القافلة المسلحة ل{OWNER.NAME}" />
+    <string id="l4uTnJct" text="عليك أن تختار نتيجة، ومقدار تأييدك لها." />
+    <string id="l57Dk2DQ" text="تجاوزت سعة الزنزانة ({TROOP_NUMBER} أسيرا)" />
+    <string id="l6a3grfK" text="فرقتك" />
+    <string id="L7qKijnE" text="أضيف {ITEM_NAME}، الذي فاز به {COMPANION.NAME}، إلى متاعك." />
+    <string id="L7teSXvq" text="عليك أن تكون قائد جيش لتتولى إدارته" />
+    <string id="l9Vve3bD" text="الخريف" />
+    <string id="lAgfGeXJ" text="فصيل المملكة" />
+    <string id="LApMSsnb" text="نقاط التركيز" />
+    <string id="laV5aNhK" text="فريد" />
+    <string id="LAvXPBbs" text="دافعوا عن آلات الحصار خاصتنا!" />
+    <string id="lb13ceVM" text="{?RULER.GENDER}الملكة العليا{?}الملك الأعلى{\?} {RULER.NAME}" />
+    <string id="Lb1te6Ov" text="زيادة بنسبة +{BONUS_AMOUNT_PERCENT}% في دخل المكوس" />
+    <string id="lbdSaDpI" text="الوقت المتبقي" />
+    <string id="LBy6YDMV" text="تجمّع" />
+    <string id="Lc1vIEnM" text="تتحرك الذئاب والخراف بالطريقة نفسها، بالانزلاق على الخطوط المرسومة على الرقعة، خانة واحدة في كل دور." />
+    <string id="lcbzU94j" text="اتفاقية تجارية مع {FACTION}" />
+    <string id="LdLYZX3R" text="مكافأة +{BONUS_AMOUNT_PERCENT}% على الضرائب يوميا" />
+    <string id="LEC8NhCV" text="السياسات" />
+    <string id="lfMgaBiJ" text="اجعل إبقاءنا عليك أمرا يستحق العناء." />
+    <string id="Lg3zeoYi" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تتولى حماية {#IS_LEFT}{#}الجناح الأيسر{#}الأجنحة{\#}{?IS_MIDDLE}القلب{?}{\?}{?IS_RIGHT}الجناح الأيمن{?}{\?}{#IS_LEFT}{#}{#}{\#}." />
+    <string id="lh1yhgXw" text="عتاد الخيل 5" />
+    <string id="lihYjOSc" text="قطع" />
+    <string id="littlebrother" text="الأخ" />
+    <string id="littlesister" text="الأخت" />
+    <string id="lj8XH6O7" text="لا يمكن فتح نافذة المملكة الآن!" />
+    <string id="ljcHO6PW" text="تغير الأمن" />
+    <string id="LjUhEJxz" text="قافلة {OWNER.NAME}" />
+    <string id="LJwKdMdw" text="انتظر حتى يتخذ خصمك موقعه" />
+    <string id="lKIHqkAV" text="السابع عشر" />
+    <string id="LL6GkIfg" text="إن استطعت أن تهزم {OPPONENT_COUNT_1} من الخصوم قبل أن تسقط، فستنال {PRIZE_1}{GOLD_ICON}. وستنال {PRIZE_2}{GOLD_ICON} إن صرعت {OPPONENT_COUNT_2} من الخصوم على الأقل، و{PRIZE_3}{GOLD_ICON} إن هزمت {OPPONENT_COUNT_3} من الخصوم، و{PRIZE_4}{GOLD_ICON} إن صمدت ما يكفي لتهزم {OPPONENT_COUNT_4} من الخصوم. أما إن تمكنت من أن تكون آخر المقاتلين وقوفا، فستنال الجائزة الكبرى للنزالات، {PRIZE_5}{GOLD_ICON}. عرض مغر، أليس كذلك؟" />
+    <string id="Ll90uaxu" text="الحصارات الناجحة" />
+    <string id="lNADu8JO" text="الأدوار" />
+    <string id="lnKAqDVM" text="دافع عن الموقع الحيوي" />
+    <string id="lowSupportDecision" text="تأييد ضعيف" />
+    <string id="LpAiJGeV" text="لا يستطيع {HERO_NAME} إنجاز أي من الطلبات المتاحة." />
+    <string id="lpbDPuuW" text="{?RULER.GENDER}الإمبراطورة{?}الإمبراطور{\?} {RULER.NAME}" />
+    <string id="LpVaZbRS" text="توجد مملكة أخرى بهذا الاسم." />
+    <string id="lqm9PfF1" text="{?RULER.GENDER}الكنياغينيا{?}الكنياز{\?} {RULER.NAME}" />
+    <string id="lqMQ6GXj" text="فائض الطعام" />
+    <string id="lQQPKo02" text="تحركوا لتحمونا من الأعداء الذين يلتفون خلف ظهورنا" />
+    <string id="lRAaUTjs" text="رمي" />
+    <string id="lrAnY7Fb" text="مهام سابقة" />
+    <string id="LSsFOEQy" text="أقل من يوم" />
+    <string id="lTTWrL1Q" text="انتهت مهلة: {QUEST_TITLE}" />
+    <string id="lvc1Xgf8" text="خادمة الحانة" />
+    <string id="lxLTCX5j" text="المهنة:" />
+    <string id="LymKjMLk" text="انضم رجالك للتو إلى فرقتك" />
+    <string id="lZ1IDnpP" text="أعط الكل" />
+    <string id="LZhRP3PM" text="انتظر آلات الحصار الأخرى" />
+    <string id="Lzmtqif5" text="حجم الجيش" />
+    <string id="lznqF0oO" text="قيد الحل" />
+    <string id="M2b5mtAE" text="رفيق ل" />
+    <string id="m2YKBbdI" text="مرحبا أيتها النعجة الصغيرة الضالة. نحن ذئاب الجبال، ونود أن تمنحنا لحظة من وقتك..." />
+    <string id="m6A7RLby" text="مخادع" />
+    <string id="M6cWtObI" text="الأبطال الآتي ذكرهم قادرون على صنع هذا السلاح:" />
+    <string id="M6tfHhq7" text="لقد أدليت بصوتك، وقضى الحاكم في الأمر." />
+    <string id="M9p0vPad" text="أعرف اسمك... {COMMENT_STRING_MAIN}" />
+    <string id="m9vD3VlN" text="لن يكبر حجم هذه الفرقة ولن يصغر، وستحاول الحفاظ على حجمها كما هو." />
+    <string id="Ma0PyWAC" text="للإغارة ومهاجمة الفرق والحصار وزن أكبر في القرارات، وستلاحق الفرقة الأعداء مسافة أبعد." />
+    <string id="ma49Ya6b" text="الثلاثون" />
+    <string id="MacceKIX" text="{RELATION_TEXT} {BASE_HERO.NAME}" />
+    <string id="mAEaO8jM" text="أطلق سراح {PRISONER.NAME}." />
+    <string id="MaExlLD7" text="هذا الإجراء غير مسموح به أثناء الإبحار" />
+    <string id="MaIgPHXK" text="أطلق سراح {PRISONER_LORD.LINK} بعد المعركة." />
+    <string id="MAkZQKp0" text="مكافأة / عقوبة المهارة" />
+    <string id="maptimeplay" text="العب" />
+    <string id="mbS0DkUo" text="غارة" />
+    <string id="Mc8ojOGn" text="البيوت" />
+    <string id="mDbaNQay" text="انطلق على صهوة جوادك وحاول أن تصيب خصمك!" />
+    <string id="mds0myr4" text="فقد {HERO.NAME} خصلة {TRAIT_NAME}{?PLAYER.GENDER}{?}{\?}." />
+    <string id="MeQmoYb4" text="علاقتك ليست عالية بما يكفي للحصول على هذا الجندي. {newline}علاقتك {REL1}، وتحتاج إلى {REL2}." />
+    <string id="MFLAvq4Z" text="في هذا المكان قطاع طرق. أتريد مهاجمتهم؟" />
+    <string id="MfnYoLdc" text="النفقات" />
+    <string id="mG4oq1vb" text="معركة في عرض البحر{newline}{newline}• تنال السفن الثقيلة أفضلية كبيرة.{newline}• تعاني السفن الخفيفة عقوبة كبيرة.{newline}" />
+    <string id="MGv4Uabd" text="راهنت ب{BET_AMOUNT} على نفسك، لكنك هزمت." />
+    <string id="MgwKd3jd" text="مكوس {A0}" />
+    <string id="mGWrSJLE" text="لا يمكنك حل جيش وهو منخرط في حدث على الخريطة." />
+    <string id="mhAr3dfG" text="تفعيل مهمة: {QUEST_TITLE}" />
+    <string id="MHJCuM3N" text="قف! إن أقدامك الغريبة على هذه الأرض المقدسة تدنس أسلافنا. فماذا نحن فاعلون بشأن ذلك؟" />
+    <string id="mieKgbp8" text="معدل الرمي اليومي" />
+    <string id="mJB7knQo" text="انسحب" />
+    <string id="mJE0o9Zi" text="الحاميات" />
+    <string id="mJkJWccN" text="إن مضيت في هذا، فستعزل {GOVERNOR.NAME} عن حكم {SETTLEMENT_NAME}. أمتأكد أنت؟" />
+    <string id="Ml5PFDph" text="في {DAY_OF_YEAR}، {YEAR}، أعدم {NAME}." />
+    <string id="MLmHSSg0" text="الفرسان الثقيلة" />
+    <string id="MmNF7sW7" text="لا يمكن تحريك البيادق إلا بأسر بيادق خصمك.{newline}ويكون الأسر بالقفز عموديا أو أفقيا فوق بيدق معاد واحد أو أكثر." />
+    <string id="Mms9bbhY" text="{DAY_NUM} {?DAY_NUM==1}يوم{?}أيام{\?}" />
+    <string id="mNr84Xm1" text="لا يمكن فتح نافذة العشيرة الآن!" />
+    <string id="mPaQzgS0" text="سعدت برؤيتك هنا يا {PLAYER.LINK}." />
+    <string id="MpDMaBE9" text="أتتحدانا إذن؟ سنشرب من جمجمتك!" />
+    <string id="mPtUKcI3" text="العدو يرص صفوفه. فكر في انسحاب تكتيكي قريبا." />
+    <string id="MPZ40lEk" text="تسمية المولود" />
+    <string id="MqsWixDp" text="تراجعوا!" />
+    <string id="mSPDO0Fe" text="الأعداء يحاصرونك، ولست في حال تسمح لك بالقتال. لا خيار أمامك إلا الاستسلام." />
+    <string id="MT4b8H9h" text="مجهول" />
+    <string id="MTtrk28a" text="النظر في عقد تحالف ({SUPPORT})" />
+    <string id="mTTWkewD" text="أعط" />
+    <string id="MUCmJaXQ" text="حاكم {FACTION_INFORMAL_NAME}" />
+    <string id="MUStU7ab" text="الأخ" />
+    <string id="MWatMKoP" text="في {DAY_OF_YEAR}، {YEAR}، انكشف الحلف السري بين الفصائل الإمبراطورية، إذ خرجت جيوش الخصوم السابقين إلى الميدان معا." />
+    <string id="MWByKPst" text="القادة" />
+    <string id="mwegfVKr" text="عقلاني" />
+    <string id="MWGATOoz" text="ستكون البطولة قتال التحام جماعيا." />
+    <string id="MwgcfGsr" text="البيدق الذي يحط على خانة فيها بيدق معاد يأسر ذلك البيدق، فيكدس البيدق المأسور تحت البيدق الغازي.{newline}ويمكن استعادة كومة البيادق بالأسر ما دام البيدق الأعلى فيها ملكا للخصم.{newline}وما إن يأسر البيدق غيره حتى يعود أدراجه نحو خانته الأصلية في الدور التالي." />
+    <string id="MxG4217V" text="قروي" />
+    <string id="mxuirhkW" text="دمرت كل آلات حصار العدو! حان وقت التراجع إلى القلعة." />
+    <string id="mXxVf2rb" text="كتاب" />
+    <string id="Myb3WrB9" text="أدوار قائد الفرقة وتأثيراتها" />
+    <string id="mZR7eYHa" text="التروس 1" />
+    <string id="MZxaIvnD" text="اضغط مطولا [{KEY_NAME}] لتطوير ×5" />
+    <string id="MzxFIyAQ" text="إظهار أشرطة المقارنة بين الممالك" />
+    <string id="N0MCVBXb" text="انس الأمر" />
+    <string id="n3e3g6Rq" text="رهان" />
+    <string id="N6O2GtTK" text="التكرير" />
+    <string id="n6Q6vv5t" text="نهبت {GOLD} من الذهب." />
+    <string id="N7w6zi0F" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تتراجع." />
+    <string id="N7yWipWU" text="معركة عبور النهر{newline}{newline}• ينال المشاة أفضلية طفيفة.{newline}• يعاني الفرسان عقوبة متوسطة عند الهجوم.{newline}• يعاني رماة الخيل عقوبة طفيفة عند الهجوم." />
+    <string id="n9qR84YI" text="فر {PRISONER.NAME} من {SETTLEMENT}." />
+    <string id="NaAA5kjG" text="النظر في عقد الصلح، مع تلقي جزية قدرها {TRIBUTE_AMOUNT} يوميا لمدة {TRIBUTE_DURATION} يوما. ({SUPPORT})" />
+    <string id="nAaT19CC" text="{?RULER.GENDER}الأرخونة{?}الأرخون{\?} {RULER.NAME}" />
+    <string id="NaNMRPv4" text="الأسراي" />
+    <string id="NaorUInI" text="الفرق الناقصة العدد" />
+    <string id="NarcUcZA" text="اسم الفصيل يحوي أحرفا غير صالحة." />
+    <string id="nbBgbwM2" text="في الطابور: {NUMBER}" />
+    <string id="NbgeKwVr" text="الورش" />
+    <string id="NBv29XpJ" text="لا يمكنك حل جيش وأنت فيه." />
+    <string id="nbw71MCj" text="اكتمل بناء {BUILDING_NAME} في {SETTLEMENT_NAME}." />
+    <string id="nCDhsh8s" text="عرض تحالف" />
+    <string id="nDNOn5o2" text="العتاد" />
+    <string id="Nfm5lLWv" text="{CHILD.NAME} بحاجة إلى عنايتك العاجلة!" />
+    <string id="nfQhamAF" text="سرعة الضربة:" />
+    <string id="NgHSyQem" text="بالجيش" />
+    <string id="nHGm1wYg" text="انتهت المعركة. اضغط {leave_key} لعرض النتائج" />
+    <string id="nHkQbLDc" text="لا يستعمل على ظهور المطايا" />
+    <string id="nHSVy0ns" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يلتفون من {#IS_LEFT}{#}اليسار{#}عدة جهات{\#}{?IS_MIDDLE}الوسط{?}{\?}{?IS_RIGHT}اليمين{?}{\?}." />
+    <string id="NiyNgXMe" text="هذه الفرقة قيد الحل بالفعل" />
+    <string id="njnMk5P1" text="التبرؤ من سياسة" />
+    <string id="nk0bADtq" text="رفضت تحديا للمبارزة. وقد ثبط هذا الجبن عزائم جيشك، فانخفضت معنويات فرقتك." />
+    <string id="NkbszXv6" text="المستوطنة في تمرد." />
+    <string id="NKYem1X0" text="هذه الفرقة في جيش {ARMY_LEADER}{.o}." />
+    <string id="nkzKgspT" text="إدارة الحامية" />
+    <string id="NLmaID0O" text="أعدم {KILLER.NAME} {HERO.NAME}." />
+    <string id="nMcvafHY" text="نشط" />
+    <string id="nNDdo3I9" text="سيف بيد واحدة" />
+    <string id="nojcK4ia" text="{?RULER.GENDER}الأميرة الكبرى{?}الأمير الأكبر{\?} {RULER.NAME}" />
+    <string id="nOn3szpl" text="اكتسب ما مجموعه {SKILL_LEVEL_FOR_LEVEL_UP} نقطة خبرة لرفع مستوى هذه الشخصية." />
+    <string id="NPJRmNAY" text="لا يمكن صنعه." />
+    <string id="NQbqtEqP" text="كلفة: {COUNT}" />
+    <string id="NqSLYe6b" text="الشهرة:" />
+    <string id="NqtTPVzn" text="السمات" />
+    <string id="NqXwUNNQ" text="إنتاج السفن {?BONUS_AMOUNT == 1}الخفيفة{?}{?BONUS_AMOUNT == 2}المتوسطة{?}الثقيلة{\?}{\?} وتطويرات المستوى {BONUS_AMOUNT}" />
+    <string id="NRbNsJ9C" text="سيلغي هذا تغييراتك! أمتأكد أنت؟" />
+    <string id="NRpwZGxI" text="جندي" />
+    <string id="NsuadmZX" text="قتال ساحلي في قرية{newline}{newline}• يعاني الفرسان ورماة الخيل عقوبة كبيرة عند الهجوم." />
+    <string id="NvJru5Tz" text="للذكور فقط" />
+    <string id="nVKEUvaC" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يستعملون فتحات القتل." />
+    <string id="NvqbkaFD" text="بينما كان {PARTY} يغيرون على {SETTLEMENT}، هببت لنجدة القرية، فقررت أن..." />
+    <string id="nvswKHTZ" text="دفعت {GOLD_AMOUNT}{GOLD_ICON}." />
+    <string id="nWbp3o3H" text="الربيع" />
+    <string id="nwqUFaU8" text="الشتاء" />
+    <string id="ny32aoLJ" text="عتاد الخيل 2" />
+    <string id="nyGRpJT3" text="الطابور" />
+    <string id="NYHinaEh" text="لا يمكن فتح المتاع أثناء المعركة!" />
+    <string id="NZUELfbp" text="لا يمكن إدارة الجيش أثناء الحصار" />
+    <string id="o0OQ5omY" text="خطتنا أن نبقى في موقع الدفاع." />
+    <string id="O10KTShQ" text="مقبض" />
+    <string id="o1LEfpWD" text="ابنة الأخ" />
+    <string id="o1MtbgEi" text="مشكلة لم تحل" />
+    <string id="o2ce7bhY" text="هذا حكيم منك." />
+    <string id="O37b0e8r" text="أطلق سراح {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} بسبب إعلان الصلح." />
+    <string id="O69Vhqxk" text="إذن، كم ستعطينا؟" />
+    <string id="o7I8qayN" text="ها! لا شيء كلكمة جيدة في البطن ليذكرك بأنك حي، أليس كذلك؟ يبدو أنك أسقطت {OPPONENT_COUNT} من الخصوم. ليس سيئا، لكن ذلك لن يجلب لك أي جائزة مالية. لو كنت مكانك لعدت إلى هناك وأريت الجميع ما أقدر عليه..." />
+    <string id="O9xpd5bn" text="بارونة" />
+    <string id="oAg4dtbB" text="الخامس والعشرون" />
+    <string id="ObTSCxra" text="تابع" />
+    <string id="OBXNbvkK" text="حين تحاول إكراه القرويين على تسليمك البضائع، يجتمع بعض الأهالي لمقاومتك. وقتالهم سيجر عليك حربا مع {KINGDOM}." />
+    <string id="Oc85b0Bx" text="من الأعيان" />
+    <string id="OCGaTxac" text="جائزة البطولة" />
+    <string id="OdFPHvtE" text="المتمردون يهاجمون هذه المستوطنة. أتريد التدخل؟" />
+    <string id="OEax2Y9c" text="أغر على القوافل، وجند قطاع الطرق وقدهم، وتسلل إلى مدن الأعداء، وقدم الرشى، وافرر من الأسر، وأغر على القرى، وانهب فرق القرويين." />
+    <string id="oGflu1jV" text="فتحة القتل" />
+    <string id="OGjq7rpg" text="نحمل بضائعنا إلى السوق في {TOWN}." />
+    <string id="OgRtdJhu" text="معركة في قرية{newline}{newline}• ينال المشاة أفضلية طفيفة.{newline}• يعاني الرماة عقوبة متوسطة عند الهجوم.{newline}• يعاني رماة الخيل عقوبة متوسطة عند الهجوم." />
+    <string id="ogtgc69b" text="منحت حق حمل راية. ستدل رايتك على مكانتك وتجلب لك الشرف. أي راية تختار؟" />
+    <string id="OGxk0EXC" text="انتهت البطولة. فاز {TOURNAMENT_FINAL_PARTICIPANT_A} بعد أن هزم {TOURNAMENT_FINAL_PARTICIPANT_B} في الجولة النهائية." />
+    <string id="Ohdrbpiw" text="فلاندي" />
+    <string id="OhLXo0gb" text="حاكم مجرم" />
+    <string id="OIBpCGYv" text="سيتقلص حجم هذه الفرقة. الحجم المستهدف حاليا هو {TARGET_SIZE}" />
+    <string id="OiCCv0EL" text="تمر القرية بأوقات عصيبة؛ فأدوات الزراعة صدئة ومحطمة، والأحراش والأعشاب الضارة تزحف على أبعد الحقول. " />
+    <string id="oiFt5bEV" text="مكافأة المبنى" />
+    <string id="oiSW6MyB" text="درع الصدر" />
+    <string id="OJmC1Ckc" text="الخصوم المتبقون: {REMAINING_OPPONENT_COUNT}" />
+    <string id="oKct1ecg" text="ابنة" />
+    <string id="OLKGQGHU" text="أنا لورد {TOWNS}." />
+    <string id="OLyjbawD" text="[المزيد]" />
+    <string id="OLZqZZF3" text="إن مضيت في هذا، فسيسافر {GOVERNOR.NAME} مدة {TRAVEL_DURATION} ليصبح الحاكم الجديد ل{SETTLEMENT_NAME}. وطوال سفره لن يكون {GOVERNOR.NAME} متاحا، ولن تتمكن من تغيير حاكم {SETTLEMENT_NAME} حتى يصل {GOVERNOR.NAME}. أمتأكد أنت؟" />
+    <string id="ONGv27TH" text="والآن اغرب عن وجهي، أيها الكلب الأجرب الذليل!" />
+    <string id="OnttNMRn" text="الدرع 4" />
+    <string id="Ooqyo9RB" text="تخطي الجولة" />
+    <string id="OPhlqUVl" text="تحدث" />
+    <string id="OpSGWdrk" text="عصابي" />
+    <string id="OqCodBZJ" text="قف مكانك يا كلب! أرنا ما بحوزتك!" />
+    <string id="Or9YduTA" text="الأخت" />
+    <string id="oRaa1yls" text="مستهلك" />
+    <string id="OSZUvWbG" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} على أهبة الاستعداد." />
+    <string id="oTGDxKW7" text="إعلان الحرب على {FACTION}" />
+    <string id="OtP3heba" text="لقد هزمت خصمك وفزت باللعبة!" />
+    <string id="ou9asw1a" text="ضرر الضربة {SWING_DAMAGE_TYPE}:" />
+    <string id="OviaJ1tA" text="أخرى" />
+    <string id="oVSS2Lp5" text="عتاد الخيل 3" />
+    <string id="OWCoBElc" text="وقعت أسيرا في يد {PARTY_NAME}." />
+    <string id="owg6SqHF" text="أمير" />
+    <string id="owTlJjJc" text="صهر" />
+    <string id="OxiaKT0G" text="ستورجي" />
+    <string id="oYUAuLO7" text="أقسمت ألا تهاجم." />
+    <string id="OzazmGBi" text="الخوزايت" />
+    <string id="ozYRUrum" text="ساعد الجنود الجرحى على التعافي في المستوطنات." />
+    <string id="P1VmnfsB" text="ارتقى مبنى {BUILDING_NAME} في {SETTLEMENT_NAME} مستوى." />
+    <string id="P2CRzfV7" text="المتاجر في المستوطنة" />
+    <string id="p2WBSIa7" text="التماسك:" />
+    <string id="P3SJla9F" text="القرى المنهوبة" />
+    <string id="p4PIzGTP" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يتمسكون بالأرض المرتفعة." />
+    <string id="p5Rad7i2" text="فرقة حرب" />
+    <string id="p8amfQyz" text="لا يستطيع المرتزقة طرد العشائر." />
+    <string id="P8BxiiKd" text="ورغم الفقر، لا تكاد تسمع كلمة شكوى، كأن الناس قد أنهكهم القهر حتى ما عادوا يرتجون أي تغيير." />
+    <string id="P8Z3zQyy" text="آمن" />
+    <string id="p9vAIDL1" text="غدر" />
+    <string id="PAa618xe" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تخرج للهجوم." />
+    <string id="pAOtyE9u" text="معركة في الكثبان{newline}{newline}• يحصل الفرسان على أفضلية كبيرة.{newline}• يحصل رماة الخيل على أفضلية كبيرة." />
+    <string id="patrolPartyName" text="دورية {SETTLEMENT}" />
+    <string id="pb4KfhxC" text="قادتك يأمرون بانسحاب تكتيكي!" />
+    <string id="pB5anEQq" text="التحرك إلى موضع البداية" />
+    <string id="pbdrFqb3" text="إجبار هذا الجيش على التفرق" />
+    <string id="Pc0zpaGa" text="مهلا، ماذا لدينا هنا؟ في هذه الأنحاء ضريبة للمرور أيها المسافر، تدفع إما نقدا وإما دما." />
+    <string id="PdXqoa2W" text="في طريقه إلى {SETTLEMENT_NAME}." />
+    <string id="PE4nuMc7" text="تشرح هذه الصفحة مفاهيم اللعب في بانرلورد" />
+    <string id="pebUiIkT" text="ثياب التخفي" />
+    <string id="PEKxMxal" text="يمكنك الآن الفرار." />
+    <string id="pEm60xEX" text="خصمك يأسر بيدقا." />
+    <string id="PFbLgd1I" text="الاستسلام" />
+    <string id="pgd7Dp78" text="المساكن" />
+    <string id="pGEIBlLR" text="إقرار" />
+    <string id="PGl6fYqY" text="اختيار رماة الخيل" />
+    <string id="PH7pkve4" text="{ISSUE_NAME}: جنودك يعالجون هذه المشكلة." />
+    <string id="PhF8wNaG" text="لا يستخدم على ظهر الخيل" />
+    <string id="PhoKHbhd" text="ربحت المعركة. اضغط {leave_key} لعرض النتائج" />
+    <string id="Pia30xtc" text="{?ASKED_LORD.GENDER}هي{?}هو{\?} الآن في {TOWN_NAME}." />
+    <string id="pin2L6tH" text="تجاوز حد الأجور" />
+    <string id="PitdvCJI" text="تغيير الحاكم" />
+    <string id="pJBz7hhl" text="اجمع رجالك، فأمامنا عمل آخر!" />
+    <string id="PJEuE208" text="ميليشيا:" />
+    <string id="pLZeP6L6" text="اقتحام الأسوار{?IS_GENERAL_SIDE}{?} من الجانب {SIDE_STRING}{\?}" />
+    <string id="pm0yiOmv" text="كسب: {DENAR_AMOUNT}{GOLD_ICON}" />
+    <string id="pMb8Pe12" text="زوجة الابن" />
+    <string id="PMnSk81U" text="أتنوي القتال إذن أيتها النعجة الصغيرة؟ هيا أرينا قرنيك." />
+    <string id="PN4Edq9W" text="أسلحة الالتحام 3" />
+    <string id="pn9KNMxb" text="الأعداء يحاصرونك، لكن رجالك ليسوا في حال تسمح لهم بالقتال. لا خيار أمامك إلا الاستسلام." />
+    <string id="policypropose" text="اقتراح" />
+    <string id="PpPbWYPB" text="مؤهل ليكون مرتزقا" />
+    <string id="pPRYdrk7" text="إدارة الجيش" />
+    <string id="PpwmZ4ZN" text="جانب المدافعين" />
+    <string id="pq48aN8d" text="معنويات: {reg1}" />
+    <string id="pQ9Sxily" text="تهانينا أيها البطل! كان قتالك هناك شيئا لا ينسى! وبصفتك آخر الصامدين فأنت بالطبع تفوز بالجائزة الكبرى: {PRIZE}{GOLD_ICON}." />
+    <string id="PqfS5lgq" text="امتص {ARMOR_AMOUNT} من الدرع {ABSORBED_AMOUNT} من الضرر." />
+    <string id="pqfz386V" text="زعيم العشيرة" />
+    <string id="PqOXjfef" text="أطلق سراح {PRISONER_LORD.LINK} بسبب إعلان الصلح." />
+    <string id="prs0jRAy" text="مجموع" />
+    <string id="psjAVdkH" text="تصفير الأيقونة" />
+    <string id="pSjnd6PX" text="خسرت المبارزة. وقد ثبطت هزيمتك عزائم جيشك، فانخفضت معنويات فرقتك." />
+    <string id="pSWt8NXH" text="الإغارة على {SETTLEMENT_NAME} ({RAIDING_PROCESS}%)" />
+    <string id="pSz4xSqO" text="يجب أن تبلغ مهارة {SKILL_NAME} لدى البطل {MIN_SKILL_AMOUNT} أو أكثر." />
+    <string id="pT9TZehy" text="مخيم" />
+    <string id="puwXJDa9" text="الازدهار:" />
+    <string id="pvdKMIL7" text="سحب" />
+    <string id="PVidxUQ8" text="المؤن" />
+    <string id="PvrRFwHM" text="{?PAY_OR_GET}ستكسب{?}ستخسر{\?} {TRADE_AMOUNT}{MORALE_ICON}" />
+    <string id="PVUeymMR" text="قيد التنفيذ" />
+    <string id="pwFp1A5W" text="سادي" />
+    <string id="PxUrlIvL" text="لب نداء {CALLING_KINGDOM} لإعلان الحرب على {KINGDOM_TO_CALL_TO_WAR_AGAINST}" />
+    <string id="PYaUEZzn" text="النظر في إعلان الحرب ({SUPPORT})" />
+    <string id="PylbJEe5" text="الرجال" />
+    <string id="Q0qrw7F5" text="إضافة تركيز" />
+    <string id="Q2alNolf" text="قريبتي {REFERING_HERO.LINK}" />
+    <string id="Q2JYjFQl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تنسحب." />
+    <string id="Q3hlcBa4" text="جزء من" />
+    <string id="Q3KrMlLd" text="هجوم!" />
+    <string id="Q67Wys0i" text="في دورية حول {SETTLEMENT_NAME}." />
+    <string id="Q7ONA10T" text="&lt;b&gt;المنجنيق الثقالي&lt;/b&gt;{NEWLINE}قليل الدقة بعض الشيء، لكنه مدمر للأسوار." />
+    <string id="q7xpz1xb" text="قرى مرتبطة تجاريا" />
+    <string id="Q8mI3b4K" text="لم تختر سياسة" />
+    <string id="Q9h3y2oO" text="الثامن" />
+    <string id="QA8Gm9PY" text="يوم قائظ، أليس كذلك؟ لا ترهق نفسك بالقتال. أعطنا ما نريد وسنرحل." />
+    <string id="qaueUlAp" text="حسن. والآن احذر هناك. العالم مليء باللصوص، وليسوا كلهم لطفاء مثلنا." />
+    <string id="QAv3upYr" text="عباءة" />
+    <string id="qb31gnpr" text="مكافأة زعيم العشيرة" />
+    <string id="QBbBahLv" text="لك إذننا بمواصلة رحلتك." />
+    <string id="qC4OsBt1" text="القرى (تحت الحصار)" />
+    <string id="qDSda1OI" text="{DAY} {?DAY_IS_PLURAL}أيام{?}يوم{\?}" />
+    <string id="QE1XRyUP" text="مكافأة +{BONUS_AMOUNT_PERCENT}% على سرعة صنع آلات الحصار" />
+    <string id="qe686AAn" text="أنت الحاكم. قرارك هو الفصل وهو يعلو على كل شيء." />
+    <string id="QeeK2rge" text="أنت" />
+    <string id="QFMshJaj" text="يحتشد قرب {SETTLEMENT_NAME}." />
+    <string id="qg0WttZb" text="يجب أن تكون جزءا من مملكة" />
+    <string id="Qg5suamT" text="راهنت ب{BET_AMOUNT} على {FIGHTER_NAME}، لكن {?FIGHTER_GENDER}هزمت{?}هزم{\?}." />
+    <string id="qgHblOq4" text="كشفت كمينا." />
+    <string id="qgL4P2vO" text="المدينة مزدهرة. يبدو الناس حسني التغذية وفي رغد نسبي." />
+    <string id="QgUej8DP" text="لا مهمة نشطة" />
+    <string id="qhhLVJAC" text="&lt;b&gt;التحضيرات&lt;/b&gt;" />
+    <string id="qHkTYCy0" text="سيحصل جنودك على {XP_AMOUNT} من الخبرة." />
+    <string id="qKg44yWp" text="الأولوية" />
+    <string id="QKGVAVcc" text="ميزات الحاكم" />
+    <string id="QL2t7D44" text="حد إضافي للورش" />
+    <string id="ql8Xr5ap" text="معركة حصار{newline}{newline}• يعاني الرماة من عقوبة كبيرة أثناء الهجوم.{newline}• يعاني الفرسان من عقوبة متوسطة أثناء الهجوم.{newline}• يعاني رماة الخيل من عقوبة شديدة أثناء الهجوم." />
+    <string id="QlaGZAHq" text="وصلت تعزيزات جديدة!" />
+    <string id="QLM6DWHB" text="المهام النشطة" />
+    <string id="qlnXblKO" text="{ISSUE_NAME}: سوى جنودك الأمر وعادوا من مهمتهم." />
+    <string id="QLRbhRKL" text="مشكلة" />
+    <string id="qlw2LWgu" text="تقدم إلى المدى" />
+    <string id="QmaVRAkx" text="لم تستطع دفع الأجور كلها، فخسرت فرقتك {reg1} من المعنويات." />
+    <string id="qMhCpq9k" text="تجاوز حجم الفرقة" />
+    <string id="Qn3DCH3d" text="مالك أرض" />
+    <string id="qNgjr719" text="بدأت القوة التي تحاصر {SETTLEMENT} هجومها!" />
+    <string id="qpmpTdla" text="وجيه" />
+    <string id="qR0s1VvE" text="تسمع بعض الشكاوى من الأسعار والنقص وجشع التجار، لكنها لا تزيد على المعتاد." />
+    <string id="qSC0t1lY" text="في {DAY_OF_YEAR} من عام {YEAR}، تزوج {FIRST_HERO} من {SECOND_HERO}." />
+    <string id="qsh0I4Rm" text="رمى خصمك {DICE_ROLL}." />
+    <string id="qt7WSK15" text="{SETTLEMENT_NAME} (منهوبة)" />
+    <string id="QTbZPyha" text="مرافق" />
+    <string id="qtHAlJEk" text="إن راهنت بمبلغ 100{GOLD_ICON} وفزت فستحصل على {NORMALIZED_EXPECTED_GOLD}{GOLD_ICON}" />
+    <string id="QtXf82OD" text="يجب أن يكون للسلاح ضرر طعن {THRUST_DAMAGE_TYPE}" />
+    <string id="qUtYks66" text="جيش {ARMY_LEADER.LINK} يحتشد قرب {SETTLEMENT_NAME}." />
+    <string id="QxdINoOA" text="قريبة" />
+    <string id="QxlDIo3q" text="الخامس" />
+    <string id="QY2nuTFB" text="لننسحب!" />
+    <string id="qyahMgD3" text="قافلة ({A0})" />
+    <string id="qzRbMK8G" text="سيميل أتباعك أكثر إلى اتخاذ إجراءات دفاعية ضد هذا العدو، كالتصدي لغاراته وحصاراته." />
+    <string id="r312jCKr" text="اقتراح السلام" />
+    <string id="R4eS65oX" text="يمسك بعض القرويين الغاضبين أدواتهم ويستعدون لمقاومتك. يبدو أنك ستخوض قتالا إن مضيت في هذا." />
+    <string id="R5IOmwN1" text="إقامة معسكر الحصار" />
+    <string id="R6oKMaZ5" text="تزوج {MARRIED_HERO.LINK} من {MARRIED_TO.LINK}." />
+    <string id="R7v2UD8b" text="تحرك بيدقا." />
+    <string id="r7ZX7QAq" text="المهاجمون" />
+    <string id="r9Wtbayx" text="حجر مقلاع" />
+    <string id="RaAnj4On" text="المدافعون" />
+    <string id="rangedtroop" text="رماة" />
+    <string id="rBieLPA7" text="تجاوزت حد جنودك.{newline}ستحتفظ بجنودك مؤقتا، لكنهم بعد مدة سيهجرون فرقتك سريعا، وستبطئ حركتك أيضا.{newline}أأنت متأكد؟" />
+    <string id="Rbn9l507" text="مكافأة المستوطنة المتمردة" />
+    <string id="rdbw9TVm" text="التروس 2" />
+    <string id="rDnWQL87" text="إظهار/إخفاء الغمد" />
+    <string id="RdsbyNE2" text="النظر في عقد الصلح، مع دفع جزية قدرها {TRIBUTE_AMOUNT} يوميا لمدة {TRIBUTE_DURATION} يوما. ({SUPPORT})" />
+    <string id="REdb7vbQ" text="{?RULER.GENDER}السلطانة{?}السلطان{\?} {RULER.NAME}" />
+    <string id="redwEIlW" text="أمين التموين" />
+    <string id="rFvEZJu7" text="أضيف {ITEM_NAME} إلى متاع {PLAYER.LINK}." />
+    <string id="rgmnL6sF" text="معركة في الصحراء{newline}{newline}• يحصل الفرسان على أفضلية كبيرة.{newline}• يحصل رماة الخيل على أفضلية كبيرة." />
+    <string id="rGNrtXSx" text="بلغت {SETTLEMENT} لتساعد في الدفاع عن المستوطنة ضد المهاجمين." />
+    <string id="RGqPxabq" text="القوة" />
+    <string id="rhfgzKtA" text="جزية من {A0}" />
+    <string id="rHSjMjWX" text="حسم القرار" />
+    <string id="RiZ9lNAe" text="مستوى السور" />
+    <string id="RjgBIYvH" text="&lt;b&gt;الكبش المحسن&lt;/b&gt;{NEWLINE}يستخدم لتحطيم البوابات، وهو أفضل من الكبش العادي." />
+    <string id="RJJ1Pbjk" text="مرتزق يقاتل في صف {FACTION_INFORMAL_NAME}" />
+    <string id="RJKLJDdf" text="زيادة +{BONUS_AMOUNT} في سعة السجن" />
+    <string id="RKyiu5MH" text="لعلنا نعقد صفقة، أنت وأنا." />
+    <string id="rmSkXZlp" text="انتهت البطولة. فاز {TOURNAMENT_FINAL_OPPONENT} بهزيمتك في الجولة النهائية." />
+    <string id="RNQIG1DS" text="أتسمع ذلك الصفير والعويل؟ ليس ذاك صوت الريح، بل أشباح من تحدونا. فتهيأ للحاق بهم." />
+    <string id="RO0a71EP" text="أقام خصمك حاجزا في وجهك، لكن ما تبقى لكما من البيادق متساو. انتهت اللعبة بالتعادل!" />
+    <string id="ROB0VcsI" text="فاز بطلك في المبارزة، فاشتد عزم جيشك بهذا النصر، وارتفعت معنويات فرقتك." />
+    <string id="RpfgdR45" text="مولاي" />
+    <string id="rPvzZKFk" text="حامية غير كافية" />
+    <string id="rQ5On2GL" text="حجم إضافي لكل فرقة في العشيرة" />
+    <string id="RqnEjYVe" text="+{RECRUIT_AMOUNT} {?ISPLURAL}من المجندين{?}مجند{\?}" />
+    <string id="rqWJL27J" text="كل الذهب" />
+    <string id="RsBO5aOq" text="يجب أن يكون للسلاح ضرر ضرب {SWING_DAMAGE_TYPE}" />
+    <string id="RTmDiT0l" text="مكافأة حجم الفرقة الحالية" />
+    <string id="rTuptXLg" text="راية المهاجمين" />
+    <string id="RU6D7hSR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تتقدم." />
+    <string id="RUcYGbUH" text="لا تملك ما يكفي من النقاط" />
+    <string id="RuHaC2Ck" text="ضريبة البدل" />
+    <string id="RvDxHQ73" text="سعر: " />
+    <string id="RVfkxgMm" text="{?IS_PRISONER_FOLLOWING}ابق{?}اتبعني{\?}" />
+    <string id="rxOK6dn1" text="مؤهل لأن يكون تابعا" />
+    <string id="rxxZFVOa" text="يستطيع {HERO_NAME} إتمام {NUMBER} طلبات." />
+    <string id="rY23b263" text="خصمك يحرك بيدقا." />
+    <string id="rZ9aqmaq" text="ثمة هدف أفضل. علينا التوجه إليه." />
+    <string id="RzjMX0Og" text="حسنا، والآن امض في سبيلك. ولا تنس أن تكثر من شرب الماء!" />
+    <string id="rzsRQkXw" text="لدى {CHAR_NAME} ميزة {PERK_NAME} بالفعل." />
+    <string id="s1NEbhFL" text="في الطابور" />
+    <string id="s2vaPUdG" text="تثبيت الرمح" />
+    <string id="S3ymfdwB" text="أجريت تغييرات. أتريد تطبيقها؟" />
+    <string id="s5h0Yarn" text="أدر جيشك" />
+    <string id="s6ofDDii" text="متراس" />
+    <string id="S9tmCkHz" text="هذا البطل يطهر حيا عاما." />
+    <string id="sa2TQu1G" text="هذا البطل منشغل بمشكلة أو مهمة." />
+    <string id="SBp4Ja1u" text="يمكنك استخدام نقاط التركيز الحرة لرفع حد التعلم في مهارات بعينها. ينال كل شخص {FOCUS_PER_LEVEL} نقطة تركيز كلما ارتقى مستوى." />
+    <string id="sbtJb2tL" text="يمكنك المراهنة بالذهب لزيادة الجائزة التي تنالها. تتغير الاحتمالات في كل جولة، ويمكنك المراهنة بمبلغ {MAX_AMOUNT}{GOLD_ICON} في كل مرة." />
+    <string id="SCAehHN6" text="ابن" />
+    <string id="sceneExit" text="خروج" />
+    <string id="SdcpdfaV" text="أنت، يا هذا! ما الذي في أكياسك؟ ما الذي تحمله؟" />
+    <string id="SdXS4lxN" text="مكافأة زعيم الفصيل" />
+    <string id="SEBZa2Lh" text="تعزيز التماسك" />
+    <string id="SeQ0Q7r6" text="مشكلة قائمة" />
+    <string id="settlementtrack" text="تتبع" />
+    <string id="sfcbd6QS" text="أحرزت {CURRENT_PROGRESS} نقطة من أصل {TARGET_PROGRESS} لازمة لنجاح محاولة الإقناع هذه." />
+    <string id="SFddKpPz" text="شحيح" />
+    <string id="SFg3xgCM" text="قريب" />
+    <string id="sFpNAqHs" text="رؤوف" />
+    <string id="Sir4XaIL" text="تعيين أفراد العشيرة في {SETTLEMENT_NAME}" />
+    <string id="Sj9Ux8jS" text="مدحور" />
+    <string id="sJLUbnLl" text="إجمالي القوة" />
+    <string id="slightSupportDecision" text="دعم طفيف" />
+    <string id="slKe6Gyc" text="إجمالي طعام الجيش" />
+    <string id="SLNKWIj5" text="يجب أن تكون سمة {TRAIT_NAME} لدى البطل {MAX_TRAIT_AMOUNT} أو أقل." />
+    <string id="smeltverb" text="صهر" />
+    <string id="smithingverb" text="الحدادة" />
+    <string id="SMws1ws6" text="ترس كبير" />
+    <string id="SNfvAnuV" text="مكافأة +{BONUS_AMOUNT_PERCENT}% على سرعة ترميم الأسوار" />
+    <string id="SNVrnzES" text="لا يمكن حشد جيش أثناء مواجهة" />
+    <string id="snxLc1Wq" text="يبدأ كل لاعب ببيدقين على اللوحة كما هو مبين. ثم يتناوب اللاعبان على وضع البقية في أي خانة متاحة عدا الخانة الوسطى." />
+    <string id="snyxby5L" text="العودة إلى الديار" />
+    <string id="So5yubRS" text="لا يستخدم بيد واحدة" />
+    <string id="SojzHoCa" text="للإناث فقط" />
+    <string id="spIe8wd8" text="سلاح طويل بيد واحدة" />
+    <string id="spkv1rOW" text="تغيير قائد الفرقة" />
+    <string id="SqUphVOm" text="الفرق ({CURRENT} / {LIMIT})" />
+    <string id="SrfYbg3x" text="القائد" />
+    <string id="SRYuaoh1" text="تعصف بهذه المنطقة الفوضى والاضطرابات، غير أن الناس لا بد أن يمضوا في أعمالهم اليومية. وهم في الغالب لا يطيلون المكوث في الأسواق ولا يلتقي بصرهم بصر أحد. لكنك تسترق السمع إلى أحاديث هامسة عن المتمردين في الأرياف؛ بعضهم يبدو خائفا منهم، وآخرون يغمرهم سرور خفي بأن الدائرة قد دارت، ولو قليلا، على الأثرياء وأصحاب النفوذ." />
+    <string id="Ssbr2dYx" text="إطلاق نداء الحرب" />
+    <string id="strcharactertypelady" text="سيدة" />
+    <string id="strongSupportDecision" text="دعم قوي" />
+    <string id="stS5PBIr" text="واعظ" />
+    <string id="Sv4tD65i" text="افتدي {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} من أسر {CAPTURER_FACTION}." />
+    <string id="svArZT0G" text="تفاصيل" />
+    <string id="Svem1NiV" text="فقد خصمك وعيه، وأنت الفائز!" />
+    <string id="svnxJA0L" text="لا يملك {HERO} من مهارة {SKILL} ما يكفي لصنع هذا السلاح." />
+    <string id="switchToNextElement" text="تبديل" />
+    <string id="SwY4YLMY" text="ترتفع راية التنين شامخة من جديد." />
+    <string id="SydDh9jf" text="تلقيت {COUNT} {ITEM} من {HERO.NAME}." />
+    <string id="SYm7rgCX" text="غادر {COMPANION.LINK} فرقتك." />
+    <string id="szSjkkyl" text="علينا أن نختار هدفنا التالي." />
+    <string id="T0aULilA" text="&lt;b&gt;الكبش&lt;/b&gt;{NEWLINE}يستخدم لتحطيم البوابات، وهو أفضل من السلالم وحدها" />
+    <string id="t1hYTrMR" text="في {DAY_OF_YEAR} من عام {YEAR}، سقط ملك. لم تعد {FORMAL_NAME} موجودة." />
+    <string id="T3JJ7aIV" text="انطلق على الخريطة بأقصى سرعة ممكنة، وقاتل على ظهر الخيل مستفيدا من مكافأة السرعة." />
+    <string id="T592iYI4" text="رميت {DICE_ROLL}." />
+    <string id="T5VsEnNE" text="عدد الرجال" />
+    <string id="t5X1TNBq" text="استعمال آلات الحصار{?IS_GENERAL_SIDE}{?} في الجانب {SIDE_STRING}{\?}" />
+    <string id="t6DiaDQ3" text="بيغوم" />
+    <string id="t6sgwieR" text="قيمة الصنع" />
+    <string id="t6xdCj43" text="أوه، بالطبع نستطيع، بالطبع. شرط أن تكون صاحب صرة منتفخة ومستعدا لتخفيفها." />
+    <string id="T8w5VRAy" text="قوات العدو تتراجع إلى القلعة." />
+    <string id="taaNCsVZ" text="فزت بالبطولة بهزيمة {TOURNAMENT_FINAL_OPPONENT} في الجولة النهائية." />
+    <string id="tAMBVG9B" text="الثالث" />
+    <string id="tb6e1wjQ" text="دمر العدو كل آلات حصارنا!" />
+    <string id="TBfUP7n3" text="الوكر" />
+    <string id="TcLnmzr3" text="حين تحل فرقة، يصبح قائدها طريدا، ويحاول من بقي من أفرادها بلوغ مستوطنة حليفة قريبة للانضمام إلى قوات الدفاع فيها، أو يتشتتون في البراري.{?DOES_DISBANDING_PARTY_HAVE_SHIP}وستوزع سفنها على أفراد عشيرتك.{?}{\?}{newline}{newline}لن تتمكن من التراجع عن هذا الإجراء أو إلغائه.{newline}{newline}أمتأكد أنت؟" />
+    <string id="tDA5dhn3" text="إمبراطورة" />
+    <string id="TDQId8c9" text="أقمت حاجزا في وجه خصمك، وما تبقى لك من البيادق أكثر. لقد فزت باللعبة!" />
+    <string id="tDy1TfDq" text="العودة إلى البطل" />
+    <string id="tdYB3Tzc" text="إعادة" />
+    <string id="TeWnL9bh" text="زوجي {REFERING_HERO.LINK}" />
+    <string id="TgtdcMGS" text="ذبابة تتلوى وتتخبط قليلا، نستطيع التعامل معها.." />
+    <string id="thIebQAR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} يركبون في الطليعة." />
+    <string id="ThZdJyVW" text="عزل الحاكم" />
+    <string id="Ti2GeG0U" text="عند اختياره، سيحجب هذا الخيار خيارا آخر عشوائيا." />
+    <string id="ti5FwD4t" text="فرقة مجهولة" />
+    <string id="TLuaPAIO" text="ضرائب {A0}" />
+    <string id="TlvM7kuQ" text="الثامن عشر" />
+    <string id="tMg5AF19" text="لا يمكن الوصول إلى المهام الآن!" />
+    <string id="TmKbTxQy" text="خاتون" />
+    <string id="TNLRC4Gf" text="قاتل بسلاح قصير بيد واحدة." />
+    <string id="tnZ7BfO9" text="عرض سلام" />
+    <string id="toK51MD4" text="زيارة" />
+    <string id="tpjGRDHP" text="انتهت المبارزة. اضغط مطولا على {leave_key} للمغادرة." />
+    <string id="Tqa0r78j" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تشن هجمات الكر والفر." />
+    <string id="tQDbRfMs" text="افترقنا في حمى المعركة" />
+    <string id="tqSODeKW" text="لقد قتلت نفسك!" />
+    <string id="tributeIncome" text="دخل الجزية" />
+    <string id="trRLa9pi" text="صادفت {PARTY}. قتالهم سيشعل حربا مع {KINGDOM}." />
+    <string id="Tsn6bCft" text="كريم" />
+    <string id="TSw4tD02" text="حقا؟ يبدو أنني سألطخ يدي اليوم إذن." />
+    <string id="TSWen983" text="مهمة نشطة" />
+    <string id="Tu46dFyH" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تستخدم أسلحة الحصار." />
+    <string id="TVcqGJ1r" text="البطل الرئيسي مسجون!" />
+    <string id="twinfemale" text="توأم" />
+    <string id="twinmale" text="توأم" />
+    <string id="txa5GFWE" text="هذه الفرقة في معركة الآن" />
+    <string id="Txbga7js" text="تصادف معركة بين {ATTACKER} و{DEFENDER}" />
+    <string id="TxeKpK3Y" text="ارتفعت علاقتك مع {HERO.NAME} بمقدار {MAGNITUDE} إلى {VALUE}." />
+    <string id="txgWn2RJ" text="المزارع المحلية" />
+    <string id="tXl9REtA" text="ميليشيا {SETTLEMENT_NAME}" />
+    <string id="Tyc4aAdz" text="انضم إلى المعركة دون أن تقود أي رجال." />
+    <string id="u3c9M8vx" text="أرخونة" />
+    <string id="U3LdMEXb" text="الديون" />
+    <string id="U7etPQA2" text="{FIRSTNAME} ال{JOB_NAME}" />
+    <string id="U7Z7f7ZT" text="الزوج" />
+    <string id="U8TPlwW9" text="طاب لقاؤك يا {PLAYER.LINK}. إني مدين لك بما صنعته للتو، وأرجو أن أجد يوما سبيلا إلى رد الجميل." />
+    <string id="U8VHRdwF" text="درع الساق: " />
+    <string id="ua15BlYh" text="تصفير الكل" />
+    <string id="uAL3bCfN" text="الحمل{newline}{newline}مجموع وزن الدروع والأسلحة المجهزة.{newline}{newline}الحمل الثقيل يبطئ سرعة تحركك راجلا." />
+    <string id="UaV0JT87" text="لا يستطيع هذا البطل صنعه." />
+    <string id="Uaw5VF3D" text="يريد خصمك الانسحاب. أتقبل الفوز؟ إن رفضت، فستواصل اللعب." />
+    <string id="uawXA7zW" text="في {DAY_OF_YEAR} من عام {YEAR}، اغتيل {NAME}." />
+    <string id="UaYsPbER" text="أجور غير مدفوعة" />
+    <string id="uB245vWg" text="طعام:" />
+    <string id="uBxHeyxy" text="بسالة:" />
+    <string id="ucHWLtIt" text="+{BONUS_AMOUNT} زيادة يومية في مواقد القرى المرتبطة" />
+    <string id="uCikaIoq" text="رائع. أترى، أنا ورجالي لسنا قساة، لكننا جشعون قليلا، لا ينكر ذلك، فكن كريما." />
+    <string id="UckVajhO" text="الشهرة المكتسبة: + {RENOWN}" />
+    <string id="UCo8oT1Q" text="خطة الحرب" />
+    <string id="uFuDwaYp" text="{HOUR} {?PLURAL_HOURS}ساعات{?}ساعة{\?}" />
+    <string id="ug4LiPbb" text="الأسلحة بعيدة المدى 4" />
+    <string id="uGahvbVP" text="الدفاع عن أسلحة الحصار{?IS_GENERAL_SIDE}{?} في الجانب {SIDE_STRING}{\?}" />
+    <string id="UgMbCUMO" text="أبي {REFERING_HERO.LINK}" />
+    <string id="ugX2RRDY" text="أسرت واحتجزت طلبا للفدية" />
+    <string id="uhcIXeba" text="أنت تتخلص من أغراض. أأنت متأكد؟" />
+    <string id="uinDitbl" text="يجب أن نخترق الأسوار." />
+    <string id="UIqPXN62" text="اضرب الأعداء بالأسلحة المقذوفة." />
+    <string id="uixuohBp" text="مشاريع المستوطنة" />
+    <string id="UJ01br0b" text="لا يملك هذا البطل مهارة {SKILL} المطلوبة لإنجاز هذا الطلب." />
+    <string id="um1Z5swc" text="السيدة {REFERING_HERO.LINK}" />
+    <string id="uN5gwV05" text="متوفى" />
+    <string id="uOqdr7FM" text="تهانينا! لقد انتصرت على خصمك!" />
+    <string id="UOr4UP47" text="شديد الحذر" />
+    <string id="UP6yVQ7b" text="مناصر ل" />
+    <string id="uPZH31zw" text="عم" />
+    <string id="uQbT8RwL" text="معركة بحرية{newline}{newline}• تحصل السفن الخفيفة على أفضلية كبيرة.{newline}• تعاني السفن الثقيلة من عقوبة كبيرة.{newline}" />
+    <string id="UQc6zg1Q" text="الأزقة المملوكة" />
+    <string id="ur8kO8iM" text="نصائح" />
+    <string id="UtQhRvS8" text="الزوج" />
+    <string id="Uu0wzNj3" text="الرتبة: {TIER} " />
+    <string id="uUlO8l6M" text="سمعت أنك تشاجرت مع بعض من يعملون لدى {COMMON_AREA_OWNER}. حسنا، هذا ليس من شأني." />
+    <string id="uuwm0Kga" text="باب" />
+    <string id="uuyso3mg" text="الدخل من الفرق" />
+    <string id="uvIL0tP9" text="مدى الرؤية" />
+    <string id="uwPByaQg" text="بدء الهجوم" />
+    <string id="UX7reJ3K" text="علينا أن نسارع إلى الدفاع عن آلات الحصار قبل أن يدمرها العدو." />
+    <string id="UxAl9iyi" text="شخصي" />
+    <string id="UxD6lPXa" text="كسبت {INFLUENCE} من النفوذ، فصار نفوذك {NEW_INFLUENCE}." />
+    <string id="UxyIkWah" text="لا يستطيع المرتزقة ضم المستوطنات." />
+    <string id="uYFd4meY" text="صاحب المهمة" />
+    <string id="V03gbccF" text="أصبت جنديا حليفا!" />
+    <string id="V0Kw3O7c" text="تعليمي" />
+    <string id="V0OMMQ1F" text="أداء مهيب يا {PLAYER.LINK}. ضربة هنا وكسر هناك! أسقطت {OPPONENT_COUNT} منهم، وقد أحبك الجمهور. ونلت جائزة قدرها {PRIZE}{GOLD_ICON}." />
+    <string id="V1FKcYyi" text="{SETTLEMENT_NAME} (منهوبة)" />
+    <string id="v3cY44N1" text="لا يمكنك ضم مستوطنة تابعة للعشيرة الحاكمة." />
+    <string id="v3MZGujs" text="أسر {CAPTOR_FACTION} {PRISONER_LORD.LINK}." />
+    <string id="v5bJd6mZ" text="+{BONUS_AMOUNT} زيادة في تغير الازدهار" />
+    <string id="v5bYO6LW" text="الاستهلاك" />
+    <string id="V7ESaOJU" text="اختر رايتك" />
+    <string id="Vap6ahft" text="رجال! {BEHAVIOUR_NAME_BEGIN}!" />
+    <string id="Vc9Mx6Jb" text="مهمة" />
+    <string id="vdK5SaJN" text="همم. يا للأسف." />
+    <string id="vdKLq8T5" text="الأسوار{newline}مستوى {LEVEL}" />
+    <string id="veiFupWz" text="{?RULER.GENDER}البارونة{?}البارون{\?} {RULER.NAME}" />
+    <string id="VeJii4gg" text="فشلت المهمة بالخيانة: {QUEST_TITLE}" />
+    <string id="VeqwXwYc" text="الأعداء يفرون. لقد ربحت المعركة." />
+    <string id="vgXYtMrj" text="الناجون" />
+    <string id="VHjIJGja" text="يجب أن تكون في مملكة" />
+    <string id="vhq22OyK" text="الازدهار" />
+    <string id="Vi6ojGrk" text="{FACTION_1_NAME} ضد {FACTION_2_NAME}" />
+    <string id="vIpFgbU6" text="درع خفيف" />
+    <string id="VJNJsdif" text="انضم {COMPANION.NAME} إلى فرقتك." />
+    <string id="vK3PVdsN" text="فر {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK} من الأسر." />
+    <string id="VKzM33n0" text="اضغط مطولا [{KEY_NAME}] لتطوير الكل" />
+    <string id="vLU6nNwp" text="راهنت بمبلغ {BET_AMOUNT} على {FIGHTER_NAME} و{?FIGHTER_GENDER}فازت{?}فاز{\?} في النزال. إليك مكافأتك {REWARD_AMOUNT}{GOLD_ICON}." />
+    <string id="vn7A8aXV" text="أنت خارج {SETTLEMENT_NAME}. رايتك ترفرف فوق بوابة القلعة." />
+    <string id="vnmy8Bjl" text="إجمالي النفقات " />
+    <string id="vo867CHX" text="المهام المنجزة في العام الماضي" />
+    <string id="VOYhAyJh" text="اضغط «{MODIFIER_KEY}» + «{CLICK_KEY}» للتتبع." />
+    <string id="VoZBLWay" text="{RULER.NAME} {?RULER.GENDER}خاتون{?}خان{\?}" />
+    <string id="VpCa9ATa" text="حسنا. أنت في عداد الموتى." />
+    <string id="VpKIzJxz" text="مرحى أيها المسافر. لقد رست سفننا للتو في هذه الأرض، ونحن نرجو حظا طيبا في الغزو والنهب، وها أنت ذا كالغيث بعد طول جفاف!" />
+    <string id="vpx7Pa7v" text="عرض" />
+    <string id="VPYazFVH" text="سرعة الطعن: " />
+    <string id="VqpmXU1m" text="ارم الأعداء بالقوس والنشاب." />
+    <string id="VrTGIQyy" text="زيادة +{BONUS_AMOUNT_PERCENT}% في خبرة الميليشيا" />
+    <string id="vSr60kDj" text="في {DAY_OF_YEAR} من عام {YEAR}، رزقت {MOTHER_NAME} بمولود." />
+    <string id="VSZGbSEO" text="لا أغراض مطابقة." />
+    <string id="vT4MPxNt" text="افتدي {PRISONER_LORD.LINK} من أسر {CAPTURER_FACTION}." />
+    <string id="Vvo92lyj" text="إمبراطوري جنوبي" />
+    <string id="vvUayAoO" text="قتل {HERO.NAME} غيلة." />
+    <string id="vvXTnr8i" text="طرد من العشيرة" />
+    <string id="vw1bbcww" text="مناوشة خلف {AI_SIDE} {CLASS} الحليف" />
+    <string id="Vw7BUXvw" text="سخي" />
+    <string id="VWahbQGh" text="صديقي {REFERING_HERO.LINK}" />
+    <string id="VWQbVKT4" text="حل الفرقة" />
+    <string id="vXY5wPgP" text="{?BONUS_AMOUNT_PERCENT &gt; 0}زيادة{?}خفض{\?} استهلاك الطعام بنسبة {BONUS_AMOUNT_PERCENT}%" />
+    <string id="vXzJJtYq" text="خطتنا أن نبلغ مدى الرمي ونمطرهم بالسهام." />
+    <string id="VyJMWO8a" text="أزيل {GOLD_AMOUNT}{GOLD_ICON}." />
+    <string id="VyPwh1CT" text="ضم البطل إلى الفرقة" />
+    <string id="vZRYAvYH" text="الفلانديون" />
+    <string id="vZVJNTOD" text="خبرة التبرع" />
+    <string id="vZzDCjDr" text="لا أحد في هذه المدينة راغب في التجنيد حاليا." />
+    <string id="W1seGc3t" text="الخرطوشة" />
+    <string id="w3v2S03V" text='علاقتك مع {HERO_NAME} &lt;a style="IncreaseStyle" &gt;&lt;b&gt;سترتفع&lt;/b&gt;&lt;/a&gt;' />
+    <string id="W5gPypVY" text="استخدم الحدادة لصنع الأسلحة وتكرير المواد وصهر الأسلحة القديمة." />
+    <string id="w758X31N" text="غرض" />
+    <string id="w7Q64T2H" text="مات {PRISONER_LORD.LINK} وهو أسير لدى {CAPTURER_FACTION}." />
+    <string id="w9beDbTI" text="تبديل وضع الكاميرا" />
+    <string id="w9C43LhX" text="أتريد البت في قرار {DECISION_NAME}؟" />
+    <string id="WaQ93uXZ" text="في {DAY_OF_YEAR}، {YEAR}، ماتت {NAME} أثناء الولادة." />
+    <string id="WDduTwIB" text="زيادة +{BONUS_AMOUNT} في التجنيد التلقائي" />
+    <string id="wdKJWkNQ" text="فرق الدوريات" />
+    <string id="wdsJRYRn" text="وصلت في الوقت المناسب تماما يا {PLAYER.LINK}. لن أنسى عونك." />
+    <string id="Wey28apL" text="يُثبَّت" />
+    <string id="wFzAKWMX" text="دعوة {CALLED_KINGDOM} إلى إعلان الحرب على {KINGDOM_TO_CALL_TO_WAR_AGAINST}" />
+    <string id="WharCvcX" text="علينا الدفاع عن الأسوار وألا ندع العدو يدخل." />
+    <string id="WHED64rw" text="سيتوفر جندي جديد هنا بعد حين." />
+    <string id="WHtINdhX" text="الثالث والعشرون" />
+    <string id="WhuufgY5" text="العلاقات مع الأعيان" />
+    <string id="wib91252" text="الحرفة: {PROFESSION}" />
+    <string id="wifebrotherinlaw" text="شقيق الزوج" />
+    <string id="wifefatherinlaw" text="والد الزوج" />
+    <string id="wifemotherinlaw" text="والدة الزوج" />
+    <string id="wifesisterinlaw" text="شقيقة الزوج" />
+    <string id="wjb4tZDX" text="مستوى: {LEVEL}" />
+    <string id="WJGCGka2" text="أسر {CAPTURER_LORD.LINK} من {CAPTURER_FACTION_LINK} {PRISONER_LORD.LINK} من {PRISONER_FACTION_LINK}." />
+    <string id="wjuieMsE" text="نال خصمك نقطة واحدة على الإصابة!" />
+    <string id="wKbafI9r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ترمي من برج الحصار." />
+    <string id="WlV9cE5E" text="لا يستطيع المرتزقة اقتراح سياسات حربية." />
+    <string id="wNHfL0x0" text="في {DAY_OF_YEAR}، {YEAR}، سقط {NAME} في المعركة." />
+    <string id="wNjhpOOM" text="تنفيذ المبادلة" />
+    <string id="WPH5Ptyq" text="رماة البحرية" />
+    <string id="wshehbFu" text="لا يستطيع المرتزقة حل الجيوش." />
+    <string id="WsOoZCRR" text="زيادة +{BONUS_AMOUNT_PERCENT}% في إنتاج الورش" />
+    <string id="WSoZkkqD" text="حارس السجن" />
+    <string id="wtDdqXGW" text="حسنا، يسرني أنك تحترم امتيازاتنا العريقة المقدسة." />
+    <string id="WTR5Lr8W" text="يفوز المدافعون إن استطاعوا نقل ملكهم إلى أي حافة من حواف الرقعة.{newline}ويفوز المهاجمون إن أسروا الملك، أو منعوا المدافعين جميعا من الحركة." />
+    <string id="wTT3Fyzl" text="سيدي" />
+    <string id="WusvipsF" text="المال غير كاف!" />
+    <string id="WVAUoXMY" text="{CURRENT_XP} / {LEVEL_MAX_XP} خ" />
+    <string id="WvyWpbE8" text="كلفة امتثال الأسرى للتجنيد" />
+    <string id="wXQUXa1P" text="لا يمكنك منح هذه المهارة مزيدا من نقاط التركيز" />
+    <string id="WYfjyuHj" text="حسنا إذن... كانت رحلة بحرية طويلة، فلتغرف من كيسك بسخاء." />
+    <string id="wZnsFoQ6" text="لا أظننا تعارفنا كما ينبغي يا صديقي. لقد أنقذت حياتي هناك للتو، وما زلت لا أعرف اسمك..." />
+    <string id="wZovddJ9" text="فر {PRISONER.NAME} من فرقتك." />
+    <string id="WZTRH6W9" text="المكلفون" />
+    <string id="X1tny9v2" text="الغارات الناجحة" />
+    <string id="x2mSJAVa" text="يفوز اللاعب إن لم يبق لخصمه سوى بيدق واحد أو لم يبق له شيء.{newline}{newline}وثمة طريقة أخرى للفوز، وهي إقامة حاجز تقع كل بيادق الخصم في جانب واحد منه. وحين يقام الحاجز، يفوز اللاعب الذي تبقى له أكثر البيادق." />
+    <string id="X4qO3jBf" text="{?RULER.GENDER}البانمورماير{?}المورماير{\?} {RULER.NAME}" />
+    <string id="XaCbpDUv" text="علينا حراسة هذه المنطقة مدة." />
+    <string id="XaFXqGhz" text="رصاص" />
+    <string id="xaHELVnx" text="برج الحصار (المستوى 1)" />
+    <string id="xavuhZtN" text="إن مضيت في هذا، فسيصبح {LEADER.NAME} القائد الجديد لهذه الفرقة.{?DOES_LEADER_NEED_GOLD}{newline}{newline}وسيكلفك ذلك أيضا {PARTY_COST}{GOLD_ICON}.{newline}{newline}{?} {\?}أمتأكد أنت؟" />
+    <string id="xbh6Bmhf" text="التأييد الحالي في المملكة" />
+    <string id="XBIPqxA2" text="فارغ" />
+    <string id="XbKMacMQ" text="نفقات المناصرين" />
+    <string id="XbMVn2JV" text="دابة حمل" />
+    <string id="xD3ICb06" text="معركة في الثلوج{newline}{newline}• ينال الفرسان أفضلية كبيرة.{newline}• ينال رماة الخيل أفضلية كبيرة." />
+    <string id="xD9xlbXt" text="أمير" />
+    <string id="Xedhfj07" text="سيستغرق وصول {HERO_NAME} إلى فرقتك {TRAVEL_DURATION}. أتريد المتابعة؟" />
+    <string id="xEWwbGVK" text="الدقة: " />
+    <string id="xf4gqDml" text="لا يمكن حشد جيش أثناء الحصار" />
+    <string id="XgioIHv6" text="البت في القرار القائم" />
+    <string id="xgwjHi1p" text="التبرؤ" />
+    <string id="xHc1xhG8" text="اقضوا على العدو داخل القلعة." />
+    <string id="XJ6EG3Pa" text="مكافأة +{BONUS_AMOUNT} على حد احتياطي الطعام" />
+    <string id="xKa6TwEX" text="مقيم في {SETTLEMENT_NAME}" />
+    <string id="xmkE6jbm" text="يرفع الحد الأقصى للسفن المتاحة إلى {BONUS_AMOUNT}" />
+    <string id="XNNvdkul" text="يتولى الحكم في {SETTLEMENT_NAME}" />
+    <string id="XnsAbUE3" text="صرف" />
+    <string id="xo2zvOir" text="لا يستطيع خصمك القيام بأي حركة. تخطي الدور." />
+    <string id="xq62HAIO" text="حماية جناح{?IS_GENERAL_SIDE}{?} {SIDE_STRING}{\?} ل{AI_SIDE} {CLASS} الحليف" />
+    <string id="xqeFT0cU" text="لمدة {DAY} {?DAY_IS_PLURAL}أيام{?}يوم{\?}" />
+    <string id="xqN16a4k" text="لعبة لوحية" />
+    <string id="xqOqriWF" text="الحفيدة" />
+    <string id="XqV3x4i3" text="عند اختياره، سينقل هذا الخيار محاولة الإقناع إلى المرحلة التالية." />
+    <string id="xsIU28Za" text="رائع! لا مزيد من النوم على الصخر القاسي البارد، ولا مزيد من العشاء على سناجب عجفاء." />
+    <string id="xSKFr3Rs" text="انتظار" />
+    <string id="xT8955dO" text="الزي المدني" />
+    <string id="XTubeiTb" text="الدرع 3" />
+    <string id="Xv6knZP8" text="-{PRISONERS_AMOUNT} {?ISPLURAL}من الأسرى{?}أسير{\?}" />
+    <string id="xv8T0Il8" text="يحدد اللاعب البادئ وعدد الخانات التي يمكنك قطعها في كل دور برمي أربعة أعواد ذات لونين." />
+    <string id="xwWUDia6" text="الرهان" />
+    <string id="xWydBJyS" text="ثار المتمردون في {SETTLEMENT} على سيدهم {RULER}." />
+    <string id="Xx9EbSwG" text="حذاء" />
+    <string id="XxLCJb0W" text="صادق" />
+    <string id="xycMiCIq" text="لم أجد أي صفقات مربحة مؤخرا." />
+    <string id="XzggyCPW" text="هذا البطل مشغول." />
+    <string id="xZxbFuDI" text="ستشبع بنات آوى الليلة إذن." />
+    <string id="y0MmmV8C" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تشكل حلقة دفاعية حول الرماة." />
+    <string id="y1uH6Og1" text="عتاد الخيل 4" />
+    <string id="Y20AQIvo" text="وقع {PRISONER.NAME} في أسر {CAPTOR_NAME}!" />
+    <string id="y3cP8Etv" text="ألغيت المهمة: {QUEST_TITLE}" />
+    <string id="y3OKIfj0" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} ترمي من وراء ستار المشاة." />
+    <string id="Y4fht2kI" text="الشخصيات البارزة" />
+    <string id="y4MiEr0H" text="أنواع الجنود" />
+    <string id="Y5byltUT" text="سلطان" />
+    <string id="y8Catvvn" text="أسلحة الرمي 3" />
+    <string id="y8tOrlnJ" text="الحادي عشر" />
+    <string id="yaxwYglT" text="موفد" />
+    <string id="YbabzW3H" text="أمضيت في السجن في {SETTLEMENT_NAME} {NUMBER_OF_DAYS} {?PLURAL}أيام{?}يوم{\?}." />
+    <string id="YbB2IpTR" text="انخفضت علاقتك مع {HERO.NAME} بمقدار {MAGNITUDE} إلى {VALUE}." />
+    <string id="yBnwGiuB" text="لورد" />
+    <string id="Yc4xzip6" text="أتريد إعدام {NAME}؟" />
+    <string id="YCYwPPlJ" text="تعطيل كل الدروس" />
+    <string id="YeaFZzXS" text="في {DAY_OF_YEAR}، {YEAR}، أعلن {LEADER_NAME} قيام مملكة جديدة: {KINGDOM_NAME}." />
+    <string id="yeEaBV29" text="سنأخذه. يمكنك أن تعيش. والآن انصرف قبل أن أغير رأيي." />
+    <string id="yenZGMzi" text="تقديم سريع" />
+    <string id="YevUiidU" text="انخفضت علاقتك مع {CLAN_LEADER} بمقدار {MAGNITUDE} إلى {VALUE}." />
+    <string id="Yf6bHCeW" text="{SETTLEMENT_NAME} (مكوس)" />
+    <string id="yFl9N7wz" text="أخذ" />
+    <string id="yfNAkFgF" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تشكل خط مناوشة." />
+    <string id="YgcirtUD" text="معركة في السهول{newline}{newline}• ينال الفرسان أفضلية كبيرة.{newline}• ينال رماة الخيل أفضلية كبيرة." />
+    <string id="ygY1oKQD" text="نحن في خدمتك يا {?PLAYER.GENDER}سيدتي{?}سيدي{\?}. دلنا على من يستحق الأذى، وسنتولى الباقي." />
+    <string id="YhLweMrP" text="الدروع" />
+    <string id="YifFZaG7" text="مالك الفرقة" />
+    <string id="Yj0cQVLH" text="هجوم!" />
+    <string id="yjXoftYs" text="شوهد آخر مرة {?IS_IN_SETTLEMENT}في{?}قرب{\?} {SETTLEMENT}." />
+    <string id="YkagFP1z" text="أمي {REFERING_HERO.LINK}" />
+    <string id="ykZLXKH3" text="الشهرة: {RENOWN}" />
+    <string id="ylQJwqKH" text="إنك تترك خلفك غنائم مجانية كسبتها بشق الأنفس! أمتأكد أنت؟" />
+    <string id="ymBKDAuj" text="إظهار الأحداث الأخيرة في هذه الحرب" />
+    <string id="YMIFqVOk" text="أمتأكد أنك تريد الاستسلام؟ ستخسر جميع جنودك!" />
+    <string id="YNND0kc9" text="رماح معقوفة دفاعية" />
+    <string id="yNyQ3RFa" text="ماتت {HERO.NAME} أثناء الولادة." />
+    <string id="yOJAiSf4" text="بلا تشكيل" />
+    <string id="YOSEIvyf" text="المناورة: " />
+    <string id="yQiDdDPY" text="خيل خفيفة" />
+    <string id="yRQDL2ab" text="الحامية:" />
+    <string id="yRTV90eN" text="عليك أن تختار نتيجة." />
+    <string id="yrvH6Oa1" text="انتظر في موقع البداية!" />
+    <string id="ySlVPZyF" text="حين تحاول إكراه الأعيان على تسليمك مجندين، يجتمع بعض الأهالي لمقاومتك. وقتالهم سيجر عليك حربا مع {KINGDOM}." />
+    <string id="YSM0lxns" text="كلفة" />
+    <string id="ySmxkiKH" text="هيا بنا!" />
+    <string id="ytlsMCCn" text="فر {DESERTER_COUNT} {?PLURAL}من الجنود{?}جندي{\?} من {PARTY}." />
+    <string id="ytYPOCZ8" text="اكتمل {NUMBER}%" />
+    <string id="yU35xy1f" text="لا يمكنك تشكيل جيش وفرقتك في البحر." />
+    <string id="YukbQgHJ" text="سرعة المقذوف: " />
+    <string id="yUo269Us" text="شكرا لعونك أيها الغريب. لم نتعارف كما ينبغي بعد، أليس كذلك؟ ما اسمك؟" />
+    <string id="yVLv2Q23" text="متابعة" />
+    <string id="YvwQL9aa" text="الوزن: " />
+    <string id="yWD4Nwy2" text="ينبغي أن نعين حلفاءنا." />
+    <string id="YxEcX6pS" text="في {DAY_OF_YEAR}، {YEAR}، عثرت على القطعة الثانية من راية التنين لكالراديوس." />
+    <string id="YxKHEUEX" text="انتهت البطولة. فاز {TOURNAMENT_FINAL_PARTICIPANT_A} بعد أن هزم {TOURNAMENT_FINAL_PARTICIPANT_B} في الجولة النهائية. وقد أقصيت في الجولة {TOURNAMENT_ELIMINATED_ROUND}." />
+    <string id="yXWbcyyV" text="القفل يبقي {TRANSFERABLE} في فرقتك حين تستخدم نقل جميع الجنود" />
+    <string id="YYdPfXEP" text="التابلوت لعبة بين مهاجمين (الأسود) ومدافعين (الأبيض).{newline}يفوق المهاجمون المدافعين عددا، لكن المدافعين لا يحتاجون إلى الأسر ليفوزوا؛ فغايتهم الأولى تأمين ملكهم (البيدق الأوسط).{newline}ويتبع الملك قواعد الحركة والأسر نفسها التي تتبعها سائر البيادق." />
+    <string id="YYvzM5Dh" text="تجاهل الكل" />
+    <string id="yzIOcJoK" text="يفوز اللاعب إن حوصر خصمه ولم يعد قادرا على القيام بأي حركة." />
+    <string id="z0c2pDhZ" text="في سلام" />
+    <string id="z3AvJZMt" text="يمكن شراؤه في {SETTLEMENT_NAME} مقابل: {BUY_PRICE}" />
+    <string id="Z3yCe1HS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و{?}{\?}{TROOP_NAMES_END} تعيد التجمع." />
+    <string id="Z5kGFH7k" text="قطعة" />
+    <string id="Z5RlxyPJ" text="أنت أسير لدى {PARTY_NAME} منذ {NUMBER_OF_DAYS} {?PLURAL}أيام{?}يوم{\?}." />
+    <string id="Z6sDPstD" text="مزارع القرى" />
+    <string id="z716wRaB" text="لا يمكنك حل فرقة ميليشيا" />
+    <string id="z7vSaa7L" text="الإنتاج في القرية" />
+    <string id="Z8LeI4ho" text="الحرس" />
+    <string id="ZaoZKcx9" text="أهل المدينة" />
+    <string id="ZaseErqk" text="لا يمكن الانسحاب، فالأعداء قريبون!" />
+    <string id="zBC5cQic" text="التأييد للإلغاء" />
+    <string id="ZdeswYbM" text="لا يملك التاجر ما يكفي من المال! أمتأكد أنت؟" />
+    <string id="ZdqbU2gw" text="قبول" />
+    <string id="zE6OFPRu" text="ضريبة المستوطنة" />
+    <string id="zEbvDH7V" text="لا يمكنك تأييد عشيرتك." />
+    <string id="zeGAw2IE" text="قتله" />
+    <string id="ZEzxHLaH" text="لا يمكن تجنيد الأبطال الأسرى" />
+    <string id="zg0q1aqD" text="لا يمكنك حل فرقة حامية" />
+    <string id="Zg5Zmgui" text="نحن عائدون من السوق في {TOWN} إلى قريتنا." />
+    <string id="ZhiB1EOM" text="أسير في {SETTLEMENT_NAME}" />
+    <string id="zkJPFtYn" text="أنجزت المهمة: {QUEST_TITLE}" />
+    <string id="ZlJIpfWg" text="مكافأة السرعة: {SPEED_BONUS}%." />
+    <string id="ZMdOAbTd" text="جيش المهاجم" />
+    <string id="zNekjGmR" text="تجنيد الأسير" />
+    <string id="zNEvBr6R" text="دورك" />
+    <string id="zNHtgL0S" text="ستكون البطولة مسابقة في الرماية." />
+    <string id="ZnsseELq" text="يجب أن يتراوح اسم الفصيل بين {MIN} و{MAX} حرفا." />
+    <string id="znxbib0f" text="إحصاءات هذا الاستخدام" />
+    <string id="zo5hQfll" text="تفوز الذئاب إن أزالت 5 خراف من الرقعة.{newline}{newline}وتفوز الخراف إن حاصرت الذئاب فلم تعد قادرة على أي حركة." />
+    <string id="zpaLDTI4" text="ادفع، ولك أن تمر." />
+    <string id="ZPaw3WuO" text="الفلانديون أحفاد مغامرين قدموا من الغرب وعاشوا في كنف الإمبراطورية قرونا قبل أن يقيموا مملكة مستقلة. ومع أفول السلطة الإمبراطورية، تحولوا إلى مجتمع إقطاعي محكم التنظيم، تقوده طبقة من النبلاء المحاربين الذين يؤثرون القتال على ظهور الخيل بالرماح والقنا الطوال." />
+    <string id="zqihwKAs" text="&lt;b&gt;المقذاف&lt;/b&gt;{NEWLINE}يطلق سهاما ذات أثر فتاك، وهو فعال ضد الجنود." />
+    <string id="ZqWOb1jM" text="أنت خارج مدينة {SETTLEMENT_NAME}. لا يمكنك الدخول لأنك مطلوب لدى {FACTION_TERM}." />
+    <string id="ZR2bAa1p" text="فرسان خفاف" />
+    <string id="zruLFJDG" text="للدفاع عن المستوطنات وزن أكبر في القرارات، وستلاحق الفرقة الأعداء مسافة أقصر." />
+    <string id="ztP8UKb8" text="اختيار المشاة" />
+    <string id="zTxMEKaY" text="لا يمكن فتح قائمة الأسطول الآن!" />
+    <string id="ZuLa12aT" text="هكذا تكون الروح... نحن عصابة من الأوغاد لا تريد حقا أن تعبث معها." />
+    <string id="Zuq5mO5e" text="التحدث إلى قائد الفرقة" />
+    <string id="ZuRzP6kF" text="لا يمكنك حشد جيش وأنت في معركة" />
+    <string id="ZvoyX6DX" text="باتاني" />
+    <string id="zw5IEUuD" text="{TITLE}: حدث السجل." />
+    <string id="Zw60OTJe" text="الناس راضون في الغالب، وإن كنت تسمع بعض الشكوى من غلاء الأسعار، وتفاوت توزيع الثروة، والنازحين القادمين من الأرياف." />
+    <string id="ZwyPnboN" text="مكافأة +{BONUS_AMOUNT} على ولاء المستوطنة" />
+    <string id="zX4C3332" text="ستقتل إذن. تأهب." />
+    <string id="zxckitKe" text="خرجت من الحصن لمهاجمة {PARTY}." />
+    <string id="ZxcnmaXi" text="وصلت إلى {SETTLEMENT} للإغارة عليها، فلم تلق أي مقاومة. الإغارة على هذه القرية ستجر عليك حربا مع {KINGDOM}." />
+    <string id="ZXXNrvvg" text="يفوز اللاعب إن لم يبق لخصمه أي بيدق متاح في يده أو على الرقعة." />
+    <string id="zzUk6ZaA" text="مغادرة" />
+  </strings>
+</base>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="HB9emF7u" text="فشل الدخول لانتهاء المهلة" />
+    <string id="ph6rtI5J" text="أخفقت تهيئة منصة إكس بوكس: {FAILREASON}" />
+    <string id="Qb30URMY" text="فشل الدخول: {FAILREASON}" />
+    <string id="yWJcwCHf" text="تعذر جلب معرف عنوان إكس بوكس" />
+  </strings>
+</base>

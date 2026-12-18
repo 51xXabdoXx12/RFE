@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0RRNliSj" text="قيظ الأسراي" />
+    <string id="2vhjwPaN" text="الريف" />
+    <string id="4MiTBGqa" text="يوم النوردي" />
+    <string id="7kFFXSuD" text="غيوم داكنة" />
+    <string id="7UbviYSn" text="ستورجيا ناعم" />
+    <string id="8fjSQ7HR" text="غيوم خفيفة" />
+    <string id="9cu05mOt" text="أسراي ناعم" />
+    <string id="9fBE1860" text="سينمائي دافئ" />
+    <string id="aANW0vf6" text="باتانيا القاسية" />
+    <string id="aJMfnIEx" text="دافئ ناعم" />
+    <string id="an3FWmCf" text="ريح باردة" />
+    <string id="avaaYc8p" text="باتانيا الناعمة" />
+    <string id="cyfUXaO9" text="أسراي قاس" />
+    <string id="DHbyketz" text="ستورجيا قاس" />
+    <string id="dI09DMKh" text="قلب راغايا" />
+    <string id="dQBd8xBj" text="محجوب بالظلال" />
+    <string id="etcyLg5M" text="مباهج الزبدة" />
+    <string id="FyYbkPtB" text="إمبراطورية قاس" />
+    <string id="gxuy0cF0" text="سفح" />
+    <string id="hrUJeG44" text="نسيج" />
+    <string id="IiSZhZpg" text="شمال" />
+    <string id="J37tYBua" text="فلانديا الناعمة" />
+    <string id="j5c3EDoH" text="إطار" />
+    <string id="jeEFhFbu" text="إمبراطورية ناعم" />
+    <string id="KEdtvTgH" text="باهت الألوان" />
+    <string id="KWKghJYb" text="هزلي" />
+    <string id="MWGyFNpt" text="تدرج رمادي" />
+    <string id="pBD0xAgK" text="مسودة" />
+    <string id="Qe0GG34b" text="افتراضي" />
+    <string id="qGUjoKD5" text="عتيق" />
+    <string id="SBoBuW8I" text="برد ستورجي" />
+    <string id="UKzBB1dc" text="الموت حرا" />
+    <string id="vnIZGwd8" text="فلانديا القاسية" />
+    <string id="vOpx5w0b" text="الطبقات" />
+    <string id="Xn2bpKRO" text="أشرطة سينمائية" />
+    <string id="xnzDTCPv" text="سيبيا" />
+    <string id="XSUgdvyo" text="زاه" />
+    <string id="ZFATTMmp" text="نورماندي" />
+    <string id="Zz8ea3dU" text="سينمائي حاد" />
+    <string id="ZzWwDCBS" text="خريف كالرادي" />
+  </strings>
+</base>

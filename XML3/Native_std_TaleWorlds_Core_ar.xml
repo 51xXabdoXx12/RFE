@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="2GE0in0u" text="يتطلب قوسا." />
+    <string id="2K0iVRkW" text="القدرة على تنظيم الجماعات وإدارة الإمداد. تعينك على تدبير ضيعة أو إدارة مدينة، وقد تزيد حجم الفرقة التي تقودها أو التي تتولى فيها أمانة المؤن." />
+    <string id="6Tw6BLXI" text="يتطلب ترسا." />
+    <string id="81YLbLok" text="خبرة بالجانب المظلم من الحياة البشرية. تعرف متى يطمع الحارس في رشوة، وتعرف كيف ترهب غيرك، ولك حس صادق بما يمكنك أن تفلت به وما لا يمكنك." />
+    <string id="97EmbcHQ" text="القدرة على الإلهام. تملأ الأفراد ثقة، وتوقد الحماسة والشجاعة في الجموع." />
+    <string id="Aj3zqQq4" text="غير متاح" />
+    <string id="B9Gp7pIf" text="لا يستعمل مع الأقواس." />
+    <string id="bJMUTZ00" text="لا يستعمل مع التروس." />
+    <string id="Bn7IsMpu" text="ذكاء" />
+    <string id="bVD9j0wI" text="اللياقة البدنية والسرعة والتوازن." />
+    <string id="controlskill" text="التحكم" />
+    <string id="d2ApwXJr" text="جلد" />
+    <string id="EGeY1gfs" text="الجاذبية" />
+    <string id="EhK4Q6S4" text="لا يستعمل مع الأسلحة ذات اليدين." />
+    <string id="engineeringskill" text="الهندسة" />
+    <string id="eoLbkhsY" text="إتقان القتال بالأسلحة ذات اليدين متوسطة الطول كالفؤوس والسيوف الكبيرة." />
+    <string id="F59nAr9s" text="لا يستعمل دون سلاح." />
+    <string id="FLf5J3su" text="الألفة بالأقواس واللياقة البدنية اللازمة للرمي بها بإتقان." />
+    <string id="FQOFDrAu" text="حكمك على أداء الجنود عند الالتحام. يتيح لك أن تتنبأ جيدا متى ينجح تكتيك غير مألوف ومتى يخيب." />
+    <string id="GHQMM8Df" text="لا يستعمل وأنت راكب." />
+    <string id="H9Zamrao" text="القدرة على قيادة الحصان والحفاظ على توازنك حين يتحرك فجأة أو على غير توقع، إلى جانب معرفة عامة بالخيل ورعايتها وتربيتها." />
+    <string id="haV3nLYA" text="معرفة تشغيل الأقواس والنشاب وصيانتها." />
+    <string id="hbaMnpVR" text="معرفة صنع ما يصمد أمام القوى العاتية دون أن ينهار. تنفع في تشييد المباني وفي صنع الآلات التي تهدمها." />
+    <string id="HsLfmEmb" text="القيادة" />
+    <string id="HuXafdmR" text="دقة" />
+    <string id="igg5sEh3" text="معرفة إيقاف النزف، وجبر العظام المكسورة، ونزع الأسلحة المغروسة في اللحم، وتنظيف الجروح درءا للعدوى، ووضع اللبخات لتسكين الألم وتهدئة الالتهاب." />
+    <string id="iKmXX7i3" text="إتقان الرمح والرمح الفرساني والعصا وسائر الأسلحة الطويلة، بيد واحدة وبيدين." />
+    <string id="jJ9sLOLb" text="الحيوية تمثل القدرة على الحركة بسرعة وقوة. وهي مهمة للقتال القريب." />
+    <string id="JKH59XNp" text="الطب" />
+    <string id="JZM1mQvb" text="الدهاء" />
+    <string id="K8rCOQUZ" text="التحمل هو القدرة على أداء الأعمال البدنية الشاقة زمنا طويلا." />
+    <string id="kkzKtP78" text="لا يستعمل مع الأقواس والنشاب." />
+    <string id="kmBxaJZd" text="معرفة تفحص البرية بحثا عن أثر الحياة. تتبع الآثار، وتلمح الحركة بين الأحراش، وتكشف العدو عبر الوادي من بريق أسنة الرماح أو سحابة غبار." />
+    <string id="kvOavzcs" text="التحمل" />
+    <string id="LJ6Krlbr" text="استطلاع" />
+    <string id="lsJMCkZy" text="الألفة بأشيع البضائع في السوق وأسعارها، والقدرة على كشف البضاعة المعيبة أو معرفة إن بخست في الكمية" />
+    <string id="m8o51fc7" text="التكتيك" />
+    <string id="NwTpATW5" text="إتقان رمي المقذوفات بدقة وقوة." />
+    <string id="p9i3zRm9" text="الركوب" />
+    <string id="PHoxdReD" text="جاه" />
+    <string id="PkFT0D9a" text="ضرر اندفاع أقل" />
+    <string id="skZS2UlW" text="اللياقة" />
+    <string id="smithingskill" text="الحدادة" />
+    <string id="socialskill" text="اجتماعية" />
+    <string id="sOrJoxiC" text="الذكاء" />
+    <string id="stewardskill" text="الإشراف" />
+    <string id="sxGmF0tC" text="{BONUS_AMOUNT}% ضرر التحام لجنود تشكيلتك ضد الفرسان." />
+    <string id="t0Qzb7CY" text="ضرر التحام أكبر ضد الجنود الراكبين" />
+    <string id="TeUtEGV0" text="الذكاء يمثل الاستعداد للقراءة والتحصيل النظري." />
+    <string id="tH6Ooj0P" text="مكر" />
+    <string id="Uz1HHeKg" text="سلاح مصنوع عشوائي" />
+    <string id="V0ZMJ0PX" text="لصوصية" />
+    <string id="VajIVjkc" text="القدرة على أن تجعل المرء يحبك ويثق بك. تحسن تخمين دوافع الناس ونوع الحجج التي يستجيبون لها." />
+    <string id="Ve8xoa3i" text="قوة" />
+    <string id="vx0OCvaj" text="التحكم يمثل القدرة على استعمال القوة دون التفريط في الدقة. وهو ضروري لاستعمال الأسلحة البعيدة." />
+    <string id="wJbkXP98" text="لا يستعمل مع الأسلحة ذات اليد الواحدة." />
+    <string id="XMDTt96y" text="الاجتماعية هي القدرة على فهم دوافع الناس واستمالتهم." />
+    <string id="xWbkjccP" text="معرفة طرق المعادن، وموافقة المقبض للنصل، وخرط القضبان، وخياطة الحراشف، وغيرها من المهارات النافعة في صنع الأسلحة والدروع" />
+    <string id="yEkSSqIm" text="إتقان القتال بالأسلحة ذات اليد الواحدة، بترس أو بدونه." />
+    <string id="YO5LUfiO" text="الدهاء هو القدرة على التنبؤ بما سيفعله الآخرون، والتغلب على خططهم بالحيلة." />
+    <string id="YWkdD7Ki" text="حيوية" />
+  </strings>
+</base>

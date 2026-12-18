@@ -1,0 +1,737 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="03YrcAtx" text="قبضة جلدية ملفوفة بيدين" />
+    <string id="0gteBOD7" text="رأس برديش" />
+    <string id="0kP9bf7n" text="مقبض منجل" />
+    <string id="0LJtoZtW" text="واقية سيف معقوف منقوشة" />
+    <string id="0Y0kaTwm" text="نصل سباثا بسيط" />
+    <string id="13lb5at6" text="مقبض ماهوجني بلفافة جلد" />
+    <string id="19a3jJ1s" text="نصل سيف معقوف كبير مضلع" />
+    <string id="1ajbJdao" text="قبيعة مستطيلة" />
+    <string id="1auabxxv" text="واقية مسطحة مدورة" />
+    <string id="1e9OaUWk" text="رأس صولجان شرقي خفيف" />
+    <string id="1Ia3Wxbf" text="نصل فالكس فولاذي" />
+    <string id="1nGcpiom" text="قبيعة مزخرفة مستديرة" />
+    <string id="1NLsucbu" text="رأس صولجان ثقيل بشفرات" />
+    <string id="1NSafswc" text="رأس فأس غالوغلاس" />
+    <string id="1pvLe1Mh" text="قبيعة إيلد بسيطة" />
+    <string id="1rGNXUaJ" text="رأس رمح قطع فولاذي فاخر رفيع" />
+    <string id="1T0XBYlc" text="مقبض فأس بيدين من البلوط المقسى" />
+    <string id="1yEQNTG1" text="رأس شستوبيور طويل" />
+    <string id="1zRo3td4" text="قبضة قرن مثبتة بالمسامير بيدين" />
+    <string id="22f2NR2N" text="عصا دردار معقدة طويلة" />
+    <string id="26KZ6S7F" text="قبيعة شرقية مزخرفة" />
+    <string id="27Oaoras" text="نصل خنجر ساكسوني طويل كليل" />
+    <string id="29OXRdZu" text="واقية ضيقة مستدقة" />
+    <string id="2FLWuksh" text="قبضة باتانية" />
+    <string id="2Fq1t169" text="قبضة شمالية مربوطة بيدين" />
+    <string id="2LrkLq5M" text="واقية خنجر شمالي طويل" />
+    <string id="2MNfdGZQ" text="قبضة سيف طويل من قرن مقوى مكسوة بجلد فاخر" />
+    <string id="2mo4gsuh" text="نصل موسى الحرب" />
+    <string id="2noNmMPc" text="واقية إمبراطورية عريضة فاخرة" />
+    <string id="2OWBegq6" text="واقية سيف حرب سميكة منقوشة" />
+    <string id="2XBuTBru" text="قبضة شمالية طويلة رملية" />
+    <string id="35tXR29a" text="قبضة شرقية بسيطة بيدين" />
+    <string id="37DVF96v" text="واقية خنجر هلالية بعقد" />
+    <string id="38vt2VVz" text="قبيعة عريضة" />
+    <string id="3aXHbrFV" text="مقبض خيزران طويل برأس معدني" />
+    <string id="3cIsT4ZK" text="واقية خنجر عريضة الذراعين" />
+    <string id="3ged5Ozt" text="رمح غلايف شرقي استثنائي" />
+    <string id="3Q3FFqu0" text="رأس صولجان ملكي خفيف" />
+    <string id="3tCye4Iw" text="قبيعة رمح طويل بسيطة" />
+    <string id="3uUaFQ9Y" text="واقية منقوشة على شكل مطرقة" />
+    <string id="3VCyUu2h" text="واقية خنجر شرقي رفيعة" />
+    <string id="3VoW9qZs" text="قبضة سيف تسلح مطوقة بالذهب" />
+    <string id="3wn1WbIx" text="نصل كاسكارا طويل مضلع" />
+    <string id="3wXjMEwI" text="قبضة سيف تسلح مقطعة مكسوة بالجلد" />
+    <string id="3Y7plSBX" text="نصل سيف عريض حديدي" />
+    <string id="3ZyRhmke" text="قبضة سيف معقوف قصير" />
+    <string id="45k6EEUu" text="رأس منجل حديدي" />
+    <string id="47UEgMpD" text="مقبض بلوط بطرف مدبب" />
+    <string id="4FnOKgB6" text="واقية خنجر إمبراطورية هلالية" />
+    <string id="4Ilo91CO" text="رأس فأس معركة غربية" />
+    <string id="4MZvoVyI" text="قبيعة رمح مستديرة الطرف مبرشمة" />
+    <string id="4OefdTD1" text="نصل غلاديوس قصير مضلع" />
+    <string id="4Olvmpen" text="قبضة جلد خشن على شكل ساعة رملية بيد واحدة" />
+    <string id="4t0EyE1B" text="قبضة جلدية منسوجة بيدين" />
+    <string id="4TvA6YaC" text="قبضة سيف تسلح رخامية" />
+    <string id="4VIUHmbP" text="مقبض صولجان فولاذي مزخرف" />
+    <string id="4XytssVk" text="واقية نصف قمر" />
+    <string id="4z3U5ubo" text="واقية سيف حرب ذهبية" />
+    <string id="57DBqJd1" text="مقبض صولجان سميك ملفوف بالجلد" />
+    <string id="5ALE9Joh" text="رأس منجل حرب" />
+    <string id="5GR6xb8a" text="قبضة أداة" />
+    <string id="5KvdG6ep" text="واقية فارسية ذهبية هلالية الشكل" />
+    <string id="5l0PBFAe" text="نصل فليسا حديدي كليل" />
+    <string id="5NeanDJM" text="قبيعة حلقية" />
+    <string id="5o5DaSHZ" text="نصل خنجر عريض" />
+    <string id="5V0QR20o" text="قبضة منتفخة من جلد خشن مرصع بيد واحدة" />
+    <string id="5Xoa1EFa" text="نصل سيف أحادي الحد منقوش" />
+    <string id="61A1VUw8" text="واقية برونزية بعقد" />
+    <string id="61hjmt0T" text="قبيعة مثلثة" />
+    <string id="62biJ5O5" text="قبضة جلد فاخر من المرتفعات بيد واحدة" />
+    <string id="6BMAGMRu" text="واقية مسطحة" />
+    <string id="6Da4uzZO" text="واقية فارسية عريضة منقوشة" />
+    <string id="6HybYLtu" text="قبضة شمالية مكسوة بجلد خشن بيد واحدة" />
+    <string id="6I4lZs47" text="قبيعة رأس رمح" />
+    <string id="6PD2rBbf" text="قبضة قرن مستدقة مكسوة بالجلد بيد واحدة" />
+    <string id="6uyVChLK" text="راية مستطيلة" />
+    <string id="6xkt7bxz" text="رأس صولجان ملكي ثقيل" />
+    <string id="6ZW9fOUJ" text="واقية كاسكارا ذهبية" />
+    <string id="71588OX7" text="عصا خيزران" />
+    <string id="7EZbFRaG" text="عصا صنوبر مقواة" />
+    <string id="7JjctWr3" text="واقية فارسية منقوشة على شكل مطرقة" />
+    <string id="7lRnhAgf" text="قبضة شمالية على شكل ساعة رملية بيدين" />
+    <string id="7ZWtiHKj" text="نصل سيف حرب طويل" />
+    <string id="85bQmjWX" text="نصل سكين" />
+    <string id="85jApGfe" text="واقية خنجر بعقد" />
+    <string id="87BmkiMO" text="مقبض صولجان معقد" />
+    <string id="89QyC7eD" text="واقية شمالية ضيقة" />
+    <string id="8gW1o7iH" text="قبيعة غربية مفصصة" />
+    <string id="8OaZSfaZ" text="قبضة سيف تسلح مشقوقة من جلد خشن" />
+    <string id="8olqutaL" text="قبضة شمالية مشقوقة بيدين" />
+    <string id="8S6ZYPFD" text="رأس بلطة فولاذية فاخرة مستديرة الحد" />
+    <string id="8T7gNbfM" text="رأس رمح عريض مثقوب على شكل ورقة" />
+    <string id="8x9klENe" text="تقوية عصا مقطعة مبرشمة" />
+    <string id="8yb60cDi" text="عصا رمح طويل من الماهوجني" />
+    <string id="8ZbL3exH" text="قبيعة مفصصة" />
+    <string id="9aYBy1RN" text="رأس رمح ورقي فولاذي" />
+    <string id="9HgtH0Nb" text="واقية رمح على شكل موجة" />
+    <string id="9HMxA4AU" text="مقبض صولجان حديد" />
+    <string id="9JMatUNQ" text="قبضة شمالية خشنة بيدين" />
+    <string id="9JxsngjD" text="واقية كاسكارا فضية منقوشة" />
+    <string id="9PgS5SzW" text="قبضة قرن مقواة بالحديد بيد واحدة" />
+    <string id="9phikaHT" text="واقية خنجر غربية هلالية" />
+    <string id="9qaanOpL" text="قبيعة شمالية بسيطة" />
+    <string id="9T2KA9sk" text="قبضة فولاذية مزخرفة مطوقة بالذهب" />
+    <string id="9Y1zUaE7" text="قبيعة إمبراطورية مستديرة" />
+    <string id="A06HEqvF" text="جناح رمح مربوط" />
+    <string id="a0erBuF1" text="رأس فأس معقوف" />
+    <string id="A1m12E8N" text="واقية خنجر طويلة الذراعين" />
+    <string id="a4qSDsmb" text="واقية سيف عظيم إمبراطوري ذهبية" />
+    <string id="a860bQ4f" text="قبيعة مسطحة" />
+    <string id="AA4WhCGw" text="واقية خنجر مسطحة" />
+    <string id="aaEv3sBU" text="قناة مزراق من البلوط" />
+    <string id="aalvbENh" text="قبيعة صحراوية" />
+    <string id="aaYy1btG" text="راية مشقوقة الطرف" />
+    <string id="abLXJ3L3" text="قبيعة على هيئة دبوس" />
+    <string id="aBnaaaHv" text="نصل خنجر ساكسوني طويل" />
+    <string id="Ac4kblsm" text="قبضة شمالية من الجلد الخام بيدين" />
+    <string id="aFxc3ZVL" text="واقية قرصية مقعرة" />
+    <string id="AGfMPOWB" text="مقبض صولجان فولاذي مضلع" />
+    <string id="aGtEhibt" text="قبيعة شمالية مستديرة" />
+    <string id="aj59KGOS" text="مقبض جلدي خشن لسلاح بيدين" />
+    <string id="ajVcY9v6" text="رأس فأس مطرقية صغيرة" />
+    <string id="AkfEFzkk" text="واقية جرسية" />
+    <string id="AKJzOQkF" text="نصل سيف شرقي أحادي الحد" />
+    <string id="aKpVHE2g" text="جناحا خطاف مزدوج مشربان" />
+    <string id="AlIRh9mz" text="نصل شمالي كليل مستدق" />
+    <string id="ALO9gw69" text="رأس فأس بيدين مربع الحد" />
+    <string id="AlRRkKut" text="رأس نجمة الصباح الثقيلة" />
+    <string id="alti0PsZ" text="نصل سيف حرب مدبب" />
+    <string id="AM6iuDAv" text="واقية خنجر معينية بعقد" />
+    <string id="AO2BfABx" text="قبيعة على شكل فطر" />
+    <string id="Ao7c1VrC" text="قبيعة شمالية مثلثة" />
+    <string id="AObgGzg9" text="قبضة قرن مسمرة أحادية" />
+    <string id="aPr8NPdo" text="رأس رمح طويل غربي من الحديد" />
+    <string id="aQa3tp6Q" text="قناة طويلة مزخرفة من الصنوبر" />
+    <string id="artqaNEi" text="واقية حديدية معقدة" />
+    <string id="aS56bF5s" text="سكين تقطيع قصيرة" />
+    <string id="ASGZJW85" text="قبضة سباثا حديدية مقطعة بيد واحدة" />
+    <string id="aTnuOUCC" text="نصل كاسكارا من فولاذ دمشقي" />
+    <string id="AtNVVwTF" text="عصا صنوبر قصيرة" />
+    <string id="aUJaQmN1" text="مقبض مرصع بالجواهر مقوى لسلاح بيدين" />
+    <string id="aVBGVt7N" text="مقبض قرني مستدق" />
+    <string id="avR3lEd9" text="ذراع دبوس طويل من الفولاذ" />
+    <string id="Aw7Veoaa" text="قبضة مضلعة من جلد خشن مطوقة بالحديد" />
+    <string id="aYnTt86Y" text="واقية خنجر برونزية مجنحة" />
+    <string id="az6t2tOm" text="واقية غربية مضلعة" />
+    <string id="azjW7lAg" text="واقية إلد منقوشة" />
+    <string id="aZp1ur9Q" text="قبيعة كأسية" />
+    <string id="b1KGhVwD" text="واقية شمالية مقعرة" />
+    <string id="b30mn7KF" text="نصل خنجر" />
+    <string id="b9bboB3v" text="رأس دبوس جنوبي للمشاة" />
+    <string id="baQ99nza" text="قناة دردار طويلة" />
+    <string id="bCCYhnbY" text="مقبض جلد أخضر" />
+    <string id="bCZ6V3uY" text="واقية خنجر برأس أفعى" />
+    <string id="bEbyObu7" text="مقبض ذهبي مرصع أحادي" />
+    <string id="Bej5R7tP" text="واقية خنجر تاجية" />
+    <string id="bEQETxjB" text="قبيعة مضلعة" />
+    <string id="bfE00BnK" text="ذراع دبوس بقبيعة حديدية" />
+    <string id="bfueDx6s" text="ذراع فأس كبيرة من البلوط شديد التقوية" />
+    <string id="bGaOu7rO" text="واقية خنجر شرقية مسطحة" />
+    <string id="bGfs8gNv" text="نصل سيف شمالي أحادي الحد" />
+    <string id="bjQ8J71a" text="رأس غليف طويل" />
+    <string id="BKHKQ15N" text="قبيعة فيروزية" />
+    <string id="bki9u9FW" text="نصل سيف تسليح منقوش بدائرة ذهبية" />
+    <string id="BL96pnde" text="قبضة ساطور من جلد خشن بيد واحدة" />
+    <string id="blaVlvm2" text="نصل سيف حرب قصير مزخرف" />
+    <string id="bM8kSewD" text="واقية شمالية مضلعة" />
+    <string id="booEob1z" text="قبيعة قرصية" />
+    <string id="bP6SBz4s" text="واقية إمبراطورية مكبوسة بالذهب" />
+    <string id="bPUXlfs8" text="مقبض إلد شرقي مزخرف" />
+    <string id="BQ3hMy9D" text="قبيعة رأس حصان" />
+    <string id="bQkJSHCt" text="مقبض برونزي لسلاح بيدين بلولب فضي" />
+    <string id="bQzz8mc3" text="ذراع فأس رمي بسيط من خشب الصنوبر" />
+    <string id="BtXFrrVj" text="واقية مقعرة سميكة" />
+    <string id="BXW4LeQT" text="نصل قصير عريض المجرى" />
+    <string id="bZbW2UEE" text="واقية خنجر شرقية عريضة" />
+    <string id="bzr1DEgS" text="واقية خنجر جنوبية نجمية" />
+    <string id="c1YI2Nxt" text="نصل سباثا حديدي" />
+    <string id="C2hTDlWq" text="نصل سيف معقوف ثقيل" />
+    <string id="c6aNuaDP" text="رأس رمح كليل مسنن" />
+    <string id="C89rbAz6" text="نصل سيف تسلح فارسي" />
+    <string id="cag70E1F" text="رأس بيرناك" />
+    <string id="cbHjFPEb" text="مقبض سيف هجين من جلد المرتفعات الفاخر" />
+    <string id="CdBAvJdP" text="رأس كونتوس" />
+    <string id="CE1IQiEU" text="قبضة سيف تسلح حلزونية من جلد فاخر" />
+    <string id="CeeJmlSq" text="رأس شيشبار ثقيل" />
+    <string id="cEU66ABf" text="نصل فأس قتال شمالية" />
+    <string id="cFTzptut" text="ذراع من الماهوجني" />
+    <string id="CiZRwdet" text="واقية شرقية مسطحة" />
+    <string id="cK6D7cyn" text="رأس فرانسيسكا كبير" />
+    <string id="CKKaarrY" text="قبضة مكسوة بالجلد ملفوفة بالسلك" />
+    <string id="CODGBskg" text="نصل سيف معقوف طويل" />
+    <string id="cuxuEx40" text="واقية بيضوية مشطوفة" />
+    <string id="CYVjEcPQ" text="راية فانيون طويلة" />
+    <string id="czhTpYo8" text="نصل سيف منحن حديدي" />
+    <string id="d2kOHsY7" text="مقبض سيف عريض مزخرف" />
+    <string id="d4aLa7tz" text="قبيعة علوية" />
+    <string id="d4bVwnK8" text="مقبض جلدي مجعد لسلاح بيدين" />
+    <string id="dafrn0mR" text="نصل سباثا من فولاذ دمشقي" />
+    <string id="dbmuyJcf" text="قبيعة جنوبية مشطوفة" />
+    <string id="dBVMNui8" text="مقبض قرني مقوى بالحديد لسلاح بيدين" />
+    <string id="dCco8dRt" text="واقية خنجر قرصية" />
+    <string id="Dd7fJ9aL" text="قبضة سيف طويل مشقوقة من جلد خشن" />
+    <string id="DEpwMMql" text="واقية خنجر جنوبية مثقبة" />
+    <string id="dgjXkbuA" text="قبيعة عين البومة" />
+    <string id="DiAHIRxm" text="واقية سيف معقوف منقوشة" />
+    <string id="DID87A6l" text="قبضة جلدية منسوجة" />
+    <string id="Dix4EYD8" text="رأس مدقة" />
+    <string id="DkhuNoTH" text="قبضة خشبية بيد واحدة" />
+    <string id="dlnciENS" text="واقية خشبية" />
+    <string id="DLvSnz8U" text="واقية جبلية محفورة" />
+    <string id="dnd2hafw" text="مقبض بسيط ملفوف لفا خشنا" />
+    <string id="dNk7UZVD" text="نصل سيف تسليح كليل ضيق مخدد" />
+    <string id="do4vZhh4" text="واقية رفيعة مستدقة" />
+    <string id="DPa0JB1U" text="قبضة مضلعة مرصعة بالبرونز بيدين" />
+    <string id="dpft1I1B" text="واقية غربية رفيعة" />
+    <string id="Dsf9JE8N" text="خطاف خشبي" />
+    <string id="dTkiV4i6" text="قبيعة قارب صيد" />
+    <string id="dtSrK9bs" text="نصل خنجر ساكسوني عريض" />
+    <string id="DVe5SkQA" text="جناحان مزدوجا الريشة" />
+    <string id="dvm8sTr9" text="قبيعة خشبية" />
+    <string id="DXLlcbf9" text="قناة مزراق دردار" />
+    <string id="dXRt8jY4" text="رأس منافليون" />
+    <string id="DzncFcGk" text="قبيعة الخشيغ" />
+    <string id="e1DF7wbz" text="عصا مقساة من الدردار" />
+    <string id="E7cNp0rF" text="قبيعة رمح مبرشمة" />
+    <string id="eapPaDKi" text="واقية سيف حرب مفضضة سميكة" />
+    <string id="EBlx3VId" text="نصل جبلي من حديد خام" />
+    <string id="EbucFMZq" text="واقية خنجر مقعرة عريضة" />
+    <string id="eBxzZ1SW" text="مقبض مقوى مرصع أحادي" />
+    <string id="edg8bnXX" text="واقية خنجر شمالية مضلعة" />
+    <string id="eeFrva8L" text="قبيعة مثقوبة" />
+    <string id="EjJl6bA4" text="رأس بلطة كليل" />
+    <string id="ELpWa0K5" text="قناة رمح بلوط معالج" />
+    <string id="eLrbkvTV" text="واقية سيف عظيم شمالية" />
+    <string id="emryrbYV" text="قبيعة مضفورة" />
+    <string id="emUoygLE" text="رأس حربة صيد" />
+    <string id="euI3vluL" text="واقية سيف منحن عريضة" />
+    <string id="f0syWNR7" text="نصل بونيارد" />
+    <string id="f3zHQAs9" text="راية بيرق غريبة الشكل" />
+    <string id="f4GSe3UB" text="رأس مجرفة" />
+    <string id="faZasq1G" text="قبيعة حلقية شرقية" />
+    <string id="fd6Lnv1l" text="واقية غلاديوس ذهبية" />
+    <string id="fdR6zYiP" text="رأس فرانسيسكا" />
+    <string id="FDscHYmZ" text="راية أوريفلام" />
+    <string id="fEkKXof4" text="جناح مثبت بمسمار نافذ" />
+    <string id="feVbf7sb" text="نصل كاسكارا قصير مضلع" />
+    <string id="fhbGCsdC" text="رأس دبوس شرقي ثقيل" />
+    <string id="fHKHwvsW" text="قبيعة مطوقة بالبرونز" />
+    <string id="finesteelbladecraftingpiece" text="نصل جبلي فولاذي فاخر" />
+    <string id="fnz6wUVy" text="قبيعة رمح مستديرة مسننة" />
+    <string id="fo040lyg" text="مقبض ملفوف بسيط" />
+    <string id="fOrRdtNK" text="رأس فأس صغير مهماز" />
+    <string id="fRVQzcoY" text="مقبض خشن ملفوف بالجلد السميك لسلاح بيد واحدة" />
+    <string id="Ft5A2Eb4" text="قبضة شرقية مقواة مكسوة بالجلد بيدين" />
+    <string id="ftwNaFZh" text="جناحا خطاف مزدوج" />
+    <string id="fuIxmJ2g" text="نصل خشبي ثقيل" />
+    <string id="FURnbmjc" text="عصا دردار" />
+    <string id="FxCfO3zN" text="مقبض صولجان مقوى بالحديد" />
+    <string id="g2r3QKOB" text="رأس فأس جنوبي صغير" />
+    <string id="g5Va1lfk" text="واقية صحراوية مستدقة" />
+    <string id="g60SQjOR" text="مقبض قرني لسيف طويل ملفوف بالجلد" />
+    <string id="G8Fb2RPa" text="نصل فالشون مدبب" />
+    <string id="G9cBw5sV" text="قبيعة جبلية مدورة" />
+    <string id="GA4AaQQk" text="قبضة خشبية مقواة بيد واحدة" />
+    <string id="gdVNxGZU" text="نصل قصير مضلع" />
+    <string id="Gewh8Bzr" text="قبضة فرو مربوطة بيدين" />
+    <string id="GFBFgA7R" text="نصل خنجر عريض كليل" />
+    <string id="GI6XD77j" text="قبيعة إمبراطورية مزخرفة" />
+    <string id="gIm5Lnh8" text="قناة مزراق من الماهوجني" />
+    <string id="GJYbHthS" text="ذيل سنونو بلسانين" />
+    <string id="GLnI8ozz" text="مقبض خشب أحمر" />
+    <string id="gM8zaQ8l" text="راية جنفلون" />
+    <string id="GMwWb6SE" text="رأس رمح خشبي" />
+    <string id="gPXRnvas" text="واقية قرصية" />
+    <string id="GQ9JwKBt" text="قبضة ساطور من جلد خشن بيدين" />
+    <string id="GqwD99cu" text="قبيعة محلاة" />
+    <string id="GsBQCQEF" text="عصا صنوبر طويلة مقواة" />
+    <string id="gSdybwMN" text="رأس ملتح نوردي كبير مثقوب" />
+    <string id="gslVqEud" text="ذراع دبوس طويل بقاعدة فولاذية" />
+    <string id="gsNbyLjV" text="مقبض خشب أحمر قصير" />
+    <string id="gTMThdRJ" text="قبيعة لوردية" />
+    <string id="gTzMtKYu" text="رأس نصل فالشين نجمي" />
+    <string id="gwkR6TZL" text="نصل كاسكارا مزخرف" />
+    <string id="GXhZ8NKv" text="نصل شمالي عريض المجرى" />
+    <string id="gXUXjtuL" text="نصل كاما" />
+    <string id="GyOxvJpB" text="قبيعة كروية" />
+    <string id="gZzEkk5t" text="مقبض من جلد المرتفعات الفاخر لسلاح بيدين" />
+    <string id="H2xibh6p" text="قبضة إمبراطورية مرصعة" />
+    <string id="h4DmfRfb" text="قبيعة فارس" />
+    <string id="H6hlPsgV" text="قبضة جلد أحادية" />
+    <string id="HA4O76ri" text="شريط" />
+    <string id="HaNPlFBt" text="قناة خشب صلب ملفوفة" />
+    <string id="HbCb0T6W" text="نصل سيف عريض كليل" />
+    <string id="hbv5aCRX" text="رأس رمح كليل بسيط قصير" />
+    <string id="hD5LzC6b" text="مقبض مضلع مطوق بالحديد أحادي" />
+    <string id="he3725oa" text="قبيعة رمح مخروطية" />
+    <string id="HF2WJagx" text="قبضة سيف حرب مزخرفة ملفوفة بالجلد" />
+    <string id="HHVH0IoH" text="مقبض من الخشب الأحمر المقسى بمسكة فرو" />
+    <string id="Hj151a5b" text="واقية هلالية مستدقة" />
+    <string id="hk3d4d35" text="مقبض دبوس خشب أحمر" />
+    <string id="hKKIijPr" text="واقية خنجر قرصية مقعرة" />
+    <string id="HlFpG5xw" text="واقية برونزية مجنحة" />
+    <string id="HmsEarnz" text="قبيعة دمعية" />
+    <string id="hN0kTfhB" text="مقبض جلدي مجعد مقوى بالحديد" />
+    <string id="hRfqLq4V" text="نصل فالشين" />
+    <string id="hRtzRR6C" text="رأس دبوس إمبراطوري خفيف" />
+    <string id="hSSk6tTn" text="رأس فأس رمي" />
+    <string id="huaGi2zw" text="واقية خنجر شمالية مقعرة" />
+    <string id="HuYwPEmh" text="قبيعة مزخرفة" />
+    <string id="hvCj5TID" text="واقية هلالية مدببة" />
+    <string id="HwCYBWq2" text="نصل سباثا حاد الرأس" />
+    <string id="hWTFaw0E" text="عقب فولاذي" />
+    <string id="hX6YZ5GJ" text="رأس هراوة ثقيل كبير مسنن" />
+    <string id="HysmKS5a" text="نصل خنجر عريض مضلع" />
+    <string id="i7d3En7L" text="نصل فالشين معقوف" />
+    <string id="i9Ja7Uib" text="واقية خنجر سميكة منقوشة" />
+    <string id="I9yrLqPc" text="رأس صولجان فولاذي شرقي بشفرات" />
+    <string id="IAltuLvf" text="قبضة شمالية مستدقة بيد واحدة" />
+    <string id="Ibaju3oe" text="قبيعة رأس نسر" />
+    <string id="ibU7mZKx" text="قناة فأس كبيرة دردار" />
+    <string id="iFhr5nGq" text="رأس فأس إمبراطوري" />
+    <string id="IftwekS7" text="واقية سيف حرب برونزية منقوشة" />
+    <string id="il1M66Z8" text="مقبض ملفوف بالجلد لسلاح بيد واحدة" />
+    <string id="iMbT3L4I" text="نصل منجل" />
+    <string id="In69b7aL" text="قبضة معدنية مزخرفة نصف مكسوة بالجلد بيد واحدة" />
+    <string id="indl9fEW" text="مقبض جلد سميك خشن أحادي" />
+    <string id="IR8UeIRp" text="رأس صولجان الكاتافراكت" />
+    <string id="ittUjlRb" text="واقية ماسية" />
+    <string id="IUlApNGp" text="نصل فالكس طويل" />
+    <string id="iuQE1xwL" text="نصل سباثا ضيق مخدد" />
+    <string id="IvUO8nJc" text="واقية خنجر مقعرة واسعة" />
+    <string id="IWrTsX3V" text="قبضة من الجلد الأحمر بيد واحدة" />
+    <string id="IxCaIvUk" text="رأس شمالي عريض كبير بعنق مزخرف" />
+    <string id="iznpu0ih" text="مقبض كاسكارا جلدي مجعد لسلاح بيد واحدة" />
+    <string id="Izstbt9y" text="نصل مزخرف من المرتفعات" />
+    <string id="IZw8FnwW" text="رأس أسيا كبير" />
+    <string id="j2pkA2Yr" text="واقية جنوبية متوجة" />
+    <string id="J3ADekEw" text="قناة فأس كبيرة بلوط" />
+    <string id="J5Tu73Mb" text="عصا رمح طويل من الصنوبر المقسى" />
+    <string id="JabA2SWF" text="مقبض دردار مقوى" />
+    <string id="JanWod6k" text="واقية سيف حرب ضيقة" />
+    <string id="Jbaj33wV" text="راية مستطيلة طويلة" />
+    <string id="JbP7zdes" text="واقية جنوبية مسننة" />
+    <string id="JCYmlrKF" text="مقبض صولجان مقوى بالفولاذ" />
+    <string id="JfRydy7M" text="واقية ساطور مضلعة" />
+    <string id="jfyCVJya" text="مقبض من الفولاذ الداكن لسلاح بيدين" />
+    <string id="JIj91e96" text="قبضة جلد مربوطة ثنائية" />
+    <string id="jMRMazLr" text="ذراع دبوس مزخرف من الصنوبر" />
+    <string id="jN4PPWjp" text="واقية هلالية معقدة" />
+    <string id="jqiXcEyD" text="مقبض طويل مشدود" />
+    <string id="jre8aFdB" text="واقية خنجر غربية مدببة" />
+    <string id="Js1FKwrL" text="رأس رمح رمي" />
+    <string id="JSba9OCN" text="واقية خنجر حديدية بعقد" />
+    <string id="jupH2NfE" text="مقبض سيف هجين مضلع مذهب" />
+    <string id="jZnVKvJN" text="قبيعة ثلاثية الفروع" />
+    <string id="jzzZDEw7" text="مقبض سلكي طويل" />
+    <string id="k2HEOuHV" text="مقبض سيف هجين مطوق بالبرونز" />
+    <string id="k2MQ9kL0" text="ذراع دبوس فولاذي" />
+    <string id="k66YIIWR" text="نصل كاسكارا ضيق من الفولاذ الفاخر" />
+    <string id="kaoSz0Cx" text="مقبض جلدي مشطوف لسلاح بيدين" />
+    <string id="kbh6i0M7" text="قبيعة غلاديوس فاخرة" />
+    <string id="KeTioaJE" text="مقبض فأس كبيرة من الماهوجني ملفوف بالجلد" />
+    <string id="KFqa2uF1" text="نصل سيف بيدين عريض" />
+    <string id="Kh7AB6a4" text="قبضة شمالية رملية أحادية" />
+    <string id="KhHXgQJb" text="رأس فأس عادي من الحديد المطاوع" />
+    <string id="khO8Li1D" text="مقبض جلد طويل جدا" />
+    <string id="kIbtwQRF" text="نصل سباثا فولاذي" />
+    <string id="kiEZmxjT" text="مقبض فولاذي بعنق زجاجة ثنائي" />
+    <string id="kjw9c4M2" text="ذراع دبوس فولاذي مضلع الزوايا" />
+    <string id="kNhcSC6i" text="رأس ملتح شمالي" />
+    <string id="KNisROi1" text="نصل سكاين عريض" />
+    <string id="knobbedclubcraftingpiece" text="هراوة معقدة" />
+    <string id="Knv8oS4x" text="قبضة سميكة ملفوفة بالجلد بيد واحدة" />
+    <string id="kp8hUsXA" text="واقية شمالية مستطيلة مزخرفة" />
+    <string id="kuROzU1J" text="نصل سيف حرب بسيط" />
+    <string id="KyKh5jCE" text="مقبض خيزران" />
+    <string id="l13RibeF" text="ذراع فأس كبيرة مقوى بالفولاذ" />
+    <string id="l1YxVZil" text="واقية خنجر برونزية معقدة" />
+    <string id="L3vLdPJT" text="رأس هراوة مسننة محسنة" />
+    <string id="L4PDF4MY" text="واقية سيف حرب بنقوش ذهبية" />
+    <string id="L9wMZ9HB" text="واقية رمح نجمية" />
+    <string id="LbnJhG2R" text="رأس هراوة مسننة ثقيلة" />
+    <string id="lcjkq4bA" text="قبيعة جنوبية مزخرفة" />
+    <string id="Ld1nfdj4" text="نصل سيف معقوف فولاذي" />
+    <string id="LddmrrGM" text="قبضة شرقية طويلة بيدين" />
+    <string id="Ldq6AOrb" text="قبضة من جلد خشن مطوقة بحلقات حديدية بيدين" />
+    <string id="LDRnfLRh" text="قبيعة شمالية مزخرفة" />
+    <string id="ldvppRXj" text="قبيعة مزركشة" />
+    <string id="LEdJzFrZ" text="قبضة مشطوفة مضلعة بيد واحدة" />
+    <string id="lF10mZnb" text="مقبض ملفوف بسلك أحادي" />
+    <string id="Lh1E9EsS" text="قبضة إمبراطورية مقواة بالفولاذ بيدين" />
+    <string id="lLZfWq7i" text="مقبض صحراوي بعنق زجاجة" />
+    <string id="lmxaWsmn" text="مقبض طويل ملفوف بالجلد لسلاح بيدين" />
+    <string id="LNDbMUK0" text="رأس فولج" />
+    <string id="lOiyLjqK" text="واقية هلالية إمبراطورية" />
+    <string id="lpqDjWsL" text="مقبض جلد فاخر مدعم بحديد أحادي" />
+    <string id="lpVGz11R" text="مقبض فرو شمالي أحادي" />
+    <string id="LryUJnu7" text="قبيعة ملساء" />
+    <string id="LSOXMCAW" text="عصا صنوبر" />
+    <string id="LSrJljDL" text="رأس قدوم" />
+    <string id="ltbHzq5B" text="دعامة رأس رمح مبرشمة" />
+    <string id="lv9oJyKJ" text="قبيعة شرقية مسطحة" />
+    <string id="LwM5byQG" text="قبيعة رمح حديدية بسيطة" />
+    <string id="lYEaqL9y" text="مقبض فرو مشدود أحادي" />
+    <string id="LYSMiV6V" text="قبضة جلد طويلة" />
+    <string id="lz8rSkzE" text="نصل سيف منحن كليل سميك" />
+    <string id="LzHkkphU" text="قبضة من جلد خشن بعقد بيد واحدة" />
+    <string id="lZoqaYmx" text="رأس هراوة مسنن" />
+    <string id="M08i7S6M" text="واقية خنجر صحراوية مستدقة" />
+    <string id="m0uOH4el" text="واقية خنجر إمبراطورية مقوسة" />
+    <string id="m2Xz2K5v" text="مقبض فرو شمالي ثنائي" />
+    <string id="m6CVEgTU" text="نصل فأس قتال مسنن" />
+    <string id="m8eUrnVj" text="واقية خنجر غربية رفيعة" />
+    <string id="M9ACQeD6" text="رأس أسيا كبير كليل" />
+    <string id="mak3naEe" text="نصل عريض لسلاح بيدين واسع التخديد" />
+    <string id="MCRppfbZ" text="قناة مزراق صنوبر" />
+    <string id="mcYSvJfA" text="غصن شجرة" />
+    <string id="MDL2CcCH" text="أشواك طويلة مثقلة" />
+    <string id="MGD7zTLf" text="قبيعة دولابية مضلعة" />
+    <string id="Mh5MDpsk" text="قبضة جنوبية من جلد مجعد بيدين" />
+    <string id="MJRzaazz" text="قبضة مصفحة مطوقة بالفولاذ بيدين" />
+    <string id="MKtMbBJD" text="قبضة شرقية طويلة بيد واحدة" />
+    <string id="mm24JNyb" text="مقبض شمالي رملي" />
+    <string id="mm6b54ZD" text="واقية مقعرة واسعة" />
+    <string id="MpVC0RXl" text="رمح شمالي مثلث" />
+    <string id="mQCQF6TL" text="واقية خنجر شمالية ضيقة" />
+    <string id="MQEuR8Yz" text="رأس صولجان ثقيل طويل مرصع" />
+    <string id="MRqIJXqv" text="واقية خنجر جنوبية معينية" />
+    <string id="mrTkURKV" text="رأس مذراة محزز" />
+    <string id="mSNaSLiC" text="نصل سيف حرب من فولاذ دمشقي" />
+    <string id="mSplbvgI" text="خطافان" />
+    <string id="mTDuVvVN" text="مقبض طويل مصفح" />
+    <string id="mU8oVsFW" text="رأس نجمة الصباح" />
+    <string id="muv8N0Wo" text="واقية خنجر برونزية منقوشة" />
+    <string id="mVjshtzg" text="قبيعة مخروطية" />
+    <string id="mYP1ovEy" text="واقية صحراوية مثقبة" />
+    <string id="N1qLYlxF" text="نصل كاسكارا فولاذي فاخر" />
+    <string id="N3VXsh2z" text="نصل باراميريون فولاذي" />
+    <string id="n55UtbGg" text="رأس منافليون للتدريب" />
+    <string id="NAHHwS3G" text="رأس رمح عريض على شكل ورقة" />
+    <string id="nazL7Z3e" text="مقبض جنوبي مسمر ثنائي" />
+    <string id="NehOioZp" text="مقبض صولجان بيدين مقوى بالحديد" />
+    <string id="NfPgejKk" text="نصل سبارث مثقب" />
+    <string id="nGP3FlHm" text="قناة طويلة من الماهوجني" />
+    <string id="Nhhmj7bz" text="قناة رمح قيقب صلب" />
+    <string id="Nk924YlG" text="قبضة فولاذية فاخرة مزخرفة بيد واحدة" />
+    <string id="nKb9goqQ" text="واقية رفيعة" />
+    <string id="NkV2CAmL" text="نصل شمشير حديدي كليل" />
+    <string id="NLs9M1D6" text="واقية شرقية بيضوية بسيطة" />
+    <string id="NmkDgmWW" text="مقبض صولجان الفارس الفولاذي" />
+    <string id="NO6FhjbJ" text="قبضة بجلد برتقالي" />
+    <string id="NQb8boHt" text="عصا دردار مقسى" />
+    <string id="nr3K4od2" text="رأس بيلوم" />
+    <string id="NRhAqB5a" text="رمح سهوب طويل كليل" />
+    <string id="nRKOX66b" text="رأس رمح مسنن من الفولاذ الفاخر" />
+    <string id="NS83CCvb" text="رأس فأس حديدي عادي" />
+    <string id="nsjbWcmp" text="نصل سبارث كليل ضيق" />
+    <string id="ntIEIQ0N" text="رأس شيشبر خفيف" />
+    <string id="Num2tkFb" text="قبضة طويلة مصفحة" />
+    <string id="NuXH8rip" text="واقية برونز مطبقة" />
+    <string id="nVrg9Uda" text="مقبض قرني لسيف تسليح ملفوف بالجلد" />
+    <string id="nxyf3OHZ" text="مقبض سيف تسليح من الجلد الفاخر مطوق بالبرونز" />
+    <string id="Nz4mg7JT" text="واقية سيف معقوف ذهبية" />
+    <string id="nZ5e678J" text="قبيعة دولابية بسيطة" />
+    <string id="NzjHzhwC" text="واقية معينية بعقد" />
+    <string id="o2kFafbu" text="رأس دبوس شرقي من الفولاذ" />
+    <string id="O2kPKeuK" text="نصل سيف تسلح بنقش ذهبي" />
+    <string id="OBeOZ27b" text="رأس غلايف" />
+    <string id="oeELDZRo" text="راية مستطيلة أفقية" />
+    <string id="oGPHQt1J" text="مقبض ساطور طويل لسلاح بيدين" />
+    <string id="OHHpwD0F" text="نصل سيف معقوف مستقيم" />
+    <string id="OHl66gsX" text="واقية خنجر الخصيتين البرونزية" />
+    <string id="OJ7iPw5M" text="مقبض فأس كبيرة من الدردار المقسى المقوى" />
+    <string id="OlnvawN6" text="واقية سيف كبير برونزية" />
+    <string id="OlUuoUBe" text="قبضة شرقية من جلد فاخر مطوقة بالحديد" />
+    <string id="ooBWHpxP" text="مقبض شرقي مضلع الزوايا مكسو بالجلد" />
+    <string id="OPfm5y7W" text="واقية فارسية ذهبية برؤوس أسود" />
+    <string id="OphcYYyN" text="قبيعة رمح فولاذية فاخرة مبرشمة" />
+    <string id="opUK4WmL" text="واقية خنجر مسطحة مدورة" />
+    <string id="orwoyDlX" text="رأس فأس سبارث كبير" />
+    <string id="OryiZr9d" text="كونتاريون" />
+    <string id="OTtMvvJK" text="نصل سيف تسلح مضلع" />
+    <string id="ow1aK4DJ" text="قناة طويلة ملفوفة من البلوط" />
+    <string id="oW5N04JL" text="نصل فولاذ جبلي" />
+    <string id="OW7w3Mth" text="قبيعة الفيان" />
+    <string id="OwA6LLeY" text="مقبض صولجان بيدين ملفوف بالجلد" />
+    <string id="Oxew9WCe" text="رأس رمح إمبراطوري بسيط" />
+    <string id="oXXWEUYY" text="نصل سيف عريض حديدي كليل" />
+    <string id="Oz6xANFb" text="قبيعة مزخرفة من المرتفعات" />
+    <string id="p1Uz3dqs" text="مقبض كاسكارا أحمر مزخرف مبرشم" />
+    <string id="p2aqirUu" text="مقبض فليسا جلدي فاخر" />
+    <string id="p2xjr5Bp" text="نصل خشبي" />
+    <string id="p3jlcHNo" text="قبيعة رمح طويلة سادة" />
+    <string id="P5dUGIl7" text="نصل سيف حرب مزخرف" />
+    <string id="pAqWQWJs" text="كونتاريون كليل" />
+    <string id="pb4zUxzA" text="نصل ماخيرا" />
+    <string id="PbxZzhZx" text="واقية خنجر ساكسوني ضيقة" />
+    <string id="PjMeZcwO" text="واقية خنجر بحافة" />
+    <string id="pkmy6zB2" text="واقية جنوبية نجمية" />
+    <string id="PmPxx2gK" text="رأس موسى منحن" />
+    <string id="pnS90zg8" text="نصل سباثا كليل مسطح مضلع" />
+    <string id="pocRP9dq" text="عصا دردار طويلة" />
+    <string id="PQ8rR13R" text="نصل شمشير فولاذي طويل" />
+    <string id="PqoJ1ZeB" text="نصل سيف معقوف مزخرف" />
+    <string id="PQThPvP6" text="نصل سباثا قصير مزخرف" />
+    <string id="PsKP5j6A" text="واقية بعقد" />
+    <string id="pT5C12yT" text="قناة فأس دردار مسمرة ثنائية" />
+    <string id="PUAi75mb" text="قبيعة إمبراطورية حلقية" />
+    <string id="PuRJZS03" text="قبضة على الطراز الجنوبي بيدين" />
+    <string id="PvB0pW1Q" text="نصل كليل عريض المجرى" />
+    <string id="pX4nTZOI" text="كاسكارا فولاذي عريض" />
+    <string id="pXxv7YJv" text="ذراع طويل من الماهوجني ملفوف بالجلد" />
+    <string id="PZYq0hBO" text="واقية خنجر برونزية متعددة الطبقات" />
+    <string id="Q6kGQNzP" text="قبضة حديدية مقطعة بيدين" />
+    <string id="q7jHkLam" text="نصل سيف تسليح ضيق مخدد" />
+    <string id="Q9Gfv68h" text="قبضة سيف معقوف بيدين" />
+    <string id="q9K7Y2pZ" text="راية قماش" />
+    <string id="qbYoAvs6" text="مقبض جلد مشدود أحادي" />
+    <string id="QCE1sAu3" text="نصل سيف عريض" />
+    <string id="QH0oIiIz" text="نصل خنجر عريض طويل" />
+    <string id="QIo60ZKh" text="نصل سيف حرب طويل مجرى" />
+    <string id="qjxXq3P5" text="واقية خنجر محفورة من المرتفعات" />
+    <string id="QNe7mQlZ" text="رأس مشط" />
+    <string id="Qqb0VZ1a" text="عصا دردار ملفوفة بالجلد بيدين" />
+    <string id="qQrmuHQ9" text="رأس دبوس فرسان ثقيل" />
+    <string id="qQtLUC7Q" text="واقية فالكس برونزية" />
+    <string id="qSV6C2tp" text="رأس رمح سيفي" />
+    <string id="qtZNUUqG" text="مقبض شمالي خشبي لسلاح بيد واحدة" />
+    <string id="Qw9HWSY7" text="نصل فليسا حديدي" />
+    <string id="QwfDN06p" text="رأس رمح فارسي" />
+    <string id="qyaS75Gr" text="نصل عريض واسع التخديد" />
+    <string id="qYxzdFAa" text="ذراع طويل من البلوط ملفوف بالجلد" />
+    <string id="qZYeu55z" text="ذراع دبوس طويل بقاعدة حديدية" />
+    <string id="r3R6RM9G" text="رأس رمح بسيط قصير" />
+    <string id="R3zJaL72" text="راية صغيرة غير مألوفة الشكل" />
+    <string id="R62maL2H" text="رأس بلطة" />
+    <string id="R7OBSozV" text="نصل إيلد قصير سميك" />
+    <string id="R8hEAwUZ" text="قبضة ملفوفة بخشونة" />
+    <string id="r8KoZCBy" text="واقية خنجر بيضوية مشطوفة" />
+    <string id="r9NcHImd" text="راية جنفلون ثلاثية" />
+    <string id="RB3oxhaV" text="واقية طويلة الذراعين" />
+    <string id="RBoqow67" text="قبيعة بيضوية" />
+    <string id="RdVX1jC0" text="نصل كاسكارا منقوش" />
+    <string id="reHxxC6K" text="ذراع مطرقة حداد" />
+    <string id="Rh3h5NIg" text="مقبض فأس رمي قصير من الخشب الصلب المقسى" />
+    <string id="rkEbLbYf" text="مقبض شرقي طويل من الجلد المقوى" />
+    <string id="rKnBJPfp" text="نصل سيف فرسان عريض من الفولاذ الفاخر" />
+    <string id="rL2zMQ2l" text="واقية عريضة الذراعين" />
+    <string id="rn6tttI2" text="قبيعة جنوبية زخرفية" />
+    <string id="rSs1M2EJ" text="رأس دبوس لولبي" />
+    <string id="RWljioj5" text="قبضة قرن مطوقة بالحديد والجلد بيد واحدة" />
+    <string id="RWm1h40B" text="قبيعة المرتفعات" />
+    <string id="RXjhTS9s" text="عصا بلوط طويلة ملفوفة" />
+    <string id="S2MYKoII" text="قبيعة شرقية طويلة" />
+    <string id="s50O60ed" text="واقية إمبراطورية مقوسة" />
+    <string id="S75vUGzK" text="رأس رمح قطع فولاذي فاخر" />
+    <string id="S9zZO7qJ" text="رأس رمح فولاذي" />
+    <string id="SaPaeTr4" text="قبضة خشبية بيدين" />
+    <string id="saYgR9C6" text="مقبض جبلي جيد ثنائي" />
+    <string id="SEsx3kZz" text="رأس برديش ثقيل" />
+    <string id="SgJH5KtP" text="نصل سيكا" />
+    <string id="SgknWcu2" text="قبضة جلد أحادية" />
+    <string id="sHwhgRzK" text="قبيعة هلالية" />
+    <string id="SJiam61q" text="مقبض قصير معقد" />
+    <string id="SJssgxmf" text="نصل إيلد مزخرف" />
+    <string id="sNJNDDKN" text="رأس فأس صغير" />
+    <string id="sq7G99xP" text="واقية تاجية" />
+    <string id="SqR5K74b" text="قبضة جبلية فاخرة" />
+    <string id="SR7a3qlO" text="رأس فأس معركة مستدير الحد" />
+    <string id="SraI0yxb" text="مقبض بلوط طويل مقسى" />
+    <string id="sUlksgjL" text="واقية رمح مسمرة وملفوفة" />
+    <string id="SVBYn9KW" text="مذراة حديدية" />
+    <string id="sw5rAz73" text="رأس دبوس جنوبي خفيف" />
+    <string id="swb45HVS" text="نصل جبلي" />
+    <string id="T1aiDuOp" text="رأس مينافلون ضيق" />
+    <string id="T1xFTaOf" text="نصل سيف معقوف طويل مزخرف" />
+    <string id="T62Cmrrh" text="قبيعة مضلعة" />
+    <string id="tgJ3dSOx" text="عصا رمح طويل من البلوط" />
+    <string id="TKQl9boE" text="قبضة سيف تسلح فاخرة مزخرفة بالذهب" />
+    <string id="TKVxb6QD" text="رأس رمح على شكل ورقة من فولاذ دمشقي" />
+    <string id="tLa3nYAQ" text="قبيعة كأسية مشطوفة" />
+    <string id="tnaGywrE" text="مقبض جلد خشن رملي ثنائي" />
+    <string id="tNtulHAv" text="رأس نوردي كبير عريض" />
+    <string id="tooJPhpa" text="راية رفيعة مشقوقة الطرف" />
+    <string id="tq0eDwck" text="واقية خنجر قصعية" />
+    <string id="tq5XGebt" text="مقبض سيف بيدين مكسو بالجلد الفاخر ومطوق بالبرونز" />
+    <string id="TqXFwLYL" text="رأس غلايف كليل" />
+    <string id="trGnmFsh" text="رأس دبوس كالرادي" />
+    <string id="tRJC72Qh" text="مقبض جلد متقاطع أحادي" />
+    <string id="tSaAzzYe" text="نصل ضيق مضلع" />
+    <string id="tSgZoxsu" text="مقبض خشبي مقوى بالحديد لسلاح بيد واحدة" />
+    <string id="tSQbGb4m" text="قناة بالغة الطول من الماهوجني" />
+    <string id="TUbTwW9U" text="نصل سباثا مسطح مضلع" />
+    <string id="Tui9qvOZ" text="رأس تزيكوريون" />
+    <string id="U30HpvtI" text="رأس رمح شمالي حديدي مثلث" />
+    <string id="u89rP5qY" text="قبيعة عريضة الحافة" />
+    <string id="uAfTaa3p" text="مقبض جلد شرقي فاخر أحادي" />
+    <string id="ubnADEGb" text="راية مشقوقة الطرف بلسان" />
+    <string id="Udo97SZC" text="قبيعة غربية مزخرفة" />
+    <string id="ueCf3sde" text="مقبض رفيع ملفوف بالجلد لسلاح بيد واحدة" />
+    <string id="ugQrq53t" text="قبيعة مروحية" />
+    <string id="Uhc0KIdz" text="قناة رمح صنوبر" />
+    <string id="uIciSK8t" text="مقبض نبيل جنوبي مستدير مزخرف" />
+    <string id="uKu7rTrW" text="مقبض ضيق محكم اللف لسلاح بيد واحدة" />
+    <string id="UKWwPPkx" text="نصل سيف تسلح بنقش بتلات ذهبية" />
+    <string id="ukYW8FVm" text="قبيعة سيف منحن منتفخة" />
+    <string id="uLqEw8LB" text="مقبض إمبراطوري طويل مسمر" />
+    <string id="UqNbbdKN" text="نصل سكين بسيط" />
+    <string id="uQsJQLJH" text="مقبض جلد شمالي قصير" />
+    <string id="usVYZYYD" text="قبيعة لوردية شمالية" />
+    <string id="USWfzbuW" text="رأس فأس كبيرة شمالية عريضة" />
+    <string id="uuover9F" text="نصل سيف تسليح قصير" />
+    <string id="uvmvs2SP" text="مقبض ساطور طويل" />
+    <string id="uwG8iwBc" text="رمح طويل من المراعي" />
+    <string id="V0khEGns" text="قبيعة مسطحة" />
+    <string id="v22onVb2" text="نصل فليسا مضلع قليلا" />
+    <string id="V3JMuFEg" text="مقبض صولجان مربوط" />
+    <string id="V6YQykoc" text="واقية خنجر هلالية مدببة" />
+    <string id="V9Kbq6vj" text="رأس تدريب كليل" />
+    <string id="VbpiYB68" text="نصل قصير عريض المجرى مزخرف" />
+    <string id="VccYBtB0" text="رأس بلطة شمالية" />
+    <string id="VeHazKzb" text="مقبض من الخشب الصلب بلفافة جلد" />
+    <string id="Vf2wKojF" text="جناحان كليلان" />
+    <string id="VfzFTGd8" text="رأس صغير مستدير الحد" />
+    <string id="vGda3CNV" text="مقبض سيف هجين جلدي مزخرف بالذهب" />
+    <string id="VgMDYLje" text="قبضة من جلد خشن بعقد بيدين" />
+    <string id="vh9AlAru" text="راية فانيون" />
+    <string id="vJieQpnH" text="مقبض جنوبي مسمر أحادي" />
+    <string id="VJmu4Yag" text="دعامة رمح زخرفية" />
+    <string id="vJtBlaeS" text="مقبض بالغ الطول لسيف بيدين ملفوف بالجلد" />
+    <string id="VL00fQvj" text="مقبض فأس مقوى" />
+    <string id="vPMsDf85" text="ذراع من البلوط ملفوف بالجلد" />
+    <string id="vx2VIbmb" text="نصل سيف حرب طويل مزخرف" />
+    <string id="vxqrW5GN" text="نصل منجل" />
+    <string id="vYS4m95c" text="مقبض سيف هجين جلدي بحلقات برونزية" />
+    <string id="W5tvNbjY" text="قبيعة شرقية مزخرفة" />
+    <string id="wait0O6m" text="رأس شفرة الحرب" />
+    <string id="WAtAGKhV" text="جناحان بشوكتين" />
+    <string id="Wd3bU57P" text="قبيعة هلالية برونزية" />
+    <string id="we4ykbNe" text="مقبض جلدي منتفخ مطوق بالحديد لسلاح بيد واحدة" />
+    <string id="weIT4gUP" text="نصل سيف حرب ضيق مخدد" />
+    <string id="wfK63ZQn" text="قبيعة سيف منحن" />
+    <string id="wgWSJzGD" text="مقبض جلدي مشطوف لسلاح بيدين" />
+    <string id="wHMdRIl6" text="مقبض جلدي خشن مقسم لسلاح بيد واحدة" />
+    <string id="Wkhv9ESv" text="ذراع فأس رمي من البلوط المقسى" />
+    <string id="wKJM541b" text="واقية مدببة حادة" />
+    <string id="WkLj6xAo" text="قبيعة شبه منحرفة" />
+    <string id="WkTkxQfw" text="نصل فأس مستطيل" />
+    <string id="Wl1m0LbL" text="مقبض مقوى منقوش مطعم بالفضة" />
+    <string id="Wn4GjoXY" text="رأس فأس بيدين كليل مربع الحد" />
+    <string id="WNch6azL" text="نصل شمشير حديدي" />
+    <string id="wQGWxeCc" text="نصل سيف منحن سميك" />
+    <string id="WrvDoYKa" text="رأس دبوس ثقيل طويل الشفرات" />
+    <string id="wsVbMK6L" text="نصل مسطح للمبارزات" />
+    <string id="wTSBQduq" text="أهداب ذيل حصان" />
+    <string id="wVcrqv4p" text="مقبض خشبي" />
+    <string id="wvLoXrFV" text="قبيعة غربية كبيرة" />
+    <string id="WXBkfAbb" text="واقية خنجر شمالية مستطيلة مزخرفة" />
+    <string id="WxnqOG8s" text="واقية عريضة مقعرة" />
+    <string id="wXUjru6o" text="واقية سيف منحن عريضة معقدة" />
+    <string id="X1FY4VYe" text="رأس مطرقة حداد" />
+    <string id="X7OrRebK" text="نصل سبارث ضيق" />
+    <string id="xa3vFv52" text="ذراع دبوس بيدين بطرف حديدي" />
+    <string id="xb6e2YaV" text="واقية خنجر شرقية بيضوية بسيطة" />
+    <string id="XbaFle0M" text="جناحا رمح شرقيان مزدوجان" />
+    <string id="xbazdytG" text="مقبض جنوبي مطوق بالفولاذ لسلاح بيدين" />
+    <string id="xbB9Ga5X" text="نصل شمالي مستدق" />
+    <string id="XetKl5yO" text="واقية سيف منحن ذهبية" />
+    <string id="XI5QgznO" text="واقية ساطور مستدقة" />
+    <string id="xJaVK4D0" text="جناحا رمح الخنزير" />
+    <string id="xKGpbQjJ" text="قناة طويلة من الماهوجني ملفوفة بالجلد" />
+    <string id="Xo7l8eae" text="نصل كليل" />
+    <string id="xoSaQWhX" text="واقية هلالية غربية" />
+    <string id="XSabsFbx" text="رأس رمح مخرزي مثقل" />
+    <string id="XtneitaD" text="نصل سيف حرب فولاذي" />
+    <string id="xVHbBpb9" text="مقبض شمشير فولاذي مقسم" />
+    <string id="xWZuE1aE" text="واقية خنجر مقعرة سميكة" />
+    <string id="XxhFx0yw" text="ذراع فأس كبيرة قصير ملفوف بالجلد" />
+    <string id="xYgJN0Ja" text="نصل شمشير مزخرف" />
+    <string id="xZ70rbRt" text="قبيعة خشبية مستديرة" />
+    <string id="Y0gbKTgZ" text="رأس مذراة حربية ستورجية" />
+    <string id="Y4tIQnS4" text="رأس رمح بسيط قصير" />
+    <string id="y5A3HGua" text="نصل باراميريون من الفولاذ الفاخر" />
+    <string id="ybjDbw8p" text="ذراع دبوس طويل من البلوط" />
+    <string id="yD9v5GS0" text="قناة مزخرفة من الصنوبر" />
+    <string id="YDG2spCf" text="مقبض نبيل شرقي من الجلد" />
+    <string id="YFkEsUhn" text="أهداب ذيل حصان أحمر" />
+    <string id="yFm0f44p" text="واقية غربية مدببة" />
+    <string id="YFy0t1NY" text="رأس دبوس غربي مخدد" />
+    <string id="Yi2PlMln" text="قبيعة رمح طويلة مبرشمة" />
+    <string id="yilLfxCc" text="واقية ذات شفة" />
+    <string id="ykTYTbek" text="نصل سكين رمي" />
+    <string id="YkWqmDEK" text="رأس نصل فالشين عريض" />
+    <string id="YKXNxxvY" text="مقبض شمالي لسلاح بيدين" />
+    <string id="ylUAAsQt" text="مقبض ملفوف بالجلد الخشن لسلاح بيد واحدة" />
+    <string id="yMWzpgjz" text="مقبض مضلع الزوايا ملفوف بالخيوط لسلاح بيدين" />
+    <string id="YQLEkXb7" text="جناح بخطاف مفرد" />
+    <string id="yrdrYLA9" text="رأس فأس رمي كليل" />
+    <string id="ysby6FNF" text="قبيعة رمح مبرشمة من فولاذ دمشقي" />
+    <string id="YTZblGJ0" text="مقبض قرني مقوى لسلاح بيدين مكسو بالجلد" />
+    <string id="YUDKID1R" text="ذراع دبوس طويل مقوى من الدردار" />
+    <string id="yUyJ39ot" text="مقبض سباثا مطوق بالفولاذ" />
+    <string id="YwKrIR6s" text="خطافان ضخمان مزدوجان مكسوان بالفرو" />
+    <string id="yWvSjlnb" text="رأس دبوس شرقي فولاذي" />
+    <string id="YxoUpPRb" text="جناحان معقوفان مبرشمان" />
+    <string id="yzsneaL6" text="قبيعة دولابية محففة" />
+    <string id="Z98LPAz7" text="مقبض سيف هجين مكسو بالجلد ومرصع بمسامير برونزية" />
+    <string id="zAdloN6Y" text="نصل سيف قصير عريض مضلع" />
+    <string id="ZAoWK9Gt" text="رأس رمح إمبراطوري مدور" />
+    <string id="Zc2Mb991" text="رأس شيستوبيور" />
+    <string id="ZCJ0aNYt" text="واقية برأس أفعى" />
+    <string id="ZcUNAfKT" text="رأس رمح بالغ الطول من الفولاذ الفاخر" />
+    <string id="zCYuj3yr" text="نصل سيف تسليح مضلع الرأس" />
+    <string id="ZfEiEOsK" text="واقية خنجر جنوبية متوجة" />
+    <string id="ZgCUNieQ" text="رأس مذراة" />
+    <string id="Zgy40Qc4" text="ذراع طويل من الماهوجني" />
+    <string id="zIbAD527" text="قبيعة إسفينية" />
+    <string id="ZJrqEfBF" text="نصل كاسكارا مستدق" />
+    <string id="zKaNmT8r" text="واقية خنجر هلالية" />
+    <string id="ZKrpvDu6" text="مقبض سيف هجين نصف ملفوف مقوى بالفولاذ" />
+    <string id="ZKsIpbg6" text="مقبض لسلاح بيدين نصف مكسو بالجلد ومشدود بالأسلاك" />
+    <string id="ZmFx0XvN" text="مقبض شمالي مشقوق أحادي" />
+    <string id="Zmtfwmh1" text="واقية خنجر رفيعة مستدقة" />
+    <string id="zoQhOBku" text="قبيعة مستديرة مسننة" />
+    <string id="zoxF4ikz" text="ذراع طويل من الدردار ملفوف بالجلد" />
+    <string id="Zp625kEP" text="مقبض خشبي شمالي لسلاح بيدين" />
+    <string id="ZUp9mm79" text="رأس رمح مسنن" />
+    <string id="ZxZ7AJ1r" text="نصل فأس قتال جنوبية" />
+  </strings>
+</base>

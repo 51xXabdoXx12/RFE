@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Arabic" />
+  </tags>
+  <strings>
+    <string id="0pd93SuK" text="تبديل الانحناء" />
+    <string id="1e12bdjj" text="حفظت لقطة الشاشة في {PATH}" />
+    <string id="5U8vXv4E" text="اضغط {KEY} للإلغاء" />
+    <string id="79bODbwZ" text="وضع التصوير مفعل بالفعل." />
+    <string id="7xU2wu7M" text="وضع التصوير غير مسموح." />
+    <string id="aogZyZlR" text="عليك الانتظار {SECONDS} ثانية قبل أن تهتف أو تصيح مجددا." />
+    <string id="asCeKZXx" text="إظهار واجهة المعركة" />
+    <string id="controllerDisconnectedDescriptionXB" text="يرجى إعادة توصيل وحدة التحكم للمتابعة" />
+    <string id="controllerDisconnectedTitleXB" text="انفصلت وحدة التحكم" />
+    <string id="hvaDkG4w" text="اضغط أي زر." />
+    <string id="ImQnhIQ5" text="لا يمكن استخدام وضع التصوير أثناء المحادثة." />
+    <string id="rZSjkCpw" text="لا يمكن استخدام وضع التصوير أثناء نشر القوات." />
+    <string id="WA6Sk6cH" text="قائمة الغش" />
+    <string id="WazbgBDJ" text="معطل أثناء المشاهد." />
+    <string id="zmS2FpJH" text="تبديل المشي" />
+  </strings>
+</base>
