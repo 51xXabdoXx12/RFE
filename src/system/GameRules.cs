@@ -201,8 +201,8 @@ namespace Aurelion.Core
             string text;
             using (var fs = new FileStream(f, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
             using (var sr = new StreamReader(fs, Encoding.UTF8)) text = sr.ReadToEnd();
-            fileStamp = st;
             Apply(text);
+            fileStamp = st;
         }
 
         static void Fetch(string host)
