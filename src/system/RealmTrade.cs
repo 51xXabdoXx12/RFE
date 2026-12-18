@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/RealmTrade.cs  v1 (13/12/2026) — the known roads of the kingdoms: supply lines and trade routes.
 //  Studio rule "tradeRoutes" (الممالك). Server only; changes nothing in the game by itself: it draws the road network that
 //  the next layers use (state convoys from the capital, trade agreements, embargo, raids on supply lines, the war brain
@@ -30,7 +30,8 @@ namespace Aurelion.Core
         public sealed class Route { public string From = "", To = "", FromName = "", ToName = "", Kind = "", Kingdom = ""; public float Dist; public List<string> Goods = new List<string>(); }
         public static List<Route> Supply = new List<Route>();
         public static List<Route> Trade = new List<Route>();
-        static bool subscribed, dirty = true; static double lastBuildDay = -999;
+        static bool subscribed, dirty = true, writePending; static double lastBuildDay = -999;
+        static DateTime nextBuildAttempt = DateTime.MinValue, nextWriteAttempt = DateTime.MinValue;
 
         public static void Tick()
         {
@@ -45,17 +46,22 @@ namespace Aurelion.Core
                 RealmCore.On("day", e =>
                 {
                     var rr = GameRules.Active("tradeRoutes"); if (rr == null) return;
-                    if (dirty || e.Day - lastBuildDay >= Mj.N(rr, "everyDays", 7)) Build(rr, e.Day);
+                    if (DateTime.UtcNow >= nextBuildAttempt && (dirty || e.Day - lastBuildDay >= Mj.N(rr, "everyDays", 7))) Build(rr, e.Day);
                 });
             }
-            if (lastBuildDay < -900) { double day = 0; try { day = CampaignTime.Now.ToDays; } catch { } Build(r, day); }
+            if (lastBuildDay < -900 && DateTime.UtcNow >= nextBuildAttempt) { double day = 0; try { day = CampaignTime.Now.ToDays; } catch { } Build(r, day); }
+            if (writePending && DateTime.UtcNow >= nextWriteAttempt)
+            {
+                nextWriteAttempt = DateTime.UtcNow.AddSeconds(30);
+                if (Write(lastBuildDay)) writePending = false;
+            }
         }
 
         static string Nm(Settlement s) { return s == null ? "" : s.Name.ToString(); }
 
         static void Build(Dictionary<string, object> r, double day)
         {
-            lastBuildDay = day; dirty = false;
+            nextBuildAttempt = DateTime.UtcNow.AddSeconds(30);
             try
             {
                 float maxD = (float)Mj.N(r, "maxDistance", 150); int perTown = (int)Mj.N(r, "perTown", 3);
@@ -102,13 +108,14 @@ namespace Aurelion.Core
                     trade.AddRange(cand.OrderBy(x => x.Dist).Take(perTown));
                 }
                 Supply = supply; Trade = trade;
-                Write(day);
+                lastBuildDay = day; dirty = false;
+                writePending = true; nextWriteAttempt = DateTime.MinValue;
                 Log.W("RealmTrade: roads rebuilt (day " + day.ToString("0.#", IC) + "): " + supply.Count + " supply line(s), " + trade.Count + " trade route(s) (" + trade.Count(x => x.Kind == "foreign") + " between kingdoms)");
             }
             catch (Exception e) { Log.W("RealmTrade: " + (e.InnerException ?? e).Message); }
         }
 
-        static void Write(double day)
+        static bool Write(double day)
         {
             Func<Route, object> J = x => new Dictionary<string, object> { { "from", x.From }, { "to", x.To }, { "fromName", x.FromName }, { "toName", x.ToName }, { "kind", x.Kind }, { "kingdom", x.Kingdom }, { "dist", Math.Round(x.Dist, 1) }, { "goods", x.Goods.Cast<object>().ToList() } };
             var d = new Dictionary<string, object> { { "day", Math.Round(day, 1) }, { "supply", Supply.Select(J).ToList() }, { "trade", Trade.Select(J).ToList() } };
@@ -118,8 +125,9 @@ namespace Aurelion.Core
                 Directory.CreateDirectory(Path.GetDirectoryName(path));
                 var tmp = path + ".tmp"; File.WriteAllText(tmp, Jw.Write(d), new UTF8Encoding(false));
                 if (File.Exists(path)) File.Replace(tmp, path, null); else File.Move(tmp, path);
+                return true;
             }
-            catch { }
+            catch (Exception e) { Log.W("RealmTrade write: " + (e.InnerException ?? e).Message); return false; }
         }
     }
 }
