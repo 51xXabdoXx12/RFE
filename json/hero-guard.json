@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "protect": "all",
+  "allow": [
+    "Lost"
+  ],
+  "help": "enabled: heroes never die for good (a fallen one is wounded; no execution, old age, murder, labor). protect: all = no hero dies (Ahmed 04/12 04:29), players = only heroes in a real player's clan are protected (others die as in normal Bannerlord). allow: kinds of death still let through (None, Murdered, DiedInLabor, DiedOfOldAge, DiedInBattle, WoundedInBattle, Executed, ExecutionAfterMapEvent, Lost). Lost = removed from the game on purpose; keep it."
+}

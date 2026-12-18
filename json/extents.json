@@ -1,0 +1,15 @@
+{
+  "borderMin": [
+    62.0,
+    30.0
+  ],
+  "borderMax": [
+    790.0,
+    640.0
+  ],
+  "borderMaxHeight": 620.0,
+  "terrainSize": [
+    848.0,
+    848.0
+  ]
+}

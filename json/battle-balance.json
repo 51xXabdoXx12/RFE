@@ -1,0 +1,18 @@
+{
+  "unknownScore": 30,
+  "battleWeight": 0.7,
+  "cpuWeight": 0.6,
+  "benchRefMs": 60,
+  "freezeMinutes": 30,
+  "freezeHalfSeconds": 20,
+  "loadingFreezeWeight": 0.3,
+  "override": {},
+  "weakScore": 20,
+  "weakFactor": 3,
+  "shareArmies": 1,
+  "keepLeaderClan": 1,
+  "anySide": 1,
+  "otherSideFactor": 1.5,
+  "silentFactor": 10,
+  "help": "score (v2) = cpuWeight x CPU test (60 = a PC that does the test in benchRefMs) + the rest x FPS (battle FPS weighs battleWeight), x cores, divided by (1 + seconds frozen in the last freezeMinutes / freezeHalfSeconds; loading-screen freezes weigh loadingFreezeWeight). override: {\"name or Steam id\": score} sets a PC by hand. unknownScore: a PC that has not reported. A PC under weakScore counts its troops weakFactor times when AI armies are shared, so it gets only a small part. The strongest PC hosts the battle and its siege machines. shareArmies 1: AI lords in a player's army are also shared between the players' PCs on that side by score (0 = they all run on the army leader's PC, Coop's rule). keepLeaderClan 1: the army leader's own clan parties stay on his PC so he commands them. anySide 1: garrisons, militias and AI lords in no player's army can run on a PC of either side (otherSideFactor: how much a PC of the other side counts its load, 1.5 = it gets them only when clearly stronger). silentFactor: a PC that has not reported for 90 s (loading, frozen, hung) counts its load that many times."
+}

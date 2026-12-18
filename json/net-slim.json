@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "joinCompaction": true,
+  "rules": [],
+  "help": "match = start of a Coop message type name (latest-value messages only). ms = how often the last value is sent. joinCompaction = keep only the last latest-value message per object in a joining player's catch-up queue. The 02/12 rules (skill XP, total XP, market, nearby land) saved only 2 %, so they are off."
+}

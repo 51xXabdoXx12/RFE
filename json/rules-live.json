@@ -1,0 +1,937 @@
+{
+  "rules": {
+    "skillCap": {
+      "on": true,
+      "always": true,
+      "max": 0,
+      "perSkill": {
+        "Trade": 275
+      },
+      "lower": true,
+      "scope": "players",
+      "from": "2026-10-31 00:00",
+      "to": "2026-11-07 00:00",
+      "fromUtc": "2026-10-30T22:00:00Z",
+      "toUtc": "2026-11-06T22:00:00Z"
+    },
+    "skillXp": {
+      "on": true,
+      "always": true,
+      "percent": 20,
+      "perSkill": {},
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "levelXp": {
+      "on": true,
+      "always": true,
+      "percent": 20,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "renown": {
+      "on": true,
+      "always": true,
+      "percent": 40,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "maxLevel": {
+      "on": false,
+      "always": true,
+      "max": 30,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "focusPerLevel": {
+      "on": false,
+      "always": true,
+      "value": 1,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "attrEveryLevels": {
+      "on": false,
+      "always": true,
+      "value": 4,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "maxFocus": {
+      "on": false,
+      "always": true,
+      "value": 5,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "maxAttribute": {
+      "on": false,
+      "always": true,
+      "value": 10,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "mapSpeed": {
+      "on": true,
+      "always": true,
+      "flat": 6,
+      "percent": 200,
+      "scope": "all",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "partySize": {
+      "on": true,
+      "always": true,
+      "flat": 100,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "companions": {
+      "on": false,
+      "always": true,
+      "flat": 0,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "clanParties": {
+      "on": false,
+      "always": true,
+      "flat": 0,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "troopXp": {
+      "on": false,
+      "always": true,
+      "percent": 100,
+      "flat": 0,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "wages": {
+      "on": false,
+      "always": true,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "recruitCost": {
+      "on": true,
+      "always": true,
+      "percent": 40,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "healing": {
+      "on": false,
+      "always": true,
+      "percent": 100,
+      "heroesPercent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "food": {
+      "on": true,
+      "always": true,
+      "percent": 50,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "smithing": {
+      "on": false,
+      "always": true,
+      "staminaPercent": 100,
+      "orderGoldPercent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "townTax": {
+      "on": false,
+      "always": true,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "prosperity": {
+      "on": true,
+      "always": true,
+      "percent": 200,
+      "villagesPercent": 200,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "workshops": {
+      "on": false,
+      "always": true,
+      "percent": 100,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "caravans": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "playerBase": 1,
+      "perTier": 1,
+      "playerMax": 4,
+      "aiPerClan": 1
+    },
+    "influence": {
+      "on": true,
+      "always": true,
+      "percent": 40,
+      "actionsPercent": 40,
+      "scope": "players",
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "captivity": {
+      "on": false,
+      "always": true,
+      "maxDays": 0,
+      "escapePerDay": 0,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "offlineShield": {
+      "on": true,
+      "always": true,
+      "hours": 10,
+      "renewMinutes": 30,
+      "siege": true,
+      "war": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "aiVsPlayers": {
+      "on": false,
+      "always": true,
+      "siege": true,
+      "war": true,
+      "attack": true,
+      "bandits": false,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "noPlayerKingdoms": {
+      "on": false,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "noPlayerConquest": {
+      "on": false,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "allowJoin": true
+    },
+    "playerClanCap": {
+      "on": true,
+      "always": true,
+      "max": 4,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "mercJoin": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "ages": {
+      "on": true,
+      "always": true,
+      "playersFixed": true,
+      "aiMax": 120,
+      "aiReset": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "familyOnline": true
+    },
+    "heroDeath": {
+      "on": true,
+      "always": true,
+      "minAge": 80,
+      "maxAge": 0,
+      "battle": false,
+      "labor": false,
+      "gameOldAge": false,
+      "protectFamily": false,
+      "notify": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "dryRun": false,
+      "yearPercent": 3,
+      "stepPercent": 3,
+      "maxPerDay": 2,
+      "rulersDie": false,
+      "leadersDie": false
+    },
+    "executions": {
+      "on": true,
+      "always": true,
+      "ai": true,
+      "protectFamily": false,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "heroCap": {
+      "on": false,
+      "always": true,
+      "maxLords": 1200,
+      "perMinute": 2,
+      "allowLeaders": false,
+      "includeChildren": false,
+      "fromUtc": "",
+      "toUtc": "",
+      "minAge": 60
+    },
+    "births": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "clanMaxAdults": 25,
+      "worldMin": 1300,
+      "worldMax": 1800,
+      "playerChildren": 5
+    },
+    "worldTime": {
+      "on": true,
+      "always": true,
+      "percent": 60,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "joinNoPause": {
+      "on": true,
+      "always": true,
+      "maxPauseSeconds": 0,
+      "cooldownSeconds": 120,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "youngSkills": {
+      "on": true,
+      "always": true,
+      "percent": 60,
+      "floor": 15,
+      "minTotal": 200,
+      "ageFrom": 16,
+      "ageTo": 30,
+      "playersFamilyOnly": false,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "elections": {
+      "on": false,
+      "always": true,
+      "playerClans": false,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "noPlayerFiefs": {
+      "on": false,
+      "always": true,
+      "vote": true,
+      "anyRoad": true,
+      "independentKeep": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "looters": {
+      "on": true,
+      "always": true,
+      "countPercent": 100,
+      "maxParties": 200,
+      "spawnPercent": 1000,
+      "sizePercent": 100,
+      "bandits": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "awayFromLords": 12,
+      "awayAll": false,
+      "minParties": 150
+    },
+    "battleAi": {
+      "on": true,
+      "always": true,
+      "formations": true,
+      "plans": true,
+      "onePlan": true,
+      "instantReplan": true,
+      "swingPercent": 20,
+      "playerShields": false,
+      "fromUtc": "",
+      "toUtc": "",
+      "style": "expert",
+      "fallenStyle": "expert",
+      "skill": "strong",
+      "skillWho": "all",
+      "morale": "smart",
+      "sticky": "stubborn"
+    },
+    "partyHold": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "siegeAi": {
+      "on": true,
+      "always": true,
+      "attack": "balanced",
+      "sally": "stronger",
+      "keep": "late",
+      "skill": "veryStrong",
+      "morale": "smart",
+      "fromUtc": "",
+      "toUtc": "",
+      "merge": true,
+      "retreat": "smart"
+    },
+    "crashRescue": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "safetyNet": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "spawnFix": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "fairHits": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "drop": false
+    },
+    "lordBalance": {
+      "on": true,
+      "always": true,
+      "count": "adults",
+      "min": 1300,
+      "slowFrom": 1500,
+      "max": 1800,
+      "playersBirths": true,
+      "hardMax": 1800,
+      "perHour": 6,
+      "minAge": 50,
+      "fromUtc": "",
+      "toUtc": "",
+      "rulersDie": false,
+      "leadersDie": false
+    },
+    "vassalJoin": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "restart": {
+      "on": false,
+      "always": true,
+      "everyHours": 8,
+      "firstHour": 4,
+      "mode": "dsm",
+      "plan": "full",
+      "saveBefore": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "afkKick": {
+      "on": true,
+      "always": true,
+      "minutes": 10,
+      "partyStill": true,
+      "spareAdmins": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "autoFree": {
+      "on": true,
+      "always": true,
+      "battleSeconds": 90,
+      "battleLoop": true,
+      "armies": true,
+      "armyMinutes": 5,
+      "selfCommand": false,
+      "selfCooldown": 10,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "playerWatch": {
+      "on": true,
+      "always": true,
+      "clicks": 8,
+      "escs": 4,
+      "fromUtc": "",
+      "toUtc": "",
+      "abortLoop": true
+    },
+    "battleGuard": {
+      "on": true,
+      "always": true,
+      "nudge": true,
+      "nudgeSeconds": 10,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "worldClean": {
+      "on": true,
+      "always": true,
+      "crafting": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "coopLog": {
+      "on": true,
+      "always": true,
+      "quietRegistry": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "coopClean": {
+      "on": true,
+      "always": true,
+      "server": true,
+      "players": false,
+      "everyMinutes": 10,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "realmCore": {
+      "on": true,
+      "always": true,
+      "saveMinutes": 5,
+      "eventsFile": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "realmCommands": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "orders": true,
+      "channel": true,
+      "viewSeconds": 1,
+      "capitalCooldownDays": 30,
+      "maxTax": 40,
+      "maxGranary": 50,
+      "menu": true,
+      "clanOrders": true,
+      "aiTax": 10,
+      "aiGranary": 10,
+      "letterSeconds": 90
+    },
+    "volunteers": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "fillPercent": 200,
+      "tierUp": 2,
+      "rollsPerDay": 3
+    },
+    "economy": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "villageProduction": 300,
+      "villageFood": 300,
+      "prices": 150,
+      "caravanGold": 150,
+      "fiefIncome": 300,
+      "villageIncome": 300,
+      "townGold": 300000,
+      "villageGold": 30000,
+      "goldFillPercent": 30
+    },
+    "armies": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "lordParty": 150,
+      "caravanParty": 250,
+      "playersToo": true,
+      "lordWage": 40
+    },
+    "lordTrim": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "run": false,
+      "dryRun": true,
+      "perClan": 8,
+      "perMinute": 20,
+      "job": "v1",
+      "mode": "reserve",
+      "restoreBelow": 3,
+      "restoreAll": false,
+      "restoreDead": false
+    },
+    "garrisons": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "castleMin": 700,
+      "townMin": 1500,
+      "perDay": 60,
+      "minTier": 3,
+      "maxTier": 6,
+      "upgradePercent": 40,
+      "limitPercent": 150,
+      "wagePercent": 5,
+      "foodPercent": 20
+    },
+    "tradeRoutes": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "maxDistance": 1000,
+      "perTown": 3,
+      "everyDays": 7
+    },
+    "realmStore": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "foodLimitPercent": 300,
+      "taxOn": true,
+      "granaryOn": true,
+      "granaryFloor": 40,
+      "granaryMax": 500000,
+      "convoys": true,
+      "maxConvoys": 6,
+      "minEscort": 100,
+      "maxEscort": 500,
+      "capitalKeep": 700,
+      "escortJoins": true,
+      "aiConvoys": true,
+      "aiFoodDays": 10,
+      "aiEscort": 100,
+      "spending": true,
+      "signBase": 5000,
+      "signPerTier": 4000,
+      "aiPay": true,
+      "aiKeep": 50000,
+      "aiBuyFood": true,
+      "lostCooldownDays": 3,
+      "dangerRadius": 25,
+      "minCargo": 100
+    },
+    "realmHeirs": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "makeHeirs": true,
+      "minAdults": 2,
+      "perDay": 6,
+      "graceMinutes": 5
+    },
+    "realmWar": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "aiBrain": true,
+      "aiDefendPlayers": true,
+      "attackRatio": 1.5,
+      "defenders": 10,
+      "armySize": 20,
+      "maxArmies": 3,
+      "holdDays": 6,
+      "targetDays": 10,
+      "minutesPerDay": 2.3,
+      "patrolLords": 3,
+      "rallyLords": 8
+    },
+    "realmPolitics": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "coupTier": 4,
+      "disloyal": 20,
+      "coupShare": 70,
+      "coupCooldownDays": 1,
+      "electAt": 30,
+      "aiCoups": true,
+      "aiCoupPlayers": true,
+      "diplomacy": true,
+      "maxWars": 10
+    },
+    "aiKingdomFiefs": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "vote": true,
+      "throne": true
+    },
+    "realmOrders": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "fineGold": 5000,
+      "relation": 10,
+      "influence": 20,
+      "rewardRelation": 2,
+      "fineToTreasury": true,
+      "defaultDays": 4,
+      "minDays": 2,
+      "maxDays": 10,
+      "maxPerPlayer": 2,
+      "reach": 6,
+      "patrolReach": 25,
+      "patrolHours": 12,
+      "maxFine": 200000,
+      "maxRelation": 50,
+      "maxInfluence": 200,
+      "allowExpel": true,
+      "allowWar": false,
+      "payDays": 5,
+      "decideDays": 5,
+      "chargeOnLeave": false,
+      "aiRefuseBelow": -20,
+      "aiKingExpelBelow": -30,
+      "minRealMinutes": 120
+    },
+    "playerHits": {
+      "on": true,
+      "always": true,
+      "percent": 40,
+      "horsePercent": 40,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "fieldShare": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "realmDiplomacy": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "aiBrain": true,
+      "brainOnly": true,
+      "votes": true,
+      "voteSeconds": 90,
+      "forceInfluence": 300,
+      "minWarDays": 20,
+      "minPeaceDays": 20,
+      "truceDays": 20,
+      "warAt": 45,
+      "peaceAt": 40,
+      "maxWars": 3,
+      "actChance": 35,
+      "aiWarOnPlayers": true,
+      "treatyDays": 40,
+      "pactDays": 15,
+      "tributeDays": 20,
+      "maxTribute": 5000,
+      "tradeGold": 150,
+      "spyChance": 10,
+      "borderDistance": 75,
+      "offerMinutes": 8,
+      "forgetPercent": 1.5,
+      "aiOffices": true,
+      "aiOfficePlayerBonus": 20,
+      "aiOrders": true,
+      "aiOrderDays": 3,
+      "aiOrderMinMen": 60,
+      "aiOrderGiveDays": 5,
+      "aiOrderFine": 5000,
+      "aiOrderRelation": 10,
+      "aiOrderInfluence": 20,
+      "aiOrderReach": 120,
+      "aiOrderRealMinutes": 60
+    },
+    "realmEvents": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "everyMinutes": 25,
+      "chance": 70,
+      "warlord": true,
+      "warlordSize": 220,
+      "warlordGold": 60000,
+      "warlordInfluence": 50,
+      "warlordMinutes": 90,
+      "bounty": true,
+      "bountyGold": 40000,
+      "bountyInfluence": 30,
+      "bountyMinutes": 120,
+      "harvest": true,
+      "harvestFood": 150,
+      "famine": true,
+      "famineShare": 45,
+      "famineTowns": 3,
+      "treasure": true,
+      "treasureGold": 80000,
+      "festival": true,
+      "festivalLoyalty": 10,
+      "festivalInfluence": 20,
+      "defection": true,
+      "defectLoyalty": 30,
+      "defectFiefs": false,
+      "comet": true,
+      "withoutPlayers": false
+    },
+    "encounterTimer": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "seconds": 30,
+      "conversations": true,
+      "talkSeconds": 180
+    },
+    "stragglers": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "men": 3,
+      "seconds": 60,
+      "meters": 30
+    },
+    "ownerSync": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "sallySmart": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "ratio": 2.5,
+      "cooldownRealHours": 24,
+      "maxPerHour": 3,
+      "reach": 6
+    },
+    "saveSpacing": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "gapMinutes": 3
+    },
+    "memoryClean": {
+      "on": false,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "engine": true,
+      "compact": false
+    },
+    "healthWatch": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "stallMs": 5000,
+      "crashes30": 3,
+      "sameCause30": 5,
+      "frozenSoldiers": 50,
+      "jitter10": 20,
+      "misses10": 200,
+      "errors10": 5
+    },
+    "battleKeep": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "siegeBreakIn": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": ""
+    },
+    "craftedTrim": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "run": false,
+      "perRun": 2000
+    },
+    "deadLords": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "run": false,
+      "minYears": 5,
+      "perRun": 300
+    },
+    "wanderers": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "maxFree": 150,
+      "trim": false,
+      "perBatch": 3,
+      "everyMinutes": 10
+    },
+    "notables": {
+      "on": true,
+      "always": true,
+      "fromUtc": "",
+      "toUtc": "",
+      "percent": 100
+    }
+  },
+  "enabled": true,
+  "updated": "2026-12-17 05:55:07",
+  "by": "TOPRDPSSERVERS"
+}

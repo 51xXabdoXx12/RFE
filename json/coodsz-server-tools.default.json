@@ -1,0 +1,8 @@
+{
+  "unstuck": "allowed",
+  "freezeOfflineXp": false,
+  "maxClansPerKingdom": 0,
+  "countMercenaries": false,
+  "pvpBlockLeave": false,
+  "pvpResponseTimer": false
+}

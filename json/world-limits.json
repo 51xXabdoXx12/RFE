@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "aiKingdomClanMaxParties": 2,
+  "aiMinorClanMaxParties": 3,
+  "banditPartiesAroundEachHideout": 1,
+  "maxHideoutsPerBanditKind": 5,
+  "aiCaravansPerOwner": 1,
+  "maxLooterParties": 200,
+  "trimOnce": true,
+  "help": "Light cut of map parties (players' clans never touched, nobody removed). aiKingdomClanMaxParties: most lord parties an AI kingdom clan fields at once (native: tier 1-2 = 1, 3-4 = 2, 5-6 = 3). aiMinorClanMaxParties: same for AI minor clans (native: tier, max 4). banditPartiesAroundEachHideout: native 3. maxHideoutsPerBanditKind: native 9. aiCaravansPerOwner: caravans one AI hero may own. maxLooterParties: most Looters parties on the map (native 270; 190 = about 70%). 0 = no cap. trimOnce: once per campaign, extra AI lord parties are disbanded (troops go to a garrison, the lord stays in the town) and extra bandits around hideouts removed. The Coop panel's maximumLootersMultiplier (whole numbers) still multiplies on top."
+}

@@ -1,0 +1,9 @@
+{
+  "help": "HeroAges.cs: the game year each real player's hero was created in (from the Coop log + the server pulse lines, 05/12). Used once to find the age he chose (20/30/40/50). New players are recorded when the server first sees them.",
+  "created": {
+    "Player": 1084.571,
+    "Player2943": 1084.833,
+    "Player3202": 1086.107,
+    "Player3313": 1086.976
+  }
+}

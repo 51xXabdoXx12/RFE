@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "archers": 45,
+  "infantry": 35,
+  "cavalry": 20,
+  "help": "Share of each kind in the troops a party brings into a battle (first wave and every reinforcement). Horse archers count as cavalry. Heroes always come first. A kind the party does not have is filled by the others."
+}

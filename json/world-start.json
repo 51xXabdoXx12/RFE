@@ -1,0 +1,615 @@
+{
+ "source": "SandBox/ModuleData (spkingdoms, spclans, heroes, settlements) + lords.xml (start ages), spclans owner (first clan leaders)",
+ "kingdoms": {
+  "empire": {
+   "ruler": "lord_1_1",
+   "rulerClan": "clan_empire_north_1",
+   "culture": "empire",
+   "rulerAge": 62.0
+  },
+  "empire_w": {
+   "ruler": "lord_1_7",
+   "rulerClan": "clan_empire_west_1",
+   "culture": "empire",
+   "rulerAge": 43.0
+  },
+  "empire_s": {
+   "ruler": "lord_1_14",
+   "rulerClan": "clan_empire_south_1",
+   "culture": "empire",
+   "rulerAge": 42.0
+  },
+  "sturgia": {
+   "ruler": "lord_2_1",
+   "rulerClan": "clan_sturgia_1",
+   "culture": "sturgia",
+   "rulerAge": 37.0
+  },
+  "aserai": {
+   "ruler": "lord_3_1",
+   "rulerClan": "clan_aserai_1",
+   "culture": "aserai",
+   "rulerAge": 44.0
+  },
+  "vlandia": {
+   "ruler": "lord_4_1",
+   "rulerClan": "clan_vlandia_1",
+   "culture": "vlandia",
+   "rulerAge": 48.0
+  },
+  "battania": {
+   "ruler": "lord_5_1",
+   "rulerClan": "clan_battania_1",
+   "culture": "battania",
+   "rulerAge": 39.0
+  },
+  "khuzait": {
+   "ruler": "lord_6_1",
+   "rulerClan": "clan_khuzait_1",
+   "culture": "khuzait",
+   "rulerAge": 38.0
+  }
+ },
+ "clans": {
+  "clan_empire_north_1": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_1",
+   "leaderAge": 62.0
+  },
+  "clan_empire_north_2": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_3",
+   "leaderAge": 56.0
+  },
+  "clan_empire_north_3": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_5",
+   "leaderAge": 51.0
+  },
+  "clan_empire_north_4": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_20",
+   "leaderAge": 28.0
+  },
+  "clan_empire_north_5": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_50",
+   "leaderAge": 33.0
+  },
+  "clan_empire_north_6": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_51",
+   "leaderAge": 36.0
+  },
+  "clan_empire_north_7": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_1_58",
+   "leaderAge": 26.0
+  },
+  "clan_empire_north_8": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_NE8_l",
+   "leaderAge": 46.0
+  },
+  "clan_empire_north_9": {
+   "kingdom": "empire",
+   "culture": "empire",
+   "leader": "lord_NE9_l",
+   "leaderAge": 51.0
+  },
+  "clan_empire_west_1": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_7",
+   "leaderAge": 43.0
+  },
+  "clan_empire_west_2": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_9",
+   "leaderAge": 57.0
+  },
+  "clan_empire_west_3": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_11",
+   "leaderAge": 51.0
+  },
+  "clan_empire_west_4": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_40",
+   "leaderAge": 35.0
+  },
+  "clan_empire_west_5": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_45",
+   "leaderAge": 38.0
+  },
+  "clan_empire_west_6": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_52",
+   "leaderAge": 36.0
+  },
+  "clan_empire_west_7": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_53",
+   "leaderAge": 25.0
+  },
+  "clan_empire_west_8": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_1_71",
+   "leaderAge": 32.0
+  },
+  "clan_empire_west_9": {
+   "kingdom": "empire_w",
+   "culture": "empire",
+   "leader": "lord_WE9_l",
+   "leaderAge": 24.0
+  },
+  "clan_empire_south_1": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_14",
+   "leaderAge": 42.0
+  },
+  "clan_empire_south_2": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_15",
+   "leaderAge": 62.0
+  },
+  "clan_empire_south_3": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_17",
+   "leaderAge": 50.0
+  },
+  "clan_empire_south_4": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_30",
+   "leaderAge": 24.0
+  },
+  "clan_empire_south_5": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_63",
+   "leaderAge": 33.0
+  },
+  "clan_empire_south_6": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_54",
+   "leaderAge": 28.0
+  },
+  "clan_empire_south_7": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_55",
+   "leaderAge": 28.0
+  },
+  "clan_empire_south_8": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_1_72",
+   "leaderAge": 33.0
+  },
+  "clan_empire_south_9": {
+   "kingdom": "empire_s",
+   "culture": "empire",
+   "leader": "lord_SE9_l",
+   "leaderAge": 58.0
+  },
+  "clan_aserai_1": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_1",
+   "leaderAge": 44.0
+  },
+  "clan_aserai_2": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_3",
+   "leaderAge": 49.0
+  },
+  "clan_aserai_3": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_5",
+   "leaderAge": 45.0
+  },
+  "clan_aserai_4": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_16",
+   "leaderAge": 28.0
+  },
+  "clan_aserai_5": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_17",
+   "leaderAge": 28.0
+  },
+  "clan_aserai_6": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_18",
+   "leaderAge": 48.0
+  },
+  "clan_aserai_7": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_19",
+   "leaderAge": 48.0
+  },
+  "clan_aserai_8": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_3_22",
+   "leaderAge": 39.0
+  },
+  "clan_aserai_9": {
+   "kingdom": "aserai",
+   "culture": "aserai",
+   "leader": "lord_A9_l",
+   "leaderAge": 43.0
+  },
+  "clan_vlandia_1": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_1",
+   "leaderAge": 48.0
+  },
+  "clan_vlandia_2": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_3",
+   "leaderAge": 45.0
+  },
+  "clan_vlandia_3": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_6",
+   "leaderAge": 45.0
+  },
+  "clan_vlandia_4": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_16",
+   "leaderAge": 42.0
+  },
+  "clan_vlandia_5": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_21",
+   "leaderAge": 30.0
+  },
+  "clan_vlandia_6": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_22",
+   "leaderAge": 29.0
+  },
+  "clan_vlandia_7": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_23",
+   "leaderAge": 44.0
+  },
+  "clan_vlandia_8": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_24",
+   "leaderAge": 47.0
+  },
+  "clan_vlandia_9": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_27",
+   "leaderAge": 27.0
+  },
+  "clan_vlandia_10": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_4_28",
+   "leaderAge": 40.0
+  },
+  "clan_vlandia_11": {
+   "kingdom": "vlandia",
+   "culture": "vlandia",
+   "leader": "lord_V11_l",
+   "leaderAge": 48.0
+  },
+  "clan_battania_1": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_1",
+   "leaderAge": 39.0
+  },
+  "clan_battania_2": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_3",
+   "leaderAge": 43.0
+  },
+  "clan_battania_3": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_5",
+   "leaderAge": 48.0
+  },
+  "clan_battania_4": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_14",
+   "leaderAge": 25.0
+  },
+  "clan_battania_5": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_16",
+   "leaderAge": 34.0
+  },
+  "clan_battania_6": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_17",
+   "leaderAge": 24.0
+  },
+  "clan_battania_7": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_5_15",
+   "leaderAge": 48.0
+  },
+  "clan_battania_8": {
+   "kingdom": "battania",
+   "culture": "battania",
+   "leader": "lord_B8_l",
+   "leaderAge": 63.0
+  },
+  "clan_khuzait_1": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_1",
+   "leaderAge": 38.0
+  },
+  "clan_khuzait_2": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_4",
+   "leaderAge": 50.0
+  },
+  "clan_khuzait_3": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_5",
+   "leaderAge": 42.0
+  },
+  "clan_khuzait_4": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_16",
+   "leaderAge": 38.0
+  },
+  "clan_khuzait_5": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_17",
+   "leaderAge": 36.0
+  },
+  "clan_khuzait_6": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_18",
+   "leaderAge": 38.0
+  },
+  "clan_khuzait_7": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_19",
+   "leaderAge": 41.0
+  },
+  "clan_khuzait_8": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_6_20",
+   "leaderAge": 30.0
+  },
+  "clan_khuzait_9": {
+   "kingdom": "khuzait",
+   "culture": "khuzait",
+   "leader": "lord_K9_l",
+   "leaderAge": 53.0
+  },
+  "clan_sturgia_1": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_1",
+   "leaderAge": 37.0
+  },
+  "clan_sturgia_2": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_3",
+   "leaderAge": 48.0
+  },
+  "clan_sturgia_3": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_5",
+   "leaderAge": 50.0
+  },
+  "clan_sturgia_4": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_16",
+   "leaderAge": 31.0
+  },
+  "clan_sturgia_5": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_17",
+   "leaderAge": 32.0
+  },
+  "clan_sturgia_6": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_18",
+   "leaderAge": 26.0
+  },
+  "clan_sturgia_7": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_19",
+   "leaderAge": 33.0
+  },
+  "clan_sturgia_8": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_2_20",
+   "leaderAge": 29.0
+  },
+  "clan_sturgia_9": {
+   "kingdom": "sturgia",
+   "culture": "sturgia",
+   "leader": "lord_S9_l",
+   "leaderAge": 52.0
+  }
+ },
+ "fiefs": {
+  "castle_EN1": "clan_empire_north_3",
+  "castle_EN2": "clan_empire_north_6",
+  "castle_EN3": "clan_empire_north_9",
+  "castle_EN4": "clan_empire_north_3",
+  "castle_EN5": "clan_empire_north_1",
+  "castle_EN6": "clan_empire_north_2",
+  "castle_EN7": "clan_empire_north_7",
+  "castle_EN8": "clan_empire_north_8",
+  "castle_EN9": "clan_empire_north_1",
+  "town_EN1": "clan_empire_north_2",
+  "town_EN2": "clan_empire_north_1",
+  "town_EN3": "clan_empire_north_3",
+  "town_EN4": "clan_empire_north_1",
+  "town_EN5": "clan_empire_north_5",
+  "town_EN6": "clan_empire_north_4",
+  "castle_EW1": "clan_empire_west_2",
+  "castle_EW2": "clan_empire_west_4",
+  "castle_EW3": "clan_empire_west_1",
+  "castle_EW4": "clan_empire_west_3",
+  "castle_EW5": "clan_empire_west_7",
+  "castle_EW6": "clan_empire_west_8",
+  "castle_EW7": "clan_empire_west_9",
+  "castle_EW8": "clan_empire_west_6",
+  "town_EW1": "clan_empire_west_3",
+  "town_EW2": "clan_empire_west_1",
+  "town_EW3": "clan_empire_west_1",
+  "town_EW4": "clan_empire_west_2",
+  "town_EW5": "clan_empire_west_4",
+  "town_EW6": "clan_empire_west_5",
+  "castle_ES1": "clan_empire_south_3",
+  "castle_ES2": "clan_empire_south_5",
+  "castle_ES3": "clan_empire_south_7",
+  "castle_ES4": "clan_empire_south_3",
+  "castle_ES5": "clan_empire_south_8",
+  "castle_ES6": "clan_empire_south_1",
+  "castle_ES7": "clan_empire_south_9",
+  "castle_ES8": "clan_empire_south_1",
+  "town_ES1": "clan_empire_south_3",
+  "town_ES2": "clan_empire_south_4",
+  "town_ES3": "clan_empire_south_2",
+  "town_ES4": "clan_empire_south_1",
+  "town_ES5": "clan_empire_south_1",
+  "town_ES6": "clan_empire_south_6",
+  "town_ES7": "clan_empire_south_5",
+  "castle_S1": "clan_sturgia_5",
+  "castle_S2": "clan_sturgia_1",
+  "castle_S3": "clan_sturgia_1",
+  "castle_S4": "clan_sturgia_9",
+  "castle_S5": "clan_sturgia_7",
+  "castle_S6": "clan_sturgia_8",
+  "castle_S7": "clan_sturgia_3",
+  "castle_S8": "clan_sturgia_4",
+  "town_S1": "clan_sturgia_1",
+  "town_S2": "clan_sturgia_1",
+  "town_S3": "clan_sturgia_2",
+  "town_S4": "clan_sturgia_4",
+  "town_S5": "clan_sturgia_3",
+  "town_S6": "clan_sturgia_6",
+  "town_S7": "clan_sturgia_5",
+  "castle_A1": "clan_aserai_1",
+  "castle_A2": "clan_aserai_3",
+  "castle_A3": "clan_aserai_7",
+  "castle_A4": "clan_aserai_2",
+  "castle_A5": "clan_aserai_4",
+  "castle_A6": "clan_aserai_3",
+  "castle_A7": "clan_aserai_7",
+  "castle_A8": "clan_aserai_8",
+  "castle_A9": "clan_aserai_9",
+  "town_A1": "clan_aserai_1",
+  "town_A2": "clan_aserai_2",
+  "town_A3": "clan_aserai_4",
+  "town_A4": "clan_aserai_2",
+  "town_A5": "clan_aserai_3",
+  "town_A6": "clan_aserai_1",
+  "town_A7": "clan_aserai_5",
+  "town_A8": "clan_aserai_6",
+  "castle_V1": "clan_vlandia_11",
+  "castle_V2": "clan_vlandia_9",
+  "castle_V3": "clan_vlandia_2",
+  "castle_V4": "clan_vlandia_10",
+  "castle_V5": "clan_vlandia_5",
+  "castle_V6": "clan_vlandia_6",
+  "castle_V7": "clan_vlandia_1",
+  "castle_V8": "clan_vlandia_7",
+  "town_V1": "clan_vlandia_1",
+  "town_V2": "clan_vlandia_7",
+  "town_V3": "clan_vlandia_2",
+  "town_V5": "clan_vlandia_1",
+  "town_V6": "clan_vlandia_3",
+  "town_V7": "clan_vlandia_4",
+  "town_V8": "clan_vlandia_8",
+  "town_V9": "clan_vlandia_6",
+  "castle_B1": "clan_battania_8",
+  "castle_B2": "clan_battania_7",
+  "castle_B3": "clan_battania_6",
+  "castle_B4": "clan_battania_3",
+  "castle_B5": "clan_battania_1",
+  "castle_B6": "clan_battania_4",
+  "castle_B7": "clan_battania_2",
+  "castle_B8": "clan_battania_1",
+  "town_B1": "clan_battania_1",
+  "town_B2": "clan_battania_2",
+  "town_B3": "clan_battania_3",
+  "town_B4": "clan_battania_4",
+  "town_B5": "clan_battania_5",
+  "castle_K1": "clan_khuzait_3",
+  "castle_K2": "clan_khuzait_4",
+  "castle_K3": "clan_khuzait_8",
+  "castle_K4": "clan_khuzait_1",
+  "castle_K5": "clan_khuzait_7",
+  "castle_K6": "clan_khuzait_6",
+  "castle_K7": "clan_khuzait_7",
+  "castle_K8": "clan_khuzait_9",
+  "castle_K9": "clan_khuzait_6",
+  "town_K1": "clan_khuzait_2",
+  "town_K2": "clan_khuzait_4",
+  "town_K3": "clan_khuzait_1",
+  "town_K4": "clan_khuzait_3",
+  "town_K5": "clan_khuzait_1",
+  "town_K6": "clan_khuzait_5"
+ }
+}

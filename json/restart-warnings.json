@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "everyHours": 0,
+  "warnMinutes": [],
+  "note": "05/12: automatic restarts and their warnings are off. Restarts are manual (Ahmed) with his own message. The new Aurelion.Core no longer reads this file."
+}

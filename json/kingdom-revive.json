@@ -1,0 +1,11 @@
+{
+  "run": true,
+  "job": "battania-marunath-0712",
+  "note": "07/12 Ahmed: Battania back as a kingdom (ruler fen Gruffendoc / Caladog), Marunath back to it with 1500 Battanian troops of tier 4-6. Runs once (state\\kingdom-revive-done.json). keepFree is permanent: the garrison there costs no wages and no food, and lords do not take troops from it.",
+  "kingdom": "battania",
+  "ruler": "clan_battania_1",
+  "clans": ["clan_battania_1", "clan_battania_2", "clan_battania_3", "clan_battania_4", "clan_battania_5", "clan_battania_6", "clan_battania_7", "clan_battania_8"],
+  "settlements": { "town_B1": "clan_battania_1" },
+  "garrisons": { "town_B1": { "add": 1500, "minTier": 4, "maxTier": 6, "culture": "battania" } },
+  "keepFree": ["town_B1"]
+}
