@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/CoopClean.cs  v1 (12/12/2026) — battle leftovers out of Coop's object list (server AND players' games).
 //  Studio rule "coopClean" (قواعد اللعب ← السيرفر والصيانة).
 //
@@ -35,13 +35,13 @@ namespace Aurelion.Core
             var now = DateTime.UtcNow;
             if (now < next) return;
             var r = GameRules.Active("coopClean");
-            if (r == null) { next = now.AddMinutes(1); return; }
+            if (r == null) { seenGone.Clear(); next = now.AddMinutes(1); return; }
             bool server = Battle.ServerMode;
-            if (server && !Mj.B(r, "server", true)) { next = now.AddMinutes(1); return; }
-            if (!server && (!Mj.B(r, "players", false) || place == null || !place.StartsWith("MapState", StringComparison.Ordinal))) { next = now.AddSeconds(30); return; }
+            if (server && !Mj.B(r, "server", true)) { seenGone.Clear(); next = now.AddMinutes(1); return; }
+            if (!server && (!Mj.B(r, "players", false) || place == null || !place.StartsWith("MapState", StringComparison.Ordinal))) { seenGone.Clear(); next = now.AddSeconds(30); return; }
             next = now.AddMinutes(Math.Max(2, Math.Min(60, Mj.N(r, "everyMinutes", 10))));
             try { Run(server); }
-            catch (Exception e) { Log.W("CoopClean: " + (e.InnerException ?? e).Message); }
+            catch (Exception e) { seenGone.Clear(); Log.W("CoopClean: " + (e.InnerException ?? e).Message); }
         }
 
         static bool Ready()
@@ -59,22 +59,33 @@ namespace Aurelion.Core
 
         static void Run(bool server)
         {
-            if (TaleWorlds.CampaignSystem.Campaign.Current == null || !Ready()) return;
+            if (TaleWorlds.CampaignSystem.Campaign.Current == null || !Ready()) { seenGone.Clear(); return; }
             if (!announced) { announced = true; Log.W("CoopClean v" + Version + ": on (" + (server ? "server" : "this game") + ")"); }
             // every MapEventParty of a battle that is still on the map
             var alive = new HashSet<object>();
             var mgr = TaleWorlds.CampaignSystem.Campaign.Current.MapEventManager;
-            if (mgr == null) return;
-            foreach (var me in mgr.MapEvents.ToList())
+            if (mgr == null) { seenGone.Clear(); return; }
+            try
             {
-                if (me == null) continue;
-                try { foreach (var p in me.AttackerSide.Parties) if (p != null) alive.Add(p); } catch { }
-                try { foreach (var p in me.DefenderSide.Parties) if (p != null) alive.Add(p); } catch { }
+                foreach (var me in mgr.MapEvents.ToList())
+                {
+                    if (me == null) continue;
+                    if (me.AttackerSide == null || me.DefenderSide == null)
+                        throw new InvalidOperationException("battle side unavailable");
+                    foreach (var p in me.AttackerSide.Parties) if (p != null) alive.Add(p);
+                    foreach (var p in me.DefenderSide.Parties) if (p != null) alive.Add(p);
+                }
+            }
+            catch
+            {
+                // An incomplete snapshot must never mark active parties as finished.
+                seenGone.Clear();
+                throw;
             }
             // Coop's objects (a copy; Coop may add while we look)
             List<object> objs;
             var dict = idObjsF.GetValue(om) as IDictionary;
-            if (dict == null) return;
+            if (dict == null) { seenGone.Clear(); return; }
             var gate = gateF == null ? null : gateF.GetValue(om);
             bool locked = false;
             try
@@ -83,7 +94,7 @@ namespace Aurelion.Core
                 objs = new List<object>(dict.Count);
                 foreach (var v in dict.Values) objs.Add(v);
             }
-            catch (InvalidOperationException) { return; }   // changed while copying: next time
+            catch (InvalidOperationException) { seenGone.Clear(); return; }   // incomplete snapshot: start the two-scan wait again
             finally { if (locked) Monitor.Exit(gate); }
 
             var gone = new HashSet<object>();
@@ -104,7 +115,7 @@ namespace Aurelion.Core
                 if (!seenGone.Contains(mep)) { waiting++; continue; }   // first time seen gone: wait for the next round
                 try
                 {
-                    if ((bool)removeM.Invoke(om, new object[] { mep })) removed++; else refused++;
+                    if ((bool)removeM.Invoke(om, new object[] { mep })) removed++; else { refused++; continue; }
                 }
                 catch (Exception e) { errors++; if (firstErr.Length == 0) firstErr = "part: " + (e.InnerException ?? e).GetType().Name + " " + (e.InnerException ?? e).Message; continue; }
                 foreach (var get in new Func<object>[] { () => mep.DiedInBattle, () => mep.WoundedInBattle, () => mep.RoutedInBattle })

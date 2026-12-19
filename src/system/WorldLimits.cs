@@ -52,8 +52,12 @@ namespace Aurelion.Core
         static void Hook(MethodInfo m, string postfix, string what)
         {
             if (m == null || harm == null) return;
-            lock (done) { if (done.Contains(m)) return; done.Add(m); }
-            harm.Patch(m, null, new HarmonyMethod(typeof(WorldLimits).GetMethod(postfix, BindingFlags.Static | BindingFlags.Public)) { priority = Priority.Last });
+            lock (done)
+            {
+                if (done.Contains(m)) return;
+                harm.Patch(m, null, new HarmonyMethod(typeof(WorldLimits).GetMethod(postfix, BindingFlags.Static | BindingFlags.Public)) { priority = Priority.Last });
+                done.Add(m);
+            }
             Log.W("WorldLimits: " + what + " hooked on " + (m.DeclaringType == null ? "?" : m.DeclaringType.Name));
         }
         static MethodInfo M(Type t, string name, int args)
@@ -311,7 +315,6 @@ namespace Aurelion.Core
                 if (!File.Exists(f)) { Directory.CreateDirectory(dir); File.WriteAllText(f, Defaults, new UTF8Encoding(false)); }
                 var t = File.GetLastWriteTimeUtc(f);
                 if (t == stamp) return;
-                stamp = t;
                 var d = Mj.Parse(File.ReadAllText(f)) as Dictionary<string, object>;
                 if (d == null) { Log.W("world-limits.json: not valid JSON, keeping the current values"); return; }
                 enabled = Mj.B(d, "enabled", true);
@@ -322,6 +325,7 @@ namespace Aurelion.Core
                 hideoutsMax = I(d, "maxHideoutsPerBanditKind", 8);
                 caravansPerOwner = I(d, "aiCaravansPerOwner", 1);
                 lootersMax = I(d, "maxLooterParties", 190);
+                stamp = t;
                 Log.W("world-limits.json: " + (enabled ? "on" : "OFF") + ", AI kingdom clans " + kingdomMax + " / minor clans " + minorMax + " lord parties, " + aroundHideout
                     + " bandits around each hideout, " + hideoutsMax + " hideouts per kind, " + caravansPerOwner + " caravan per AI owner, max " + lootersMax + " Looters parties, trim once " + (trimOnce ? "on" : "off"));
             }

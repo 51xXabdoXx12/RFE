@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  MissionGuard.cs (v2, 13/12/2026: siege battles that never finish loading; v1, 09/12/2026) — errors on the players' games that stop a battle or a party removal half-way.
 //  Players' games and server.
 //
@@ -63,6 +63,7 @@ namespace Aurelion.Core
         public static Exception DeployFinalizer(Exception __exception, object __instance)
         {
             if (__exception == null) return null;
+            if (!(__exception is NullReferenceException)) return __exception; // only the documented failure
             deploySwallowed++;
             if (DateTime.UtcNow >= nextDeployNote)
             {
@@ -92,8 +93,14 @@ namespace Aurelion.Core
         {
             if (__exception == null) return null;
             if (!(__exception is NullReferenceException)) return __exception;   // only the known failure
+            try
+            {
+                if (fBreach == null || __instance == null || fBreach.FieldType != typeof(bool)) return __exception;
+                fBreach.SetValue(__instance, false);
+                if (!(fBreach.GetValue(__instance) is bool) || (bool)fBreach.GetValue(__instance)) return __exception;
+            }
+            catch { return __exception; } // do not pretend the siege point was repaired
             breachSwallowed++;
-            try { if (fBreach != null && __instance != null) fBreach.SetValue(__instance, false); } catch { }
             if (breachSwallowed <= 3 || breachSwallowed % 20 == 0)
                 Log.W("MissionGuard: a siege deployment point had no siege engine / wall left (" + __exception.GetType().Name + "); made a normal point so the siege opens (" + breachSwallowed + " so far)");
             breachOut = breachSwallowed + " siege deployment point(s) without engine/wall made normal so the battle opens";

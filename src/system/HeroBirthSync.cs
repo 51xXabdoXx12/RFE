@@ -65,8 +65,8 @@ namespace Aurelion.Core
         public static bool HitPointsPre(CHero __instance, int value)
         {
             if (Life.Server || __instance == null || __instance.CharacterObject != null) return true;
-            try { fHp.SetValue(__instance, value); } catch { }
-            return false;
+            try { fHp.SetValue(__instance, value); return false; }
+            catch { return true; }   // let the original setter and its finalizer handle the value
         }
 
         static long hpKept;

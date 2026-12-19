@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  SafetyNet.cs (v1, 10/12/2026) — players' games: a .NET error no longer closes the game.
 //
 //  How Bannerlord crashes on a .NET error: the engine (native code) calls the game's .NET code through a fixed set
@@ -115,10 +115,19 @@ namespace Aurelion.Core
         {
             if (__exception == null) return null;
             if (Battle.ServerMode) return __exception;
+            if (__exception is OutOfMemoryException || __exception is StackOverflowException || __exception is System.Threading.ThreadAbortException) return __exception;
             try { if (GameRules.Off("safetyNet")) return __exception; } catch { }
+            // Do not issue an AI hold to the local or a known Coop player, or when the party's identity is unknown.
+            // Use the normal flood-limited safety net for those cases instead.
+            try
+            {
+                if (__instance == null || __instance.IsMainParty || __instance.LeaderHero == null ||
+                    HeroGuard.IsRealPlayer(__instance.LeaderHero) || GameRules.IsPlayer(__instance.LeaderHero)) return Fin(__exception);
+            }
+            catch { return Fin(__exception); }
             string id = "?";
-            try { id = __instance == null ? "?" : __instance.StringId; } catch { }
-            try { if (__instance != null) __instance.SetMoveModeHold(); } catch { }
+            try { id = __instance.StringId; } catch { }
+            try { __instance.SetMoveModeHold(); } catch { return Fin(__exception); }
             bool first; lock (gate) first = mapCheckSeen.Add(id);
             if (first)
             {

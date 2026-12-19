@@ -404,7 +404,7 @@ namespace Aurelion.Core
             Chunk(outp, "IHDR", ihdr); Chunk(outp, "IDAT", zs.ToArray()); Chunk(outp, "IEND", new byte[0]);
             var tmp = path + ".tmp";
             File.WriteAllBytes(tmp, outp.ToArray());
-            File.Delete(path); File.Move(tmp, path);
+            if (File.Exists(path)) File.Replace(tmp, path, null); else File.Move(tmp, path);
         }
         static uint[] crcTable;
         static void Chunk(Stream o, string type, byte[] body)

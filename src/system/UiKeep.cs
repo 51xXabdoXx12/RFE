@@ -23,7 +23,7 @@ namespace Aurelion.Core
             }
         }
 
-        static bool escHooked, brushHooked; static DateTime fontTry = DateTime.MinValue;
+        static bool escHooked, brushHooked; static DateTime fontTry = DateTime.MinValue, escTry = DateTime.MinValue;
 
         static readonly System.Collections.Generic.Dictionary<string, DateTime> uiErrors = new System.Collections.Generic.Dictionary<string, DateTime>();
         static void UiError(string name, Exception e)
@@ -44,7 +44,7 @@ namespace Aurelion.Core
             {
                 var bf = TaleWorlds.Engine.GauntletUI.UIResourceManager.BrushFactory;
                 if (bf == null) return;
-                if (!escHooked) { escHooked = true; UiEscape.Hook(); }
+                if (!escHooked && DateTime.UtcNow >= escTry) { escTry = DateTime.UtcNow.AddSeconds(30); escHooked = UiEscape.Hook(); }
                 if (!brushHooked) { brushHooked = true; bf.BrushChange += OnBrushChange; }
                 // خط أوريليون على البراشات بتاعتنا بس (Aur.*) اللي بتستخدمها لوحة الأدمن وشاشات البداية. براشات اللعبة مش بتتلمس.
                 if (!AurFont.Ready && TaleWorlds.ScreenSystem.ScreenManager.TopScreen != null)

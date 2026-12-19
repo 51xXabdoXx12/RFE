@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  PartyHold.cs (v1, 09/12/2026) — the party screen no longer throws away what the player was doing.
 //
 //  Why: campaign time keeps running while a player has his party screen open (it is a multiplayer world). The
@@ -96,7 +96,8 @@ namespace Aurelion.Core
             if (bypass) return true;
             try
             {
-                var logic = OpenLogic();
+                bool known; var logic = OpenLogic(out known);
+                if (!known) return true; // do not flush held changes into a screen whose state is unknown
                 FlushIfClosed(logic);
                 if (!On()) return true;
                 if (logic == null || __0 == null || __1 == null || __2 == null || !OnScreen(logic, __0)) return true;
@@ -115,7 +116,8 @@ namespace Aurelion.Core
             if (bypass) return true;
             try
             {
-                var logic = OpenLogic();
+                bool known; var logic = OpenLogic(out known);
+                if (!known) return true; // do not flush held changes into a screen whose state is unknown
                 FlushIfClosed(logic);
                 if (!On()) return true;
                 if (logic == null || __0 == null || !OnScreen(logic, __0)) return true;
@@ -160,7 +162,7 @@ namespace Aurelion.Core
         {
             if (mAllow == null) return;   // not set up (server, or Coop's code not loaded yet)
             if (queue.Count > 0 || holdLogic != null)
-                try { FlushIfClosed(OpenLogic()); } catch (Exception e) { Log.W("PartyHold tick: " + e.Message); }
+                try { bool known; var logic = OpenLogic(out known); if (known) FlushIfClosed(logic); } catch (Exception e) { Log.W("PartyHold tick: " + e.Message); }
             MakeReport();
         }
 
@@ -179,8 +181,9 @@ namespace Aurelion.Core
         static void FlushDirect()
         {
             if (queue.Count == 0) return;
-            var items = queue.ToArray(); queue.Clear();
+            // Keep the queue if Coop refuses to grant the required thread access.
             mAllow.Invoke(null, null);
+            var items = queue.ToArray(); queue.Clear();
             try
             {
                 foreach (var it in items)
@@ -201,9 +204,10 @@ namespace Aurelion.Core
         static void FlushThroughCoop()
         {
             if (queue.Count == 0) return;
-            var items = queue.ToArray(); queue.Clear();
             var rf = holdRefresher;
+            // Keep the queue if Coop refuses to grant the required thread access.
             mAllow.Invoke(null, null);
+            var items = queue.ToArray(); queue.Clear();
             bypass = true;
             try
             {
@@ -248,8 +252,9 @@ namespace Aurelion.Core
 
         // the open party screen (also while a conversation started from it is on top), like Coop's GetOpenLogic
         static Type tPartyState; static FieldInfo fStates; static bool openWarned;
-        static object OpenLogic()
+        static object OpenLogic(out bool known)
         {
+            known = false;
             var game = TaleWorlds.Core.Game.Current;
             if (game == null) return null;
             if (pGameStateManager == null) pGameStateManager = game.GetType().GetProperty("GameStateManager");
@@ -265,14 +270,20 @@ namespace Aurelion.Core
                 if (mLastState == null) fStates = AccessTools.Field(gsm.GetType(), "_gameStates");
                 if (mLastState == null && fStates == null && !openWarned) { openWarned = true; Log.W("PartyHold: cannot see the game's screens (GameStateManager changed), holding stays off"); }
             }
+            if (pPartyLogic == null) return null;
             object state = null;
             if (mLastState != null) state = mLastState.Invoke(gsm, null);
             else if (fStates != null)
             {
                 var list = fStates.GetValue(gsm) as IList;
-                if (list != null) for (int i = list.Count - 1; i >= 0; i--) if (list[i] != null && tPartyState.IsInstanceOfType(list[i])) { state = list[i]; break; }
+                if (list == null) return null;
+                for (int i = list.Count - 1; i >= 0; i--) if (list[i] != null && tPartyState.IsInstanceOfType(list[i])) { state = list[i]; break; }
             }
-            return state == null || pPartyLogic == null ? null : pPartyLogic.GetValue(state, null);
+            else return null;
+            if (state == null) { known = true; return null; }
+            var logic = pPartyLogic.GetValue(state, null);
+            if (logic != null) known = true;
+            return logic;
         }
 
         static int lootScreens;
@@ -282,13 +293,16 @@ namespace Aurelion.Core
             {
                 var lt = logic.GetType();
                 if (fMember == null) { fMember = AccessTools.Field(lt, "MemberRosters"); fPrisoner = AccessTools.Field(lt, "PrisonerRosters"); pLeftOwner = AccessTools.Property(lt, "LeftOwnerParty"); pRightOwner = AccessTools.Property(lt, "RightOwnerParty"); }
+                // Unknown screen structure is not evidence that this is the safe, ordinary party screen.
+                if (fMember == null || fPrisoner == null || pLeftOwner == null) return true;
                 foreach (var f in new[] { fMember, fPrisoner })
                 {
-                    var arr = f == null ? null : f.GetValue(logic) as IList;
-                    var left = arr == null || arr.Count == 0 ? null : arr[0] as TroopRoster;
-                    if (left != null && left.TotalManCount > 0) return true;
+                    var arr = f.GetValue(logic) as IList;
+                    if (arr == null || arr.Count == 0) return true;
+                    var left = arr[0] as TroopRoster;
+                    if (left == null || left.TotalManCount > 0) return true;
                 }
-                if (pLeftOwner != null && pLeftOwner.GetValue(logic, null) != null) return true;   // trade with another party (garrison, prisoners in a town)
+                if (pLeftOwner.GetValue(logic, null) != null) return true;   // trade with another party (garrison, prisoners in a town)
             }
             catch { return true; }   // cannot tell: do not hold
             return false;

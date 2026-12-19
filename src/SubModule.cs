@@ -23,26 +23,30 @@ namespace Aurelion.Core
         protected override void OnSubModuleLoad()
         {
             base.OnSubModuleLoad();
-            try
+            Log.Start();
+            try { Rules.Load(); }
+            catch (Exception e) { Log.W("Rules load failed: " + e); }
+            try { H = new Harmony("aurelion.core"); }
+            catch (Exception e) { Log.W("Harmony initialization failed: " + e); return; }
+            try { rulesOn = RulesGate.Enabled; }
+            catch (Exception e) { Log.W("Rules gate failed: " + e); }
+            if (rulesOn)
             {
-                Log.Start();
-                Rules.Load();
-                H = new Harmony("aurelion.core");
-                rulesOn = RulesGate.Enabled;
-                if (rulesOn) { SkillRules.Install(H); RenownRules.Install(H); }
-                else Log.W("Rules are OFF (enable them from the Studio rules page)");
-                Custom.Install(H);
-                AdminHost.Start(H);
-                Log.W("Aurelion.Core " + Rules.BuildVersion + " loaded");
+                try { SkillRules.Install(H); } catch (Exception e) { Log.W("SkillRules install failed: " + e); }
+                try { RenownRules.Install(H); } catch (Exception e) { Log.W("RenownRules install failed: " + e); }
             }
-            catch (Exception e) { Log.W("OnSubModuleLoad failed: " + e); }
+            else Log.W("Rules are OFF (enable them from the Studio rules page)");
+            try { Custom.Install(H); } catch (Exception e) { Log.W("Custom install failed: " + e); }
+            try { AdminHost.Start(H); }
+            catch (Exception e) { Log.W("AdminHost start failed: " + e); return; }
+            Log.W("Aurelion.Core " + Rules.BuildVersion + " loaded");
         }
 
         public override void OnGameInitializationFinished(Game game)
         {
             base.OnGameInitializationFinished(game);
-            try { if (rulesOn) PriceRules.Apply(); Custom.OnGameReady(game); }
-            catch (Exception e) { Log.W("OnGameInitializationFinished failed: " + e); }
+            try { if (rulesOn) PriceRules.Apply(); } catch (Exception e) { Log.W("PriceRules apply failed: " + e); }
+            try { Custom.OnGameReady(game); } catch (Exception e) { Log.W("Custom game-ready failed: " + e); }
         }
 
         protected override void OnApplicationTick(float dt)

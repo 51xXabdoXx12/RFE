@@ -49,7 +49,7 @@ namespace Aurelion.Core
             public int Fine, Rel, Inf; public bool Ai, Accepted;
             public string State = "on", Big = ""; public DateTime StateUntil; }
         static readonly List<Ord> orders = new List<Ord>();
-        static bool loaded, dirty; static DateTime nextCheck = DateTime.MinValue, nextSaveAttempt = DateTime.MinValue; static long seq;
+        static bool loaded, dirty; static DateTime nextCheck = DateTime.MinValue, nextSaveAttempt = DateTime.MinValue, nextLoadAttempt = DateTime.MinValue; static long seq;
         static string FilePath { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "Aurelion", "Admin", "state", "realm-player-orders.json"); } }
         static readonly string[] Kinds = { "rally", "defend", "siege", "patrol" };
 
@@ -67,6 +67,7 @@ namespace Aurelion.Core
         // ------------------------------------------------------------ the order
         public static Res OrderPlayer(Ctx c)
         {
+            if (!loaded) return Res.N("cmd.error"); // do not change orders before their state is safely loaded
             var r = R(); if (r == null) return Res.N("cmd.off");
             var h = FindHero(c.S("hero"));
             if (h == null || h.Clan == null || h.Clan.Kingdom != c.Kingdom || h == c.Kingdom.Leader) return Res.N("ord.notPlayer");
@@ -119,6 +120,7 @@ namespace Aurelion.Core
         }
         public static Res Cancel(Ctx c)
         {
+            if (!loaded) return Res.N("cmd.error"); // do not change orders before their state is safely loaded
             var o = orders.FirstOrDefault(x => x.Id == c.S("id") && x.Kingdom == c.Kingdom.StringId);
             if (o == null) return Res.N("cmd.badarg", c.S("id"));
             orders.Remove(o); dirty = true;
@@ -134,6 +136,7 @@ namespace Aurelion.Core
         //       pay (he pays the owed penalty) | defy (he refuses to pay: the king decides the bigger penalty)
         public static Res Answer(Ctx c)
         {
+            if (!loaded) return Res.N("cmd.error"); // do not change orders before their state is safely loaded
             var r = R(); if (r == null) return Res.N("cmd.off");
             var o = orders.FirstOrDefault(x => x.Id == c.S("id") && c.Hero != null && x.Hero == c.Hero.StringId);
             if (o == null) return Res.N("cmd.badarg", c.S("id"));
@@ -166,6 +169,7 @@ namespace Aurelion.Core
         //   realm.orderPunish {id, a}: expel | war (king only) · double (the penalty x2, king / marshal) · cancelPlayerOrder = forgive
         public static Res Decide(Ctx c)
         {
+            if (!loaded) return Res.N("cmd.error"); // do not change orders before their state is safely loaded
             var r = R(); if (r == null) return Res.N("cmd.off");
             var o = orders.FirstOrDefault(x => x.Id == c.S("id") && x.Kingdom == c.Kingdom.StringId);
             if (o == null || o.State != "defied") return Res.N("ord.wrongStep");
@@ -175,8 +179,8 @@ namespace Aurelion.Core
             if (a == "war" && !Mj.B(r, "allowWar", true)) return Res.N("cmd.off");
             if (a != "expel" && a != "war" && a != "double") return Res.N("cmd.badarg", a);
             var h = FindHero(o.Hero); var k = KingdomOf(o);
-            orders.Remove(o); dirty = true;
             if (h == null || k == null) return Res.N("ord.wrongStep");
+            orders.Remove(o); dirty = true;
             if (a == "double") ApplyPenalty(o, h, k, 2, "ord.forced"); else Escalate(o, h, k, a);
             return Res.Y("ord.decided", h.Name.ToString(), a == "war" ? "ord.big.war" : a == "expel" ? "ord.big.expel" : "ord.big.double");
         }
@@ -261,7 +265,13 @@ namespace Aurelion.Core
         public static void Tick()
         {
             if (!Battle.ServerMode || Campaign.Current == null) return;
-            if (!loaded) { loaded = true; Load(); }
+            if (!loaded)
+            {
+                if (DateTime.UtcNow < nextLoadAttempt) return;
+                nextLoadAttempt = DateTime.UtcNow.AddSeconds(30);
+                if (!Load()) return;
+                loaded = true;
+            }
             var now = DateTime.UtcNow;
             if (now < nextCheck) return;
             nextCheck = now.AddSeconds(10);
@@ -369,30 +379,48 @@ namespace Aurelion.Core
             }
             catch (Exception e) { Log.W("RealmOrders save: " + e.Message); return false; }
         }
-        static void Load()
+        static bool Load()
         {
             try
             {
-                if (!File.Exists(FilePath)) return;
-                var l = Mj.Parse(File.ReadAllText(FilePath)) as List<object>; if (l == null) return;
-                var camp = CampaignId(); var now = DateTime.UtcNow;
-                foreach (var x in l.OfType<Dictionary<string, object>>())
+                var camp = CampaignId();
+                if (string.IsNullOrEmpty(camp)) throw new InvalidDataException("campaign ID unavailable");
+                if (!File.Exists(FilePath)) return true;
+                var l = Mj.ParseSingle(File.ReadAllText(FilePath)) as List<object>;
+                if (l == null) throw new InvalidDataException("invalid order list; preserving file");
+                var now = DateTime.UtcNow;
+                var restored = new List<Ord>();
+                var ids = new HashSet<string>(StringComparer.Ordinal);
+                foreach (var entry in l)
                 {
-                    if (Mj.S(x, "camp", "") != camp) continue;
+                    var x = entry as Dictionary<string, object>;
+                    if (x == null || Mj.S(x, "camp", "") != camp)
+                        throw new InvalidDataException("invalid order or different campaign; preserving file");
+                    var id = Mj.S(x, "id", "");
+                    if (string.IsNullOrEmpty(id) || !ids.Add(id) || string.IsNullOrEmpty(Mj.S(x, "h", "")) || string.IsNullOrEmpty(Mj.S(x, "k", "")))
+                        throw new InvalidDataException("missing or duplicate order identity; preserving file");
                     DateTime g, u, su;
-                    DateTime.TryParse(Mj.S(x, "given", ""), IC, DateTimeStyles.RoundtripKind, out g);
-                    DateTime.TryParse(Mj.S(x, "until", ""), IC, DateTimeStyles.RoundtripKind, out u);
-                    DateTime.TryParse(Mj.S(x, "stateUntil", ""), IC, DateTimeStyles.RoundtripKind, out su);
+                    if (!DateTime.TryParse(Mj.S(x, "given", ""), IC, DateTimeStyles.RoundtripKind, out g) ||
+                        !DateTime.TryParse(Mj.S(x, "until", ""), IC, DateTimeStyles.RoundtripKind, out u))
+                        throw new InvalidDataException("invalid order dates; preserving file");
+                    var state = Mj.S(x, "state", "on");
+                    if (!Kinds.Contains(Mj.S(x, "kind", "")) || string.IsNullOrEmpty(Mj.S(x, "s", "")) ||
+                        (state != "on" && state != "due" && state != "defied"))
+                        throw new InvalidDataException("invalid order details; preserving file");
+                    var hasStateUntil = DateTime.TryParse(Mj.S(x, "stateUntil", ""), IC, DateTimeStyles.RoundtripKind, out su);
+                    if (state != "on" && !hasStateUntil) throw new InvalidDataException("invalid penalty deadline; preserving file");
                     string big = Mj.S(x, "big", Mj.B(x, "expel", false) ? "expel" : "");
                     // the server was down for a while: the time left is kept (the order does not run out during the restart)
-                    orders.Add(new Ord { Id = Mj.S(x, "id", ""), Kingdom = Mj.S(x, "k", ""), Hero = Mj.S(x, "h", ""), By = Mj.S(x, "by", ""), ByName = Mj.S(x, "byName", ""), Kind = Mj.S(x, "kind", ""),
+                    restored.Add(new Ord { Id = id, Kingdom = Mj.S(x, "k", ""), Hero = Mj.S(x, "h", ""), By = Mj.S(x, "by", ""), ByName = Mj.S(x, "byName", ""), Kind = Mj.S(x, "kind", ""),
                         S = Mj.S(x, "s", ""), Given = g, Until = u < now.AddMinutes(10) ? now.AddMinutes(10) : u, NearMinutes = Mj.N(x, "near", 0), Reminded = Mj.B(x, "rem", false), Campaign = camp,
                         Fine = (int)Mj.N(x, "fine", 5000), Rel = (int)Mj.N(x, "rel", 10), Inf = (int)Mj.N(x, "inf", 20), Big = big, Ai = Mj.B(x, "ai", false), Accepted = Mj.B(x, "acc", false),
                         State = Mj.S(x, "state", "on"), StateUntil = su < now.AddMinutes(5) ? now.AddMinutes(5) : su });
                 }
+                orders.Clear(); orders.AddRange(restored);
                 if (orders.Count > 0) Log.W("RealmOrders: " + orders.Count + " order(s) loaded");
+                return true;
             }
-            catch (Exception e) { Log.W("RealmOrders load: " + e.Message); }
+            catch (Exception e) { Log.W("RealmOrders load: " + e.Message + "; order operations paused"); return false; }
         }
 
         // ------------------------------------------------------------ views

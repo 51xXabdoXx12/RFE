@@ -14,22 +14,23 @@ namespace Aurelion.Core
 {
     public static class UiEscape
     {
-        static bool hooked;
+        static bool hooked, questsAttempted;
         static readonly string[] Ids = { "{=bV75iwKa}Save", "{=e0KdfaNe}Save As", "{=9NuttOBC}Load", "{=AbEh2y8o}Save And Exit", "{=PXT6aA4J}Campaign Options" };
         static int removedLogged;
 
-        public static void Hook()
+        public static bool Hook()
         {
-            if (hooked) return; hooked = true;
+            if (hooked) return true;
             try
             {
                 var h = new Harmony("aurelion.uiescape");
-                HookQuests(h);
+                if (!questsAttempted) { questsAttempted = true; HookQuests(h); }
                 var map = AccessTools.TypeByName("SandBox.View.Map.MapScreen");
                 var m = map == null ? null : AccessTools.Method(map, "GetEscapeMenuItems");
-                if (m == null) { Log.W("UiEscape: MapScreen.GetEscapeMenuItems not found, Esc menu keeps every item"); return; }
+                if (m == null) { Log.W("UiEscape: MapScreen.GetEscapeMenuItems not found, Esc menu keeps every item; will retry"); return false; }
                 var post = new HarmonyMethod(typeof(UiEscape), "Postfix") { priority = Priority.Last };
                 h.Patch(m, postfix: post);
+                hooked = true; // do not repeat a successfully installed filter
                 try
                 {
                     var vm = AccessTools.TypeByName("TaleWorlds.MountAndBlade.ViewModelCollection.EscapeMenu.EscapeMenuItemVM");
@@ -39,8 +40,9 @@ namespace Aurelion.Core
                 }
                 catch (Exception e) { Log.W("UiEscape: coop item names failed: " + e.Message); }
                 Log.W("UiEscape: Esc menu filter ready");
+                return true;
             }
-            catch (Exception e) { Log.W("UiEscape: hook failed: " + e.Message); }
+            catch (Exception e) { Log.W("UiEscape: hook failed: " + e.Message); return hooked; }
         }
 
         // ---- quests are closed for now (owner's decision 14/11): the map-bar button shows locked with a reason, the J key and every link do nothing

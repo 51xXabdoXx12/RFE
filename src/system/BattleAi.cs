@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  BattleAi.cs (v1, 09/12/2026) — the battle AI levels Ahmed picks in the Studio, for field battles and sieges.
 //
 //  Where it runs: a Coop battle is played on the players' PCs, not on the server. Each player's PC runs his own
@@ -44,7 +44,7 @@ namespace Aurelion.Core
         static string style = "expert", fallenStyle = "same", skill = "veryStrong", skillWho = "all", morale = "steady", sticky = "normal";
         static string sAttack = "balanced", sSally = "game", sKeep = "game", sSkill = "veryStrong", sMorale = "steady";
         static bool sNoRetreat;
-        static DateTime nextCfg = DateTime.MinValue;
+        static DateTime nextCfg = DateTime.MinValue; static bool smartFallbackNoted;
 
         static string Pick(Dictionary<string, object> p, string key, string def, params string[] allowed)
         {
@@ -66,7 +66,7 @@ namespace Aurelion.Core
                 fallenStyle = Pick(p, "fallenStyle", "same", "same", "offensive", "hold", "expert");
                 skill = Pick(p, "skill", "veryStrong", "normal", "strong", "veryStrong", "legendary");
                 skillWho = Pick(p, "skillWho", "all", "all", "ai", "players");
-                morale = Pick(p, "morale", "steady", "normal", "steady", "lastMan");
+                morale = Pick(p, "morale", "steady", "normal", "steady", "lastMan", "smart");
                 sticky = Pick(p, "sticky", "normal", "flexible", "normal", "stubborn");
                 siegeOn = !GameRules.Off("siegeAi");
                 var s = GameRules.Active("siegeAi");
@@ -75,7 +75,9 @@ namespace Aurelion.Core
                 sSally = Pick(s, "sally", "game", "game", "stronger", "never");
                 sKeep = Pick(s, "keep", "game", "game", "late", "never");
                 sSkill = Pick(s, "skill", "veryStrong", "normal", "strong", "veryStrong", "legendary");
-                sMorale = Pick(s, "morale", "steady", "normal", "steady", "lastMan");
+                sMorale = Pick(s, "morale", "steady", "normal", "steady", "lastMan", "smart");
+                if (!smartFallbackNoted && ((fieldOn && morale == "smart") || (siegeOn && sMorale == "smart")))
+                { smartFallbackNoted = true; Log.W("BattleAi: smart morale is not implemented in this build; using the game morale instead of steady"); }
             }
             catch { }
         }
@@ -139,11 +141,11 @@ namespace Aurelion.Core
             bool sg = SiegeNow();
             if (sg)
                 return "siegeAi " + (siegeOn ? "on" : "OFF") + ": attack " + sAttack + (sNoRetreat ? " no-retreat" : "") + ", sally " + sSally + ", keep " + sKeep
-                    + ", skill " + sSkill + "/" + skillWho + " (" + boosted + " soldiers), morale " + sMorale + " (" + panicsStopped + " kept from running)"
+                    + ", skill " + sSkill + "/" + skillWho + " (" + boosted + " soldiers), morale " + (sMorale == "smart" ? "smart (game fallback)" : sMorale) + " (" + panicsStopped + " kept from running)"
                     + ", shock " + shockSet + ", retreats stopped " + retreatsStopped + ", sallies stopped " + salliesStopped + ", keep falls stopped " + keepStopped
                     + ", plans kept " + plansKept;
             return "battleAi " + (fieldOn ? "on" : "OFF") + ": style " + style + ", fallen " + fallenStyle + ", skill " + skill + "/" + skillWho + " (" + boosted + " soldiers)"
-                + ", morale " + morale + " (" + panicsStopped + " kept from running), sticky " + sticky + " (" + plansKept + " swaps held), plan weights " + weighted;
+                + ", morale " + (morale == "smart" ? "smart (game fallback)" : morale) + " (" + panicsStopped + " kept from running), sticky " + sticky + " (" + plansKept + " swaps held), plan weights " + weighted;
         }
 
         // ---- setup ------------------------------------------------------------------------------------------
@@ -518,7 +520,7 @@ namespace Aurelion.Core
                 bool sg = SiegeNow();
                 if (sg ? !siegeOn : !fieldOn) return;
                 var mode = sg ? sMorale : morale;
-                if (mode == "normal") return;
+                if (mode == "normal" || mode == "smart") return; // smart is not implemented here: retain the game result
                 if (B(__0, "IsPlayerControlled")) return;
                 if (mode == "lastMan") { __result = false; panicsStopped++; return; }
                 // steady: nobody runs while his group still has at least half of the most men it had

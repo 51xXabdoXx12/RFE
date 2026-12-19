@@ -73,11 +73,15 @@ namespace Aurelion.Core
             var stamp = DateTime.Now.ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture);
             if (DateTime.UtcNow >= nextScan)
             {   // who are the players' heroes (all heroes, alive and dead): every 10 s
-                nextScan = DateTime.UtcNow.AddSeconds(10);
-                players.Clear(); present.Clear();
+                var found = new List<CHero>();
+                var foundIds = new HashSet<string>(StringComparer.Ordinal);
                 foreach (var list in new IEnumerable<CHero>[] { cmp.AliveHeroes, cmp.DeadOrDisabledHeroes })
                     foreach (var h in list.ToList())
-                        if (h != null && !string.IsNullOrEmpty(h.StringId) && HeroGuard.IsRealPlayer(h) && present.Add(h.StringId)) players.Add(h);
+                        if (h != null && !string.IsNullOrEmpty(h.StringId) && HeroGuard.IsRealPlayer(h) && foundIds.Add(h.StringId)) found.Add(h);
+                // Do not publish a partial scan if reading the campaign throws.
+                players.Clear(); players.AddRange(found);
+                present.Clear(); foreach (var id in foundIds) present.Add(id);
+                nextScan = DateTime.UtcNow.AddSeconds(10);
             }
             var online = new HashSet<string>(StringComparer.Ordinal);
             try { foreach (var v in AdminHost.OnlineParties().Values) if (!string.IsNullOrEmpty(v)) online.Add(v.StartsWith("MobileParty_", StringComparison.Ordinal) ? v.Substring(12) : v); } catch { }

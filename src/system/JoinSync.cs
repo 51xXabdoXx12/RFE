@@ -73,7 +73,7 @@ namespace Aurelion.Core
         static DateTime rateSince = DateTime.UtcNow;
 
         public static bool HoldOff { get { return holdOff; } }
-        public static bool WantHold { get { return wantHold && !holdOff; } }
+        public static bool WantHold { get { return wantHold && !holdOff && lastHoldTick != DateTime.MinValue && (DateTime.UtcNow - lastHoldTick).TotalSeconds < 5; } }
         public static int LimitPackets() { return QueuePacketLimit; }
         public static int LimitBytes() { return QueueByteLimit; }
         public static int BatchPacketLimit() { return replayPlain ? 512 : BatchPackets; }
@@ -211,7 +211,7 @@ namespace Aurelion.Core
                 foreach (var k in lastState.Keys.ToList()) if (!seen.Contains(k)) { Log.W("JoinSync: peer " + PeerId(k) + " left (" + lastState[k] + ")"); lastState.Remove(k); stateSince.Remove(k); replaySince.Remove(k); holdUsed.Remove(k); depthHistory.Remove(k); preEntrySince.Remove(k); }
 
                 // last resort hold: a replay running >= 20 s that is still far behind, at most 10 s per player
-                bool want = false; double dt = lastHoldTick == DateTime.MinValue ? 0 : Math.Min(1, (now - lastHoldTick).TotalSeconds); lastHoldTick = now;
+                bool want = false; double dt = lastHoldTick == DateTime.MinValue ? 0 : Math.Max(0, (now - lastHoldTick).TotalSeconds); lastHoldTick = now;
                 foreach (var p in seen)
                 {
                     string st; lastState.TryGetValue(p, out st);
@@ -241,7 +241,7 @@ namespace Aurelion.Core
                 if (anyLoading && now >= nextHist) { nextHist = now.AddSeconds(15); Histogram(queue, seen); }
                 if (now >= nextRate) { nextRate = now.AddSeconds(peers > 0 ? 60 : 300); RateReport(now); }
             }
-            catch (Exception e) { Log.W("JoinSync tick: " + (e.InnerException ?? e).Message); nextTick = now.AddSeconds(30); }
+            catch (Exception e) { wantHold = false; Log.W("JoinSync tick: " + (e.InnerException ?? e).Message + "; releasing join hold"); nextTick = now.AddSeconds(30); }
         }
 
         // Runs after OverloadedPeerManager.GetPeersAboveThreshold (both the pause check at 10,000 and the
@@ -276,9 +276,9 @@ namespace Aurelion.Core
                     if (peer == null || !loading.Contains(peer)) continue;
                     int depth = Depth(queue, peer);
                     DateTime since; double secs = preEntrySince.TryGetValue(peer, out since) ? (now - since).TotalSeconds : 0;
-                    if (depth > PreEntryCap || secs > PreEntryMaxSeconds)
+                    if (depth < 0 || depth > PreEntryCap || secs > PreEntryMaxSeconds)
                     {
-                        if (now >= preEntryLog) { preEntryLog = now.AddSeconds(5); Log.W("JoinSync: " + PeerId(peer) + " still loading after " + secs.ToString("0", CultureInfo.InvariantCulture) + " s with " + depth + " queued, so Coop's pause applies"); }
+                        if (now >= preEntryLog) { preEntryLog = now.AddSeconds(5); Log.W("JoinSync: " + PeerId(peer) + " still loading after " + secs.ToString("0", CultureInfo.InvariantCulture) + " s with " + (depth < 0 ? "unknown" : depth.ToString(CultureInfo.InvariantCulture)) + " queued, so Coop's pause applies"); }
                         continue;
                     }
                     list.RemoveAt(i);
