@@ -1,7 +1,8 @@
 ﻿// =====================================================================================
 //  Aurelion.Core  —  الكود بتاعنا جوه مود Coop (على السيرفر وعند اللاعيبة)
 //  ده "باب الدخول" للمود. اللعبة بتنادي الدوال اللي هنا لوحدها.
-//  - OnSubModuleLoad : أول ما اللعبة تفتح  -> بنقرا الإعدادات ونركّب الترقيعات (Harmony)
+//  - OnSubModuleLoad : أول ما اللعبة تفتح -> بنقرا الإعدادات ونجهز Harmony
+//  - OnBeforeInitialModuleScreenSetAsRoot : بعد التحميل الأولي -> تشغيل الإدارة وترقيعات المعارك
 //  - OnGameInitializationFinished : بعد ما الحملة تتحمّل -> بنطبّق أسعار السوق
 //  - OnApplicationTick : كل فريم -> نظام إدارة اللاعبين (على السيرفر بس)
 //  قواعد اللعب مش بتشتغل غير لما تتفعّل من صفحة "قواعد اللعب" (RulesGate).
@@ -18,7 +19,7 @@ namespace Aurelion.Core
     public class SubModule : MBSubModuleBase
     {
         public static Harmony H;
-        static bool rulesOn;
+        static bool rulesOn, hostStarted, hostStartAttempted;
 
         protected override void OnSubModuleLoad()
         {
@@ -37,14 +38,29 @@ namespace Aurelion.Core
             }
             else Log.W("Rules are OFF (enable them from the Studio rules page)");
             try { Custom.Install(H); } catch (Exception e) { Log.W("Custom install failed: " + e); }
-            try { AdminHost.Start(H); }
-            catch (Exception e) { Log.W("AdminHost start failed: " + e); return; }
-            Log.W("Aurelion.Core " + Rules.BuildVersion + " loaded");
+            // AdminHost starts battle patches that reflect over Mission and Agent. Do not run them
+            // during module loading: the game's animation action table may not be ready yet.
+        }
+
+        static void StartHostWhenReady()
+        {
+            if (hostStartAttempted || H == null) return;
+            // Start may install several independent patches before failing. Never repeat a partial install.
+            hostStartAttempted = true;
+            try { AdminHost.Start(H); hostStarted = true; Log.W("Aurelion.Core " + Rules.BuildVersion + " loaded (after initial module load)"); }
+            catch (Exception e) { Log.W("AdminHost start failed: " + e); }
+        }
+
+        protected override void OnBeforeInitialModuleScreenSetAsRoot()
+        {
+            base.OnBeforeInitialModuleScreenSetAsRoot();
+            StartHostWhenReady();
         }
 
         public override void OnGameInitializationFinished(Game game)
         {
             base.OnGameInitializationFinished(game);
+            StartHostWhenReady(); // fallback for game modes without the initial-screen callback
             try { if (rulesOn) PriceRules.Apply(); } catch (Exception e) { Log.W("PriceRules apply failed: " + e); }
             try { Custom.OnGameReady(game); } catch (Exception e) { Log.W("Custom game-ready failed: " + e); }
         }
@@ -52,7 +68,7 @@ namespace Aurelion.Core
         protected override void OnApplicationTick(float dt)
         {
             base.OnApplicationTick(dt);
-            AdminHost.Tick();
+            if (hostStarted) AdminHost.Tick();
         }
     }
 }
