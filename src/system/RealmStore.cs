@@ -76,7 +76,7 @@ namespace Aurelion.Core
         }
 
         // ------------------------------------------------------------ convoys on the road
-        public sealed class Convoy { public string Party = "", Kingdom = "", To = "", From = "", Issuer = ""; public bool Back, Arrived; public double Day; public int Food, Gold, Men; public string Goods = ""; }
+        public sealed class Convoy { public string Party = "", Kingdom = "", To = "", From = "", Issuer = ""; public bool Back, Arrived, NeedsReview; public double Day; public int Food, Gold, Men; public string Goods = ""; }
         static readonly List<Convoy> convoys = new List<Convoy>();
         public static List<Convoy> Convoys { get { return convoys; } }
         static bool loaded, subscribed, dirty;
@@ -137,6 +137,7 @@ namespace Aurelion.Core
             {
                 try
                 {
+                    if (c.NeedsReview) continue; // partial delivery: do not repeat or destroy cargo automatically
                     var mp = FindParty(c.Party);
                     if (mp == null || !mp.IsActive) { convoys.Remove(c); dirty = true; continue; }
                     var to = Settlement.Find(c.To); var from = Settlement.Find(c.From);
@@ -147,7 +148,13 @@ namespace Aurelion.Core
                         RealmCommands.NotifyKingdom(k, "conv.back", to == null ? c.To : to.Name.ToString());
                     }
                     var dest = c.Back ? from : to;
-                    if (dest == null || (c.Back && (dest.MapFaction != k || dest.IsUnderSiege))) { Disband(c, mp, null, k); continue; }
+                    if (dest == null || (c.Back && (dest.MapFaction != k || dest.IsUnderSiege)))
+                    {
+                        // No safe destination: destroying the party here would destroy its remaining cargo and escort.
+                        c.NeedsReview = true; dirty = true; nextSaveAttempt = DateTime.MinValue;
+                        Log.W("RealmStore: convoy " + c.Party + " has no safe destination; preserved for manual review");
+                        continue;
+                    }
                     if (c.Arrived || mp.CurrentSettlement == dest || mp.GetPosition2D.Distance(dest.GetPosition2D) < 1.2f) { Deliver(c, mp, dest, k); continue; }
                     if (mp.MapEvent == null && mp.TargetSettlement != dest)
                     {
@@ -161,7 +168,6 @@ namespace Aurelion.Core
 
         static void Deliver(Convoy c, MobileParty mp, Settlement s, Kingdom k)
         {
-            convoys.Remove(c); dirty = true;
             int food = 0, gold = 0, men = 0; var goods = new List<string>();
             var ks = k == null ? null : RealmCore.Kingdom(k.StringId);
             try
@@ -216,7 +222,14 @@ namespace Aurelion.Core
                 RealmCore.Publish("convoy", c.Kingdom, s.StringId, c.Back ? "back" : "arrived", food.ToString(IC));
                 Log.W("RealmStore: convoy of " + c.Kingdom + (c.Back ? " back home at " : " arrived at ") + s.Name + ": " + food + " food, " + gold + " gold, " + men + " men" + (goods.Count > 0 ? ", " + string.Join(", ", goods.ToArray()) : ""));
             }
-            catch (Exception e) { Log.W("RealmStore deliver: " + (e.InnerException ?? e).Message); }
+            catch (Exception e)
+            {
+                // Some transfers may already have happened. Preserve the party and require manual review;
+                // automatic retry could duplicate a partially applied transfer.
+                c.NeedsReview = true; c.Arrived = true; dirty = true; nextSaveAttempt = DateTime.MinValue;
+                Log.W("RealmStore deliver: convoy " + c.Party + " requires manual review; delivery stopped: " + (e.InnerException ?? e).Message);
+                return;
+            }
             Disband(c, mp, s, k);
         }
 
@@ -247,7 +260,7 @@ namespace Aurelion.Core
             int food = (int)Math.Max(0, c.N("food", 0)), gold = (int)Math.Max(0, c.N("gold", 0)), escort = (int)Math.Max(0, c.N("escort", P(r, "minEscort", 20)));
             if (food > Gran(c.K)) return Res.N("conv.nofood", food.ToString(IC), ((int)Gran(c.K)).ToString(IC));
             // goods bought from the capital market
-            var buy = new List<KeyValuePair<ItemObject, int>>(); int cost = 0;
+            var buy = new List<KeyValuePair<ItemObject, int>>(); long cost = 0;
             foreach (var part in c.S("goods").Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries))
             {
                 var kv = part.Split(':'); int n;
@@ -255,10 +268,15 @@ namespace Aurelion.Core
                 ItemObject it = null; try { it = MBObjectManager.Instance.GetObject<ItemObject>(kv[0].Trim()); } catch { }
                 if (it == null) return Res.N("cmd.badarg", kv[0]);
                 int have = cap.ItemRoster.GetItemNumber(it);
-                if (have < n) return Res.N("conv.nogoods", it.Name.ToString(), have.ToString(IC), cap.Name.ToString());
-                cost += cap.Town.GetItemPrice(it, null, false) * n;
+                long already = buy.Where(x => x.Key == it).Sum(x => (long)x.Value);
+                if ((long)have - already < n) return Res.N("conv.nogoods", it.Name.ToString(), Math.Max(0L, (long)have - already).ToString(IC), cap.Name.ToString());
+                int price = cap.Town.GetItemPrice(it, null, false);
+                if (price < 0) return Res.N("cmd.badarg", part);
+                try { cost = checked(cost + (long)price * n); }
+                catch (OverflowException) { return Res.N("cmd.badarg", part); }
                 buy.Add(new KeyValuePair<ItemObject, int>(it, n));
             }
+            if (cost > long.MaxValue - gold) return Res.N("cmd.error");
             if (gold + cost > c.K.Treasury) return Res.N("conv.nogold", (gold + cost).ToString(IC), ((int)c.K.Treasury).ToString(IC));
             if (food == 0 && gold == 0 && buy.Count == 0) return Res.N("conv.empty");
             int minE = (int)P(r, "minEscort", 20), maxE = (int)P(r, "maxEscort", 500);
@@ -278,6 +296,7 @@ namespace Aurelion.Core
                 roster.AddToCounts(el.Character, n, false, 0, 0, true, -1);
                 left -= n;
             }
+            if (food > 0 && Grain() == null) { Log.W("RealmStore: grain item unavailable; convoy not sent"); return Res.N("cmd.error"); }
             var name = new TaleWorlds.Localization.TextObject("{=!}" + RealmText.Get("conv.name", true) + " — " + c.Kingdom.Name);
             MobileParty mp = null;
             try
@@ -402,7 +421,7 @@ namespace Aurelion.Core
             try
             {
                 var d = new Dictionary<string, object> { { "campaign", Cid() }, { "convoys", convoys.Select(c => (object)new Dictionary<string, object> {
-                    { "party", c.Party }, { "kingdom", c.Kingdom }, { "to", c.To }, { "from", c.From }, { "issuer", c.Issuer }, { "back", c.Back }, { "day", Math.Round(c.Day, 2) },
+                    { "party", c.Party }, { "kingdom", c.Kingdom }, { "to", c.To }, { "from", c.From }, { "issuer", c.Issuer }, { "back", c.Back }, { "needsReview", c.NeedsReview }, { "day", Math.Round(c.Day, 2) },
                     { "food", c.Food }, { "gold", c.Gold }, { "men", c.Men }, { "goods", c.Goods } }).ToList() } };
                 var p = FilePath(); Directory.CreateDirectory(Path.GetDirectoryName(p));
                 var tmp = p + ".tmp"; File.WriteAllText(tmp, Jw.Write(d), new UTF8Encoding(false));
@@ -423,8 +442,9 @@ namespace Aurelion.Core
                 foreach (var o in l)
                 {
                     var x = o as Dictionary<string, object>; if (x == null) continue;
-                    var c = new Convoy { Party = Mj.S(x, "party", ""), Kingdom = Mj.S(x, "kingdom", ""), To = Mj.S(x, "to", ""), From = Mj.S(x, "from", ""), Issuer = Mj.S(x, "issuer", ""), Back = Mj.B(x, "back", false), Day = Mj.N(x, "day", 0),
+                    var c = new Convoy { Party = Mj.S(x, "party", ""), Kingdom = Mj.S(x, "kingdom", ""), To = Mj.S(x, "to", ""), From = Mj.S(x, "from", ""), Issuer = Mj.S(x, "issuer", ""), Back = Mj.B(x, "back", false), NeedsReview = Mj.B(x, "needsReview", false), Day = Mj.N(x, "day", 0),
                         Food = (int)Mj.N(x, "food", 0), Gold = (int)Mj.N(x, "gold", 0), Men = (int)Mj.N(x, "men", 0), Goods = Mj.S(x, "goods", "") };
+                    if (c.NeedsReview) c.Arrived = true;
                     if (FindParty(c.Party) != null) convoys.Add(c);
                 }
                 Log.W("RealmStore: " + convoys.Count + " convoy(s) back on the road after the restart");
@@ -438,7 +458,7 @@ namespace Aurelion.Core
             return new Dictionary<string, object> {
                 { "treasury", (int)ks.Treasury }, { "food", (int)Gran(ks) },
                 { "convoys", convoys.Where(c => c.Kingdom == ks.Id).Select(c => { var s = Settlement.Find(c.To); return (object)new Dictionary<string, object> {
-                    { "to", s == null ? c.To : s.Name.ToString() }, { "back", c.Back }, { "food", c.Food }, { "gold", c.Gold }, { "men", c.Men }, { "goods", c.Goods } }; }).ToList() } };
+                    { "to", s == null ? c.To : s.Name.ToString() }, { "back", c.Back }, { "needsReview", c.NeedsReview }, { "food", c.Food }, { "gold", c.Gold }, { "men", c.Men }, { "goods", c.Goods } }; }).ToList() } };
         }
     }
 }
