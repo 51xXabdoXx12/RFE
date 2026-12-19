@@ -220,7 +220,12 @@ namespace Aurelion.Core
                 SlotsScreen.Open(platformId, HostOf(host));
                 return false;
             }
-            catch (Exception e) { Log.W("Slots: launcher join choice failed, joining with the first character: " + e.Message); return true; }
+            catch (Exception e)
+            {
+                // The chooser did not open. Let Coop's own auto-connect proceed on this and later frames.
+                autoAllow = true; autoMod = null; menuReleased = true;
+                Log.W("Slots: launcher join choice failed, joining with the first character: " + e.Message); return true;
+            }
         }
 
         // ---- the game's main menu must not flash on the way in from the launcher's Play:
@@ -296,15 +301,26 @@ namespace Aurelion.Core
         public static void Join(int slot)
         {
             Joining = true;
-            chosen = 1;
-            try { UiLoading.ResetProgress(); } catch { }
-            Apply();
-            Log.W("Slots: joining with character " + chosen);
-            if (autoMod != null && connectVm == null) { autoAllow = true; autoMod = null; return; }   // Coop's own launcher join goes on next frame
-            var vm = connectVm; if (vm == null) return;
-            joining = true;
-            try { var m = AccessTools.Method(vm.GetType(), "ActionConnect"); if (m != null) m.Invoke(vm, null); }
-            catch (Exception e) { Log.W("Slots: join failed: " + (e.InnerException ?? e).Message); }
+            try
+            {
+                chosen = 1;
+                try { UiLoading.ResetProgress(); } catch { }
+                Apply();
+                Log.W("Slots: joining with character " + chosen);
+                if (autoMod != null && connectVm == null) { autoAllow = true; autoMod = null; return; }   // Coop's own launcher join goes on next frame
+                var vm = connectVm;
+                if (vm == null) throw new InvalidOperationException("connect screen unavailable");
+                var m = AccessTools.Method(vm.GetType(), "ActionConnect");
+                if (m == null) throw new MissingMethodException("Coop ActionConnect");
+                joining = true;
+                m.Invoke(vm, null);
+            }
+            catch (Exception e)
+            {
+                Joining = false;
+                Cancelled();
+                Log.W("Slots: join failed; returned control to menu: " + (e.InnerException ?? e).Message);
+            }
             finally { joining = false; }
         }
     }
@@ -328,15 +344,19 @@ namespace Aurelion.Core
             for (int k = 1; k <= 2; k++) if (HeroCard.HasPicture(k)) HeroCard.PicReady[k] = AurelionSkin.EnsureSprite("aur_hero" + k, HeroCard.PicForEngine(k));
             var vm = new SlotsVM();
             var s = new SlotsScreen(vm);
-            s.layer = new GauntletLayer("AurelionSlots", 4000, false);
-            s.movie = s.layer.LoadMovie(UiMotion.Movie("AurSlots"), vm);
-            s.layer.InputRestrictions.SetInputRestrictions(true);
-            s.Layer = s.layer;
-            ScreenManager.AddGlobalLayer(s, true);
-            s.layer.IsFocusLayer = true; ScreenManager.TrySetFocus(s.layer);
-            open = s;
-            Slots.LastHost = host ?? "";
-            vm.Load(steam64, host);
+            open = s; // publish before acquiring input so Close can undo a partially opened screen
+            try
+            {
+                s.layer = new GauntletLayer("AurelionSlots", 4000, false);
+                s.movie = s.layer.LoadMovie(UiMotion.Movie("AurSlots"), vm);
+                s.layer.InputRestrictions.SetInputRestrictions(true);
+                s.Layer = s.layer;
+                ScreenManager.AddGlobalLayer(s, true);
+                s.layer.IsFocusLayer = true; ScreenManager.TrySetFocus(s.layer);
+                Slots.LastHost = host ?? "";
+                vm.Load(steam64, host);
+            }
+            catch { Close(); throw; }
         }
 
         DateTime leavingAt = DateTime.MinValue;
@@ -356,7 +376,7 @@ namespace Aurelion.Core
                 if (open.vm.Done != 0)
                 {
                     var d = open.vm.Done;
-                    if (d > 0) { open.leavingAt = DateTime.UtcNow; open.vm.EnterText = UiText.L("Entering the realm", "داخلين العالم"); open.vm.Entering = true; Slots.Join(d); }
+                    if (d > 0) { open.leavingAt = DateTime.UtcNow; open.vm.EnterText = UiText.L("Entering the realm", "داخلين العالم"); open.vm.Entering = true; Slots.Join(d); if (!Slots.Joining) Close(); }
                     else { Close(); Slots.Cancelled(); }
                 }
                 else if (TaleWorlds.InputSystem.Input.IsKeyReleased(TaleWorlds.InputSystem.InputKey.Escape)) { Close(); Slots.Cancelled(); }
@@ -366,7 +386,8 @@ namespace Aurelion.Core
 
         static void Close()
         {
-            var s = open; open = null; if (s == null || s.layer == null) return;
+            var s = open; open = null; if (s == null) return;
+            if (s.layer == null) { try { s.vm.OnFinalize(); } catch { } return; }
             try { s.layer.InputRestrictions.ResetInputRestrictions(); } catch { }
             try { s.layer.IsFocusLayer = false; ScreenManager.TryLoseFocus(s.layer); } catch { }
             try { if (s.movie != null) s.layer.ReleaseMovie((GauntletMovieIdentifier)s.movie); } catch { }

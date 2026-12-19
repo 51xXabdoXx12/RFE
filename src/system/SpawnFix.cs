@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  SpawnFix.cs (v1, 10/12/2026) — players' games: a soldier is never created outside the walkable ground.
 //
 //  Why: 09/12 عبدالله's siege (empire_siege_001) — for over a minute every militia troop another player's game sent
@@ -73,12 +73,14 @@ namespace Aurelion.Core
                 if (scene == null) return;
                 if (!ReferenceEquals(__instance, lastMission)) { lastMission = __instance; movedHere = 0; notesHere = 0; }
                 var pos = (Vec3)pv;
+                if (!Finite(pos)) return; // never pass non-finite coordinates to the native navigation API
                 var a1 = new object[] { pos };
                 var face = (UIntPtr)onMesh.Invoke(scene, a1);
                 if (face != UIntPtr.Zero) return;   // on the walkable ground: as before
                 var a3 = new object[] { pos, HeightLimit, false };
                 var near = (UIntPtr)nearest.Invoke(scene, a3);
                 var np = (Vec3)a3[0];
+                if (!Finite(np)) { keptTotal++; return; }
                 float dx = np.x - pos.x, dy = np.y - pos.y, dz = np.z - pos.z;
                 var d2 = (float)Math.Sqrt(dx * dx + dy * dy);
                 if (near == UIntPtr.Zero || d2 > MaxMove || Math.Abs(dz) > HeightLimit || (d2 < 0.01f && Math.Abs(dz) < 0.01f))
@@ -94,6 +96,11 @@ namespace Aurelion.Core
                     Report = "spawns moved onto walkable ground: " + movedHere + " in this battle (" + movedTotal + " since start" + (keptTotal > 0 ? ", " + keptTotal + " left with no walkable point near" : "") + "), first at " + P(pos);
             }
             catch { }   // never stops a spawn
+        }
+
+        static bool Finite(Vec3 v)
+        {
+            return !float.IsNaN(v.x) && !float.IsInfinity(v.x) && !float.IsNaN(v.y) && !float.IsInfinity(v.y) && !float.IsNaN(v.z) && !float.IsInfinity(v.z);
         }
 
         static string P(Vec3 v) { return "x:" + Math.Round(v.x, 1) + " y:" + Math.Round(v.y, 1) + " z:" + Math.Round(v.z, 1); }

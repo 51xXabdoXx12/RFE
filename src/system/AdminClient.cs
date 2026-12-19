@@ -467,14 +467,18 @@ namespace Aurelion.Core
             try { vm.HasBg = AurelionSkin.EnsureSprite("aur_throne", "aur_throne_1.png"); } catch { vm.HasBg = false; }
             try { vm.HasUi = AurelionSkin.EnsureSprite("aur_ui", "aur_ui_1.png"); } catch { vm.HasUi = false; }
             try { AurFont.Ensure(); } catch (Exception e) { Log.W("Font: " + (e.InnerException ?? e).Message); }
-            layer = new GauntletLayer("AurelionAdmin", 4100, false);
-            movie = layer.LoadMovie("AurelionAdmin", vm);
-            layer.InputRestrictions.SetInputRestrictions(true);
-            Layer = layer;
-            ScreenManager.AddGlobalLayer(this, true);
-            layer.IsFocusLayer = true;
-            ScreenManager.TrySetFocus(layer);
-            try { anim = new AurAnim(layer, movie, vm); } catch (Exception e) { anim = null; Log.W("Anim off: " + (e.InnerException ?? e).Message); }
+            try
+            {
+                layer = new GauntletLayer("AurelionAdmin", 4100, false);
+                movie = layer.LoadMovie("AurelionAdmin", vm);
+                layer.InputRestrictions.SetInputRestrictions(true);
+                Layer = layer;
+                ScreenManager.AddGlobalLayer(this, true);
+                layer.IsFocusLayer = true;
+                ScreenManager.TrySetFocus(layer);
+                try { anim = new AurAnim(layer, movie, vm); } catch (Exception e) { anim = null; Log.W("Anim off: " + (e.InnerException ?? e).Message); }
+            }
+            catch { Cleanup(false); throw; }
         }
 
         public void TickMenu()
@@ -485,15 +489,17 @@ namespace Aurelion.Core
             if (!layer.IsFocusLayer && !vm.HasConfirm) { layer.IsFocusLayer = true; ScreenManager.TrySetFocus(layer); }
         }
 
-        public void CloseMenu()
+        public void CloseMenu() { Cleanup(true); }
+
+        void Cleanup(bool finalize)
         {
             if (layer == null) return;
             try { layer.InputRestrictions.ResetInputRestrictions(); } catch { }
             try { layer.IsFocusLayer = false; ScreenManager.TryLoseFocus(layer); } catch { }
             try { var rm = layer.GetType().GetMethod("ReleaseMovie"); if (rm != null && movie != null) rm.Invoke(layer, new[] { movie }); } catch { }
             try { AurLayers.Remove(this); } catch (Exception e) { Log.W("AdminMenu.Close layer: " + (e.InnerException ?? e).Message); }
-            try { vm.OnFinalize(); } catch { }
-            layer = null;
+            if (finalize) { try { vm.OnFinalize(); } catch { } }
+            layer = null; movie = null; anim = null;
         }
     }
 
