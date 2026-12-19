@@ -578,8 +578,8 @@ namespace Aurelion.Core
                     tr.X2 = tr.X1; tr.Y2 = tr.Y1; tr.X1 = tr.X; tr.Y1 = tr.Y; tr.X = px; tr.Y = py; tr.Seen++;
                     tr.Fast = speed > 1.0 ? Math.Min(tr.Fast + 1, 9) : 0;
                     var dx = px - tr.X2; var dy = py - tr.Y2;
-                    bool busyAgent = false;   // fighting someone, or on a ladder / siege engine: moving in place is normal there
-                    try { busyAgent = (agEnemyP != null && agEnemyP.GetValue(a, null) != null) || (agUsingP != null && agUsingP.GetValue(a, null) != null); } catch { }
+                    bool busyAgent = false, busyKnown = agEnemyP != null && agUsingP != null;   // do not interfere if combat / siege activity cannot be checked
+                    try { if (busyKnown) busyAgent = agEnemyP.GetValue(a, null) != null || agUsingP.GetValue(a, null) != null; } catch { busyKnown = false; }
                     if (busyAgent) tr.Fast = 0;
                     // v28: standing still while it should be going somewhere
                     try
@@ -599,7 +599,7 @@ namespace Aurelion.Core
                             if (tx != 0 || ty != 0) far = (float)Math.Sqrt((tx - px) * (tx - px) + (ty - py) * (ty - py));
                         }
                         tr.Still = far > 5f ? Math.Min(tr.Still + 1, 999) : 0;
-                        if (nudgeOn && tr.Still >= nudgeAt && tr.Still % nudgeAt == 0 && tr.Nudges < 3 && Nudge(a, tr.Nudges)) { tr.Nudges++; nudged++; }
+                        if (nudgeOn && busyKnown && tr.Still >= nudgeAt && tr.Still % nudgeAt == 0 && tr.Nudges < 3 && Nudge(a, tr.Nudges)) { tr.Nudges++; nudged++; }
                         if (tr.Still >= 5)
                         {
                             stillCount++;
@@ -666,7 +666,12 @@ namespace Aurelion.Core
                 if (nAiP == null || !(bool)nAiP.GetValue(a, null)) return false;
                 if (nCtlP == null) nCtlP = t.GetProperty("Controller");
                 if (nCtlP == null || Convert.ToString(nCtlP.GetValue(a, null)) != "AI") return false;   // "None" = run by another PC (BattleProbe)
-                if (nth == 1 && nDetP != null && nAttM != null && (bool)nDetP.GetValue(a, null)) { nAttM.Invoke(a, null); return true; }
+                if (nth == 1 && nDetP != null && nAttM != null && (bool)nDetP.GetValue(a, null))
+                {
+                    var result = nAttM.Invoke(a, null);
+                    return !(result is bool) || (bool)result;
+                }
+                if (nDisM == null && nInvM == null && nAiM == null) return false;
                 if (nDisM != null) nDisM.Invoke(a, null);
                 if (nInvM != null) nInvM.Invoke(a, null);
                 if (nAiM != null) nAiM.Invoke(a, null);

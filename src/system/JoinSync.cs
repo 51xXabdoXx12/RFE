@@ -276,9 +276,9 @@ namespace Aurelion.Core
                     if (peer == null || !loading.Contains(peer)) continue;
                     int depth = Depth(queue, peer);
                     DateTime since; double secs = preEntrySince.TryGetValue(peer, out since) ? (now - since).TotalSeconds : 0;
-                    if (depth > PreEntryCap || secs > PreEntryMaxSeconds)
+                    if (depth < 0 || depth > PreEntryCap || secs > PreEntryMaxSeconds)
                     {
-                        if (now >= preEntryLog) { preEntryLog = now.AddSeconds(5); Log.W("JoinSync: " + PeerId(peer) + " still loading after " + secs.ToString("0", CultureInfo.InvariantCulture) + " s with " + depth + " queued, so Coop's pause applies"); }
+                        if (now >= preEntryLog) { preEntryLog = now.AddSeconds(5); Log.W("JoinSync: " + PeerId(peer) + " still loading after " + secs.ToString("0", CultureInfo.InvariantCulture) + " s with " + (depth < 0 ? "unknown" : depth.ToString(CultureInfo.InvariantCulture)) + " queued, so Coop's pause applies"); }
                         continue;
                     }
                     list.RemoveAt(i);

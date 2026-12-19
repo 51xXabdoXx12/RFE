@@ -61,10 +61,10 @@ namespace Aurelion.Core
                 if (!cases.TryGetValue(cid, out c) || c.Done || c.CrashConfirmed) return;
                 // only a real crash (Bannerlord wrote a crash folder). A game that was closed or killed leaves no folder,
                 // so killing the game to get out of a battle never frees a party.
-                if ((folder ?? "").StartsWith("abrupt-exit", StringComparison.Ordinal)) return;
-                if (ageSec < 0) { Log.W("CrashRescue: crash report from " + AdminHost.NameOf(cid) + " has no time (an older game version); not used"); return; }
-                var crashAt = DateTime.UtcNow.AddSeconds(-ageSec);
-                var gap = Math.Abs((crashAt - c.DroppedAt).TotalSeconds);
+                if (string.IsNullOrWhiteSpace(folder) || folder.StartsWith("abrupt-exit", StringComparison.OrdinalIgnoreCase)) return;
+                if (ageSec < 0 || double.IsNaN(ageSec) || double.IsInfinity(ageSec)) { Log.W("CrashRescue: crash report from " + AdminHost.NameOf(cid) + " has no valid time; not used"); return; }
+                // Compare durations without subtracting an untrusted age from DateTime.
+                var gap = Math.Abs((DateTime.UtcNow - c.DroppedAt).TotalSeconds - ageSec);
                 if (gap > 180) { Log.W("CrashRescue: crash report from " + AdminHost.NameOf(cid) + " (" + folder + ") is " + Math.Round(gap) + " s away from his drop out of the battle; not this one"); return; }
                 c.CrashConfirmed = true;
                 Log.W("CrashRescue: " + AdminHost.NameOf(cid) + "'s game crashed in a battle (" + folder + "); if his party is still stuck in that battle once he is back, it will be freed");

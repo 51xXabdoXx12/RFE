@@ -762,6 +762,7 @@ namespace Aurelion.Core
         }
 
         // ------------------------------------------------------------------ commands from the Studio
+        static DateTime commandMoveLog = DateTime.MinValue;
         static void ProcessCommands()
         {
             if (!Directory.Exists(CmdDir)) return;
@@ -771,7 +772,13 @@ namespace Aurelion.Core
                 try { c = Mj.Parse(File.ReadAllText(f, Encoding.UTF8)) as Dictionary<string, object>; }
                 catch (IOException) { continue; }   // still being written
                 catch (Exception e) { Log.W("bad command file " + f + ": " + e.Message); }
-                try { File.Move(f, Path.Combine(CmdDir, "done", Path.GetFileName(f))); } catch { try { File.Delete(f); } catch { } }
+                try { File.Move(f, Path.Combine(CmdDir, "done", Path.GetFileName(f))); }
+                catch (Exception e)
+                {
+                    // Keep the command in place rather than delete or execute it without a record.
+                    if (DateTime.UtcNow >= commandMoveLog) { commandMoveLog = DateTime.UtcNow.AddMinutes(1); Log.W("Command archive failed; command kept: " + e.Message); }
+                    continue;
+                }
                 if (c == null) continue;
                 Execute(c);
             }
