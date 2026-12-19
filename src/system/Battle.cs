@@ -78,10 +78,10 @@ namespace Aurelion.Core
         // Coop's assemblies (Missions, GameInterface, Coop.Core, Serilog) load AFTER our module starts, so the patches
         // are applied one by one as their type appears: Setup() tries once, Tick() retries every 5 s for 15 minutes.
         static Harmony harm;
-        static readonly bool[] patched = new bool[26];
+        static readonly bool[] patched = new bool[27];
         static DateTime nextTry = DateTime.MinValue, giveUpAt = DateTime.MaxValue;
         static bool allPatched, reportedMissing;
-        static readonly string[] patchNames = { "", "", "host by device score", "commander succession", "join refusal hint", "log watch", "ladder hand-over", "hit forwarding", "net slim (fewer messages, shorter join catch-up)", "troop mix (45/35/20)", "party movement by distance", "smarter AI formations", "hero guard (no hero dies)", "world limits", "kingdom rules", "life", "world flow", "quiet", "hero birth sync", "succession", "mission guard", "looters", "party hold", "battle ai levels", "safety net", "player watch" };
+        static readonly string[] patchNames = { "", "", "host by device score", "commander succession", "join refusal hint", "log watch", "ladder hand-over", "hit forwarding", "net slim (fewer messages, shorter join catch-up)", "troop mix (45/35/20)", "party movement by distance", "smarter AI formations", "hero guard (no hero dies)", "world limits", "kingdom rules", "life", "world flow", "quiet", "hero birth sync", "succession", "mission guard", "looters", "party hold", "battle ai levels", "safety net", "player watch", "field battle depletion guard" };
 
         public static void Setup(Harmony h)
         {
@@ -329,7 +329,13 @@ namespace Aurelion.Core
                 var r25 = PlayerWatch.TryPatch(harm);
                 if (r25 != 0) patched[25] = true;
             }
-            allPatched = patched[2] && patched[3] && patched[4] && patched[5] && patched[6] && patched[7] && patched[8] && patched[9] && patched[10] && patched[11] && patched[12] && patched[13] && patched[14] && patched[15] && patched[16] && patched[17] && patched[18] && patched[19] && patched[20] && patched[21] && patched[22] && patched[23] && patched[24] && patched[25];
+            // 26. In a Coop field battle, a local spawn count can say depleted while active allies remain.
+            if (!patched[26])
+            {
+                var r26 = FieldDepletionGuard.TryPatch(harm);
+                if (r26 != 0) patched[26] = true;
+            }
+            allPatched = patched[2] && patched[3] && patched[4] && patched[5] && patched[6] && patched[7] && patched[8] && patched[9] && patched[10] && patched[11] && patched[12] && patched[13] && patched[14] && patched[15] && patched[16] && patched[17] && patched[18] && patched[19] && patched[20] && patched[21] && patched[22] && patched[23] && patched[24] && patched[25] && patched[26];
             if (allPatched) Log.W("Battle v" + Version + ": all patches applied");
         }
 
