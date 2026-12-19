@@ -43,7 +43,7 @@ namespace Aurelion.Core
             public double X = double.NaN, Y = double.NaN; public DateTime MovedAt = DateTime.UtcNow;
             public bool AfkWarned; public DateTime AfkWarnAt = DateTime.MinValue;
             public int LoopN; public DateTime LoopAt = DateTime.MinValue; public DateTime AbortAt = DateTime.MinValue, LoopFreedAt = DateTime.MinValue;   // 13/12: battle closed on his game; last loop free
-            public DateTime BattleMapSince = DateTime.MinValue; public WeakReference BattleMapEvent, LoopFreedEvent;   // track the actual battle, not just time
+            public DateTime BattleMapSince = DateTime.MinValue, BattleObservedAt = DateTime.MinValue; public WeakReference BattleMapEvent, LoopFreedEvent, BattleObserved;   // track the actual battle, not just time
             public DateTime ArmyStuckSince = DateTime.MinValue;   // in an army whose leader is gone
             public DateTime LastFree = DateTime.MinValue;
         }
@@ -284,9 +284,16 @@ namespace Aurelion.Core
             bool armies = Life.Bo(r, "armies", true);
             object me = null;
             try { me = party.MapEvent; } catch { }
-            // a. a battle that cannot open on his game (PlayerWatch saw the same failure 3+ times)
-            bool aborted = (now - p.AbortAt).TotalSeconds < 60;   // v2 client closed the battle on his game
-            if (loops && me != null && ((p.LoopN >= 3 && (now - p.LoopAt).TotalSeconds < 40) || aborted))
+            if (me == null) { p.BattleObserved = null; p.BattleObservedAt = DateTime.MinValue; }
+            else if (p.BattleObserved == null || !ReferenceEquals(p.BattleObserved.Target, me))
+            {
+                p.BattleObserved = new WeakReference(me); p.BattleObservedAt = now;
+                p.LoopN = 0; p.LoopAt = DateTime.MinValue; p.AbortAt = DateTime.MinValue;
+            }
+            // A client report cannot identify a server MapEvent; do not use one older than the observed event.
+            bool aborted = p.AbortAt >= p.BattleObservedAt && (now - p.AbortAt).TotalSeconds < 60;
+            bool loopObserved = p.LoopAt >= p.BattleObservedAt && p.LoopN >= 3 && (now - p.LoopAt).TotalSeconds < 40;
+            if (loops && me != null && (loopObserved || aborted))
             {
                 p.LoopN = 0; p.AbortAt = DateTime.MinValue;
                 // the same battle again within 20 min (his army goes back to the same siege): this time his siege is ended too

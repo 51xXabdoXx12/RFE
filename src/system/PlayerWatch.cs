@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/PlayerWatch.cs  v2 (13/12/2026: a battle that cannot start is closed on the player's game and he is back on
 //  the map, no restart needed; the FIRST error of the failed start goes to the server) — v1 (12/12/2026) — what a player's game sees that the server cannot, sent with the 10 s report
 //  (Battle.ClientTick). Players' games only; nothing here changes the game.
@@ -66,8 +66,11 @@ namespace Aurelion.Core
             {
                 if (__exception != null && !Life.Server)
                 {
-                    var msg = __exception.Message ?? "";
-                    lock (loopLock) { loops++; loopWhat = (msg.Length > 120 ? msg.Substring(0, 120) : msg) + " @ " + (lastPlace ?? ""); }
+                    var cause = __exception.InnerException ?? __exception;
+                    var msg = cause.Message ?? "";
+                    // Only this documented loop should inform the server's battle recovery.
+                    if (msg.IndexOf("Number of teams is not 0", StringComparison.OrdinalIgnoreCase) >= 0)
+                        lock (loopLock) { loops++; loopWhat = (msg.Length > 120 ? msg.Substring(0, 120) : msg) + " @ " + (lastPlace ?? ""); }
                 }
             }
             catch { }
@@ -80,10 +83,21 @@ namespace Aurelion.Core
         // where) and sent to the server; at the second failed start of the same battle the battle is closed on this game on
         // the next frame (the battle's game state is popped, like leaving it) and the player is back on the map. The
         // server takes his party out of that battle (Maintenance autoFree). Studio: playerWatch.abortLoop (on).
-        static object failMission; static int failCount; static bool abortPending; static string failOut = "", abortOut = "";
+        static object failMission, abortMission; static int failCount; static bool abortPending; static string failOut = "", abortOut = "";
+        static bool PlayerHasBattle()
+        {
+            try
+            {
+                var hero = TaleWorlds.CampaignSystem.Hero.MainHero;
+                var party = hero == null ? null : hero.PartyBelongedTo;
+                return party != null && party.MapEvent != null;
+            }
+            catch { return false; }
+        }
         public static Exception AfterStartFinalizer(Exception __exception, object __instance)
         {
             if (__exception == null || Life.Server) return __exception;
+            if (__exception is OutOfMemoryException || __exception is StackOverflowException || __exception is System.Threading.ThreadAbortException || __exception is AccessViolationException) return __exception;
             try
             {
                 if (!ReferenceEquals(__instance, failMission)) { failMission = __instance; failCount = 0; }
@@ -98,25 +112,30 @@ namespace Aurelion.Core
                     Log.W("PlayerWatch: the battle could not start: " + failOut);
                 }
                 var r = GameRules.Active("playerWatch");
-                if (failCount >= 2 && !abortPending && r != null && Mj.B(r, "abortLoop", true)) abortPending = true;
+                if (failCount >= 2 && !abortPending && r != null && Mj.B(r, "abortLoop", true) && PlayerHasBattle()) { abortMission = __instance; abortPending = true; }
             }
             catch { }
             return __exception;
         }
 
-        static void AbortMission()
+        static void AbortMission(object expected)
         {
             try
             {
                 var gsm = TaleWorlds.Core.GameStateManager.Current;
                 var st = gsm == null ? null : gsm.ActiveState;
-                if (st == null || st.GetType().Name != "MissionState") return;
-                var n = failCount;
+                if (expected == null || st == null || st.GetType().Name != "MissionState" || !PlayerHasBattle()) return;
+                var mt = Battle.FindType("TaleWorlds.MountAndBlade", "TaleWorlds.MountAndBlade.Mission");
+                var current = mt == null ? null : mt.GetProperty("Current", BindingFlags.Static | BindingFlags.Public);
+                if (current == null || !ReferenceEquals(current.GetValue(null, null), expected))
+                { Log.W("PlayerWatch: failed mission is no longer current; not closing another mission"); return; }
+                var n = ReferenceEquals(failMission, expected) ? failCount : 0;
                 gsm.PopState(0);
-                failMission = null; failCount = 0;
-                abortOut = "battle that could not start closed after " + n + " tries, back on the map";
+                if (ReferenceEquals(gsm.ActiveState, st)) { Log.W("PlayerWatch: could not verify mission closed; not reporting abort"); return; }
+                if (ReferenceEquals(failMission, expected)) { failMission = null; failCount = 0; }
+                abortOut = "battle that could not start closed after " + n + " tries";
                 Log.W("PlayerWatch: " + abortOut);
-                try { TaleWorlds.Library.InformationManager.DisplayMessage(new TaleWorlds.Library.InformationMessage("المعركة دي مافتحتش على جهازك، فرجّعناك للخريطة. السيرفر بيطلّعك منها دلوقتي.")); } catch { }
+                try { TaleWorlds.Library.InformationManager.DisplayMessage(new TaleWorlds.Library.InformationMessage("المعركة دي مافتحتش على جهازك واتقفلت. لو لسه معلق كلم الإدارة.")); } catch { }
             }
             catch (Exception e) { abortOut = "could not close the battle: " + (e.InnerException ?? e).Message; Log.W("PlayerWatch: " + abortOut); }
         }
@@ -254,7 +273,7 @@ namespace Aurelion.Core
         public static void Tick(DateTime now, string place, double lastFrameMs, bool inCampaign)
         {
             if (Life.Server) return;
-            if (abortPending) { abortPending = false; AbortMission(); }
+            if (abortPending) { var expected = abortMission; abortMission = null; abortPending = false; AbortMission(expected); }
             try
             {
                 place = place ?? "";
