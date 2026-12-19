@@ -157,7 +157,16 @@ namespace Aurelion.Core
             try { WorldBalance.Patch(); } catch { }   // 13/12: world balance model hooks, server AND players' games (WorldBalance.cs)
             try { Garrisons.Patch(); } catch { }   // 13/12 batch 3: garrison size limit, wages, food (Garrisons.cs)
             try { RealmStore.Patch(); } catch { }   // batch 4: town food storage (RealmStore.cs)
-            if (!isServer && !clientOff) { try { AdminClient.Tick(); } catch (Exception e) { clientOff = true; Log.W("AdminClient off: " + (e.InnerException ?? e).Message); } }   // the in-game admin menu (players' machines)
+            // Keep chooser/menu cleanup alive even if the separate admin panel is disabled after an error.
+            if (!isServer)
+            {
+                try { if (TaleWorlds.InputSystem.Input.InputManager != null) UiKeep.Tick(); } catch (Exception e) { Log.W("UiKeep: " + e.Message); }
+            }
+            if (!isServer && !clientOff)
+            {
+                try { AdminClient.Tick(); }
+                catch (Exception e) { clientOff = true; try { AdminClient.Close(); } catch { } Log.W("AdminClient off: " + (e.InnerException ?? e).Message); }
+            }
             if (gaveUp) return;
             var now = DateTime.UtcNow;
             try

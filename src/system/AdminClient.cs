@@ -42,7 +42,6 @@ namespace Aurelion.Core
             {
                 if (!patched && DateTime.UtcNow >= nextPatch) { nextPatch = DateTime.UtcNow.AddSeconds(3); TryPatch(); }
                 if (Input.InputManager == null) return;   // dedicated server: no keyboard
-                try { UiKeep.Tick(); } catch (Exception se) { Log.W("UiKeep: " + se.Message); }   // 29/11: the game's menus are the game's own again; only the admin panel and the character choice (system/UiKeep.cs)
                 if (menu != null) ((AdminMenu)menu).TickMenu();
                 if (Input.IsKeyPressed(InputKey.F10) && Input.IsKeyDown(InputKey.LeftControl) && Input.IsKeyDown(InputKey.LeftShift) && PreviewAllowed())
                 {

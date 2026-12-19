@@ -93,8 +93,14 @@ namespace Aurelion.Core
         {
             if (__exception == null) return null;
             if (!(__exception is NullReferenceException)) return __exception;   // only the known failure
+            try
+            {
+                if (fBreach == null || __instance == null || fBreach.FieldType != typeof(bool)) return __exception;
+                fBreach.SetValue(__instance, false);
+                if (!(fBreach.GetValue(__instance) is bool) || (bool)fBreach.GetValue(__instance)) return __exception;
+            }
+            catch { return __exception; } // do not pretend the siege point was repaired
             breachSwallowed++;
-            try { if (fBreach != null && __instance != null) fBreach.SetValue(__instance, false); } catch { }
             if (breachSwallowed <= 3 || breachSwallowed % 20 == 0)
                 Log.W("MissionGuard: a siege deployment point had no siege engine / wall left (" + __exception.GetType().Name + "); made a normal point so the siege opens (" + breachSwallowed + " so far)");
             breachOut = breachSwallowed + " siege deployment point(s) without engine/wall made normal so the battle opens";
