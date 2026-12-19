@@ -128,6 +128,7 @@ namespace Aurelion.Core
             var files = new List<string>();
             foreach (var name in Allowed)
             {
+                if (IsOff(name)) continue;   // disabled screens need no override file
                 var f = Path.Combine(dir, name + ".xml");
                 if (!File.Exists(f)) { done = true; Log.W("UiScreens: " + name + ".xml is missing, the game's own screens stay"); return; }
                 if (new FileInfo(f).Length < 1000) { done = true; Log.W("UiScreens: " + name + ".xml is an empty placeholder, the game's own screens stay"); return; }

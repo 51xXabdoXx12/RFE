@@ -1,4 +1,4 @@
-// =====================================================================================
+﻿// =====================================================================================
 //  Rules.cs — بيقرا ملفات الإعدادات اللي Aurelion Studio بيكتبها:
 //    aurelion/rules.json   : قواعد اللعب (حد المهارة، سرعة الخبرة، سرعة الشهرة)
 //    aurelion/prices.json  : أسعار السوق (نسبة مئوية لكل نوع أو لكل حاجة)
@@ -87,6 +87,15 @@ namespace Aurelion.Core
     {
         public static object Parse(string s) { int i = 0; var v = Val(s, ref i); return v; }
 
+        // Used by live rules: reject trailing data without changing existing consumers of Parse.
+        public static object ParseSingle(string s)
+        {
+            if (s == null) throw new FormatException("null JSON input");
+            int i = 0; var value = Val(s, ref i); Ws(s, ref i);
+            if (i != s.Length) throw new FormatException("trailing or incomplete JSON");
+            return value;
+        }
+
         static void Ws(string s, ref int i) { while (i < s.Length && char.IsWhiteSpace(s[i])) i++; }
         static object Val(string s, ref int i)
         {
@@ -169,7 +178,7 @@ namespace Aurelion.Core
                 var dir = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(dll), "..", "..", "aurelion"));
                 Directory.CreateDirectory(dir);
                 file = Path.Combine(dir, "aurelion.log");
-                if (File.Exists(file) && new FileInfo(file).Length > 1024 * 1024) File.Delete(file);
+                // Preserve previous logs; server-side LogKeep handles rotation during operation.
             }
             catch { }
         }

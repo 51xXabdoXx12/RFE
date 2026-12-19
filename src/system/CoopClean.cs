@@ -1,4 +1,4 @@
-// =====================================================================================================================
+﻿// =====================================================================================================================
 //  system/CoopClean.cs  v1 (12/12/2026) — battle leftovers out of Coop's object list (server AND players' games).
 //  Studio rule "coopClean" (قواعد اللعب ← السيرفر والصيانة).
 //
@@ -65,11 +65,22 @@ namespace Aurelion.Core
             var alive = new HashSet<object>();
             var mgr = TaleWorlds.CampaignSystem.Campaign.Current.MapEventManager;
             if (mgr == null) return;
-            foreach (var me in mgr.MapEvents.ToList())
+            try
             {
-                if (me == null) continue;
-                try { foreach (var p in me.AttackerSide.Parties) if (p != null) alive.Add(p); } catch { }
-                try { foreach (var p in me.DefenderSide.Parties) if (p != null) alive.Add(p); } catch { }
+                foreach (var me in mgr.MapEvents.ToList())
+                {
+                    if (me == null) continue;
+                    if (me.AttackerSide == null || me.DefenderSide == null)
+                        throw new InvalidOperationException("battle side unavailable");
+                    foreach (var p in me.AttackerSide.Parties) if (p != null) alive.Add(p);
+                    foreach (var p in me.DefenderSide.Parties) if (p != null) alive.Add(p);
+                }
+            }
+            catch
+            {
+                // An incomplete snapshot must never mark active parties as finished.
+                seenGone.Clear();
+                throw;
             }
             // Coop's objects (a copy; Coop may add while we look)
             List<object> objs;
@@ -104,7 +115,7 @@ namespace Aurelion.Core
                 if (!seenGone.Contains(mep)) { waiting++; continue; }   // first time seen gone: wait for the next round
                 try
                 {
-                    if ((bool)removeM.Invoke(om, new object[] { mep })) removed++; else refused++;
+                    if ((bool)removeM.Invoke(om, new object[] { mep })) removed++; else { refused++; continue; }
                 }
                 catch (Exception e) { errors++; if (firstErr.Length == 0) firstErr = "part: " + (e.InnerException ?? e).GetType().Name + " " + (e.InnerException ?? e).Message; continue; }
                 foreach (var get in new Func<object>[] { () => mep.DiedInBattle, () => mep.WoundedInBattle, () => mep.RoutedInBattle })

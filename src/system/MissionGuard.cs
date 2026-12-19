@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  MissionGuard.cs (v2, 13/12/2026: siege battles that never finish loading; v1, 09/12/2026) — errors on the players' games that stop a battle or a party removal half-way.
 //  Players' games and server.
 //
@@ -63,6 +63,7 @@ namespace Aurelion.Core
         public static Exception DeployFinalizer(Exception __exception, object __instance)
         {
             if (__exception == null) return null;
+            if (!(__exception is NullReferenceException)) return __exception; // only the documented failure
             deploySwallowed++;
             if (DateTime.UtcNow >= nextDeployNote)
             {

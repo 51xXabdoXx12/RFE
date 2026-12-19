@@ -201,8 +201,14 @@ namespace Aurelion.Core
             string text;
             using (var fs = new FileStream(f, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
             using (var sr = new StreamReader(fs, Encoding.UTF8)) text = sr.ReadToEnd();
-            fileStamp = st;
+            var document = Mj.ParseSingle(text) as Dictionary<string, object>;
+            if (document == null) throw new InvalidDataException("rules file is not a JSON object; keeping the previous rules");
+            object value;
+            if ((document.TryGetValue("rules", out value) && !(value is Dictionary<string, object>)) ||
+                (document.TryGetValue("enabled", out value) && !(value is bool)))
+                throw new InvalidDataException("invalid rules file structure; keeping the previous rules");
             Apply(text);
+            fileStamp = st;
         }
 
         static void Fetch(string host)

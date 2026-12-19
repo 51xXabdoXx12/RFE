@@ -1,4 +1,4 @@
-// =====================================================================================
+﻿// =====================================================================================
 //  system/UiEscape.cs — قايمة Esc عند اللاعبين: بنشيل حفظ / حفظ باسم / تحميل / احفظ واخرج / خيارات الحملة
 //  (الحفظ في السيرفر بس، والأزرار دي عند اللاعب إما مقفولة أو بتفتح حاجات ملهاش لازمة في الكوب).
 //  بيشتغل بعد باتشات الكوب (Priority.Last) عشان زرار "Coop Options" يتحط الأول جنب "خيارات الحملة" وبعدين نشيلها.
@@ -23,13 +23,13 @@ namespace Aurelion.Core
             if (hooked) return; hooked = true;
             try
             {
+                var h = new Harmony("aurelion.uiescape");
+                HookQuests(h);
                 var map = AccessTools.TypeByName("SandBox.View.Map.MapScreen");
                 var m = map == null ? null : AccessTools.Method(map, "GetEscapeMenuItems");
                 if (m == null) { Log.W("UiEscape: MapScreen.GetEscapeMenuItems not found, Esc menu keeps every item"); return; }
                 var post = new HarmonyMethod(typeof(UiEscape), "Postfix") { priority = Priority.Last };
-                var h = new Harmony("aurelion.uiescape");
                 h.Patch(m, postfix: post);
-                HookQuests(h);
                 try
                 {
                     var vm = AccessTools.TypeByName("TaleWorlds.MountAndBlade.ViewModelCollection.EscapeMenu.EscapeMenuItemVM");
@@ -98,7 +98,7 @@ namespace Aurelion.Core
                     var t = prop.GetValue(list[i], null) as string;
                     if (t != null && hide.Contains(t.Trim())) { list.RemoveAt(i); n++; }
                 }
-                if (UiText.Arabic)
+                if (UiText.Arabic && list.Count > 0)
                 {
                     var fld = AccessTools.Field(list[0].GetType(), "_actionText");
                     var itemObj = AccessTools.Field(list[0].GetType(), "_itemObj");

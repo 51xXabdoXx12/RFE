@@ -78,7 +78,6 @@ namespace Aurelion.Core
                 if (!File.Exists(f)) { Directory.CreateDirectory(dir); File.WriteAllText(f, Defaults, new UTF8Encoding(false)); }
                 var t = File.GetLastWriteTimeUtc(f);
                 if (t == cfgStamp) return;
-                cfgStamp = t;
                 var d = Mj.Parse(File.ReadAllText(f)) as Dictionary<string, object>;
                 if (d == null) { Log.W("net-slim.json: not valid JSON, keeping the current values"); return; }
                 var list = new List<Rule>();
@@ -116,6 +115,7 @@ namespace Aurelion.Core
                 if (d.TryGetValue("joinLatestSkip", out jl) && jl is IEnumerable && !(jl is string))
                     joinLatestSkip = ((IEnumerable)jl).Cast<object>().Select(x => Convert.ToString(x, CultureInfo.InvariantCulture)).Where(x => x != null && x.Length >= 3).ToArray();
                 lock (gate) latestOf.Clear();
+                cfgStamp = t;
                 Log.W("net-slim.json: " + (enabled ? "on" : "OFF") + ", join compaction " + (joinCompaction ? "on (" + string.Join(" ", joinLatest) + (joinRosterMerge ? " + item rosters" : "") + ")" : "OFF")
                     + ", party movement by distance " + (NetInterest.Enabled ? "on (radius " + NetInterest.Radius + ", far every " + NetInterest.FarSeconds + " s)" : "OFF") + ", " + list.Count + " slow channel(s): "
                     + string.Join(", ", list.Select(r => r.Match + " " + r.Ms + " ms").ToArray()));

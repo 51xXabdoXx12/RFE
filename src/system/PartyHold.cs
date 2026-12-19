@@ -1,4 +1,4 @@
-// ============================================================================================================
+﻿// ============================================================================================================
 //  PartyHold.cs (v1, 09/12/2026) — the party screen no longer throws away what the player was doing.
 //
 //  Why: campaign time keeps running while a player has his party screen open (it is a multiplayer world). The
@@ -179,8 +179,9 @@ namespace Aurelion.Core
         static void FlushDirect()
         {
             if (queue.Count == 0) return;
-            var items = queue.ToArray(); queue.Clear();
+            // Keep the queue if Coop refuses to grant the required thread access.
             mAllow.Invoke(null, null);
+            var items = queue.ToArray(); queue.Clear();
             try
             {
                 foreach (var it in items)
@@ -201,9 +202,10 @@ namespace Aurelion.Core
         static void FlushThroughCoop()
         {
             if (queue.Count == 0) return;
-            var items = queue.ToArray(); queue.Clear();
             var rf = holdRefresher;
+            // Keep the queue if Coop refuses to grant the required thread access.
             mAllow.Invoke(null, null);
+            var items = queue.ToArray(); queue.Clear();
             bypass = true;
             try
             {
