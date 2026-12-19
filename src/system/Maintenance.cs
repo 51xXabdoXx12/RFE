@@ -43,7 +43,7 @@ namespace Aurelion.Core
             public double X = double.NaN, Y = double.NaN; public DateTime MovedAt = DateTime.UtcNow;
             public bool AfkWarned; public DateTime AfkWarnAt = DateTime.MinValue;
             public int LoopN; public DateTime LoopAt = DateTime.MinValue; public DateTime AbortAt = DateTime.MinValue, LoopFreedAt = DateTime.MinValue;   // 13/12: battle closed on his game; last loop free
-            public DateTime BattleMapSince = DateTime.MinValue;   // party in a battle while his game is on the map
+            public DateTime BattleMapSince = DateTime.MinValue; public WeakReference BattleMapEvent, LoopFreedEvent;   // track the actual battle, not just time
             public DateTime ArmyStuckSince = DateTime.MinValue;   // in an army whose leader is gone
             public DateTime LastFree = DateTime.MinValue;
         }
@@ -290,9 +290,9 @@ namespace Aurelion.Core
             {
                 p.LoopN = 0; p.AbortAt = DateTime.MinValue;
                 // the same battle again within 20 min (his army goes back to the same siege): this time his siege is ended too
-                bool again = (now - p.LoopFreedAt).TotalMinutes < 20;
-                p.LoopFreedAt = now;
+                bool again = (now - p.LoopFreedAt).TotalMinutes < 20 && p.LoopFreedEvent != null && ReferenceEquals(p.LoopFreedEvent.Target, me);
                 string why; var ok = CrashRescue.LeaveBattle(party.StringId, again, out why);
+                if (ok) { p.LoopFreedAt = now; p.LoopFreedEvent = new WeakReference(me); }
                 Log.W("AutoFree: " + AdminHost.NameOf(p.Cid) + "'s game could not open his battle (" + (aborted ? "closed on his game" : "looping") + (again ? ", again: his siege is ended too" : "") + "); taken out of it: " + (ok ? "ok" : why));
                 if (ok) { AdminHost.BannerTo(p.Cid, "المعركة دي ماكانتش بتفتح عندك، فالسيرفر طلّعك منها. تقدر تدخل معركة جديدة عادي."); AdminHost.AuditSystem("auto-free", p.Cid, AdminHost.NameOf(p.Cid), "معركة مش بتفتح عنده", true, "خرج من المعركة"); }
                 return;
@@ -301,7 +301,8 @@ namespace Aurelion.Core
             // b. a dead battle: his party is in it, his game is on the map, and nobody plays it
             if (me != null && onMap && !inMission)
             {
-                if (p.BattleMapSince == DateTime.MinValue) p.BattleMapSince = now;
+                if (p.BattleMapSince == DateTime.MinValue || p.BattleMapEvent == null || !ReferenceEquals(p.BattleMapEvent.Target, me))
+                { p.BattleMapSince = now; p.BattleMapEvent = new WeakReference(me); }
                 if ((now - p.BattleMapSince).TotalSeconds >= battleSec && !SomeoneFights(me, p.Cid))
                 {
                     p.BattleMapSince = DateTime.MinValue;
@@ -310,7 +311,7 @@ namespace Aurelion.Core
                     if (ok) { AdminHost.BannerTo(p.Cid, "كنت معلق في معركة محدش بيلعبها، فالسيرفر طلّعك منها."); AdminHost.AuditSystem("auto-free", p.Cid, AdminHost.NameOf(p.Cid), "معركة متعلقة " + battleSec.ToString("0", IC) + " ثانية", true, "خرج من المعركة"); }
                 }
             }
-            else p.BattleMapSince = DateTime.MinValue;
+            else { p.BattleMapSince = DateTime.MinValue; p.BattleMapEvent = null; }
             // c. an army whose leader is gone
             if (armies && !inMission)
             {
@@ -333,19 +334,20 @@ namespace Aurelion.Core
         // is any OTHER online player inside a battle mission of this map event?
         static bool SomeoneFights(object mapEvent, string exceptCid)
         {
-            List<P> list;
-            lock (lk) list = ps.Values.Where(x => x.Cid != exceptCid && x.Where.StartsWith("mission", StringComparison.Ordinal) && (DateTime.UtcNow - x.At).TotalSeconds < 40).ToList();
-            foreach (var o in list)
+            // A missing or stale client report is not proof that another connected player is absent.
+            // Be conservative: any connected party in this event, or one we cannot identify, blocks auto-free.
+            try
             {
-                try
+                foreach (var o in AdminHost.OnlineParties())
                 {
-                    var h = AdminHost.HeroOfController(o.Cid) as CHero;
+                    if (o.Key == exceptCid) continue;
+                    var h = AdminHost.HeroOfController(o.Key) as CHero;
                     var mp = h == null ? null : h.PartyBelongedTo;
-                    if (mp != null && ReferenceEquals(mp.MapEvent, mapEvent)) return true;
+                    if (mp == null || ReferenceEquals(mp.MapEvent, mapEvent)) return true;
                 }
-                catch { }
+                return false;
             }
-            return false;
+            catch { return true; }
         }
 
         // "" = the army is fine (or no army); otherwise why its leader is gone
@@ -419,6 +421,8 @@ namespace Aurelion.Core
             var party = hero == null ? null : hero.PartyBelongedTo;
             if (hero == null || party == null) { AdminHost.SayTo(cid, "[السيرفر]  مش لاقي جيشك."); return; }
             if (hero.IsPrisoner) { AdminHost.SayTo(cid, "[السيرفر]  انت أسير. الأمر ده مش بيفك الأسر."); return; }
+            if (p.At == DateTime.MinValue || (now - p.At).TotalSeconds > 40 || string.IsNullOrEmpty(p.Where))
+            { AdminHost.SayTo(cid, "[السيرفر]  مش قادر أتأكد من مكانك دلوقتي. استنى شوية أو كلم الإدارة."); return; }
             if (p.Where.StartsWith("mission", StringComparison.Ordinal)) { AdminHost.SayTo(cid, "[السيرفر]  انت جوه معركة دلوقتي. اخرج منها الأول."); return; }
             string done = "";
             if (party.MapEvent != null)

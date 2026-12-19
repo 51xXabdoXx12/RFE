@@ -36,6 +36,7 @@ namespace Aurelion.Core
         static readonly Dictionary<string, Seen> seen = new Dictionary<string, Seen>();
         static readonly Dictionary<string, Case> cases = new Dictionary<string, Case>();
         static DateTime nextTick = DateTime.MinValue;
+        class Pending { public string Cid, Where; public object MapEvent; }
         static bool announced;
 
         // the player's game report (gateway thread, every 10 s): where his game is ("mission ...", "MapState", ...)
@@ -80,7 +81,7 @@ namespace Aurelion.Core
             if (!announced) { announced = true; Log.W("CrashRescue v" + Version + ": on (frees a party stuck in a battle only after its player's game crashed in it)"); }
             if (GameRules.Off("crashRescue")) return;
             var online = AdminHost.OnlineParties();   // cid -> party id (connected players)
-            List<KeyValuePair<string, string>> free = null;
+            List<Pending> free = null;
             lock (gate)
             {
                 // 1. who is online, in which map event; who dropped while in a battle
@@ -115,7 +116,9 @@ namespace Aurelion.Core
                     string pid;
                     if (!online.TryGetValue(c.Cid, out pid)) { c.NotInBattleSince = DateTime.MinValue; continue; }
                     var stuckIn = c.MapEvent.Target;
-                    var me = MapEventOf(pid);
+                    var playerParty = PartyOf(pid);
+                    if (playerParty == null || playerParty.Party == null) { c.NotInBattleSince = DateTime.MinValue; continue; }
+                    var me = playerParty.Party.MapEvent;
                     if (stuckIn == null || me == null || !ReferenceEquals(me, stuckIn))
                     {
                         c.Done = true; drop.Add(kv.Key);
@@ -123,13 +126,15 @@ namespace Aurelion.Core
                         continue;
                     }
                     // other players still in that battle: it is alive and he can go back in -> not stuck, leave it
-                    string other = null;
+                    string other = null; bool unknown = false;
                     foreach (var o in online)
                     {
                         if (o.Key == c.Cid) continue;
-                        Seen so; if (!seen.TryGetValue(o.Key, out so) || so.MapEvent == null) continue;
-                        if (ReferenceEquals(so.MapEvent.Target, stuckIn)) { other = o.Key; break; }
+                        var otherParty = PartyOf(o.Value);
+                        if (otherParty == null || otherParty.Party == null) { unknown = true; break; }
+                        if (ReferenceEquals(otherParty.Party.MapEvent, stuckIn)) { other = o.Key; break; }
                     }
+                    if (unknown) { c.NotInBattleSince = DateTime.MinValue; continue; }
                     if (other != null)
                     {
                         c.NotInBattleSince = DateTime.MinValue;
@@ -143,8 +148,8 @@ namespace Aurelion.Core
                     if (c.NotInBattleSince == DateTime.MinValue) { c.NotInBattleSince = now; continue; }
                     if ((now - c.NotInBattleSince).TotalSeconds < 60) continue;
                     c.Done = true;
-                    if (free == null) free = new List<KeyValuePair<string, string>>();
-                    free.Add(new KeyValuePair<string, string>(c.Cid, s.Where));
+                    if (free == null) free = new List<Pending>();
+                    free.Add(new Pending { Cid = c.Cid, Where = s.Where, MapEvent = stuckIn });
                 }
                 foreach (var k in drop) cases.Remove(k);
                 // forget players gone for over an hour
@@ -159,7 +164,14 @@ namespace Aurelion.Core
                 foreach (var k in checks)
                 {
                     string pid; online.TryGetValue(k.Cid, out pid);
-                    var me = MapEventOf(pid ?? k.PartyId);
+                    var party = PartyOf(pid ?? k.PartyId);
+                    if (party == null || party.Party == null)
+                    {
+                        if ((now - k.At).TotalSeconds < 30) keep.Add(k);
+                        else Log.W("CrashRescue: could not verify the party left the battle; no success reported");
+                        continue;
+                    }
+                    var me = party.Party.MapEvent;
                     if (me == null || !ReferenceEquals(me, k.MapEvent.Target))
                     {
                         Log.W("CrashRescue: " + AdminHost.NameOf(k.Cid) + "'s party is out of that battle now");
@@ -173,15 +185,27 @@ namespace Aurelion.Core
             if (free == null) return;
             foreach (var f in free)
             {
-                string pid; online.TryGetValue(f.Key, out pid);
-                var before = MapEventOf(pid);
-                string why = "";
-                if (before != null && LeaveBattle(pid, out why))
+                // Recheck against a fresh online snapshot just before sending Coop's leave message.
+                var current = AdminHost.OnlineParties();
+                string pid;
+                if (!current.TryGetValue(f.Cid, out pid)) continue;
+                var playerParty = PartyOf(pid);
+                if (playerParty == null || playerParty.Party == null || !ReferenceEquals(playerParty.Party.MapEvent, f.MapEvent)) continue;
+                bool unsafeToLeave = false;
+                foreach (var o in current)
                 {
-                    checks.Add(new Check { Cid = f.Key, PartyId = pid, MapEvent = new WeakReference(before), At = now });
-                    Log.W("CrashRescue: taking " + AdminHost.NameOf(f.Key) + "'s party out of the battle his game crashed in (back for 60 s in " + f.Value + ", still stuck in it, nobody else in it)");
+                    if (o.Key == f.Cid) continue;
+                    var otherParty = PartyOf(o.Value);
+                    if (otherParty == null || otherParty.Party == null || ReferenceEquals(otherParty.Party.MapEvent, f.MapEvent)) { unsafeToLeave = true; break; }
                 }
-                else if (before != null) Log.W("CrashRescue: " + AdminHost.NameOf(f.Key) + " is stuck in the battle his game crashed in, but was not freed: " + why);
+                if (unsafeToLeave) { Log.W("CrashRescue: battle ownership changed or could not be verified; leave cancelled"); continue; }
+                string why = "";
+                if (LeaveBattle(pid, out why))
+                {
+                    checks.Add(new Check { Cid = f.Cid, PartyId = pid, MapEvent = new WeakReference(f.MapEvent), At = now });
+                    Log.W("CrashRescue: taking " + AdminHost.NameOf(f.Cid) + "'s party out of the battle his game crashed in (back for 60 s in " + f.Where + ", still stuck in it, nobody else in it)");
+                }
+                else Log.W("CrashRescue: " + AdminHost.NameOf(f.Cid) + " is stuck in the battle his game crashed in, but was not freed: " + why);
             }
         }
 

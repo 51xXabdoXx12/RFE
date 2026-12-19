@@ -35,13 +35,13 @@ namespace Aurelion.Core
             var now = DateTime.UtcNow;
             if (now < next) return;
             var r = GameRules.Active("coopClean");
-            if (r == null) { next = now.AddMinutes(1); return; }
+            if (r == null) { seenGone.Clear(); next = now.AddMinutes(1); return; }
             bool server = Battle.ServerMode;
-            if (server && !Mj.B(r, "server", true)) { next = now.AddMinutes(1); return; }
-            if (!server && (!Mj.B(r, "players", false) || place == null || !place.StartsWith("MapState", StringComparison.Ordinal))) { next = now.AddSeconds(30); return; }
+            if (server && !Mj.B(r, "server", true)) { seenGone.Clear(); next = now.AddMinutes(1); return; }
+            if (!server && (!Mj.B(r, "players", false) || place == null || !place.StartsWith("MapState", StringComparison.Ordinal))) { seenGone.Clear(); next = now.AddSeconds(30); return; }
             next = now.AddMinutes(Math.Max(2, Math.Min(60, Mj.N(r, "everyMinutes", 10))));
             try { Run(server); }
-            catch (Exception e) { Log.W("CoopClean: " + (e.InnerException ?? e).Message); }
+            catch (Exception e) { seenGone.Clear(); Log.W("CoopClean: " + (e.InnerException ?? e).Message); }
         }
 
         static bool Ready()
@@ -59,12 +59,12 @@ namespace Aurelion.Core
 
         static void Run(bool server)
         {
-            if (TaleWorlds.CampaignSystem.Campaign.Current == null || !Ready()) return;
+            if (TaleWorlds.CampaignSystem.Campaign.Current == null || !Ready()) { seenGone.Clear(); return; }
             if (!announced) { announced = true; Log.W("CoopClean v" + Version + ": on (" + (server ? "server" : "this game") + ")"); }
             // every MapEventParty of a battle that is still on the map
             var alive = new HashSet<object>();
             var mgr = TaleWorlds.CampaignSystem.Campaign.Current.MapEventManager;
-            if (mgr == null) return;
+            if (mgr == null) { seenGone.Clear(); return; }
             try
             {
                 foreach (var me in mgr.MapEvents.ToList())
@@ -85,7 +85,7 @@ namespace Aurelion.Core
             // Coop's objects (a copy; Coop may add while we look)
             List<object> objs;
             var dict = idObjsF.GetValue(om) as IDictionary;
-            if (dict == null) return;
+            if (dict == null) { seenGone.Clear(); return; }
             var gate = gateF == null ? null : gateF.GetValue(om);
             bool locked = false;
             try
@@ -94,7 +94,7 @@ namespace Aurelion.Core
                 objs = new List<object>(dict.Count);
                 foreach (var v in dict.Values) objs.Add(v);
             }
-            catch (InvalidOperationException) { return; }   // changed while copying: next time
+            catch (InvalidOperationException) { seenGone.Clear(); return; }   // incomplete snapshot: start the two-scan wait again
             finally { if (locked) Monitor.Exit(gate); }
 
             var gone = new HashSet<object>();
