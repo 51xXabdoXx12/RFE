@@ -80,7 +80,7 @@ namespace Aurelion.Core
         static readonly List<Convoy> convoys = new List<Convoy>();
         public static List<Convoy> Convoys { get { return convoys; } }
         static bool loaded, subscribed, dirty;
-        static DateTime nextSaveAttempt = DateTime.MinValue;
+        static DateTime nextSaveAttempt = DateTime.MinValue, nextLoadAttempt = DateTime.MinValue;
         static ItemObject grain;
         static ItemObject Grain() { if (grain == null) try { grain = MBObjectManager.Instance.GetObject<ItemObject>("grain"); } catch { } return grain; }
 
@@ -96,7 +96,13 @@ namespace Aurelion.Core
         {
             if (!Battle.ServerMode || Campaign.Current == null) return;
             var r = R(); if (r == null) return;
-            if (!loaded) { loaded = true; Load(); }
+            if (!loaded)
+            {
+                if (DateTime.UtcNow < nextLoadAttempt) return;
+                nextLoadAttempt = DateTime.UtcNow.AddSeconds(30);
+                if (!Load()) return;
+                loaded = true;
+            }
             if (!subscribed)
             {
                 subscribed = true;
@@ -139,7 +145,13 @@ namespace Aurelion.Core
                 {
                     if (c.NeedsReview) continue; // partial delivery: do not repeat or destroy cargo automatically
                     var mp = FindParty(c.Party);
-                    if (mp == null || !mp.IsActive) { convoys.Remove(c); dirty = true; continue; }
+                    if (mp == null || !mp.IsActive)
+                    {
+                        // Missing from the local campaign is not proof of destruction.
+                        c.NeedsReview = true; dirty = true; nextSaveAttempt = DateTime.MinValue;
+                        Log.W("RealmStore: convoy party " + c.Party + " not found or inactive; retained for manual review");
+                        continue;
+                    }
                     var to = Settlement.Find(c.To); var from = Settlement.Find(c.From);
                     var k = Kingdom.All.FirstOrDefault(x => x.StringId == c.Kingdom);
                     if (!c.Back && (to == null || to.MapFaction != k || to.IsUnderSiege))
@@ -247,6 +259,7 @@ namespace Aurelion.Core
         {
             var r = R();
             if (r == null || !Mj.B(r, "convoys", true)) return Res.N("cmd.off");
+            if (!loaded) { Log.W("RealmStore: convoy state not loaded; order refused"); return Res.N("cmd.error"); }
             var cap = c.K.Capital.Length == 0 ? null : Settlement.Find(c.K.Capital);
             if (cap == null || cap.Town == null || cap.MapFaction != c.Kingdom) return Res.N("conv.nocap");
             if (cap.IsUnderSiege) return Res.N("conv.capsiege", cap.Name.ToString());
@@ -430,26 +443,37 @@ namespace Aurelion.Core
             }
             catch (Exception e) { Log.W("RealmStore save: " + e.Message); return false; }
         }
-        static void Load()
+        static bool Load()
         {
             try
             {
-                var p = FilePath(); if (!File.Exists(p)) return;
-                var d = Mj.Parse(File.ReadAllText(p, Encoding.UTF8)) as Dictionary<string, object>;
-                if (d == null || Mj.S(d, "campaign", "") != Cid()) return;
-                var l = d.ContainsKey("convoys") ? d["convoys"] as List<object> : null;
-                if (l == null) return;
-                foreach (var o in l)
+                var campaign = Cid();
+                if (string.IsNullOrEmpty(campaign)) throw new InvalidDataException("campaign ID unavailable");
+                var p = FilePath(); if (!File.Exists(p)) return true;
+                var d = Mj.ParseSingle(File.ReadAllText(p, Encoding.UTF8)) as Dictionary<string, object>;
+                if (d == null || Mj.S(d, "campaign", "") != campaign)
+                    throw new InvalidDataException("invalid convoy state or different campaign; preserving file");
+                object entries;
+                if (!d.TryGetValue("convoys", out entries) || !(entries is List<object>))
+                    throw new InvalidDataException("invalid convoy list; preserving file");
+                var restored = new List<Convoy>();
+                var ids = new HashSet<string>(StringComparer.Ordinal);
+                foreach (var o in (List<object>)entries)
                 {
-                    var x = o as Dictionary<string, object>; if (x == null) continue;
+                    var x = o as Dictionary<string, object>;
+                    if (x == null) throw new InvalidDataException("invalid convoy entry; preserving file");
                     var c = new Convoy { Party = Mj.S(x, "party", ""), Kingdom = Mj.S(x, "kingdom", ""), To = Mj.S(x, "to", ""), From = Mj.S(x, "from", ""), Issuer = Mj.S(x, "issuer", ""), Back = Mj.B(x, "back", false), NeedsReview = Mj.B(x, "needsReview", false), Day = Mj.N(x, "day", 0),
                         Food = (int)Mj.N(x, "food", 0), Gold = (int)Mj.N(x, "gold", 0), Men = (int)Mj.N(x, "men", 0), Goods = Mj.S(x, "goods", "") };
+                    if (string.IsNullOrEmpty(c.Party) || !ids.Add(c.Party) || string.IsNullOrEmpty(c.Kingdom) || string.IsNullOrEmpty(c.To) || string.IsNullOrEmpty(c.From))
+                        throw new InvalidDataException("missing or duplicate convoy identity; preserving file");
                     if (c.NeedsReview) c.Arrived = true;
-                    if (FindParty(c.Party) != null) convoys.Add(c);
+                    restored.Add(c);
                 }
-                Log.W("RealmStore: " + convoys.Count + " convoy(s) back on the road after the restart");
+                convoys.Clear(); convoys.AddRange(restored);
+                Log.W("RealmStore: " + convoys.Count + " convoy(s) loaded after the restart");
+                return true;
             }
-            catch (Exception e) { Log.W("RealmStore load: " + e.Message); }
+            catch (Exception e) { Log.W("RealmStore load: " + e.Message + "; convoy operations paused"); return false; }
         }
 
         // ------------------------------------------------------------ for the menu
